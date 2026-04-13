@@ -1,6 +1,6 @@
 ---
 name: java-springboot
-description: 'Get best practices for developing applications with Spring Boot.'
+description: 'Best practices for developing applications with Spring Boot 4 hexagonal-architecture backend.'
 ---
 
 # Spring Boot Best Practices
@@ -8,49 +8,61 @@ Your goal is to help me write high-quality Spring Boot applications by following
 
 ## Project Setup & Structure
 - **Build Tool:** Use Maven (`pom.xml`) or Gradle (`build.gradle`) for dependency management.
-- **Starters:** Use Spring Boot starters (e.g., `spring-boot-starter-web`, `spring-boot-starter-data-jpa`) to simplify dependency management.
-- **Lombok** Use lombok for avoiding boilerplate code (e.g., `@RequiredArgsConstructor`, `@Slf4j`).
-- **Package Structure:** Organize code by hexagonal architecture rather than by layer (e.g., `com.example.app.controller`, `com.example.app.service`).
-- **Hexagonal Structure** Create in every feature module these packages: application, domain, infrastructure.
+- **Starters:** Use Spring Boot starters (e.g., `spring-boot-starter-web`, `spring-boot-starter-data-jpa`, `spring-boot-starter-oauth2-resource-server`, `spring-boot-starter-security`, `springdoc-openapi-starter-webmvc-ui`).
+- **Lombok:** Use `@RequiredArgsConstructor` for DI, `@Slf4j` for logging, `@Value`+`@Builder` on domain models and immutable responses, `@Data`+`@Builder`+`@Jacksonized` on mutable request DTOs.
+- **Package Structure:** Hexagonal (Ports & Adapters) with three top-level packages per feature:
+    - `domain/` — pure business logic: `model/`, `service/`, `port/` (interfaces), `exception/`
+    - `application/` — use-cases: `controller/`, `service/`, `dto/`, `mapper/`, `config/`, `handler/`
+    - `infrastructure/` — JPA adapters: `persistent/entity/`, `persistent/repository/`, `persistent/adapter/`, `persistent/mapper/`
 
 ## Dependency Injection & Components
-- **Constructor Injection:** Always use constructor-based injection for required dependencies. This makes components easier to test and dependencies explicit.
-- **Immutability:** Declare dependency fields as `private final`.
-- **Lombok** Use Lombok for DTO and Model classes. Use builder.
-- **Component Stereotypes:** Use `@Component`, `@Service`, `@Repository`, and `@Controller`/`@RestController` annotations appropriately to define beans.
+- **Constructor Injection:** Always use `@RequiredArgsConstructor`; declare all dependencies `private final`.
+- **Stereotypes:** `@RestController` on controllers, `@Service` on application and domain services, `@Component` on infrastructure adapters and mappers.
 
 ## Configuration
-- **Externalized Configuration:** Use `application.yml` for configuration. YAML is often preferred for its readability and hierarchical structure.
-- **Type-Safe Properties:** Use `@ConfigurationProperties` to bind configuration to strongly-typed Java objects.
-- **Profiles:** Use Spring Profiles (`application-dev.yml`, `application-prod.yml`) to manage environment-specific configurations.
-- **Secrets Management:** Do not hardcode secrets. Use environment variables, or a dedicated secret management tool like HashiCorp Vault or AWS Secrets Manager.
+- **`application.yaml`:** Prefer YAML over `.properties` for hierarchical readability.
+- **Type-Safe Properties:** Bind custom config blocks with `@ConfigurationProperties` (e.g., `SampleThresholdProperties` for threshold values).
+- **Secrets:** Never hardcode; inject via `@Value("${...}")` from environment variables or config files. Document which keys must be overridden in production.
 
-## Application package
-- **RESTful APIs:** Design clear and consistent RESTful endpoints following Zalando REST API Guide.
-- **Swagger UI** Use Swagger for REST documentation.
-- **Response/Request wrappers** Use Response and Request wrappers and put DTOs in these classes.
-- **DTOs (Data Transfer Objects):** Use DTOs to expose and consume data in the API layer. Do not expose JPA entities directly to the client.
-- **Validation:** Use Java Bean Validation (JSR 380) with annotations (`@Valid`, `@NotNull`, `@Size`) on DTOs to validate request payloads.
-- **Error Handling:** Implement a global exception handler using `@ControllerAdvice` and `@ExceptionHandler` to provide consistent error responses.
+## Application Layer
+- **REST Design:** Design clear and consistent RESTful endpoints following the Zalando REST API Guide.
+- **Swagger:** Annotate controllers with `@Tag`, operations with `@Operation`, schemas with `@Schema`. Use `springdoc-openapi-starter-webmvc-ui`.
+- **DTOs:**
+    - Request DTOs: `@Data @Builder @Jacksonized` + an explicit `@JsonCreator` constructor with `@JsonProperty` on each parameter. Apply Bean Validation (`@NotNull`, `@Positive`, etc.) on fields.
+    - Response DTOs: `@Value @Builder` (immutable). Use `@Schema` for documentation.
+    - Never expose JPA entities to the API layer.
+- **Validation:** Annotate controller classes with `@Validated`. Use `@Valid` on `@RequestBody`. Use `@Min`/`@Max` on query params.
+- **Error Handling:** Single `@RestControllerAdvice` that extends `ResponseEntityExceptionHandler`. Return RFC 7807 `ProblemDetail` for all errors. Override `handleMethodArgumentNotValid` and `handleHandlerMethodValidationException` to include structured field-level error lists.
 
-## Domain package
-- **Business Logic:** Encapsulate all business logic within `@Service` classes.
-- **Statelessness:** Services should be stateless.
-- **Transaction Management:** Use `@Transactional` on service methods to manage database transactions declaratively. Apply it at the most granular level necessary. Use readOnly = true for methods with read only requests.
+## Domain Layer
+- **Business Logic:** All rules live in `@Service` domain services. Domain services throw typed domain exceptions (e.g., `SampleNotFoundException(UUID id)`).
+- **Ports:** Define repository interfaces in `domain/port/`. Infrastructure implements them; domain never imports infrastructure.
+- **Models:** Use Lombok `@Value @Builder` for immutable domain models. Use `Instant` for timestamps, `ZoneId` for timezone, `UUID` for IDs.
+- **Statelessness:** Services hold no mutable state.
 
-## Infrastructure package
-- **Spring Data JPA:** Use Spring Data JPA repositories by extending `JpaRepository` or `CrudRepository` for standard database operations.
+## Infrastructure Layer
+- **Adapters:** Implement domain port interfaces with `@Component`. Inject Spring Data JPA repositories and the `EntityMapper`.
+- **JPA Entities:**
+    - Annotate with `@Entity`.
+    - Use `@NoArgsConstructor(access = AccessLevel.PROTECTED)`.
+    - Add `@Table(indexes = {...})` for columns used in queries/pagination.
+    - Use `@ManyToOne(fetch = FetchType.LAZY)` for associations.
+    - Expose no setters; use package-private or constructor-based mutation only.
+- **Mappers at every boundary:**
+    - `EntityMapper` (`@Component`): domain model ↔ JPA entity (infrastructure layer).
+    - `SampleMapper`, `LocationMapper` (`@Service`): domain model ↔ response DTO (application layer).
+    - All mappers use explicit builder calls — **do not use MapStruct**.
 - **Custom Queries:** For complex queries, use `@Query` or the JPA Criteria API.
-- **Projections:** Use DTO projections to fetch only the necessary data from the database.
-
-## Logging
-- **SLF4J:** Use the SLF4J API for logging from Lombok.
-- **Parameterized Logging:** Use parameterized messages (`logger.info("Processing user [{}]...", userId);`) instead of string concatenation to improve performance.
-
-## Testing
-- **Unit skills** Check java-unit.md skill to get more detailed instructions.
 
 ## Security
 - **Spring Security:** Use Spring Security for authentication and authorization.
 - **Password Encoding:** Always encode passwords using a strong hashing algorithm like BCrypt.
 - **Input Sanitization:** Prevent SQL injection by using Spring Data JPA or parameterized queries. Prevent Cross-Site Scripting (XSS) by properly encoding output.
+
+## Logging
+- **SLF4J via `@Slf4j`** on every class that logs.
+- Use parameterized messages: e.g., `log.info("Found [{}] samples", samples.size())`.
+- Log at entry and exit of significant operations (create, update, delete, page fetch).
+
+## Testing
+- See `java-unit.md` skill for detailed testing instructions.
