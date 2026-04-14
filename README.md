@@ -1,2 +1,2 @@
-# personal-site-fe
-Frontend application for a personal site
+# personal-site
+Application for a personal site
