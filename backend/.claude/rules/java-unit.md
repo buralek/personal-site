@@ -10,7 +10,7 @@ Your goal is to help me write effective unit tests with JUnit 5, covering both s
 - Test source lives in `src/test/java`; test resources (including `application.yaml`) in `src/test/resources`.
 - Test `application.yaml` should disable SQL init (`spring.sql.init.mode: never`) and use a distinct JWT secret.
 - Dependencies: `spring-boot-starter-test` (includes JUnit 5, Mockito, AssertJ, MockMvc), `spring-security-test`.
-- Run all tests: `./mvnw test`. Single class: `./mvnw test -Dtest=ClassName`. Single method: `./mvnw test -Dtest=ClassName#method`.
+- Run all tests: `mvn test`. Single class: `mvn test -Dtest=ClassName`. Single method: `mvn test -Dtest=ClassName#method`.
 
 ## Test Naming Conventions
 - Class name: `<SubjectClass>Test` (e.g., `SampleControllerTest`).
