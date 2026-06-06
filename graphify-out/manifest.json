@@ -1,0 +1,407 @@
+{
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/settings.json": {
+    "mtime": 1780777735.3179944,
+    "ast_hash": "cc5f6ca28a642de3ae13223f4edb41b5",
+    "semantic_hash": "cc5f6ca28a642de3ae13223f4edb41b5"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/backend/src/main/java/buralek/site/backend/BackendApplication.java": {
+    "mtime": 1780764856.819628,
+    "ast_hash": "eb287fb49a9f2b0402333b0c5c2cd74c",
+    "semantic_hash": "eb287fb49a9f2b0402333b0c5c2cd74c"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/backend/src/test/java/buralek/site/backend/BackendApplicationTests.java": {
+    "mtime": 1780764861.8388069,
+    "ast_hash": "65542f6fb9a9cc5919e20fadaba73f6f",
+    "semantic_hash": "65542f6fb9a9cc5919e20fadaba73f6f"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.vscode/extensions.json": {
+    "mtime": 1780769255.4056141,
+    "ast_hash": "d3b118b41884c371c18cbd55e392eb07",
+    "semantic_hash": "d3b118b41884c371c18cbd55e392eb07"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.vscode/launch.json": {
+    "mtime": 1780769255.4056752,
+    "ast_hash": "c6799d2f7ae6f5d7a740d1023654bb8d",
+    "semantic_hash": "c6799d2f7ae6f5d7a740d1023654bb8d"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.vscode/mcp.json": {
+    "mtime": 1780769255.4057348,
+    "ast_hash": "f379347bd44231ed133462aa2ae502aa",
+    "semantic_hash": "f379347bd44231ed133462aa2ae502aa"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.vscode/tasks.json": {
+    "mtime": 1780769255.405792,
+    "ast_hash": "903821282d5c5b46a4673a263eeb9dee",
+    "semantic_hash": "903821282d5c5b46a4673a263eeb9dee"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/angular.json": {
+    "mtime": 1780769255.4051518,
+    "ast_hash": "b353c41c4b2807a63af3c1f8e4dd3332",
+    "semantic_hash": "b353c41c4b2807a63af3c1f8e4dd3332"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/package.json": {
+    "mtime": 1780769255.4052286,
+    "ast_hash": "808b5f9492f23b8c43af3dec3a82feba",
+    "semantic_hash": "808b5f9492f23b8c43af3dec3a82feba"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/src/app/app.config.ts": {
+    "mtime": 1780769255.4065144,
+    "ast_hash": "da471005d16ef07ff7f99a0cfcc8ea64",
+    "semantic_hash": "da471005d16ef07ff7f99a0cfcc8ea64"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/src/app/app.routes.ts": {
+    "mtime": 1780769255.4065697,
+    "ast_hash": "9e82134f3e41732656270447c4c872fe",
+    "semantic_hash": "9e82134f3e41732656270447c4c872fe"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/src/app/app.spec.ts": {
+    "mtime": 1780769255.406115,
+    "ast_hash": "c13502f94aa2aaa967f18f677a748e68",
+    "semantic_hash": "c13502f94aa2aaa967f18f677a748e68"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/src/app/app.ts": {
+    "mtime": 1780769255.4061708,
+    "ast_hash": "02202bda3c6532574a485b3be3e6bb79",
+    "semantic_hash": "02202bda3c6532574a485b3be3e6bb79"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/src/main.ts": {
+    "mtime": 1780769255.405876,
+    "ast_hash": "ac0b277dca1867b341af9e2d25224ae9",
+    "semantic_hash": "ac0b277dca1867b341af9e2d25224ae9"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/tsconfig.app.json": {
+    "mtime": 1780769255.405397,
+    "ast_hash": "67a3f20f3c9369570c8dc70e3d5bb7ce",
+    "semantic_hash": "67a3f20f3c9369570c8dc70e3d5bb7ce"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/tsconfig.json": {
+    "mtime": 1780769255.4052885,
+    "ast_hash": "dbbf980a953c8196e0a769cdd8006196",
+    "semantic_hash": "dbbf980a953c8196e0a769cdd8006196"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/tsconfig.spec.json": {
+    "mtime": 1780769255.4054792,
+    "ast_hash": "9261a8f9db3b2c991df0e6f9d51828b1",
+    "semantic_hash": "9261a8f9db3b2c991df0e6f9d51828b1"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/CLAUDE.md": {
+    "mtime": 1780777875.3534524,
+    "ast_hash": "68b329da9893e34099c7d8ad5cb9c940",
+    "semantic_hash": "68b329da9893e34099c7d8ad5cb9c940"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/rules/claude-conventions.md": {
+    "mtime": 1780771228.4517124,
+    "ast_hash": "200f5a081d6be732c6f22e54c26448b2",
+    "semantic_hash": "200f5a081d6be732c6f22e54c26448b2"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/skills/graphify/SKILL.md": {
+    "mtime": 1780777735.316782,
+    "ast_hash": "1acfc5e3ff91c92373909c5c11f55769",
+    "semantic_hash": "1acfc5e3ff91c92373909c5c11f55769"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/skills/graphify/references/add-watch.md": {
+    "mtime": 1780777651.4823518,
+    "ast_hash": "0df0589623217ca38a12bdcabfb42f4c",
+    "semantic_hash": "0df0589623217ca38a12bdcabfb42f4c"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/skills/graphify/references/exports.md": {
+    "mtime": 1780777651.4854867,
+    "ast_hash": "7fb1a81aca17a462db70684a324fcfb0",
+    "semantic_hash": "7fb1a81aca17a462db70684a324fcfb0"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/skills/graphify/references/extraction-spec.md": {
+    "mtime": 1780777651.485839,
+    "ast_hash": "24808b03abfeaf5f6435bb69c0125b2c",
+    "semantic_hash": "24808b03abfeaf5f6435bb69c0125b2c"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/skills/graphify/references/github-and-merge.md": {
+    "mtime": 1780777651.4859304,
+    "ast_hash": "cde13df085e4c492aeb7ba298a996d0d",
+    "semantic_hash": "cde13df085e4c492aeb7ba298a996d0d"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/skills/graphify/references/hooks.md": {
+    "mtime": 1780777651.4860127,
+    "ast_hash": "3f545db6ce646650bb9de588f5512a27",
+    "semantic_hash": "3f545db6ce646650bb9de588f5512a27"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/skills/graphify/references/query.md": {
+    "mtime": 1780777651.486117,
+    "ast_hash": "8b40ed8c9e9060fc215219a8fc964091",
+    "semantic_hash": "8b40ed8c9e9060fc215219a8fc964091"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/skills/graphify/references/transcribe.md": {
+    "mtime": 1780777651.4862049,
+    "ast_hash": "70f6aa30d6211f3a2c7e9fc45479f50c",
+    "semantic_hash": "70f6aa30d6211f3a2c7e9fc45479f50c"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/.claude/skills/graphify/references/update.md": {
+    "mtime": 1780777651.4878094,
+    "ast_hash": "735932eaa4f0c8fef9566c538ae3e5f8",
+    "semantic_hash": "735932eaa4f0c8fef9566c538ae3e5f8"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/CLAUDE.md": {
+    "mtime": 1780777735.3172755,
+    "ast_hash": "82efb97a359f5c7290bf2513d14686be",
+    "semantic_hash": "82efb97a359f5c7290bf2513d14686be"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/README.md": {
+    "mtime": 1776542274.5599413,
+    "ast_hash": "27e6a2e0bcad8e55e758f9e0dff3dce2",
+    "semantic_hash": "27e6a2e0bcad8e55e758f9e0dff3dce2"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/backend/.claude/rules/java-springboot.md": {
+    "mtime": 1780771009.372149,
+    "ast_hash": "d6dbdc694af153b8e7961cc20d7b86f6",
+    "semantic_hash": "d6dbdc694af153b8e7961cc20d7b86f6"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/backend/.claude/rules/java-unit.md": {
+    "mtime": 1780768525.510518,
+    "ast_hash": "6c335d6448c419862e401c24900001f7",
+    "semantic_hash": "6c335d6448c419862e401c24900001f7"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/backend/.claude/skills/java-unit/SKILL.md": {
+    "mtime": 1780771002.3172271,
+    "ast_hash": "1fac397f5a9b85e6b7d992bec7e0e2c3",
+    "semantic_hash": "1fac397f5a9b85e6b7d992bec7e0e2c3"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/backend/CLAUDE.md": {
+    "mtime": 1780765275.2332597,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/backend/src/main/resources/application.yaml": {
+    "mtime": 1780764856.8198836,
+    "ast_hash": "dbb074e7a72455f7fe8e10e2f3e93535",
+    "semantic_hash": "dbb074e7a72455f7fe8e10e2f3e93535"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/rules/angular-material.md": {
+    "mtime": 1780770286.9548483,
+    "ast_hash": "12718eccdec4e40480e2f12c8d8a1a89",
+    "semantic_hash": "12718eccdec4e40480e2f12c8d8a1a89"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-material/SKILL.md": {
+    "mtime": 1780770995.2399442,
+    "ast_hash": "2ccd8eaacc510d4d3f1f952f55322a86",
+    "semantic_hash": "2ccd8eaacc510d4d3f1f952f55322a86"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/README.md": {
+    "mtime": 1780769783.8533435,
+    "ast_hash": "f950461561108e71d12130b52740e28d",
+    "semantic_hash": "f950461561108e71d12130b52740e28d"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/SKILL.md": {
+    "mtime": 1780769783.8536277,
+    "ast_hash": "70ce08b5bd603dfc0be14f6eb079c97c",
+    "semantic_hash": "70ce08b5bd603dfc0be14f6eb079c97c"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/angular-animations.md": {
+    "mtime": 1780769783.8538094,
+    "ast_hash": "2d5c0bb83f41a2af2ced6613956c2121",
+    "semantic_hash": "2d5c0bb83f41a2af2ced6613956c2121"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/angular-aria.md": {
+    "mtime": 1780769783.8539498,
+    "ast_hash": "2683e1fc3ea6a0a2a6fd20bfa006dca8",
+    "semantic_hash": "2683e1fc3ea6a0a2a6fd20bfa006dca8"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/cli.md": {
+    "mtime": 1780769783.8544378,
+    "ast_hash": "efd18e882119e49c993c7a462f51375d",
+    "semantic_hash": "efd18e882119e49c993c7a462f51375d"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/component-harnesses.md": {
+    "mtime": 1780769783.8545525,
+    "ast_hash": "ffcdf878d6e8e491c2bca92547c3a0d2",
+    "semantic_hash": "ffcdf878d6e8e491c2bca92547c3a0d2"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/component-styling.md": {
+    "mtime": 1780769783.8546488,
+    "ast_hash": "5eb8aeac5745ed09d6027eb3bf00ee73",
+    "semantic_hash": "5eb8aeac5745ed09d6027eb3bf00ee73"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/components.md": {
+    "mtime": 1780769783.8547459,
+    "ast_hash": "0107c22b1bd6033737f5b352b0738799",
+    "semantic_hash": "0107c22b1bd6033737f5b352b0738799"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md": {
+    "mtime": 1780769783.8548472,
+    "ast_hash": "b4a208622c407e94cce34973d6f17251",
+    "semantic_hash": "b4a208622c407e94cce34973d6f17251"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/data-resolvers.md": {
+    "mtime": 1780769783.8549387,
+    "ast_hash": "99954a6d308824b73b1f6bbdf22acfb0",
+    "semantic_hash": "99954a6d308824b73b1f6bbdf22acfb0"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/define-routes.md": {
+    "mtime": 1780769783.8550532,
+    "ast_hash": "f2e1fe56a68f6b3aaca82c456d8b7fab",
+    "semantic_hash": "f2e1fe56a68f6b3aaca82c456d8b7fab"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/defining-providers.md": {
+    "mtime": 1780769783.8552747,
+    "ast_hash": "3f47433c9d4a39ec788696590dbec2e5",
+    "semantic_hash": "3f47433c9d4a39ec788696590dbec2e5"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md": {
+    "mtime": 1780769783.85538,
+    "ast_hash": "1e9a3d6fb4dd897f876cd6f9fed85f01",
+    "semantic_hash": "1e9a3d6fb4dd897f876cd6f9fed85f01"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/e2e-testing.md": {
+    "mtime": 1780769783.8554735,
+    "ast_hash": "4690ed5f0452e85214f57bae74e15f0c",
+    "semantic_hash": "4690ed5f0452e85214f57bae74e15f0c"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/effects.md": {
+    "mtime": 1780769783.8555675,
+    "ast_hash": "89823a487bc28c56eaaf721614c00c32",
+    "semantic_hash": "89823a487bc28c56eaaf721614c00c32"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/hierarchical-injectors.md": {
+    "mtime": 1780769783.8556576,
+    "ast_hash": "5638b53d22bd87ec1fe8a54312ddd196",
+    "semantic_hash": "5638b53d22bd87ec1fe8a54312ddd196"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/host-elements.md": {
+    "mtime": 1780769783.8557456,
+    "ast_hash": "fca4beacd9a6ecd3b4a158e03820d47a",
+    "semantic_hash": "fca4beacd9a6ecd3b4a158e03820d47a"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/injection-context.md": {
+    "mtime": 1780769783.8558397,
+    "ast_hash": "0084213fc30d89d204bea21033cdf3b3",
+    "semantic_hash": "0084213fc30d89d204bea21033cdf3b3"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md": {
+    "mtime": 1780769783.8559315,
+    "ast_hash": "d7f09c14719b76d0e928cb022f1bac25",
+    "semantic_hash": "d7f09c14719b76d0e928cb022f1bac25"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/linked-signal.md": {
+    "mtime": 1780769783.8560236,
+    "ast_hash": "7cde17774b3c8250c53ebe7b1b514a2b",
+    "semantic_hash": "7cde17774b3c8250c53ebe7b1b514a2b"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md": {
+    "mtime": 1780769783.8561146,
+    "ast_hash": "8aac01619baab01078b45003d6ae8542",
+    "semantic_hash": "8aac01619baab01078b45003d6ae8542"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/mcp.md": {
+    "mtime": 1780769783.8562152,
+    "ast_hash": "67a13537c44db448f67936923b2473e0",
+    "semantic_hash": "67a13537c44db448f67936923b2473e0"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/migrations.md": {
+    "mtime": 1780769783.8563197,
+    "ast_hash": "8a721f29284e16d4217162cc7663fc41",
+    "semantic_hash": "8a721f29284e16d4217162cc7663fc41"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/navigate-to-routes.md": {
+    "mtime": 1780769783.8564065,
+    "ast_hash": "9c0198138d6878ac1bb66124d58c239a",
+    "semantic_hash": "9c0198138d6878ac1bb66124d58c239a"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/outputs.md": {
+    "mtime": 1780769783.8564975,
+    "ast_hash": "dc92b7bcc2e2882b56ae63a3c738176f",
+    "semantic_hash": "dc92b7bcc2e2882b56ae63a3c738176f"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md": {
+    "mtime": 1780769783.856584,
+    "ast_hash": "76eccb0b3fd9232367907fe243abf722",
+    "semantic_hash": "76eccb0b3fd9232367907fe243abf722"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/rendering-strategies.md": {
+    "mtime": 1780769783.8566687,
+    "ast_hash": "657a7897e583af027f98c8c1a7193f82",
+    "semantic_hash": "657a7897e583af027f98c8c1a7193f82"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/resource.md": {
+    "mtime": 1780769783.8567655,
+    "ast_hash": "25a3af398e6543ca6c4d8f3522ca88b2",
+    "semantic_hash": "25a3af398e6543ca6c4d8f3522ca88b2"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/route-animations.md": {
+    "mtime": 1780769783.8568575,
+    "ast_hash": "8fe4fc9086243e9398e09d9dc309bd89",
+    "semantic_hash": "8fe4fc9086243e9398e09d9dc309bd89"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md": {
+    "mtime": 1780769783.8569465,
+    "ast_hash": "a60eb57cd049efc45a9b85a0abcc90f9",
+    "semantic_hash": "a60eb57cd049efc45a9b85a0abcc90f9"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md": {
+    "mtime": 1780769783.85703,
+    "ast_hash": "e178eb6929230b0615779892d0fb7a1a",
+    "semantic_hash": "e178eb6929230b0615779892d0fb7a1a"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/router-testing.md": {
+    "mtime": 1780769783.8571155,
+    "ast_hash": "d348609e7036aa26c407eb174872d39d",
+    "semantic_hash": "d348609e7036aa26c407eb174872d39d"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/show-routes-with-outlets.md": {
+    "mtime": 1780769783.857206,
+    "ast_hash": "dea62ba455f5fee6eb9b0c3bb7cd9afe",
+    "semantic_hash": "dea62ba455f5fee6eb9b0c3bb7cd9afe"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md": {
+    "mtime": 1780769783.8573556,
+    "ast_hash": "3c172eb4e66bc477a66647f427866e09",
+    "semantic_hash": "3c172eb4e66bc477a66647f427866e09"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md": {
+    "mtime": 1780769783.8577306,
+    "ast_hash": "3b3220bc0f8d1cbbb099879475c1cec7",
+    "semantic_hash": "3b3220bc0f8d1cbbb099879475c1cec7"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/tailwind-css.md": {
+    "mtime": 1780769783.8578246,
+    "ast_hash": "acc69de914fbadb1ba4f37231fb15256",
+    "semantic_hash": "acc69de914fbadb1ba4f37231fb15256"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md": {
+    "mtime": 1780769783.8579137,
+    "ast_hash": "df71df377023de61e56ab438f3bd5ce6",
+    "semantic_hash": "df71df377023de61e56ab438f3bd5ce6"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-developer/references/testing-fundamentals.md": {
+    "mtime": 1780769783.857998,
+    "ast_hash": "a2e2160375384a5d589bbb712756bdf0",
+    "semantic_hash": "a2e2160375384a5d589bbb712756bdf0"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular-skills/angular-new-app/SKILL.md": {
+    "mtime": 1780769783.8581648,
+    "ast_hash": "c14d3b63ffa2d14bc5e66edc64ae967a",
+    "semantic_hash": "c14d3b63ffa2d14bc5e66edc64ae967a"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/.claude/skills/angular/SKILL.md": {
+    "mtime": 1780770858.0296438,
+    "ast_hash": "38156c6f6384929621f5653717ce6447",
+    "semantic_hash": "38156c6f6384929621f5653717ce6447"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/CLAUDE.md": {
+    "mtime": 1780769340.7553806,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/README.md": {
+    "mtime": 1780769255.4048996,
+    "ast_hash": "934845b777d8d549aa8e77b54313ceb1",
+    "semantic_hash": "934845b777d8d549aa8e77b54313ceb1"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/src/app/app.html": {
+    "mtime": 1780769255.406453,
+    "ast_hash": "d5a73b892990783bee2c72c0ba5b3f3f",
+    "semantic_hash": "d5a73b892990783bee2c72c0ba5b3f3f"
+  },
+  "/Users/aleksandrburashnikov/Projects/personal-site/frontend/src/index.html": {
+    "mtime": 1780769255.4059305,
+    "ast_hash": "415def8ae1f532a3944996ec659f9cde",
+    "semantic_hash": "415def8ae1f532a3944996ec659f9cde"
+  }
+}

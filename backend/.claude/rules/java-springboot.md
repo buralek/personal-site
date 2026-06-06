@@ -65,4 +65,4 @@ Your goal is to help me write high-quality Spring Boot applications by following
 - Log at entry and exit of significant operations (create, update, delete, page fetch).
 
 ## Testing
-- See `java-unit.md` skill for detailed testing instructions.
+- See [java-unit skill](../skills/java-unit/SKILL.md) for detailed testing instructions.
