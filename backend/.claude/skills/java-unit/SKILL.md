@@ -11,7 +11,7 @@ description: >
 # Writing JUnit 5 Tests
 
 This skill must respect and follow all conventions defined in
-`.claude/rules/java-unit.md` (naming, test patterns, assertions, mocking rules,
+[rules/java-unit.md](../../rules/java-unit.md) (naming, test patterns, assertions, mocking rules,
 organization). That rule is the source of truth for *what* good tests look like;
 this skill describes the *procedure* to follow when asked to write them.
 
