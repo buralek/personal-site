@@ -1,7 +1,10 @@
 # IDEA folder
 .idea
 
-# graphify
+# Graphify
 graphify-out/cache/
 graphify-out/.graphify_python
 graphify-out/.graphify_root
+
+# Claude
+/.claude/plans/
