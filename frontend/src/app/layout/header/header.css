@@ -1,0 +1,103 @@
+  /* ============================================================
+   HEADER — "chassis-nav"
+   ------------------------------------------------------------
+   Flex layout with a brand mark, transmission quote, and a
+   right-aligned nav list, styled to match the mock's dark
+   station-console aesthetic.
+   ============================================================ */
+.chassis-nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 2.25rem;
+  background: var(--sky-1);
+  border-bottom: 1px solid rgba(240, 230, 210, 0.12);
+}
+
+/* ── BRAND ─────────────────────────────────────────────────── */
+.brand {
+  display: flex;
+  align-items: center;
+}
+.brand .hex {
+  width: 2.63rem;
+  height: 2.63rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: polygon(25% 6%, 75% 6%, 100% 50%, 75% 94%, 25% 94%, 0% 50%);
+  background: var(--coral);
+  color: var(--sky-1);
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 900;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+}
+
+/* ── TRANSMISSION QUOTE — sits beside the AB sign ─────────── */
+.nav-quote {
+  margin: 0;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.31rem;
+  padding-left: 1.13rem;
+  margin-left: 0.5rem;
+  border-left: 2px solid var(--coral);
+}
+.nav-quote .cite-ref {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.5rem;
+  letter-spacing: 0.26em;
+  color: var(--sage);
+}
+.nav-quote p {
+  margin: 0;
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 800;
+  font-size: 1.13rem;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: var(--cream);
+  white-space: nowrap;
+}
+.nav-quote p .q {
+  color: var(--coral);
+}
+
+/* ── NAV LIST ──────────────────────────────────────────────── */
+.chassis-nav ul {
+  list-style: none;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1.75rem;
+  margin: 0;
+  padding: 0;
+}
+.chassis-nav ul a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  text-decoration: none;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.88rem;
+  letter-spacing: 0.18em;
+  color: var(--cream-3);
+  transition: color 0.2s ease;
+}
+.chassis-nav ul a:hover {
+  color: var(--cream);
+}
+.chassis-nav ul a .num {
+  font-size: 0.71rem;
+  color: var(--sage);
+}
+.chassis-nav ul a.is-active {
+  color: var(--coral);
+}
+.chassis-nav ul a.is-active .num {
+  color: var(--coral);
+}

@@ -28,5 +28,8 @@
     "typescript-lsp@claude-plugins-official": true,
     "andrej-karpathy-skills@karpathy-skills": true,
     "github@claude-plugins-official": true
-  }
+  },
+  "enabledMcpjsonServers": [
+    "idea"
+  ]
 }
