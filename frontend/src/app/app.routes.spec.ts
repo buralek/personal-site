@@ -1,0 +1,41 @@
+import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
+import { RouterTestingHarness } from '@angular/router/testing';
+
+import { routes } from './app.routes';
+import { Contact } from './features/contact/contact';
+import { Hobbies } from './features/hobbies/hobbies';
+import { Home } from './features/home/home';
+import { Projects } from './features/projects/projects';
+
+describe('app.routes', () => {
+  let harness: RouterTestingHarness;
+
+  beforeEach(async () => {
+    TestBed.configureTestingModule({
+      providers: [provideRouter(routes)],
+    });
+
+    harness = await RouterTestingHarness.create();
+  });
+
+  it('resolves / to Home', async () => {
+    const home = await harness.navigateByUrl('/', Home);
+    expect(home).toBeInstanceOf(Home);
+  });
+
+  it('resolves /projects to Projects', async () => {
+    const projects = await harness.navigateByUrl('/projects', Projects);
+    expect(projects).toBeInstanceOf(Projects);
+  });
+
+  it('resolves /hobbies to Hobbies', async () => {
+    const hobbies = await harness.navigateByUrl('/hobbies', Hobbies);
+    expect(hobbies).toBeInstanceOf(Hobbies);
+  });
+
+  it('resolves /contact to Contact', async () => {
+    const contact = await harness.navigateByUrl('/contact', Contact);
+    expect(contact).toBeInstanceOf(Contact);
+  });
+});
