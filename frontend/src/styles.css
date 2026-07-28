@@ -3,11 +3,12 @@
 /* ============================================================
    DESIGN TOKENS — "Berlin/Haarlem Station" palette
    ------------------------------------------------------------
-   Recovered from .claude/plans/issue-4-create-main-page/original-design/Home.html:
-   no :root block exists there (styles.css was referenced but never
-   provided), so every var(--...) in the mock resolved to nothing.
-   Values below are reconstructed from the hex/rgba literals hardcoded
-   in the mock's inline <style> and inline SVG <defs> gradients, e.g.
+   Reconstructed from the original design mock's hardcoded hex/rgba
+   literals: the mock referenced CSS custom properties but never
+   defined a :root block, so every var(--...) in it resolved to
+   nothing. Values below are derived from the hex/rgba literals
+   hardcoded in the mock's inline <style> and inline SVG <defs>
+   gradients, e.g.
    --coral matches the SVG's rgba(224,114,96) and the inline
    `color: #e07260` on the header quote; --mustard matches
    rgba(217,168,71); --sage matches rgba(136,174,161); --sky-1 matches

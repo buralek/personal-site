@@ -1,9 +1,8 @@
 /* ============================================================
    HOBBIES — stub page
    ------------------------------------------------------------
-   No design source exists for this page (see plan.md's
-   "Source-of-truth gap"); reuses the chassis's monospace
-   terminal-log styling rather than a full CRT component.
+   No design mock exists for this page yet; reuses the chassis's
+   monospace terminal-log styling rather than a full CRT component.
    ============================================================ */
 .stub-page {
   padding: 4rem 2.25rem;
