@@ -1159,10 +1159,64 @@
       "label": "Hero",
       "file_type": "code",
       "source_file": "frontend/src/app/features/home/hero/hero.ts",
-      "source_location": "L23",
+      "source_location": "L25",
       "id": "hero_hero_hero",
       "community": 53,
       "norm_label": "hero"
+    },
+    {
+      "label": "nearby-stations.spec.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/hero/nearby-stations/nearby-stations.spec.ts",
+      "source_location": "L1",
+      "id": "nearby_stations_nearby_stations_spec",
+      "community": 53,
+      "norm_label": "nearby-stations.spec.ts"
+    },
+    {
+      "label": "nearby-stations.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/hero/nearby-stations/nearby-stations.ts",
+      "source_location": "L1",
+      "id": "nearby_stations_nearby_stations",
+      "community": 53,
+      "norm_label": "nearby-stations.ts"
+    },
+    {
+      "label": "NearbyStations",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/hero/nearby-stations/nearby-stations.ts",
+      "source_location": "L15",
+      "id": "nearby_stations_nearby_stations_nearbystations",
+      "community": 53,
+      "norm_label": "nearbystations"
+    },
+    {
+      "label": "scene-background.spec.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/hero/scene-background/scene-background.spec.ts",
+      "source_location": "L1",
+      "id": "scene_background_scene_background_spec",
+      "community": 53,
+      "norm_label": "scene-background.spec.ts"
+    },
+    {
+      "label": "scene-background.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/hero/scene-background/scene-background.ts",
+      "source_location": "L1",
+      "id": "scene_background_scene_background",
+      "community": 53,
+      "norm_label": "scene-background.ts"
+    },
+    {
+      "label": "SceneBackground",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/hero/scene-background/scene-background.ts",
+      "source_location": "L21",
+      "id": "scene_background_scene_background_scenebackground",
+      "community": 53,
+      "norm_label": "scenebackground"
     },
     {
       "label": "home.spec.ts",
@@ -1476,7 +1530,7 @@
       "source_file": "frontend/tsconfig.app.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_app",
-      "community": 52,
+      "community": 4,
       "norm_label": "tsconfig.app.json"
     },
     {
@@ -1494,7 +1548,7 @@
       "source_file": "frontend/tsconfig.spec.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_spec",
-      "community": 52,
+      "community": 4,
       "norm_label": "tsconfig.spec.json"
     },
     {
@@ -4788,7 +4842,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L1",
       "id": "references_resource",
-      "community": 11,
+      "community": 0,
       "norm_label": "resource.md"
     },
     {
@@ -4797,7 +4851,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L1",
       "id": "references_resource_async_reactivity_with_resource",
-      "community": 11,
+      "community": 0,
       "norm_label": "async reactivity with `resource`"
     },
     {
@@ -4806,7 +4860,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L5",
       "id": "references_resource_basic_usage",
-      "community": 11,
+      "community": 0,
       "norm_label": "basic usage"
     },
     {
@@ -4815,7 +4869,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L42",
       "id": "references_resource_aborting_requests",
-      "community": 11,
+      "community": 0,
       "norm_label": "aborting requests"
     },
     {
@@ -4824,7 +4878,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L46",
       "id": "references_resource_reloading_data",
-      "community": 11,
+      "community": 0,
       "norm_label": "reloading data"
     },
     {
@@ -4833,7 +4887,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L54",
       "id": "references_resource_resource_status_signals",
-      "community": 11,
+      "community": 0,
       "norm_label": "resource status signals"
     },
     {
@@ -4842,7 +4896,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L64",
       "id": "references_resource_local_mutation",
-      "community": 11,
+      "community": 0,
       "norm_label": "local mutation"
     },
     {
@@ -4851,7 +4905,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L72",
       "id": "references_resource_reactive_data_fetching_with_httpresource",
-      "community": 11,
+      "community": 0,
       "norm_label": "reactive data fetching with `httpresource`"
     },
     {
@@ -4923,7 +4977,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards",
-      "community": 37,
+      "community": 0,
       "norm_label": "route-guards.md"
     },
     {
@@ -4932,7 +4986,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards_route_guards",
-      "community": 37,
+      "community": 0,
       "norm_label": "route guards"
     },
     {
@@ -4941,7 +4995,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L5",
       "id": "references_route_guards_types_of_guards",
-      "community": 37,
+      "community": 0,
       "norm_label": "types of guards"
     },
     {
@@ -4950,7 +5004,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L12",
       "id": "references_route_guards_creating_a_guard",
-      "community": 37,
+      "community": 0,
       "norm_label": "creating a guard"
     },
     {
@@ -4959,7 +5013,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L30",
       "id": "references_route_guards_applying_guards",
-      "community": 37,
+      "community": 0,
       "norm_label": "applying guards"
     },
     {
@@ -4968,7 +5022,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L44",
       "id": "references_route_guards_return_values",
-      "community": 37,
+      "community": 0,
       "norm_label": "return values"
     },
     {
@@ -4977,7 +5031,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L50",
       "id": "references_route_guards_security_note",
-      "community": 37,
+      "community": 0,
       "norm_label": "security note"
     },
     {
@@ -4986,7 +5040,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle",
-      "community": 37,
+      "community": 0,
       "norm_label": "router-lifecycle.md"
     },
     {
@@ -4995,7 +5049,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle_router_lifecycle_and_events",
-      "community": 37,
+      "community": 0,
       "norm_label": "router lifecycle and events"
     },
     {
@@ -5004,7 +5058,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L5",
       "id": "references_router_lifecycle_common_router_events_chronological",
-      "community": 37,
+      "community": 0,
       "norm_label": "common router events (chronological)"
     },
     {
@@ -5013,7 +5067,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L15",
       "id": "references_router_lifecycle_subscribing_to_events",
-      "community": 37,
+      "community": 0,
       "norm_label": "subscribing to events"
     },
     {
@@ -5022,7 +5076,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L33",
       "id": "references_router_lifecycle_debugging",
-      "community": 37,
+      "community": 0,
       "norm_label": "debugging"
     },
     {
@@ -5031,7 +5085,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L41",
       "id": "references_router_lifecycle_common_use_cases",
-      "community": 37,
+      "community": 0,
       "norm_label": "common use cases"
     },
     {
@@ -5175,7 +5229,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L1",
       "id": "references_signal_forms",
-      "community": 11,
+      "community": 0,
       "norm_label": "signal-forms.md"
     },
     {
@@ -5490,7 +5544,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L1",
       "id": "references_signals_overview",
-      "community": 11,
+      "community": 0,
       "norm_label": "signals-overview.md"
     },
     {
@@ -5499,7 +5553,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L1",
       "id": "references_signals_overview_angular_signals_overview",
-      "community": 11,
+      "community": 0,
       "norm_label": "angular signals overview"
     },
     {
@@ -5508,7 +5562,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L5",
       "id": "references_signals_overview_writable_signals_signal",
-      "community": 11,
+      "community": 0,
       "norm_label": "writable signals (`signal`)"
     },
     {
@@ -5517,7 +5571,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L25",
       "id": "references_signals_overview_exposing_as_readonly",
-      "community": 11,
+      "community": 0,
       "norm_label": "exposing as readonly"
     },
     {
@@ -5526,7 +5580,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L35",
       "id": "references_signals_overview_computed_signals_computed",
-      "community": 11,
+      "community": 0,
       "norm_label": "computed signals (`computed`)"
     },
     {
@@ -5535,7 +5589,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L52",
       "id": "references_signals_overview_reactive_contexts",
-      "community": 11,
+      "community": 0,
       "norm_label": "reactive contexts"
     },
     {
@@ -5544,7 +5598,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L63",
       "id": "references_signals_overview_untracked_reads_untracked",
-      "community": 11,
+      "community": 0,
       "norm_label": "untracked reads (`untracked`)"
     },
     {
@@ -5553,7 +5607,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L77",
       "id": "references_signals_overview_async_operations_in_reactive_contexts",
-      "community": 11,
+      "community": 0,
       "norm_label": "async operations in reactive contexts"
     },
     {
@@ -5796,7 +5850,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L1",
       "id": "angular_skill",
-      "community": 37,
+      "community": 0,
       "norm_label": "skill.md"
     },
     {
@@ -5805,7 +5859,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L11",
       "id": "angular_skill_angular_how_to_approach_a_task",
-      "community": 37,
+      "community": 0,
       "norm_label": "angular \u2014 how to approach a task"
     },
     {
@@ -5814,7 +5868,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L13",
       "id": "angular_skill_1_consult_the_angular_developer_skill",
-      "community": 37,
+      "community": 0,
       "norm_label": "1. consult the angular developer skill"
     },
     {
@@ -5823,7 +5877,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L16",
       "id": "angular_skill_2_for_ui_components_use_the_angular_material_skill",
-      "community": 37,
+      "community": 0,
       "norm_label": "2. for ui components, use the angular material skill"
     },
     {
@@ -5832,7 +5886,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L19",
       "id": "angular_skill_3_build",
-      "community": 37,
+      "community": 0,
       "norm_label": "3. build"
     },
     {
@@ -5973,7 +6027,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 52,
+      "community": 4,
       "norm_label": "angular cli mcp server",
       "id": "vscode_mcp_angularcliserver"
     },
@@ -5999,7 +6053,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 52,
+      "community": 4,
       "norm_label": "angular workspace config",
       "id": "frontend_angularjson_angularworkspace"
     },
@@ -6012,7 +6066,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 52,
+      "community": 4,
       "norm_label": "frontend package (angular 22)",
       "id": "frontend_packagejson_frontendpackage"
     },
@@ -6025,7 +6079,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 52,
+      "community": 4,
       "norm_label": "appconfig",
       "id": "app_appconfig_appconfig"
     },
@@ -6038,7 +6092,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 52,
+      "community": 4,
       "norm_label": "routes (angular router)",
       "id": "app_approutes_routes"
     },
@@ -6064,7 +6118,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 52,
+      "community": 4,
       "norm_label": "bootstrapapplication (main entry)",
       "id": "src_main_bootstrapapplication"
     },
@@ -6077,7 +6131,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 52,
+      "community": 4,
       "norm_label": "tsconfig.json (root typescript config)",
       "id": "frontend_tsconfigjson_tsconfig"
     },
@@ -7536,7 +7590,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 0,
       "norm_label": "resource() api",
       "id": "references_resource_api"
     },
@@ -7549,7 +7603,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 0,
       "norm_label": "httpresource() for httpclient integration",
       "id": "references_http_resource"
     },
@@ -7588,7 +7642,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 37,
+      "community": 0,
       "norm_label": "angular router navigation events",
       "id": "references_navigation_events"
     },
@@ -7640,7 +7694,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 0,
       "norm_label": "formfield directive ([formfield])",
       "id": "references_form_field_directive"
     },
@@ -7653,7 +7707,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 0,
       "norm_label": "validateasync() async validation",
       "id": "references_validate_async"
     },
@@ -7666,7 +7720,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 0,
       "norm_label": "writable signal (signal())",
       "id": "references_writable_signal"
     },
@@ -7679,7 +7733,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 0,
       "norm_label": "computed signal (computed())",
       "id": "references_computed_signal"
     },
@@ -7692,7 +7746,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 0,
       "norm_label": "reactive context and untracked reads",
       "id": "references_reactive_context"
     },
@@ -9241,6 +9295,28 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/features/home/hero/hero.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "hero_hero",
+      "target": "nearby_stations_nearby_stations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/hero.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "hero_hero",
+      "target": "nearby_stations_nearby_stations_nearbystations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/hero.ts",
       "source_location": "L7",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -9257,6 +9333,28 @@
       "confidence_score": 1.0,
       "source": "hero_hero",
       "target": "order_entry_needle_order_entry_needle_orderentryneedle"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/hero.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hero_hero",
+      "target": "scene_background_scene_background"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/hero.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "hero_hero",
+      "target": "scene_background_scene_background_scenebackground"
     },
     {
       "relation": "imports_from",
@@ -9301,6 +9399,92 @@
       "confidence_score": 1.0,
       "source": "home_home",
       "target": "hero_hero_hero"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/nearby-stations/nearby-stations.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "nearby_stations_nearby_stations_spec",
+      "target": "nearby_stations_nearby_stations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/nearby-stations/nearby-stations.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "nearby_stations_nearby_stations_spec",
+      "target": "nearby_stations_nearby_stations_nearbystations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/nearby-stations/nearby-stations.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "nearby_stations_nearby_stations",
+      "target": "nearby_stations_nearby_stations_nearbystations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/scene-background/scene-background.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scene_background_scene_background_spec",
+      "target": "scene_background_scene_background"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/scene-background/scene-background.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scene_background_scene_background_spec",
+      "target": "scene_background_scene_background_scenebackground"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/scene-background/scene-background.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scene_background_scene_background",
+      "target": "city_silhouette_city_silhouette"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/scene-background/scene-background.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scene_background_scene_background",
+      "target": "city_silhouette_city_silhouette_citysilhouette"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/hero/scene-background/scene-background.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scene_background_scene_background",
+      "target": "scene_background_scene_background_scenebackground"
     },
     {
       "relation": "imports_from",
@@ -16219,5 +16403,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "3288784b0f07e3be8d469d5f4d30d4d0f93e72f4"
+  "built_at_commit": "9f346af8352e567b44fcdb2f5ef0d8c21bbb6654"
 }

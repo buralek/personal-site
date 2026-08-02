@@ -29,7 +29,8 @@ describe('Hero', () => {
 
   // Queried by each component's own attribute selector, so a renamed or broken
   // selector fails these tests instead of silently detaching the component.
-  const buildingSelectors = [
+  const sceneSelectors = [
+    'appSceneBackground',
     'appCitySilhouette',
     'appOrderEntryNeedle',
     'appMainGlassDome',
@@ -40,7 +41,7 @@ describe('Hero', () => {
 
   it('renders the scene svg with all buildings and the city silhouette', () => {
     expect(el.querySelector('svg.scene')).toBeTruthy();
-    for (const selector of buildingSelectors) {
+    for (const selector of sceneSelectors) {
       expect(el.querySelector(`[${selector}]`)).toBeTruthy();
     }
   });
@@ -50,7 +51,7 @@ describe('Hero', () => {
     // elements in SVG content, so the browser skips them and everything inside
     // them. Each building must be a genuine SVGGElement in the SVG namespace.
     const scene = el.querySelector('svg.scene')!;
-    for (const selector of buildingSelectors) {
+    for (const selector of sceneSelectors) {
       const host = scene.querySelector(`[${selector}]`);
       expect(host?.namespaceURI).toBe('http://www.w3.org/2000/svg');
       expect(host?.tagName).toBe('g');
@@ -66,12 +67,8 @@ describe('Hero', () => {
     }
   });
 
-  it('renders the reserved slot contact links', () => {
-    const links: HTMLAnchorElement[] = Array.from(el.querySelectorAll('.slot-contacts a'));
-    expect(links.map((a) => a.getAttribute('href'))).toEqual([
-      'mailto:buralek91@gmail.com',
-      'https://github.com/buralek',
-      'https://linkedin.com/in/aleksandr-burashnikov',
-    ]);
+  it('places the nearby-stations card alongside the scene', () => {
+    // What the card itself contains is nearby-stations' own spec to assert.
+    expect(el.querySelector('app-nearby-stations')).toBeTruthy();
   });
 });
