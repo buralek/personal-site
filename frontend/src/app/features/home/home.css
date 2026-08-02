@@ -1,28 +1,43 @@
 /* ============================================================
-   HOME — stub page
+   HOME — status strip
    ------------------------------------------------------------
-   No design mock exists for this page yet; reuses the chassis's
-   monospace terminal-log styling rather than a full CRT component.
+   No design source exists for this bar's CSS (only the mock's
+   body markup for it), so it's styled fresh to match the
+   station-console look already established by the header/hero.
    ============================================================ */
-.stub-page {
-  padding: 4rem 2.25rem;
-  min-height: 20rem;
-}
-.stub-title {
-  margin: 0 0 1rem;
-  font-family: 'Big Shoulders Display', sans-serif;
-  font-weight: 800;
-  font-size: 2rem;
-  letter-spacing: 0.08em;
-  color: var(--coral);
-}
-.stub-log {
-  margin: 0;
+.strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.75rem 2.25rem;
+  background: var(--sky-1);
+  border-bottom: 1px solid rgba(240, 230, 210, 0.12);
   font-family: 'Space Mono', monospace;
-  font-size: 0.94rem;
-  letter-spacing: 0.05em;
+  font-size: 0.69rem;
+  letter-spacing: 0.18em;
   color: var(--cream-3);
 }
-.stub-log .prompt {
+.strip .pip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   color: var(--sage);
+}
+.strip .pip::before {
+  content: '';
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--sage);
+  box-shadow: 0 0 0 2px rgba(136, 174, 161, 0.25);
+}
+.strip .right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.strip .right b {
+  color: var(--cream);
 }

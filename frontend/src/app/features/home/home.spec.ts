@@ -5,6 +5,7 @@ import { Home } from './home';
 describe('Home', () => {
   let component: Home;
   let fixture: ComponentFixture<Home>;
+  let el: HTMLElement;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
@@ -13,6 +14,7 @@ describe('Home', () => {
 
     fixture = TestBed.createComponent(Home);
     component = fixture.componentInstance;
+    el = fixture.nativeElement;
     await fixture.whenStable();
   });
 
@@ -20,8 +22,8 @@ describe('Home', () => {
     expect(component).toBeTruthy();
   });
 
-  it('renders the placeholder heading', () => {
-    const el: HTMLElement = fixture.nativeElement;
-    expect(el.querySelector('h1')?.textContent).toContain('Haarlem Station');
+  it('renders the hero and the status strip', () => {
+    expect(el.querySelector('app-hero')).toBeTruthy();
+    expect(el.querySelector('.strip .pip')?.textContent).toContain('SIGNAL LIVE');
   });
 });
