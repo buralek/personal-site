@@ -1,0 +1,43 @@
+/* ============================================================
+   FOOTER — "chassis-foot foot-quoted"
+   ------------------------------------------------------------
+   Flex layout centering the station identity (motto + est. date).
+   ============================================================ */
+.chassis-foot {
+  display: flex;
+  background: var(--sky-1);
+  border-top: 1px solid rgba(240, 230, 210, 0.12);
+}
+.chassis-foot .row {
+  display: flex;
+}
+
+.foot-quoted {
+  padding: 0 2.25rem;
+  min-height: 7.25rem;
+  display: flex;
+  align-items: center;
+}
+.foot-quoted .row {
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+.foot-quoted .ident {
+  text-align: center;
+  white-space: nowrap;
+}
+.foot-quoted .ident .motto {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-size: 1.13rem;
+  letter-spacing: 0.3em;
+  color: var(--cream);
+}
+.foot-quoted .ident .sub {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.69rem;
+  letter-spacing: 0.26em;
+  color: var(--cream-3);
+  margin-top: 0.19rem;
+}
