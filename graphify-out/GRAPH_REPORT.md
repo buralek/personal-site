@@ -1,16 +1,16 @@
-# Graph Report - personal-site  (2026-08-02)
+# Graph Report - personal-site  (2026-08-06)
 
 ## Corpus Check
-- 116 files · ~40,041 words
+- 106 files · ~39,939 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 790 nodes · 828 edges · 54 communities (40 shown, 14 thin omitted)
+- 787 nodes · 816 edges · 56 communities (43 shown, 13 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9f346af8`
+- Built from commit: `aac9763e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -64,7 +64,8 @@
 - [[_COMMUNITY_Community 47|Community 47]]
 - [[_COMMUNITY_Community 48|Community 48]]
 - [[_COMMUNITY_Community 49|Community 49]]
-- [[_COMMUNITY_Community 53|Community 53]]
+- [[_COMMUNITY_Community 52|Community 52]]
+- [[_COMMUNITY_Community 55|Community 55]]
 - [[_COMMUNITY_Community 59|Community 59]]
 
 ## God Nodes (most connected - your core abstractions)
@@ -108,15 +109,15 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (54 total, 14 thin omitted)
+## Communities (56 total, 13 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.05
 Nodes (37): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task, Computed Signal (computed()), FormField Directive ([formField]), httpResource() for HttpClient Integration, Angular Router Navigation Events (+29 more)
 
 ### Community 1 - "Angular Build Configuration"
-Cohesion: 0.06
-Nodes (37): build, serve, test, builder, configurations, defaultConfiguration, options, cli (+29 more)
+Cohesion: 0.05
+Nodes (40): build, serve, test, builder, configurations, defaultConfiguration, options, cli (+32 more)
 
 ### Community 2 - "Angular Routing & Resolvers"
 Cohesion: 0.06
@@ -127,8 +128,8 @@ Cohesion: 0.07
 Nodes (27): dependencies, @angular/common, @angular/compiler, @angular/core, @angular/forms, @angular/platform-browser, @angular/router, rxjs (+19 more)
 
 ### Community 4 - "Angular App Bootstrap"
-Cohesion: 0.08
-Nodes (19): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, Angular Standalone Component with Signals, Contact (+11 more)
+Cohesion: 0.09
+Nodes (17): App, appConfig, routes, App Component Tests, Building, BuildingId, BUILDINGS, BuildingSprite (+9 more)
 
 ### Community 5 - "Angular Components & Services"
 Cohesion: 0.06
@@ -254,14 +255,22 @@ Nodes (4): Claude Configuration Conventions, `frontend/.claude/skills/angular-sk
 Cohesion: 0.50
 Nodes (3): CSS Conventions, Layout: prefer Flexbox, Units
 
-### Community 53 - "Community 53"
-Cohesion: 0.13
-Nodes (9): CitySilhouette, EnergyManagementSystem, GeodesicSurveyVessel, Hero, MainGlassDome, NearbyStations, OrderEntryNeedle, SceneBackground (+1 more)
+### Community 49 - "Community 49"
+Cohesion: 0.50
+Nodes (3): Always run from the repo root, graphify, What to commit from `graphify-out/`
+
+### Community 52 - "Community 52"
+Cohesion: 0.25
+Nodes (7): Artwork Assets (SVG / images), Assets are imported, never put in `public/`, Consequences to design around, Ids inside a referenced asset need no convention, Placement is data, not markup, Rendering, Scope
+
+### Community 55 - "Community 55"
+Cohesion: 0.22
+Nodes (7): appConfig, routes (Angular Router), Angular Workspace Config, Frontend Package (Angular 22), tsconfig.json (root TypeScript config), bootstrapApplication (main entry), Angular CLI MCP Server
 
 ## Knowledge Gaps
-- **449 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+444 more)
+- **459 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+454 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -273,10 +282,10 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `inject() Function (DI)` connect `Community 36` to `Angular Routing & Resolvers`?**
   _High betweenness centrality (0.027) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _454 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _464 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.05094130675526024 - nodes in this community are weakly interconnected._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
-  _Cohesion score 0.05547652916073969 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05121951219512195 - nodes in this community are weakly interconnected._
 - **Should `Angular Routing & Resolvers` be split into smaller, more focused modules?**
   _Cohesion score 0.06050420168067227 - nodes in this community are weakly interconnected._

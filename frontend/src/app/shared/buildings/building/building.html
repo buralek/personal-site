@@ -1,0 +1,15 @@
+<!--
+  Angular infers an element's namespace from its parent within the same
+  template, and this root has none — unprefixed, it would be created in the
+  HTML namespace and draw nothing. `xmlns:svg` binds the prefix for tooling
+  that parses this file on its own, outside the scene that hosts it.
+-->
+<svg:image
+  xmlns:svg="http://www.w3.org/2000/svg"
+  [attr.href]="sprite().sprite"
+  [attr.x]="sprite().x"
+  [attr.y]="sprite().y"
+  [attr.width]="sprite().width"
+  [attr.height]="sprite().height"
+  preserveAspectRatio="none"
+/>

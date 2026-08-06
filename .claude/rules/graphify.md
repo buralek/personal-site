@@ -2,6 +2,17 @@
 - **graphify** (`.claude/skills/graphify/SKILL.md`) - any input to knowledge graph. Trigger: `/graphify`
   When the user types `/graphify`, invoke the Skill tool with `skill: "graphify"` before doing anything else.
 
+## Always run from the repo root
+
+Run every `graphify` command (`update`, `query`, `path`, `explain`, etc.)
+with the shell's working directory at the repository root, never from
+`frontend/`, `backend/`, or any other subdirectory. Graphify anchors a new
+graph wherever it's invoked, marked by a `.graphify_root` file — running it
+from a subdirectory creates a second, independent `graphify-out/` scoped to
+just that subtree instead of extending the single project-wide graph. If a
+stray `graphify-out/` shows up outside the repo root, delete it rather than
+committing or merging it.
+
 ## What to commit from `graphify-out/`
 
 Treat `graphify-out/` as a mixed directory: some files are shared team

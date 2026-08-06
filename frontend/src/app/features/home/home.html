@@ -1,4 +1,25 @@
-<app-hero />
+<section class="hero">
+  <svg class="scene" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+    <image [attr.href]="background" x="0" y="0" width="1440" height="600" preserveAspectRatio="none" />
+
+    @for (building of buildings; track building.id) {
+      <g appBuilding [buildingId]="building.id"></g>
+    }
+  </svg>
+
+  <div class="vignette"></div>
+
+  <div class="overlay-text">
+    <h1>ALEKSANDR<br />BURASHNIKOV<span class="dot">.</span></h1>
+    <div class="sub">FULL-STACK ENGINEER &middot; STATIONMASTER</div>
+    <p class="lede">
+      I build realtime systems that hum at scale — fleets, feeds, anything where the second hand
+      matters. Currently moving 50K messages per second from a sub-basement in Berlin.
+    </p>
+  </div>
+
+  <app-nearby-stations />
+</section>
 
 <section class="strip">
   <span class="pip">SIGNAL LIVE &middot; ALL SYSTEMS GO</span>
