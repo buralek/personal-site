@@ -1,16 +1,16 @@
 # Graph Report - personal-site  (2026-08-06)
 
 ## Corpus Check
-- 106 files · ~39,939 words
+- 107 files · ~40,801 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 787 nodes · 816 edges · 56 communities (43 shown, 13 thin omitted)
+- 791 nodes · 824 edges · 56 communities (43 shown, 13 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `aac9763e`
+- Built from commit: `132a6999`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -128,8 +128,8 @@ Cohesion: 0.07
 Nodes (27): dependencies, @angular/common, @angular/compiler, @angular/core, @angular/forms, @angular/platform-browser, @angular/router, rxjs (+19 more)
 
 ### Community 4 - "Angular App Bootstrap"
-Cohesion: 0.09
-Nodes (17): App, appConfig, routes, App Component Tests, Building, BuildingId, BUILDINGS, BuildingSprite (+9 more)
+Cohesion: 0.08
+Nodes (19): App, appConfig, routes, App Component Tests, Building, BuildingArt, BuildingId, BUILDINGS (+11 more)
 
 ### Community 5 - "Angular Components & Services"
 Cohesion: 0.06
@@ -260,8 +260,8 @@ Cohesion: 0.50
 Nodes (3): Always run from the repo root, graphify, What to commit from `graphify-out/`
 
 ### Community 52 - "Community 52"
-Cohesion: 0.25
-Nodes (7): Artwork Assets (SVG / images), Assets are imported, never put in `public/`, Consequences to design around, Ids inside a referenced asset need no convention, Placement is data, not markup, Rendering, Scope
+Cohesion: 0.22
+Nodes (8): Artwork Assets (SVG / images), Assets are imported, never put in `public/`, Consequences to design around, Ids inside a referenced asset need no convention, Placement is data, not markup, Placement is data, not markup — owned by the scene, not by the artwork, Rendering, Scope
 
 ### Community 55 - "Community 55"
 Cohesion: 0.22

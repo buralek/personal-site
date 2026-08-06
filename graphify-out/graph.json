@@ -1165,6 +1165,33 @@
       "norm_label": "hobbies"
     },
     {
+      "label": "home-buildings.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_location": "L1",
+      "id": "home_home_buildings",
+      "community": 4,
+      "norm_label": "home-buildings.ts"
+    },
+    {
+      "label": "BuildingPlacement",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_location": "L4",
+      "id": "home_home_buildings_buildingplacement",
+      "community": 4,
+      "norm_label": "buildingplacement"
+    },
+    {
+      "label": "HOME_BUILDINGS",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_location": "L17",
+      "id": "home_home_buildings_home_buildings",
+      "community": 4,
+      "norm_label": "home_buildings"
+    },
+    {
       "label": "home.spec.ts",
       "file_type": "code",
       "source_file": "frontend/src/app/features/home/home.spec.ts",
@@ -1348,53 +1375,53 @@
       "label": "Building",
       "file_type": "code",
       "source_file": "frontend/src/app/shared/buildings/building/building.ts",
-      "source_location": "L16",
+      "source_location": "L22",
       "id": "building_building_building",
       "community": 4,
       "norm_label": "building"
     },
     {
-      "label": "buildings-manifest.spec.ts",
+      "label": "buildings-catalog.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.spec.ts",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
       "source_location": "L1",
-      "id": "buildings_buildings_manifest_spec",
+      "id": "buildings_buildings_catalog_spec",
       "community": 4,
-      "norm_label": "buildings-manifest.spec.ts"
+      "norm_label": "buildings-catalog.spec.ts"
     },
     {
-      "label": "buildings-manifest.ts",
+      "label": "buildings-catalog.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.ts",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
       "source_location": "L1",
-      "id": "buildings_buildings_manifest",
+      "id": "buildings_buildings_catalog",
       "community": 4,
-      "norm_label": "buildings-manifest.ts"
+      "norm_label": "buildings-catalog.ts"
     },
     {
       "label": "BuildingId",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.ts",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
       "source_location": "L7",
-      "id": "buildings_buildings_manifest_buildingid",
+      "id": "buildings_buildings_catalog_buildingid",
       "community": 4,
       "norm_label": "buildingid"
     },
     {
-      "label": "BuildingSprite",
+      "label": "BuildingArt",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.ts",
-      "source_location": "L15",
-      "id": "buildings_buildings_manifest_buildingsprite",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
+      "source_location": "L22",
+      "id": "buildings_buildings_catalog_buildingart",
       "community": 4,
-      "norm_label": "buildingsprite"
+      "norm_label": "buildingart"
     },
     {
       "label": "BUILDINGS",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.ts",
-      "source_location": "L25",
-      "id": "buildings_buildings_manifest_buildings",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
+      "source_location": "L35",
+      "id": "buildings_buildings_catalog_buildings",
       "community": 4,
       "norm_label": "buildings"
     },
@@ -2515,19 +2542,19 @@
       "norm_label": "rendering"
     },
     {
-      "label": "Placement is data, not markup",
+      "label": "Placement is data, not markup \u2014 owned by the scene, not by the artwork",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
       "source_location": "L59",
-      "id": "rules_svg_assets_placement_is_data_not_markup",
+      "id": "rules_svg_assets_placement_is_data_not_markup_owned_by_the_scene_not_by_the_artwork",
       "community": 52,
-      "norm_label": "placement is data, not markup"
+      "norm_label": "placement is data, not markup \u2014 owned by the scene, not by the artwork"
     },
     {
       "label": "Ids inside a referenced asset need no convention",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L66",
+      "source_location": "L99",
       "id": "rules_svg_assets_ids_inside_a_referenced_asset_need_no_convention",
       "community": 52,
       "norm_label": "ids inside a referenced asset need no convention"
@@ -2536,7 +2563,7 @@
       "label": "Consequences to design around",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L77",
+      "source_location": "L110",
       "id": "rules_svg_assets_consequences_to_design_around",
       "community": 52,
       "norm_label": "consequences to design around"
@@ -2545,7 +2572,7 @@
       "label": "Scope",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L89",
+      "source_location": "L122",
       "id": "rules_svg_assets_scope",
       "community": 52,
       "norm_label": "scope"
@@ -5944,6 +5971,15 @@
       "norm_label": "additional resources"
     },
     {
+      "label": "Placement is data, not markup",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/svg-assets.md",
+      "source_location": "L59",
+      "community": 52,
+      "norm_label": "placement is data, not markup",
+      "id": "rules_svg_assets_placement_is_data_not_markup"
+    },
+    {
       "label": "jdtls-lsp@claude-plugins-official",
       "file_type": "code",
       "source_file": ".claude/settings.json",
@@ -9177,11 +9213,86 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/features/home/home.spec.ts",
+      "source_file": "frontend/src/app/features/home/home.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "home_home",
+      "target": "home_home_buildings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_home_buildings",
+      "target": "buildings_buildings_catalog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "home_home_buildings",
+      "target": "buildings_buildings_catalog_buildingid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "source": "home_home_buildings",
+      "target": "home_home_buildings_buildingplacement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "home_home_buildings",
+      "target": "home_home_buildings_home_buildings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
       "source": "home_home_spec",
-      "target": "buildings_buildings_manifest",
+      "target": "home_home_buildings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "home_home_buildings_buildingplacement",
+      "target": "buildings_buildings_catalog_buildingid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "home_home",
+      "target": "home_home_buildings_home_buildings",
       "confidence_score": 1.0
     },
     {
@@ -9189,10 +9300,10 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/features/home/home.spec.ts",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "source": "home_home_spec",
-      "target": "buildings_buildings_manifest_buildings",
+      "target": "home_home_buildings_home_buildings",
       "confidence_score": 1.0
     },
     {
@@ -9224,9 +9335,9 @@
       "source_file": "frontend/src/app/features/home/home.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home",
-      "target": "building_building",
-      "confidence_score": 1.0
+      "target": "building_building"
     },
     {
       "relation": "imports",
@@ -9235,31 +9346,9 @@
       "source_file": "frontend/src/app/features/home/home.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home",
-      "target": "building_building_building",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/features/home/home.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "home_home",
-      "target": "buildings_buildings_manifest",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/features/home/home.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "home_home",
-      "target": "buildings_buildings_manifest_buildings",
-      "confidence_score": 1.0
+      "target": "building_building_building"
     },
     {
       "relation": "contains",
@@ -9278,9 +9367,9 @@
       "source_file": "frontend/src/app/features/home/home.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home",
-      "target": "nearby_stations_nearby_stations",
-      "confidence_score": 1.0
+      "target": "nearby_stations_nearby_stations"
     },
     {
       "relation": "imports",
@@ -9289,9 +9378,9 @@
       "source_file": "frontend/src/app/features/home/home.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home",
-      "target": "nearby_stations_nearby_stations_nearbystations",
-      "confidence_score": 1.0
+      "target": "nearby_stations_nearby_stations_nearbystations"
     },
     {
       "relation": "imports_from",
@@ -9300,9 +9389,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "nearby_stations_nearby_stations",
-      "confidence_score": 1.0
+      "target": "nearby_stations_nearby_stations"
     },
     {
       "relation": "imports",
@@ -9311,9 +9400,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "nearby_stations_nearby_stations_nearbystations",
-      "confidence_score": 1.0
+      "target": "nearby_stations_nearby_stations_nearbystations"
     },
     {
       "relation": "contains",
@@ -9321,9 +9410,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations",
-      "target": "nearby_stations_nearby_stations_nearbystations",
-      "confidence_score": 1.0
+      "target": "nearby_stations_nearby_stations_nearbystations"
     },
     {
       "relation": "imports_from",
@@ -9528,7 +9617,7 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "building_building_spec",
-      "target": "buildings_buildings_manifest"
+      "target": "buildings_buildings_catalog"
     },
     {
       "relation": "imports",
@@ -9539,7 +9628,7 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "building_building_spec",
-      "target": "buildings_buildings_manifest_buildings"
+      "target": "buildings_buildings_catalog_buildings"
     },
     {
       "relation": "contains",
@@ -9560,7 +9649,7 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "building_building",
-      "target": "buildings_buildings_manifest"
+      "target": "buildings_buildings_catalog"
     },
     {
       "relation": "imports",
@@ -9571,7 +9660,7 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "building_building",
-      "target": "buildings_buildings_manifest_buildingid"
+      "target": "buildings_buildings_catalog_buildingid"
     },
     {
       "relation": "imports",
@@ -9582,59 +9671,81 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "building_building",
-      "target": "buildings_buildings_manifest_buildings"
+      "target": "buildings_buildings_catalog_buildings"
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.spec.ts",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "buildings_buildings_manifest_spec",
-      "target": "buildings_buildings_manifest"
+      "source": "buildings_buildings_catalog_spec",
+      "target": "buildings_buildings_catalog"
     },
     {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.spec.ts",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "buildings_buildings_manifest_spec",
-      "target": "buildings_buildings_manifest_buildings"
+      "source": "buildings_buildings_catalog_spec",
+      "target": "buildings_buildings_catalog_buildingart"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "buildings_buildings_catalog_spec",
+      "target": "buildings_buildings_catalog_buildingid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "buildings_buildings_catalog_spec",
+      "target": "buildings_buildings_catalog_buildings"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.ts",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "buildings_buildings_catalog",
+      "target": "buildings_buildings_catalog_buildingart"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
       "source_location": "L7",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "buildings_buildings_manifest",
-      "target": "buildings_buildings_manifest_buildingid"
+      "source": "buildings_buildings_catalog",
+      "target": "buildings_buildings_catalog_buildingid"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.ts",
-      "source_location": "L25",
+      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
+      "source_location": "L35",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "buildings_buildings_manifest",
-      "target": "buildings_buildings_manifest_buildings"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-manifest.ts",
-      "source_location": "L15",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "buildings_buildings_manifest",
-      "target": "buildings_buildings_manifest_buildingsprite"
+      "source": "buildings_buildings_catalog",
+      "target": "buildings_buildings_catalog_buildings"
     },
     {
       "relation": "references",
@@ -10985,6 +11096,16 @@
       "confidence_score": 1.0,
       "source": "rules_svg_assets_artwork_assets_svg_images",
       "target": "rules_svg_assets_placement_is_data_not_markup"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/svg-assets.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "rules_svg_assets_artwork_assets_svg_images",
+      "target": "rules_svg_assets_placement_is_data_not_markup_owned_by_the_scene_not_by_the_artwork"
     },
     {
       "relation": "contains",
@@ -16237,5 +16358,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "aac9763eb2819471103ef7fccf7b347e80ca18eb"
+  "built_at_commit": "132a69993e8e3117d0acd1b55a2fa182fb828ae5"
 }

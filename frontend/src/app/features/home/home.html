@@ -3,7 +3,14 @@
     <image [attr.href]="background" x="0" y="0" width="1440" height="600" preserveAspectRatio="none" />
 
     @for (building of buildings; track building.id) {
-      <g appBuilding [buildingId]="building.id"></g>
+      <g
+        appBuilding
+        [buildingId]="building.id"
+        [x]="building.x"
+        [y]="building.y"
+        [width]="building.width"
+        [height]="building.height"
+      ></g>
     }
   </svg>
 

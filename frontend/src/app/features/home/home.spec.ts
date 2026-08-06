@@ -1,8 +1,8 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import backgroundSprite from '../../shared/buildings/assets/scene-background.svg';
-import { BUILDINGS } from '../../shared/buildings/buildings-manifest';
 import { Home } from './home';
+import { HOME_BUILDINGS } from './home-buildings';
 
 describe('Home', () => {
   let component: Home;
@@ -39,9 +39,25 @@ describe('Home', () => {
     expect(scene).toBeTruthy();
 
     const images = scene.querySelectorAll('image');
-    // One image for the backdrop, one per manifest building.
-    expect(images.length).toBe(1 + BUILDINGS.length);
+    // One image for the backdrop, one per building this scene places.
+    expect(images.length).toBe(1 + HOME_BUILDINGS.length);
     expect(images[0].getAttribute('href')).toBe(backgroundSprite);
+  });
+
+  it('draws each building at the placement Home owns', () => {
+    // Placement is Home's data, not the shared catalog's, so asserting it is
+    // this spec's job: the scene svg positions the buildings on its horizon.
+    const scene = el.querySelector('svg.scene')!;
+    // Skip the backdrop, which is the first <image> in the scene.
+    const images = Array.from(scene.querySelectorAll('image')).slice(1);
+
+    HOME_BUILDINGS.forEach((placement, index) => {
+      const image = images[index];
+      expect(image.getAttribute('x')).toBe(String(placement.x));
+      expect(image.getAttribute('y')).toBe(String(placement.y));
+      expect(image.getAttribute('width')).toBe(String(placement.width));
+      expect(image.getAttribute('height')).toBe(String(placement.height));
+    });
   });
 
   it('places each building inside the scene svg as a real SVG group', () => {
@@ -50,7 +66,7 @@ describe('Home', () => {
     // building must be a genuine SVGGElement in the SVG namespace.
     const scene = el.querySelector('svg.scene')!;
     const hosts = scene.querySelectorAll('[appBuilding]');
-    expect(hosts.length).toBe(BUILDINGS.length);
+    expect(hosts.length).toBe(HOME_BUILDINGS.length);
     for (const host of Array.from(hosts)) {
       expect(host.namespaceURI).toBe('http://www.w3.org/2000/svg');
       expect(host.tagName).toBe('g');

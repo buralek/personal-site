@@ -56,12 +56,45 @@ visitors' caches, silently defeating the reason artwork lives in files.
   subtree**, so `<app-building />` inside an `<svg>` renders nothing at all,
   silently.
 
-## Placement is data, not markup
+## Placement is data, not markup — owned by the scene, not by the artwork
 
-Identity and position belong in a typed manifest — id, name, sprite,
-`x`/`y`/`width`/`height` — not hardcoded across template strings. Positions
-are facts about the scene that outlive any art style; the rendering technique
-is not. When the medium changes, the manifest survives untouched.
+Identity and position both belong in typed data, not hardcoded across template
+strings. They are facts that outlive any art style; the rendering technique is
+not. But they are facts about **different things**, so they live in different
+places:
+
+- **Shared artwork data** (`shared/**/…-catalog.ts`) carries id, name, sprite
+  and the artwork's own natural `width`/`height` from its `viewBox`. It is
+  keyed by id, not an ordered list — it says what exists, never what a page
+  draws. It must contain **no scene coordinates**: a position is only
+  meaningful inside one page's coordinate space, and a second consumer
+  (a card, a thumbnail) would inherit numbers that place the sprite off its
+  own canvas.
+- **Placement** (`features/<page>/…-buildings.ts` or similar) is owned by the
+  page that draws the scene, in that scene's coordinates and draw order. The
+  page also decides *which* subset it draws.
+
+A component that draws into a scene therefore takes placement as inputs,
+defaulting to the artwork's natural size, and never looks placement up:
+
+```html
+<g appBuilding [buildingId]="p.id" [x]="p.x" [y]="p.y" [width]="p.width" [height]="p.height"></g>
+```
+
+A scene may deliberately draw artwork at proportions other than its own — that
+is what `preserveAspectRatio="none"` on the `<image>` is for. Explicit
+`width`/`height` in the placement is what records the intent, so annotate a
+non-uniform one in a comment or someone will later "correct" it to a uniform
+scale.
+
+Not every reuse needs the scene component. Outside an `<svg>` — a card, a
+list — consume the catalog directly:
+
+```html
+<img [src]="art.sprite" [alt]="art.name" />
+```
+
+The shared unit is the catalog, not the component.
 
 ## Ids inside a referenced asset need no convention
 
