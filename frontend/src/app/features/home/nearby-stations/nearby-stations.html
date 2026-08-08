@@ -13,12 +13,10 @@
         @for (contact of contacts(); track contact.id) {
           <li>
             <span class="ch">{{ contact.channel }}</span>
-            <a
-              [href]="contact.href"
-              [attr.target]="contact.external ? '_blank' : null"
-              [attr.rel]="contact.external ? 'noopener' : null"
-              >{{ contact.label }}</a
-            >
+            <!-- Every channel served today is an off-site profile. A channel
+                 that must open in place, such as a mail address, needs the
+                 new-tab attributes made conditional again. -->
+            <a [href]="contact.href" target="_blank" rel="noopener">{{ contact.label }}</a>
           </li>
         }
       </ul>

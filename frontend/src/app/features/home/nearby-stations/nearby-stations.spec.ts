@@ -13,22 +13,22 @@ describe('NearbyStations', () => {
   let httpMock: HttpTestingController;
 
   /**
-   * Deliberately not `MOCK_CONTACTS`: a payload nothing else in the app knows
-   * about is what proves the card renders what it was served rather than
-   * anything of its own.
+   * The two channels the card serves, with values nothing else in the app
+   * knows about: a payload the component can't have memorised is what proves
+   * it renders what it was served rather than anything of its own.
    */
   const PAYLOAD: Contact[] = [
-    {
-      id: 'mail',
-      channel: 'MAIL',
-      label: 'someone@example.test',
-      href: 'mailto:someone@example.test',
-    },
     {
       id: 'github',
       channel: 'GITHUB',
       label: 'github.com/someone',
       href: 'https://github.com/someone',
+    },
+    {
+      id: 'linkedin',
+      channel: 'LINKEDIN',
+      label: '/in/someone',
+      href: 'https://linkedin.com/in/someone',
     },
   ];
 
@@ -93,14 +93,13 @@ describe('NearbyStations', () => {
     );
   });
 
-  it('opens off-site profiles in a new tab and mail in place', async () => {
+  it('opens every off-site profile safely in a new tab', async () => {
     await respondWith(PAYLOAD);
 
-    const [mail, github] = links();
-    expect(mail.getAttribute('target')).toBeNull();
-    expect(mail.getAttribute('rel')).toBeNull();
-    expect(github.getAttribute('target')).toBe('_blank');
-    expect(github.getAttribute('rel')).toContain('noopener');
+    for (const link of links()) {
+      expect(link.getAttribute('target')).toBe('_blank');
+      expect(link.getAttribute('rel')).toContain('noopener');
+    }
   });
 
   it('reports a lost signal when the endpoint fails', async () => {

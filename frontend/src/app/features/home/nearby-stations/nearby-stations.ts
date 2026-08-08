@@ -20,17 +20,7 @@ import { ContactsService } from '../../../shared/contacts/contacts.service';
 export class NearbyStations {
   private readonly contactsService = inject(ContactsService);
 
-  /**
-   * Whether a link opens a new tab is a view decision, so it is derived here
-   * rather than carried in the payload: off-site profiles get a new tab, while
-   * `mailto:` hands off to the reader's mail client and must not.
-   */
-  protected readonly contacts = computed(() =>
-    this.contactsService.contacts.value().map((contact) => ({
-      ...contact,
-      external: !contact.href.startsWith('mailto:'),
-    })),
-  );
+  protected readonly contacts = this.contactsService.contacts.value;
 
   protected readonly failed = computed(() => this.contactsService.contacts.error() !== undefined);
 }

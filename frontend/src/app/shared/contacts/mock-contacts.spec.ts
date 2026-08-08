@@ -12,7 +12,10 @@ describe('MOCK_CONTACTS', () => {
       expect(contact.id.length).toBeGreaterThan(0);
       expect(contact.channel.length).toBeGreaterThan(0);
       expect(contact.label.length).toBeGreaterThan(0);
-      expect(contact.href).toMatch(/^(mailto:|https:\/\/)/);
+      // Off-site URLs only: the card opens every link in a new tab
+      // unconditionally, so a scheme that must open in place (a `mailto:`)
+      // has to fail here until that rule is made conditional again.
+      expect(contact.href).toMatch(/^https:\/\//);
     }
   });
 
