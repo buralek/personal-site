@@ -1,16 +1,16 @@
-# Graph Report - personal-site  (2026-08-06)
+# Graph Report - personal-site  (2026-08-07)
 
 ## Corpus Check
-- 107 files · ~40,801 words
+- 112 files · ~42,058 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 791 nodes · 824 edges · 56 communities (43 shown, 13 thin omitted)
+- 802 nodes · 849 edges · 56 communities (43 shown, 13 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `132a6999`
+- Built from commit: `cb64115e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -128,8 +128,8 @@ Cohesion: 0.07
 Nodes (27): dependencies, @angular/common, @angular/compiler, @angular/core, @angular/forms, @angular/platform-browser, @angular/router, rxjs (+19 more)
 
 ### Community 4 - "Angular App Bootstrap"
-Cohesion: 0.08
-Nodes (19): App, appConfig, routes, App Component Tests, Building, BuildingArt, BuildingId, BUILDINGS (+11 more)
+Cohesion: 0.16
+Nodes (11): routes, Building, BuildingArt, BuildingId, BUILDINGS, Contact, Hobbies, BuildingPlacement (+3 more)
 
 ### Community 5 - "Angular Components & Services"
 Cohesion: 0.06
@@ -237,7 +237,7 @@ Nodes (11): Angular Material — Patterns, Buttons, Cards & Chips, Dialog, Form 
 
 ### Community 40 - "Community 40"
 Cohesion: 0.29
-Nodes (4): BackendApplication, BackendApplicationTests, String, Test
+Nodes (5): Contact, ContactsService, mockContactsInterceptor(), MOCK_CONTACTS, NearbyStations
 
 ### Community 41 - "Community 41"
 Cohesion: 0.25
@@ -264,8 +264,8 @@ Cohesion: 0.22
 Nodes (8): Artwork Assets (SVG / images), Assets are imported, never put in `public/`, Consequences to design around, Ids inside a referenced asset need no convention, Placement is data, not markup, Placement is data, not markup — owned by the scene, not by the artwork, Rendering, Scope
 
 ### Community 55 - "Community 55"
-Cohesion: 0.22
-Nodes (7): appConfig, routes (Angular Router), Angular Workspace Config, Frontend Package (Angular 22), tsconfig.json (root TypeScript config), bootstrapApplication (main entry), Angular CLI MCP Server
+Cohesion: 0.08
+Nodes (18): App, appConfig, appConfig, routes (Angular Router), App Component Tests, BackendApplication, BackendApplicationTests, Angular Standalone Component with Signals (+10 more)
 
 ## Knowledge Gaps
 - **459 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+454 more)
@@ -276,11 +276,11 @@ Nodes (7): appConfig, routes (Angular Router), Angular Workspace Config, Fronten
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `ng generate Command` connect `Angular Components & Services` to `Community 36`, `Angular CLI Commands`?**
-  _High betweenness centrality (0.042) - this node is a cross-community bridge._
+  _High betweenness centrality (0.041) - this node is a cross-community bridge._
 - **Why does `@Service Decorator` connect `Community 36` to `Angular Components & Services`?**
-  _High betweenness centrality (0.031) - this node is a cross-community bridge._
+  _High betweenness centrality (0.030) - this node is a cross-community bridge._
 - **Why does `inject() Function (DI)` connect `Community 36` to `Angular Routing & Resolvers`?**
-  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+  _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
   _464 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**

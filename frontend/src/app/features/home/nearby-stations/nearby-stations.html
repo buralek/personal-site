@@ -5,22 +5,23 @@
   <span class="slot-corner br"></span>
   <div class="slot-inner">
     <div class="slot-tag">NEARBY STATIONS</div>
-    <ul class="slot-contacts">
-      <li>
-        <span class="ch">MAIL</span>
-        <!-- &#64; escapes the literal @, which Angular otherwise parses as a control-flow block -->
-        <a href="mailto:buralek91@gmail.com">buralek91&#64;gmail.com</a>
-      </li>
-      <li>
-        <span class="ch">GITHUB</span>
-        <a href="https://github.com/buralek" target="_blank" rel="noopener">github.com/buralek</a>
-      </li>
-      <li>
-        <span class="ch">LINKEDIN</span>
-        <a href="https://linkedin.com/in/aleksandr-burashnikov" target="_blank" rel="noopener"
-          >/in/aleksandr-burashnikov</a
-        >
-      </li>
-    </ul>
+    @if (failed()) {
+      <p class="slot-lost">SIGNAL LOST</p>
+    } @else {
+      <!-- Empty while loading: the frame is fixed furniture and must not pop in. -->
+      <ul class="slot-contacts">
+        @for (contact of contacts(); track contact.id) {
+          <li>
+            <span class="ch">{{ contact.channel }}</span>
+            <a
+              [href]="contact.href"
+              [attr.target]="contact.external ? '_blank' : null"
+              [attr.rel]="contact.external ? 'noopener' : null"
+              >{{ contact.label }}</a
+            >
+          </li>
+        }
+      </ul>
+    }
   </div>
 </div>
