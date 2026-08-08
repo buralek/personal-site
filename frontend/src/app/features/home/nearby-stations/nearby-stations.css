@@ -1,11 +1,11 @@
 /* ============================================================
-   NEARBY STATIONS — contact card in the hero's reserved slot
+   NEARBY STATIONS — contact card in the home page's reserved slot
    ------------------------------------------------------------
    Class names keep the mock's `slot-*` prefix: the frame is a
    reserved slot that outlives whatever content fills it.
    ============================================================ */
 :host {
-  /* stacks above the hero's absolutely-positioned scene svg */
+  /* stacks above the home page's absolutely-positioned scene svg */
   position: relative;
   z-index: 3;
   display: block;

@@ -1258,7 +1258,7 @@
       "label": "NearbyStations",
       "file_type": "code",
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
-      "source_location": "L20",
+      "source_location": "L21",
       "id": "nearby_stations_nearby_stations_nearbystations",
       "community": 40,
       "norm_label": "nearbystations"
@@ -8959,9 +8959,9 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app_config",
-      "target": "contacts_mock_contacts_interceptor",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts_interceptor"
     },
     {
       "relation": "imports",
@@ -8970,9 +8970,9 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app_config",
-      "target": "contacts_mock_contacts_interceptor_mockcontactsinterceptor",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts_interceptor_mockcontactsinterceptor"
     },
     {
       "relation": "imports_from",
@@ -9510,9 +9510,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "contacts_contact_model",
-      "confidence_score": 1.0
+      "target": "contacts_contact_model"
     },
     {
       "relation": "imports",
@@ -9521,9 +9521,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "contacts_contact_model_contact",
-      "confidence_score": 1.0
+      "target": "contacts_contact_model_contact"
     },
     {
       "relation": "imports_from",
@@ -9532,9 +9532,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "contacts_contacts_service",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_service"
     },
     {
       "relation": "imports_from",
@@ -9564,9 +9564,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "nearby_stations_nearby_stations_spec_links",
-      "confidence_score": 1.0
+      "target": "nearby_stations_nearby_stations_spec_links"
     },
     {
       "relation": "contains",
@@ -9574,9 +9574,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "nearby_stations_nearby_stations_spec_respondwith",
-      "confidence_score": 1.0
+      "target": "nearby_stations_nearby_stations_spec_respondwith"
     },
     {
       "relation": "imports_from",
@@ -9585,9 +9585,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations",
-      "target": "contacts_contacts_service",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_service"
     },
     {
       "relation": "imports",
@@ -9596,9 +9596,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations",
-      "target": "contacts_contacts_service_contactsservice",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_service_contactsservice"
     },
     {
       "relation": "contains",
@@ -9949,9 +9949,9 @@
       "source_file": "frontend/src/app/shared/contacts/contact.model.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contact_model",
-      "target": "contacts_contact_model_contact",
-      "confidence_score": 1.0
+      "target": "contacts_contact_model_contact"
     },
     {
       "relation": "imports_from",
@@ -9960,9 +9960,9 @@
       "source_file": "frontend/src/app/shared/contacts/contacts.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_service",
-      "target": "contacts_contact_model",
-      "confidence_score": 1.0
+      "target": "contacts_contact_model"
     },
     {
       "relation": "imports_from",
@@ -9971,9 +9971,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts",
-      "target": "contacts_contact_model",
-      "confidence_score": 1.0
+      "target": "contacts_contact_model"
     },
     {
       "relation": "imports",
@@ -9982,9 +9982,9 @@
       "source_file": "frontend/src/app/shared/contacts/contacts.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_service",
-      "target": "contacts_contact_model_contact",
-      "confidence_score": 1.0
+      "target": "contacts_contact_model_contact"
     },
     {
       "relation": "imports",
@@ -9993,9 +9993,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts",
-      "target": "contacts_contact_model_contact",
-      "confidence_score": 1.0
+      "target": "contacts_contact_model_contact"
     },
     {
       "relation": "contains",
@@ -10003,9 +10003,9 @@
       "source_file": "frontend/src/app/shared/contacts/contacts.service.ts",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_service",
-      "target": "contacts_contacts_service_contactsservice",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_service_contactsservice"
     },
     {
       "relation": "imports_from",
@@ -10014,9 +10014,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts_interceptor",
-      "target": "contacts_contacts_service",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_service"
     },
     {
       "relation": "imports_from",
@@ -10025,9 +10025,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts_spec",
-      "target": "contacts_contacts_service",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_service"
     },
     {
       "relation": "imports_from",
@@ -10036,9 +10036,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts_interceptor",
-      "target": "contacts_mock_contacts",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts"
     },
     {
       "relation": "contains",
@@ -10046,9 +10046,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts_interceptor",
-      "target": "contacts_mock_contacts_interceptor_mockcontactsinterceptor",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts_interceptor_mockcontactsinterceptor"
     },
     {
       "relation": "imports",
@@ -10057,9 +10057,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts_interceptor",
-      "target": "contacts_mock_contacts_mock_contacts",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts_mock_contacts"
     },
     {
       "relation": "imports_from",
@@ -10068,9 +10068,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts_spec",
-      "target": "contacts_mock_contacts_interceptor",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts_interceptor"
     },
     {
       "relation": "imports",
@@ -10079,9 +10079,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts_spec",
-      "target": "contacts_mock_contacts_interceptor_mockcontactsinterceptor",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts_interceptor_mockcontactsinterceptor"
     },
     {
       "relation": "imports_from",
@@ -10090,9 +10090,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts_spec",
-      "target": "contacts_mock_contacts",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts"
     },
     {
       "relation": "imports",
@@ -10101,9 +10101,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts_spec",
-      "target": "contacts_mock_contacts_mock_contacts",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts_mock_contacts"
     },
     {
       "relation": "contains",
@@ -10111,9 +10111,9 @@
       "source_file": "frontend/src/app/shared/contacts/mock-contacts.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_mock_contacts",
-      "target": "contacts_mock_contacts_mock_contacts",
-      "confidence_score": 1.0
+      "target": "contacts_mock_contacts_mock_contacts"
     },
     {
       "relation": "references",
@@ -16726,5 +16726,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "cb64115e7fcec4c6f95b7db42fc27349d925c210"
+  "built_at_commit": "fd4e54c7b5e9822b16d4fa5e4eff96b0c29a9c75"
 }

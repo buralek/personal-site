@@ -3,10 +3,11 @@ import { Component, computed, inject } from '@angular/core';
 import { ContactsService } from '../../../shared/contacts/contacts.service';
 
 /**
- * Contact card sitting in the hero's right-hand frame. The frame itself is a
- * reserved slot for a future interactive feature (a UFO mini-game was the
- * intent in the design mock); these contact links are the placeholder that
- * occupies it until then, so expect the content — not the frame — to change.
+ * Contact card sitting in the home page's right-hand frame. The frame itself
+ * is a reserved slot for a future interactive feature (a UFO mini-game was
+ * the intent in the design mock); these contact links are the placeholder
+ * that occupies it until then, so expect the content — not the frame — to
+ * change.
  *
  * The links themselves are fetched, never written here: the card renders
  * whatever the backend says the channels are.

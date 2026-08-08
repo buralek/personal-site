@@ -110,7 +110,7 @@ describe('NearbyStations', () => {
 
     expect(el.querySelector('.slot-lost')?.textContent).toContain('SIGNAL LOST');
     expect(el.querySelector('.slot-contacts')).toBeNull();
-    // The chassis stays put — a failed fetch must not collapse the hero.
+    // The chassis stays put — a failed fetch must not collapse the card.
     expect(el.querySelector('.slot-frame')).toBeTruthy();
     expect(el.querySelectorAll('.slot-corner').length).toBe(4);
   });

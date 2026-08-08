@@ -29,8 +29,8 @@ describe('Home', () => {
     expect(component).toBeTruthy();
   });
 
-  it('renders the hero and the status strip', () => {
-    expect(el.querySelector('section.hero')).toBeTruthy();
+  it('renders the main section and the status strip', () => {
+    expect(el.querySelector('section.main')).toBeTruthy();
     expect(el.querySelector('.strip .pip')?.textContent).toContain('SIGNAL LIVE');
   });
 
