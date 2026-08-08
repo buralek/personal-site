@@ -1,0 +1,25 @@
+<div class="slot-frame">
+  <span class="slot-corner tl"></span>
+  <span class="slot-corner tr"></span>
+  <span class="slot-corner bl"></span>
+  <span class="slot-corner br"></span>
+  <div class="slot-inner">
+    <div class="slot-tag">NEARBY STATIONS</div>
+    @if (failed()) {
+      <p class="slot-lost">SIGNAL LOST</p>
+    } @else {
+      <!-- Empty while loading: the frame is fixed furniture and must not pop in. -->
+      <ul class="slot-contacts">
+        @for (contact of contacts(); track contact.id) {
+          <li>
+            <span class="ch">{{ contact.channel }}</span>
+            <!-- Every channel served today is an off-site profile. A channel
+                 that must open in place, such as a mail address, needs the
+                 new-tab attributes made conditional again. -->
+            <a [href]="contact.href" target="_blank" rel="noopener">{{ contact.label }}</a>
+          </li>
+        }
+      </ul>
+    }
+  </div>
+</div>

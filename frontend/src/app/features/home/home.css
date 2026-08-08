@@ -1,28 +1,113 @@
 /* ============================================================
-   HOME — stub page
-   ------------------------------------------------------------
-   No design mock exists for this page yet; reuses the chassis's
-   monospace terminal-log styling rather than a full CRT component.
+   MAIN — layout shell: scene svg, overlay text, contact card
    ============================================================ */
-.stub-page {
-  padding: 4rem 2.25rem;
-  min-height: 20rem;
+.main {
+  position: relative;
+  overflow: hidden;
+  background: var(--sky-1);
+  aspect-ratio: 1440 / 600;
+  min-height: 37.5rem;
+  max-width: 120rem;
+  margin-inline: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 3.25rem 3.75rem;
 }
-.stub-title {
-  margin: 0 0 1rem;
+.main svg.scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.main .vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 60%, transparent 40%, rgba(0, 0, 0, 0.45) 100%);
+  pointer-events: none;
+}
+
+/* ── OVERLAY TEXT (left) ───────────────────────────────────── */
+.overlay-text {
+  position: relative;
+  z-index: 3;
+  max-width: 40rem;
+}
+.overlay-text h1 {
   font-family: 'Big Shoulders Display', sans-serif;
-  font-weight: 800;
-  font-size: 2rem;
-  letter-spacing: 0.08em;
-  color: var(--coral);
+  font-weight: 900;
+  font-size: 4.75rem;
+  line-height: 0.9;
+  margin: 0 0 1.13rem;
+  letter-spacing: -0.01em;
+  color: var(--cream);
+  text-shadow: 0 4px 0 rgba(0, 0, 0, 0.4);
 }
-.stub-log {
+.overlay-text h1 .dot {
+  color: var(--coral);
+  font-size: 5rem;
+  vertical-align: 1.38rem;
+}
+.overlay-text .sub {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  font-size: 1.38rem;
+  color: var(--coral-light);
+  margin-bottom: 0.75rem;
+}
+.overlay-text .lede {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: rgba(240, 230, 210, 0.85);
+  max-width: 28.75rem;
+  text-wrap: pretty;
   margin: 0;
+}
+
+/* ============================================================
+   HOME — status strip
+   ------------------------------------------------------------
+   No design source exists for this bar's CSS (only the mock's
+   body markup for it), so it's styled fresh to match the
+   station-console look already established by the header and
+   the main section above it.
+   ============================================================ */
+.strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.75rem 2.25rem;
+  background: var(--sky-1);
+  border-bottom: 1px solid rgba(240, 230, 210, 0.12);
   font-family: 'Space Mono', monospace;
-  font-size: 0.94rem;
-  letter-spacing: 0.05em;
+  font-size: 0.69rem;
+  letter-spacing: 0.18em;
   color: var(--cream-3);
 }
-.stub-log .prompt {
+.strip .pip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   color: var(--sage);
+}
+.strip .pip::before {
+  content: '';
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--sage);
+  box-shadow: 0 0 0 2px rgba(136, 174, 161, 0.25);
+}
+.strip .right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.strip .right b {
+  color: var(--cream);
 }
