@@ -21,7 +21,7 @@ describe('Home', () => {
 
     fixture = TestBed.createComponent(Home);
     component = fixture.componentInstance;
-    el = fixture.nativeElement;
+    el = fixture.nativeElement as HTMLElement;
     await fixture.whenStable();
   });
 

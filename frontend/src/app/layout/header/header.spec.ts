@@ -19,7 +19,8 @@ describe('Header', () => {
     component = fixture.componentInstance;
     await fixture.whenStable();
 
-    links = Array.from(fixture.nativeElement.querySelectorAll('ul a'));
+    const el = fixture.nativeElement as HTMLElement;
+    links = Array.from(el.querySelectorAll('ul a'));
   });
 
   it('should create', () => {
@@ -61,9 +62,8 @@ describe('Header active link', () => {
     await router.navigateByUrl('/projects');
     await fixture.whenStable();
 
-    const links: HTMLAnchorElement[] = Array.from(
-      fixture.nativeElement.querySelectorAll('ul a'),
-    );
+    const el = fixture.nativeElement as HTMLElement;
+    const links: HTMLAnchorElement[] = Array.from(el.querySelectorAll('ul a'));
     const activeLabels = links
       .filter((a) => a.classList.contains('is-active'))
       .map((a) => a.textContent?.replace(/\s+/g, ' ').trim());

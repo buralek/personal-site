@@ -14,7 +14,7 @@ describe('Building', () => {
 
     fixture = TestBed.createComponent(Building);
     fixture.componentRef.setInput('buildingId', 'warehouse');
-    el = fixture.nativeElement;
+    el = fixture.nativeElement as HTMLElement;
     await fixture.whenStable();
   });
 

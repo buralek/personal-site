@@ -18,9 +18,20 @@ module.exports = defineConfig([
     extends: [
       eslint.configs.recommended,
       tseslint.configs.recommended,
+      tseslint.configs.recommendedTypeChecked,
       tseslint.configs.stylistic,
       angular.configs.tsRecommended,
     ],
+    languageOptions: {
+      parserOptions: {
+        // `projectService` over `parserOptions.project`: it resolves each file
+        // through the solution-style root tsconfig, so the two leaf configs
+        // (app and spec) never have to be restated here and then drift out of
+        // sync with the real ones.
+        projectService: true,
+        tsconfigRootDir: __dirname,
+      },
+    },
     processor: angular.processInlineTemplates,
     rules: {
       '@angular-eslint/directive-selector': [
