@@ -3,6 +3,7 @@ const eslint = require('@eslint/js');
 const { defineConfig } = require('eslint/config');
 const tseslint = require('typescript-eslint');
 const angular = require('angular-eslint');
+const prettierConfig = require('eslint-config-prettier/flat');
 
 module.exports = defineConfig([
   {
@@ -68,4 +69,8 @@ module.exports = defineConfig([
       '@angular-eslint/template/no-positive-tabindex': 'error',
     },
   },
+  // Must stay LAST. It switches off every rule that would report formatting,
+  // leaving that to Prettier alone — and later entries override earlier ones,
+  // so anything appended below this line turns those rules back on.
+  prettierConfig,
 ]);
