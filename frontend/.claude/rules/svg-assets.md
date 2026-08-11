@@ -21,40 +21,31 @@ visitors' caches, silently defeating the reason artwork lives in files.
 
 ## Rendering
 
-- Inside an `<svg>` scene, draw with `<image>`:
+Draw artwork with `<img>`, and compose scenes out of ordinary elements:
 
-  ```html
-  <image [attr.href]="sprite()" x="69.3" y="419.9" width="149.4" height="140.7" />
-  ```
+```html
+<img [src]="art().sprite" [alt]="art().name" />
+```
 
-  It takes `.svg` and `.png` identically, so changing medium is a file swap
-  plus an extension — no template rewrite.
+It takes `.svg` and `.png` identically, so changing medium is a file swap
+plus an extension — no template rewrite.
 
-- **The `svg:` prefix belongs on a template's root element, and nowhere
-  else.** Angular resolves an element's namespace lexically, from its parent
-  *within the same template*. Nested under `<svg>` the namespace is inferred,
-  so a prefix there is redundant — and it costs something: the IDE can't bind
-  `svg:` in a file that never declares it, so the element resolves to nothing
-  and every SVG attribute on it is reported as not allowed.
+A component that draws a piece of artwork is an **ordinary element component**
+(`selector: 'app-building'`), positioned by CSS.
 
-  A template's root element has no parent to infer from. There the prefix is
-  required — unprefixed it is created in the HTML namespace and draws nothing,
-  silently — so declare the namespace on the element to keep it resolvable
-  standalone:
+**Artwork is never composed inside an `<svg>` container.** Sprites are
+arranged with `position: absolute` and percentages, not with a `viewBox`.
 
-  ```html
-  <svg:image xmlns:svg="http://www.w3.org/2000/svg" [attr.href]="sprite().sprite" ... />
-  ```
+The scene was built on `<svg>` once and moved off it. An `<svg>` container
+forces every component drawing into it onto an attribute selector, because an
+element the SVG spec doesn't recognise is dropped **along with its entire
+subtree** — `<app-thing />` inside an `<svg>` renders nothing at all,
+silently. HTML has no such trap, and gives text that wraps, `:hover` /
+`:focus-visible`, transitions, and a sprite that can become a `<button>` or
+`<a>` with keyboard support for free.
 
-  Angular emits `xmlns:svg` as a real attribute, which is inert on rendered
-  SVG. Prefer this over an IDE suppression comment: it binds the prefix rather
-  than hiding the fact that nothing had.
-
-- A component that draws _into_ a parent `<svg>` uses an attribute selector
-  on `<g>` (`selector: 'g[appBuilding]'`), **never an element selector**. An
-  element the SVG spec doesn't recognise is skipped **along with its entire
-  subtree**, so `<app-building />` inside an `<svg>` renders nothing at all,
-  silently.
+Reintroducing an `<svg>` scene is a decision to take deliberately and record
+here first — not a branch to reach for mid-task.
 
 ## Placement is data, not markup — owned by the scene, not by the artwork
 
@@ -78,17 +69,41 @@ A component that draws into a scene therefore takes placement as inputs,
 defaulting to the artwork's natural size, and never looks placement up:
 
 ```html
-<g appBuilding [buildingId]="p.id" [x]="p.x" [y]="p.y" [width]="p.width" [height]="p.height"></g>
+<app-building
+  [buildingId]="p.id"
+  [x]="p.x" [y]="p.y" [width]="p.width" [height]="p.height"
+  [sceneWidth]="scene.width" [sceneHeight]="scene.height"
+/>
 ```
 
-A scene may deliberately draw artwork at proportions other than its own — that
-is what `preserveAspectRatio="none"` on the `<image>` is for. Explicit
-`width`/`height` in the placement is what records the intent, so annotate a
-non-uniform one in a comment or someone will later "correct" it to a uniform
-scale.
+A scene may deliberately draw artwork at proportions other than its own — an
+`<img>` sized to its host box does that by default (`object-fit: fill`).
+Explicit `width`/`height` in the placement is what records the intent, so
+annotate a non-uniform one in a comment or someone will later "correct" it to
+a uniform scale.
 
-Not every reuse needs the scene component. Outside an `<svg>` — a card, a
-list — consume the catalog directly:
+### Design units in, percentages out
+
+Placement stays in the scene's **design units** — the numbers you can check
+against the artwork — and the component converts to percentages of the scene
+box. Never hand-convert placement data into fractions; it destroys
+reviewability against the source art.
+
+The scene box arrives as inputs (`sceneWidth` / `sceneHeight`) rather than
+being a constant inside the shared component. Hardcoding one page's dimensions
+into shared code is the same coupling this section exists to prevent — it is
+what a `viewBox` used to supply implicitly.
+
+Percentages are what keep artwork and placement locked together: both scale
+with the same container, so a horizon drawn *into* a backdrop stays under the
+sprites standing on it. That contract is real and easy to break — see the
+`.canvas` rule in [home.css](../../src/app/features/home/home.css), where
+`width: max(100%, 1440px)` deliberately crops rather than squeezes below the
+design width, because squeezing would slide the sprites off the horizon.
+
+### Reuse is the catalog, not the component
+
+Outside a scene — a card, a list — consume the catalog directly:
 
 ```html
 <img [src]="art.sprite" [alt]="art.name" />
@@ -124,9 +139,10 @@ than inlined.
 Applies to artwork. Not covered: CSS shapes (`clip-path`, `border-radius`),
 which stay in CSS, and `public/favicon.ico`.
 
-**Icons are a different problem.** A standalone icon is its own `<svg>` and
-wants CSS theming, so it uses an `svg[appFooIcon]` attribute-selector
-component with `currentColor` — inlined, not referenced.
+**Icons are a different problem** — a standalone icon is its own `<svg>` and
+wants CSS theming, so it is inlined rather than referenced. The codebase has
+none yet, and how one is shaped is undecided; settle it here when the first
+icon is written rather than inventing a convention on the way past.
 
 Exceptions need a comment explaining why, and are expected to be rare — the
 usual reason is geometry that is computed rather than drawn (a generated
