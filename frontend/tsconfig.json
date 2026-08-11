@@ -3,6 +3,12 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    /* Both of these are already the default (TypeScript 6 enables `strict`;
+       Angular requires an explicit opt-out to disable `strictTemplates`). Pinned
+       anyway: the four noImplicit* flags below otherwise read as "strict is off
+       and these were added back individually", and an explicit flag survives a
+       toolchain downgrade. */
+    "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,
@@ -17,7 +23,8 @@
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
     "strictInjectionParameters": true,
-    "strictInputAccessModifiers": true
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
   },
   "files": [],
   "references": [

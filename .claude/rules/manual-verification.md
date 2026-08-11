@@ -1,11 +1,18 @@
 # Manual Verification Only
 
-Never run test suites, builds, dev/preview servers, or the application
-itself — frontend or backend — as part of implementation work. This
-includes (non-exhaustive) `ng test`, `ng build`, `ng serve`, `npm test`,
-`npm start`, `npm run build` in `frontend/`, and `mvn test`, `mvn package`,
-`mvn install`, `mvn spring-boot:run` in `backend/`. The user runs and
-verifies these manually.
+Never run test suites, builds, dev/preview servers, linters, formatters, or
+the application itself — frontend or backend — as part of implementation
+work. This includes (non-exhaustive) `ng test`, `ng build`, `ng serve`,
+`ng lint`, `npm test`, `npm start`, `npm run build`, `npm run lint`,
+`npx eslint`, `npx prettier`, `npx tsc` in `frontend/`, and `mvn test`,
+`mvn package`, `mvn install`, `mvn spring-boot:run` in `backend/`. The user
+runs and verifies these manually.
+
+The reason is not caution about side effects — most of these are harmless to
+run. It is that the user wants to see the output themselves, because reading
+it firsthand is how they stay fluent in what the codebase is actually doing.
+Claude running a command and reporting a summary takes that away, however
+accurate the summary is.
 
 - Write and update tests as part of the change, but leave running them to
   the user.
@@ -13,7 +20,12 @@ verifies these manually.
   it works," instead end by telling the user exactly which commands to run
   and what to check.
 - If the user pastes back output (test failures, build errors, console
-  errors), treat that as the verification step and fix accordingly.
+  errors, lint findings, formatter diffs), treat that as the verification
+  step and fix accordingly.
+- Autofix flags are still the user's to run — `ng lint --fix`,
+  `eslint --fix`, `prettier --write`. Claude edits the files directly
+  instead. A tool rewriting a hundred files produces a diff nobody read,
+  which is the same problem this rule exists to prevent.
 - This applies to plan/step docs too: write "Done when" / verification
   criteria as things the *user* checks, not steps Claude executes.
 

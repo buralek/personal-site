@@ -1,0 +1,15 @@
+/* The host is positioned by percentage host bindings; it carries the placement,
+   the image just fills it. */
+:host {
+  position: absolute;
+  display: block;
+}
+
+/* Fills the host box exactly rather than preserving the artwork's own ratio: a
+   scene may deliberately draw a building squatter or taller than its artwork,
+   and one of them does. */
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

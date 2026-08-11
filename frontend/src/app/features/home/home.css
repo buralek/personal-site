@@ -1,5 +1,5 @@
 /* ============================================================
-   MAIN — layout shell: scene svg, overlay text, contact card
+   MAIN — layout shell: scene, overlay text, contact card
    ============================================================ */
 .main {
   position: relative;
@@ -15,12 +15,35 @@
   gap: 2rem;
   padding: 3.25rem 3.75rem;
 }
-.main svg.scene {
+.main .scene {
   position: absolute;
   inset: 0;
+  overflow: hidden;
+}
+/* The canvas is the buildings' coordinate space: they are positioned as
+   percentages of it, and the backdrop fills it exactly, so a horizon drawn in
+   the artwork stays under the buildings standing on it.
+
+   `max(100%, 1440px)` is what keeps that true at every width. `.main` is
+   1440/600 but with a min-height, so below 1440px wide the box grows taller
+   than that ratio. Holding the design width here crops the sides instead of
+   squeezing the contents — the same trade the scene made before, when it was
+   one image scaled to cover. Above 1440px the box already matches the design
+   ratio and everything simply scales. */
+.main .canvas {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max(100%, 1440px);
+}
+.main .backdrop {
+  position: absolute;
+  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
-  display: block;
 }
 .main .vignette {
   position: absolute;

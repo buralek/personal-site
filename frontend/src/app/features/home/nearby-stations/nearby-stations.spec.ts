@@ -41,7 +41,7 @@ describe('NearbyStations', () => {
     httpMock = TestBed.inject(HttpTestingController);
     fixture = TestBed.createComponent(NearbyStations);
     component = fixture.componentInstance;
-    el = fixture.nativeElement;
+    el = fixture.nativeElement as HTMLElement;
     await fixture.whenStable();
   });
 

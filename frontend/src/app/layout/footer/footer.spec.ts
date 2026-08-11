@@ -21,7 +21,7 @@ describe('Footer', () => {
   });
 
   it('renders the station identity', () => {
-    const el: HTMLElement = fixture.nativeElement;
+    const el = fixture.nativeElement as HTMLElement;
     expect(el.querySelector('.motto')?.textContent).toContain('HAARLEM STATION');
     expect(el.querySelector('.sub')?.textContent).toContain('Est. MMXXVI');
   });

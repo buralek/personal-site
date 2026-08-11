@@ -21,10 +21,8 @@ describe('Projects', () => {
   });
 
   it('renders the page title and work-in-progress log line', () => {
-    const el: HTMLElement = fixture.nativeElement;
+    const el = fixture.nativeElement as HTMLElement;
     expect(el.querySelector('.stub-title')?.textContent).toContain('PROJECTS');
-    expect(el.querySelector('.stub-log')?.textContent).toContain(
-      'Station log — work in progress',
-    );
+    expect(el.querySelector('.stub-log')?.textContent).toContain('Station log — work in progress');
   });
 });

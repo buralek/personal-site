@@ -3,8 +3,9 @@ import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import backgroundSprite from '../../shared/buildings/assets/scene-background.svg';
+import { BUILDINGS } from '../../shared/buildings/buildings-catalog';
 import { Home } from './home';
-import { HOME_BUILDINGS } from './home-buildings';
+import { HOME_BUILDINGS, HOME_SCENE } from './home-buildings';
 
 describe('Home', () => {
   let component: Home;
@@ -21,7 +22,7 @@ describe('Home', () => {
 
     fixture = TestBed.createComponent(Home);
     component = fixture.componentInstance;
-    el = fixture.nativeElement;
+    el = fixture.nativeElement as HTMLElement;
     await fixture.whenStable();
   });
 
@@ -39,43 +40,52 @@ describe('Home', () => {
     expect(el.querySelector('.lede')?.textContent).toContain('realtime systems');
   });
 
-  it('renders the scene svg with the backdrop and every building', () => {
-    const scene = el.querySelector('svg.scene')!;
+  it('renders the scene with the backdrop and every building', () => {
+    const scene = el.querySelector('.scene')!;
     expect(scene).toBeTruthy();
 
-    const images = scene.querySelectorAll('image');
-    // One image for the backdrop, one per building this scene places.
-    expect(images.length).toBe(1 + HOME_BUILDINGS.length);
-    expect(images[0].getAttribute('href')).toBe(backgroundSprite);
+    expect(scene.querySelector('.backdrop')?.getAttribute('src')).toBe(backgroundSprite);
+    expect(scene.querySelectorAll('app-building').length).toBe(HOME_BUILDINGS.length);
   });
 
   it('draws each building at the placement Home owns', () => {
     // Placement is Home's data, not the shared catalog's, so asserting it is
-    // this spec's job: the scene svg positions the buildings on its horizon.
-    const scene = el.querySelector('svg.scene')!;
-    // Skip the backdrop, which is the first <image> in the scene.
-    const images = Array.from(scene.querySelectorAll('image')).slice(1);
+    // this spec's job. Home states it in design units; what reaches the DOM is
+    // a percentage of the scene box, which is what keeps every building locked
+    // to the backdrop's horizon as the scene scales.
+    // The generic is explicit rather than asserted: `querySelectorAll` defaults
+    // `E` to `Element`, which has no `.style`, and an `as HTMLElement[]` here
+    // would be the thing that taught it otherwise — which `--fix` then removes
+    // as redundant, taking the inference with it.
+    const hosts = Array.from(el.querySelectorAll<HTMLElement>('app-building'));
 
     HOME_BUILDINGS.forEach((placement, index) => {
-      const image = images[index];
-      expect(image.getAttribute('x')).toBe(String(placement.x));
-      expect(image.getAttribute('y')).toBe(String(placement.y));
-      expect(image.getAttribute('width')).toBe(String(placement.width));
-      expect(image.getAttribute('height')).toBe(String(placement.height));
+      const host = hosts[index];
+      expect(Number.parseFloat(host.style.left)).toBeCloseTo(
+        (placement.x / HOME_SCENE.width) * 100,
+        4,
+      );
+      expect(Number.parseFloat(host.style.top)).toBeCloseTo(
+        (placement.y / HOME_SCENE.height) * 100,
+        4,
+      );
+      expect(Number.parseFloat(host.style.width)).toBeCloseTo(
+        (placement.width / HOME_SCENE.width) * 100,
+        4,
+      );
+      expect(Number.parseFloat(host.style.height)).toBeCloseTo(
+        (placement.height / HOME_SCENE.height) * 100,
+        4,
+      );
     });
   });
 
-  it('places each building inside the scene svg as a real SVG group', () => {
-    // Regression guard: element-selector hosts are unknown elements in SVG
-    // content, so the browser skips them and everything inside them. Each
-    // building must be a genuine SVGGElement in the SVG namespace.
-    const scene = el.querySelector('svg.scene')!;
-    const hosts = scene.querySelectorAll('[appBuilding]');
-    expect(hosts.length).toBe(HOME_BUILDINGS.length);
-    for (const host of Array.from(hosts)) {
-      expect(host.namespaceURI).toBe('http://www.w3.org/2000/svg');
-      expect(host.tagName).toBe('g');
-    }
+  it('draws the catalog artwork for each building it places', () => {
+    const sprites = Array.from(el.querySelectorAll('app-building img')).map((img) =>
+      img.getAttribute('src'),
+    );
+
+    expect(sprites).toEqual(HOME_BUILDINGS.map((placement) => BUILDINGS[placement.id].sprite));
   });
 
   it('places the nearby-stations card alongside the scene', () => {
