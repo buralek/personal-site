@@ -391,6 +391,33 @@
       "norm_label": "configurations"
     },
     {
+      "label": "settings.json",
+      "file_type": "code",
+      "source_file": "frontend/.vscode/settings.json",
+      "source_location": "L1",
+      "id": "vscode_settings",
+      "community": 58,
+      "norm_label": "settings.json"
+    },
+    {
+      "label": "editor.formatOnSave",
+      "file_type": "code",
+      "source_file": "frontend/.vscode/settings.json",
+      "source_location": "L2",
+      "id": "vscode_settings_editor_formatonsave",
+      "community": 58,
+      "norm_label": "editor.formatonsave"
+    },
+    {
+      "label": "editor.defaultFormatter",
+      "file_type": "code",
+      "source_file": "frontend/.vscode/settings.json",
+      "source_location": "L3",
+      "id": "vscode_settings_editor_defaultformatter",
+      "community": 58,
+      "norm_label": "editor.defaultformatter"
+    },
+    {
       "label": "tasks.json",
       "file_type": "code",
       "source_file": "frontend/.vscode/tasks.json",
@@ -463,10 +490,19 @@
       "norm_label": "packagemanager"
     },
     {
+      "label": "schematicCollections",
+      "file_type": "code",
+      "source_file": "frontend/angular.json",
+      "source_location": "L6",
+      "id": "frontend_angular_cli_schematiccollections",
+      "community": 1,
+      "norm_label": "schematiccollections"
+    },
+    {
       "label": "newProjectRoot",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L7",
+      "source_location": "L8",
       "id": "frontend_angular_newprojectroot",
       "community": 1,
       "norm_label": "newprojectroot"
@@ -475,7 +511,7 @@
       "label": "projects",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L8",
+      "source_location": "L9",
       "id": "frontend_angular_projects",
       "community": 1,
       "norm_label": "projects"
@@ -484,7 +520,7 @@
       "label": "frontend",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L9",
+      "source_location": "L10",
       "id": "frontend_angular_projects_frontend",
       "community": 1,
       "norm_label": "frontend"
@@ -493,7 +529,7 @@
       "label": "projectType",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L10",
+      "source_location": "L11",
       "id": "frontend_angular_frontend_projecttype",
       "community": 1,
       "norm_label": "projecttype"
@@ -502,7 +538,7 @@
       "label": "schematics",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L11",
+      "source_location": "L12",
       "id": "frontend_angular_frontend_schematics",
       "community": 1,
       "norm_label": "schematics"
@@ -511,7 +547,7 @@
       "label": "root",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L12",
+      "source_location": "L13",
       "id": "frontend_angular_frontend_root",
       "community": 1,
       "norm_label": "root"
@@ -520,7 +556,7 @@
       "label": "sourceRoot",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L13",
+      "source_location": "L14",
       "id": "frontend_angular_frontend_sourceroot",
       "community": 1,
       "norm_label": "sourceroot"
@@ -529,7 +565,7 @@
       "label": "prefix",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L14",
+      "source_location": "L15",
       "id": "frontend_angular_frontend_prefix",
       "community": 1,
       "norm_label": "prefix"
@@ -538,7 +574,7 @@
       "label": "architect",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L15",
+      "source_location": "L16",
       "id": "frontend_angular_frontend_architect",
       "community": 1,
       "norm_label": "architect"
@@ -547,7 +583,7 @@
       "label": "build",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L16",
+      "source_location": "L17",
       "id": "frontend_angular_architect_build",
       "community": 1,
       "norm_label": "build"
@@ -556,7 +592,7 @@
       "label": "builder",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L17",
+      "source_location": "L18",
       "id": "frontend_angular_build_builder",
       "community": 1,
       "norm_label": "builder"
@@ -565,7 +601,7 @@
       "label": "options",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L18",
+      "source_location": "L19",
       "id": "frontend_angular_build_options",
       "community": 1,
       "norm_label": "options"
@@ -574,7 +610,7 @@
       "label": "browser",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L19",
+      "source_location": "L20",
       "id": "frontend_angular_options_browser",
       "community": 1,
       "norm_label": "browser"
@@ -583,7 +619,7 @@
       "label": "tsConfig",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L20",
+      "source_location": "L21",
       "id": "frontend_angular_options_tsconfig",
       "community": 1,
       "norm_label": "tsconfig"
@@ -592,7 +628,7 @@
       "label": "assets",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L21",
+      "source_location": "L22",
       "id": "frontend_angular_options_assets",
       "community": 1,
       "norm_label": "assets"
@@ -601,7 +637,7 @@
       "label": "styles",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L27",
+      "source_location": "L28",
       "id": "frontend_angular_options_styles",
       "community": 1,
       "norm_label": "styles"
@@ -610,7 +646,7 @@
       "label": "loader",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L30",
+      "source_location": "L29",
       "id": "frontend_angular_options_loader",
       "community": 1,
       "norm_label": "loader"
@@ -619,7 +655,7 @@
       "label": ".svg",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L31",
+      "source_location": "L30",
       "id": "frontend_angular_loader_svg",
       "community": 1,
       "norm_label": ".svg"
@@ -628,7 +664,7 @@
       "label": ".png",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L32",
+      "source_location": "L31",
       "id": "frontend_angular_loader_png",
       "community": 1,
       "norm_label": ".png"
@@ -637,7 +673,7 @@
       "label": "configurations",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L35",
+      "source_location": "L34",
       "id": "frontend_angular_build_configurations",
       "community": 1,
       "norm_label": "configurations"
@@ -646,7 +682,7 @@
       "label": "production",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L36",
+      "source_location": "L35",
       "id": "frontend_angular_configurations_production",
       "community": 1,
       "norm_label": "production"
@@ -655,7 +691,7 @@
       "label": "budgets",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L37",
+      "source_location": "L36",
       "id": "frontend_angular_production_budgets",
       "community": 1,
       "norm_label": "budgets"
@@ -664,7 +700,7 @@
       "label": "outputHashing",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L49",
+      "source_location": "L48",
       "id": "frontend_angular_production_outputhashing",
       "community": 1,
       "norm_label": "outputhashing"
@@ -673,7 +709,7 @@
       "label": "development",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L51",
+      "source_location": "L50",
       "id": "frontend_angular_configurations_development",
       "community": 1,
       "norm_label": "development"
@@ -682,7 +718,7 @@
       "label": "optimization",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L52",
+      "source_location": "L51",
       "id": "frontend_angular_development_optimization",
       "community": 1,
       "norm_label": "optimization"
@@ -691,7 +727,7 @@
       "label": "extractLicenses",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L53",
+      "source_location": "L52",
       "id": "frontend_angular_development_extractlicenses",
       "community": 1,
       "norm_label": "extractlicenses"
@@ -700,7 +736,7 @@
       "label": "sourceMap",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L54",
+      "source_location": "L53",
       "id": "frontend_angular_development_sourcemap",
       "community": 1,
       "norm_label": "sourcemap"
@@ -709,7 +745,7 @@
       "label": "defaultConfiguration",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L57",
+      "source_location": "L56",
       "id": "frontend_angular_build_defaultconfiguration",
       "community": 1,
       "norm_label": "defaultconfiguration"
@@ -718,7 +754,7 @@
       "label": "serve",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L59",
+      "source_location": "L58",
       "id": "frontend_angular_architect_serve",
       "community": 1,
       "norm_label": "serve"
@@ -727,7 +763,7 @@
       "label": "builder",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L60",
+      "source_location": "L59",
       "id": "frontend_angular_serve_builder",
       "community": 1,
       "norm_label": "builder"
@@ -736,7 +772,7 @@
       "label": "configurations",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L61",
+      "source_location": "L60",
       "id": "frontend_angular_serve_configurations",
       "community": 1,
       "norm_label": "configurations"
@@ -745,7 +781,7 @@
       "label": "buildTarget",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L63",
+      "source_location": "L62",
       "id": "frontend_angular_production_buildtarget",
       "community": 1,
       "norm_label": "buildtarget"
@@ -754,7 +790,7 @@
       "label": "buildTarget",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L66",
+      "source_location": "L65",
       "id": "frontend_angular_development_buildtarget",
       "community": 1,
       "norm_label": "buildtarget"
@@ -763,7 +799,7 @@
       "label": "defaultConfiguration",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L69",
+      "source_location": "L68",
       "id": "frontend_angular_serve_defaultconfiguration",
       "community": 1,
       "norm_label": "defaultconfiguration"
@@ -772,7 +808,7 @@
       "label": "test",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L71",
+      "source_location": "L70",
       "id": "frontend_angular_architect_test",
       "community": 1,
       "norm_label": "test"
@@ -781,10 +817,100 @@
       "label": "builder",
       "file_type": "code",
       "source_file": "frontend/angular.json",
-      "source_location": "L72",
+      "source_location": "L71",
       "id": "frontend_angular_test_builder",
       "community": 1,
       "norm_label": "builder"
+    },
+    {
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "frontend/angular.json",
+      "source_location": "L73",
+      "id": "frontend_angular_architect_lint",
+      "community": 1,
+      "norm_label": "lint"
+    },
+    {
+      "label": "builder",
+      "file_type": "code",
+      "source_file": "frontend/angular.json",
+      "source_location": "L74",
+      "id": "frontend_angular_lint_builder",
+      "community": 1,
+      "norm_label": "builder"
+    },
+    {
+      "label": "options",
+      "file_type": "code",
+      "source_file": "frontend/angular.json",
+      "source_location": "L75",
+      "id": "frontend_angular_lint_options",
+      "community": 1,
+      "norm_label": "options"
+    },
+    {
+      "label": "lintFilePatterns",
+      "file_type": "code",
+      "source_file": "frontend/angular.json",
+      "source_location": "L76",
+      "id": "frontend_angular_options_lintfilepatterns",
+      "community": 1,
+      "norm_label": "lintfilepatterns"
+    },
+    {
+      "label": "eslint.config.js",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L1",
+      "id": "frontend_eslint_config",
+      "community": 53,
+      "norm_label": "eslint.config.js"
+    },
+    {
+      "label": "eslint",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L2",
+      "id": "frontend_eslint_config_eslint",
+      "community": 53,
+      "norm_label": "eslint"
+    },
+    {
+      "label": "{ defineConfig }",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L3",
+      "id": "frontend_eslint_config_defineconfig",
+      "community": 53,
+      "norm_label": "{ defineconfig }"
+    },
+    {
+      "label": "tseslint",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L4",
+      "id": "frontend_eslint_config_tseslint",
+      "community": 53,
+      "norm_label": "tseslint"
+    },
+    {
+      "label": "angular",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L5",
+      "id": "frontend_eslint_config_angular",
+      "community": 53,
+      "norm_label": "angular"
+    },
+    {
+      "label": "prettierConfig",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L6",
+      "id": "frontend_eslint_config_prettierconfig",
+      "community": 53,
+      "norm_label": "prettierconfig"
     },
     {
       "label": "package.json",
@@ -868,10 +994,46 @@
       "norm_label": "test"
     },
     {
-      "label": "private",
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L10",
+      "id": "frontend_package_scripts_lint",
+      "community": 3,
+      "norm_label": "lint"
+    },
+    {
+      "label": "format",
       "file_type": "code",
       "source_file": "frontend/package.json",
       "source_location": "L11",
+      "id": "frontend_package_scripts_format",
+      "community": 3,
+      "norm_label": "format"
+    },
+    {
+      "label": "format:check",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L12",
+      "id": "frontend_package_scripts_format_check",
+      "community": 3,
+      "norm_label": "format:check"
+    },
+    {
+      "label": "verify",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L13",
+      "id": "frontend_package_scripts_verify",
+      "community": 3,
+      "norm_label": "verify"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L15",
       "id": "frontend_package_private",
       "community": 3,
       "norm_label": "private"
@@ -880,7 +1042,7 @@
       "label": "packageManager",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L12",
+      "source_location": "L16",
       "id": "frontend_package_packagemanager",
       "community": 3,
       "norm_label": "packagemanager"
@@ -889,7 +1051,7 @@
       "label": "dependencies",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L13",
+      "source_location": "L17",
       "id": "frontend_package_dependencies",
       "community": 3,
       "norm_label": "dependencies"
@@ -898,7 +1060,7 @@
       "label": "@angular/common",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L14",
+      "source_location": "L18",
       "id": "frontend_package_dependencies_angular_common",
       "community": 3,
       "norm_label": "@angular/common"
@@ -907,7 +1069,7 @@
       "label": "@angular/compiler",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L15",
+      "source_location": "L19",
       "id": "frontend_package_dependencies_angular_compiler",
       "community": 3,
       "norm_label": "@angular/compiler"
@@ -916,7 +1078,7 @@
       "label": "@angular/core",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L16",
+      "source_location": "L20",
       "id": "frontend_package_dependencies_angular_core",
       "community": 3,
       "norm_label": "@angular/core"
@@ -925,7 +1087,7 @@
       "label": "@angular/forms",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L17",
+      "source_location": "L21",
       "id": "frontend_package_dependencies_angular_forms",
       "community": 3,
       "norm_label": "@angular/forms"
@@ -934,7 +1096,7 @@
       "label": "@angular/platform-browser",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L18",
+      "source_location": "L22",
       "id": "frontend_package_dependencies_angular_platform_browser",
       "community": 3,
       "norm_label": "@angular/platform-browser"
@@ -943,7 +1105,7 @@
       "label": "@angular/router",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L19",
+      "source_location": "L23",
       "id": "frontend_package_dependencies_angular_router",
       "community": 3,
       "norm_label": "@angular/router"
@@ -952,7 +1114,7 @@
       "label": "rxjs",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L20",
+      "source_location": "L24",
       "id": "frontend_package_dependencies_rxjs",
       "community": 3,
       "norm_label": "rxjs"
@@ -961,7 +1123,7 @@
       "label": "tslib",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L21",
+      "source_location": "L25",
       "id": "frontend_package_dependencies_tslib",
       "community": 3,
       "norm_label": "tslib"
@@ -970,7 +1132,7 @@
       "label": "devDependencies",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L23",
+      "source_location": "L27",
       "id": "frontend_package_devdependencies",
       "community": 3,
       "norm_label": "devdependencies"
@@ -979,7 +1141,7 @@
       "label": "@angular/build",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L24",
+      "source_location": "L28",
       "id": "frontend_package_devdependencies_angular_build",
       "community": 3,
       "norm_label": "@angular/build"
@@ -988,7 +1150,7 @@
       "label": "@angular/cli",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L25",
+      "source_location": "L29",
       "id": "frontend_package_devdependencies_angular_cli",
       "community": 3,
       "norm_label": "@angular/cli"
@@ -997,16 +1159,52 @@
       "label": "@angular/compiler-cli",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L26",
+      "source_location": "L30",
       "id": "frontend_package_devdependencies_angular_compiler_cli",
       "community": 3,
       "norm_label": "@angular/compiler-cli"
     },
     {
+      "label": "@eslint/js",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L31",
+      "id": "frontend_package_devdependencies_eslint_js",
+      "community": 3,
+      "norm_label": "@eslint/js"
+    },
+    {
+      "label": "angular-eslint",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L32",
+      "id": "frontend_package_devdependencies_angular_eslint",
+      "community": 3,
+      "norm_label": "angular-eslint"
+    },
+    {
+      "label": "eslint",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L33",
+      "id": "frontend_package_devdependencies_eslint",
+      "community": 3,
+      "norm_label": "eslint"
+    },
+    {
+      "label": "eslint-config-prettier",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L34",
+      "id": "frontend_package_devdependencies_eslint_config_prettier",
+      "community": 3,
+      "norm_label": "eslint-config-prettier"
+    },
+    {
       "label": "jsdom",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L27",
+      "source_location": "L35",
       "id": "frontend_package_devdependencies_jsdom",
       "community": 3,
       "norm_label": "jsdom"
@@ -1015,7 +1213,7 @@
       "label": "prettier",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L28",
+      "source_location": "L36",
       "id": "frontend_package_devdependencies_prettier",
       "community": 3,
       "norm_label": "prettier"
@@ -1024,16 +1222,25 @@
       "label": "typescript",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L29",
+      "source_location": "L37",
       "id": "frontend_package_devdependencies_typescript",
       "community": 3,
       "norm_label": "typescript"
     },
     {
+      "label": "typescript-eslint",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L38",
+      "id": "frontend_package_devdependencies_typescript_eslint",
+      "community": 3,
+      "norm_label": "typescript-eslint"
+    },
+    {
       "label": "vitest",
       "file_type": "code",
       "source_file": "frontend/package.json",
-      "source_location": "L30",
+      "source_location": "L39",
       "id": "frontend_package_devdependencies_vitest",
       "community": 3,
       "norm_label": "vitest"
@@ -1174,10 +1381,19 @@
       "norm_label": "home-buildings.ts"
     },
     {
+      "label": "HOME_SCENE",
+      "file_type": "code",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_location": "L8",
+      "id": "home_home_buildings_home_scene",
+      "community": 4,
+      "norm_label": "home_scene"
+    },
+    {
       "label": "BuildingPlacement",
       "file_type": "code",
       "source_file": "frontend/src/app/features/home/home-buildings.ts",
-      "source_location": "L4",
+      "source_location": "L11",
       "id": "home_home_buildings_buildingplacement",
       "community": 4,
       "norm_label": "buildingplacement"
@@ -1186,7 +1402,7 @@
       "label": "HOME_BUILDINGS",
       "file_type": "code",
       "source_file": "frontend/src/app/features/home/home-buildings.ts",
-      "source_location": "L17",
+      "source_location": "L24",
       "id": "home_home_buildings_home_buildings",
       "community": 4,
       "norm_label": "home_buildings"
@@ -1381,6 +1597,24 @@
       "norm_label": "building.spec.ts"
     },
     {
+      "label": "SCENE",
+      "file_type": "code",
+      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_location": "L7",
+      "id": "building_building_spec_scene",
+      "community": 4,
+      "norm_label": "scene"
+    },
+    {
+      "label": "placement()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_location": "L14",
+      "id": "building_building_spec_placement",
+      "community": 4,
+      "norm_label": "placement()"
+    },
+    {
       "label": "building.ts",
       "file_type": "code",
       "source_file": "frontend/src/app/shared/buildings/building/building.ts",
@@ -1393,7 +1627,7 @@
       "label": "Building",
       "file_type": "code",
       "source_file": "frontend/src/app/shared/buildings/building/building.ts",
-      "source_location": "L22",
+      "source_location": "L32",
       "id": "building_building_building",
       "community": 4,
       "norm_label": "building"
@@ -1672,7 +1906,7 @@
       "label": "Precedence over submodule guidance",
       "file_type": "document",
       "source_file": ".claude/rules/manual-verification.md",
-      "source_location": "L20",
+      "source_location": "L32",
       "id": "rules_manual_verification_precedence_over_submodule_guidance",
       "community": 46,
       "norm_label": "precedence over submodule guidance"
@@ -1694,6 +1928,60 @@
       "id": "rules_no_planning_refs_in_code_no_planning_doc_references_in_source_code",
       "community": 59,
       "norm_label": "no planning-doc references in source code"
+    },
+    {
+      "label": "planning.md",
+      "file_type": "document",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L1",
+      "id": "rules_planning",
+      "community": 56,
+      "norm_label": "planning.md"
+    },
+    {
+      "label": "Task Planning",
+      "file_type": "document",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L1",
+      "id": "rules_planning_task_planning",
+      "community": 56,
+      "norm_label": "task planning"
+    },
+    {
+      "label": "Finding an existing plan",
+      "file_type": "document",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L12",
+      "id": "rules_planning_finding_an_existing_plan",
+      "community": 56,
+      "norm_label": "finding an existing plan"
+    },
+    {
+      "label": "Layout",
+      "file_type": "document",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L29",
+      "id": "rules_planning_layout",
+      "community": 56,
+      "norm_label": "layout"
+    },
+    {
+      "label": "Versioning",
+      "file_type": "document",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L51",
+      "id": "rules_planning_versioning",
+      "community": 56,
+      "norm_label": "versioning"
+    },
+    {
+      "label": "`.claude/plans/` is gitignored",
+      "file_type": "document",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L72",
+      "id": "rules_planning_claude_plans_is_gitignored",
+      "community": 56,
+      "norm_label": "`.claude/plans/` is gitignored"
     },
     {
       "label": "SKILL.md",
@@ -2216,6 +2504,60 @@
       "id": "references_update_for_cluster_only",
       "community": 6,
       "norm_label": "for --cluster-only"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L1",
+      "id": "task_planning_skill",
+      "community": 57,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "Writing a Task Plan",
+      "file_type": "document",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L12",
+      "id": "task_planning_skill_writing_a_task_plan",
+      "community": 57,
+      "norm_label": "writing a task plan"
+    },
+    {
+      "label": "Procedure",
+      "file_type": "document",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L18",
+      "id": "task_planning_skill_procedure",
+      "community": 57,
+      "norm_label": "procedure"
+    },
+    {
+      "label": "`plan-v1.md` template",
+      "file_type": "document",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L63",
+      "id": "task_planning_skill_plan_v1_md_template",
+      "community": 57,
+      "norm_label": "`plan-v1.md` template"
+    },
+    {
+      "label": "Step file template",
+      "file_type": "document",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L87",
+      "id": "task_planning_skill_step_file_template",
+      "community": 57,
+      "norm_label": "step file template"
+    },
+    {
+      "label": "Constraints",
+      "file_type": "document",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L114",
+      "id": "task_planning_skill_constraints",
+      "community": 57,
+      "norm_label": "constraints"
     },
     {
       "label": "CLAUDE.md",
@@ -8213,6 +8555,26 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/.vscode/settings.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "vscode_settings",
+      "target": "vscode_settings_editor_defaultformatter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.vscode/settings.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "vscode_settings",
+      "target": "vscode_settings_editor_formatonsave",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/.vscode/tasks.json",
       "source_location": "L4",
       "weight": 1.0,
@@ -8294,6 +8656,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/angular.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_angular_cli",
+      "target": "frontend_angular_cli_schematiccollections",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/angular.json",
       "source_location": "L9",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -8369,6 +8741,16 @@
       "confidence_score": 1.0,
       "source": "frontend_angular_frontend_architect",
       "target": "frontend_angular_architect_build"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/angular.json",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "frontend_angular_frontend_architect",
+      "target": "frontend_angular_architect_lint",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -8653,6 +9035,86 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/angular.json",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "frontend_angular_architect_lint",
+      "target": "frontend_angular_lint_builder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/angular.json",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "frontend_angular_architect_lint",
+      "target": "frontend_angular_lint_options",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/angular.json",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "frontend_angular_lint_options",
+      "target": "frontend_angular_options_lintfilepatterns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_eslint_config",
+      "target": "frontend_eslint_config_angular",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_eslint_config",
+      "target": "frontend_eslint_config_defineconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_eslint_config",
+      "target": "frontend_eslint_config_eslint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_eslint_config",
+      "target": "frontend_eslint_config_prettierconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_eslint_config",
+      "target": "frontend_eslint_config_tseslint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/package.json",
       "source_location": "L13",
       "weight": 1.0,
@@ -8734,6 +9196,36 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_format",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_format_check",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_lint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
       "source_location": "L5",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -8759,6 +9251,16 @@
       "confidence_score": 1.0,
       "source": "frontend_package_scripts",
       "target": "frontend_package_scripts_test"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_verify",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -8884,6 +9386,46 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/package.json",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_angular_eslint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint_config_prettier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
       "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -8909,6 +9451,16 @@
       "confidence_score": 1.0,
       "source": "frontend_package_devdependencies",
       "target": "frontend_package_devdependencies_typescript"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_typescript_eslint",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -9384,6 +9936,16 @@
       "target": "home_home_buildings_home_buildings"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "home_home_buildings",
+      "target": "home_home_buildings_home_scene",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -9393,6 +9955,28 @@
       "confidence_score": 1.0,
       "source": "home_home_spec",
       "target": "home_home_buildings"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "home_home",
+      "target": "home_home_buildings_home_scene",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home.spec.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "home_home_spec",
+      "target": "home_home_buildings_home_scene",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
@@ -9426,6 +10010,28 @@
       "confidence_score": 1.0,
       "source": "home_home_spec",
       "target": "home_home_buildings_home_buildings"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "home_home_spec",
+      "target": "buildings_buildings_catalog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/home.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "home_home_spec",
+      "target": "buildings_buildings_catalog_buildings",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -9803,6 +10409,26 @@
       "confidence_score": 1.0,
       "source": "building_building_spec",
       "target": "building_building_building"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "building_building_spec",
+      "target": "building_building_spec_placement",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "building_building_spec",
+      "target": "building_building_spec_scene",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -10244,6 +10870,56 @@
       "confidence_score": 1.0,
       "source": "rules_no_planning_refs_in_code",
       "target": "rules_no_planning_refs_in_code_no_planning_doc_references_in_source_code"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "rules_planning",
+      "target": "rules_planning_task_planning",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "rules_planning_task_planning",
+      "target": "rules_planning_claude_plans_is_gitignored",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "rules_planning_task_planning",
+      "target": "rules_planning_finding_an_existing_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "rules_planning_task_planning",
+      "target": "rules_planning_layout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/rules/planning.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "rules_planning_task_planning",
+      "target": "rules_planning_versioning",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -10964,6 +11640,56 @@
       "confidence_score": 1.0,
       "source": "references_update_graphify_reference_incremental_update_and_cluster_only",
       "target": "references_update_for_update_incremental_re_extraction"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "task_planning_skill",
+      "target": "task_planning_skill_writing_a_task_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L114",
+      "weight": 1.0,
+      "source": "task_planning_skill_writing_a_task_plan",
+      "target": "task_planning_skill_constraints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "task_planning_skill_writing_a_task_plan",
+      "target": "task_planning_skill_plan_v1_md_template",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "task_planning_skill_writing_a_task_plan",
+      "target": "task_planning_skill_procedure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/task-planning/SKILL.md",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "task_planning_skill_writing_a_task_plan",
+      "target": "task_planning_skill_step_file_template",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -16726,5 +17452,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "fd4e54c7b5e9822b16d4fa5e4eff96b0c29a9c75"
+  "built_at_commit": "5251da94103b39b8a4881486dc4a1b521aa988f8"
 }
