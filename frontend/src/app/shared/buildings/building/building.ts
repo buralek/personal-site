@@ -3,21 +3,31 @@ import { Component, computed, input } from '@angular/core';
 import { BUILDINGS, BuildingId } from '../buildings-catalog';
 
 /**
- * Attribute selector on `<g>` rather than an element selector: an element the
- * SVG spec doesn't recognise is skipped along with its whole subtree, so an
- * `<app-*>` host renders nothing inside an `<svg>`. Looks the building's
- * artwork up in the shared catalog and draws it as a referenced `<image>`, so
- * the artwork behind every building can change medium without touching this
- * component.
+ * Looks a building's artwork up in the shared catalog and draws it as a
+ * referenced image, so the artwork behind every building can change medium
+ * without touching this component.
  *
  * Placement is supplied by the scene doing the drawing — the catalog knows
  * nothing about anyone's coordinate space — so the same component drops into a
  * page-wide horizon and into a small card without either side guessing the
  * other's numbers.
+ *
+ * Placement arrives in the scene's design units alongside the size of the box
+ * they describe, and is converted to percentages of that box. Percentages are
+ * what keep a building locked to its backdrop: both scale with the same
+ * container, so a horizon drawn in the artwork stays under the buildings
+ * standing on it at every width.
  */
 @Component({
-  selector: 'g[appBuilding]',
+  selector: 'app-building',
   templateUrl: './building.html',
+  styleUrl: './building.css',
+  host: {
+    '[style.left.%]': 'leftPercent()',
+    '[style.top.%]': 'topPercent()',
+    '[style.width.%]': 'widthPercent()',
+    '[style.height.%]': 'heightPercent()',
+  },
 })
 export class Building {
   readonly buildingId = input.required<BuildingId>();
@@ -30,8 +40,19 @@ export class Building {
    */
   readonly width = input<number>();
   readonly height = input<number>();
+  /** The design-unit box `x`/`y`/`width`/`height` are measured in. */
+  readonly sceneWidth = input.required<number>();
+  readonly sceneHeight = input.required<number>();
 
   protected readonly art = computed(() => BUILDINGS[this.buildingId()]);
-  protected readonly drawnWidth = computed(() => this.width() ?? this.art().width);
-  protected readonly drawnHeight = computed(() => this.height() ?? this.art().height);
+
+  private readonly drawnWidth = computed(() => this.width() ?? this.art().width);
+  private readonly drawnHeight = computed(() => this.height() ?? this.art().height);
+
+  protected readonly leftPercent = computed(() => (this.x() / this.sceneWidth()) * 100);
+  protected readonly topPercent = computed(() => (this.y() / this.sceneHeight()) * 100);
+  protected readonly widthPercent = computed(() => (this.drawnWidth() / this.sceneWidth()) * 100);
+  protected readonly heightPercent = computed(
+    () => (this.drawnHeight() / this.sceneHeight()) * 100,
+  );
 }

@@ -1,5 +1,12 @@
 import { BuildingId } from '../../shared/buildings/buildings-catalog';
 
+/**
+ * The design-unit box every number in HOME_BUILDINGS is expressed in. Consumers
+ * convert to percentages of the rendered scene, so the placements below stay
+ * readable against the artwork instead of being pre-divided into fractions.
+ */
+export const HOME_SCENE = { width: 1440, height: 600 };
+
 /** Where one building sits inside a scene's own coordinate space. */
 export interface BuildingPlacement {
   id: BuildingId;
