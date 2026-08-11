@@ -23,8 +23,6 @@ describe('Contact', () => {
   it('renders the page title and work-in-progress log line', () => {
     const el = fixture.nativeElement as HTMLElement;
     expect(el.querySelector('.stub-title')?.textContent).toContain('CONTACT');
-    expect(el.querySelector('.stub-log')?.textContent).toContain(
-      'Station log — work in progress',
-    );
+    expect(el.querySelector('.stub-log')?.textContent).toContain('Station log — work in progress');
   });
 });

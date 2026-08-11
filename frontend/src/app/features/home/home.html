@@ -1,6 +1,20 @@
 <section class="main">
-  <svg class="scene" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
-    <image [attr.href]="background" x="0" y="0" width="1440" height="600" preserveAspectRatio="none" />
+  <svg
+    class="scene"
+    viewBox="0 0 1440 600"
+    preserveAspectRatio="xMidYMid slice"
+    xmlns="http://www.w3.org/2000/svg"
+    role="img"
+    aria-hidden="true"
+  >
+    <image
+      [attr.href]="background"
+      x="0"
+      y="0"
+      width="1440"
+      height="600"
+      preserveAspectRatio="none"
+    />
 
     @for (building of buildings; track building.id) {
       <g
