@@ -1,6 +1,6 @@
 import { Component, computed, input } from '@angular/core';
 
-import { BUILDINGS, BuildingId } from '../buildings-catalog';
+import { BUILDINGS, BuildingId } from './buildings-catalog';
 
 /**
  * Looks a building's artwork up in the shared catalog and draws it as a

@@ -1,6 +1,6 @@
 import { Component, computed, inject } from '@angular/core';
 
-import { ContactsService } from '../../../shared/contacts/contacts.service';
+import { ContactsApiService } from '../../../core/data-access/contacts/contacts-api.service';
 
 /**
  * Contact card sitting in the home page's right-hand frame. The frame itself
@@ -19,7 +19,7 @@ import { ContactsService } from '../../../shared/contacts/contacts.service';
   styleUrl: './nearby-stations.css',
 })
 export class NearbyStations {
-  private readonly contactsService = inject(ContactsService);
+  private readonly contactsService = inject(ContactsApiService);
 
   protected readonly contacts = this.contactsService.contacts.value;
 

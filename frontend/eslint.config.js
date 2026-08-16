@@ -54,6 +54,36 @@ module.exports = defineConfig([
     },
   },
   {
+    // The dependency direction the folder layout exists to express: features
+    // may reach into core/ and shared/, never the reverse. Enforced rather
+    // than documented because an unenforced arrow is just a naming convention
+    // — and because the first violation is the cheapest one to catch, when a
+    // shared component quietly injects something that ties it to one page.
+    //
+    // The matching cross-feature rule ("no feature imports another feature")
+    // is deliberately absent: expressing it in relative-path globs is
+    // depth-dependent, so `../../*/**` catches a sibling feature from
+    // features/home/nearby-stations/ but catches shared/ from
+    // features/home/home.ts. False positives on legal imports would be worse
+    // than no rule. It needs eslint-plugin-boundaries, which is worth adding
+    // when a fifth feature appears or the first cross-feature import is tried.
+    files: ['src/app/core/**/*.ts', 'src/app/shared/**/*.ts'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              group: ['**/features/**'],
+              message:
+                'core/ and shared/ must not depend on features/. Features use the engine; the engine does not know the features exist.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     // Specs run against the DOM and TestBed, so some rules calibrated for
     // application code can be wrong here. Intentionally empty: rules get
     // disabled only once a real finding shows one is wrong, never pre-emptively.

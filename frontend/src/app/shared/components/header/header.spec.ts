@@ -1,7 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { Router, provideRouter } from '@angular/router';
 
-import { routes } from '../../app.routes';
+import { routes } from '../../../app.routes';
 import { Header } from './header';
 
 describe('Header', () => {

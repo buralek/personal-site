@@ -1,16 +1,16 @@
-# Graph Report - personal-site  (2026-08-11)
+# Graph Report - personal-site  (2026-08-15)
 
 ## Corpus Check
-- 116 files · ~44,332 words
+- 117 files · ~45,526 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 840 nodes · 887 edges · 60 communities (46 shown, 14 thin omitted)
-- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
+- 850 nodes · 896 edges · 61 communities (47 shown, 14 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5251da94`
+- Built from commit: `6781609f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -71,6 +71,7 @@
 - [[_COMMUNITY_Community 57|Community 57]]
 - [[_COMMUNITY_Community 58|Community 58]]
 - [[_COMMUNITY_Community 59|Community 59]]
+- [[_COMMUNITY_Community 60|Community 60]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `Signal Forms` - 14 edges
@@ -113,7 +114,7 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (60 total, 14 thin omitted)
+## Communities (61 total, 14 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.05
@@ -241,7 +242,7 @@ Nodes (11): Angular Material — Patterns, Buttons, Cards & Chips, Dialog, Form 
 
 ### Community 40 - "Community 40"
 Cohesion: 0.29
-Nodes (5): Contact, ContactsService, mockContactsInterceptor(), MOCK_CONTACTS, NearbyStations
+Nodes (5): ContactsApiService, mockContactsInterceptor(), MOCK_CONTACTS, Contact, NearbyStations
 
 ### Community 41 - "Community 41"
 Cohesion: 0.25
@@ -264,8 +265,8 @@ Cohesion: 0.50
 Nodes (3): Always run from the repo root, graphify, What to commit from `graphify-out/`
 
 ### Community 52 - "Community 52"
-Cohesion: 0.22
-Nodes (8): Artwork Assets (SVG / images), Assets are imported, never put in `public/`, Consequences to design around, Ids inside a referenced asset need no convention, Placement is data, not markup, Placement is data, not markup — owned by the scene, not by the artwork, Rendering, Scope
+Cohesion: 0.18
+Nodes (10): Artwork Assets (SVG / images), Assets are imported, never put in `public/`, Consequences to design around, Design units in, percentages out, Ids inside a referenced asset need no convention, Placement is data, not markup, Placement is data, not markup — owned by the scene, not by the artwork, Rendering (+2 more)
 
 ### Community 53 - "Community 53"
 Cohesion: 0.33
@@ -283,8 +284,12 @@ Nodes (5): `.claude/plans/` is gitignored, Finding an existing plan, Layout, Tas
 Cohesion: 0.33
 Nodes (5): Constraints, `plan-v1.md` template, Procedure, Step file template, Writing a Task Plan
 
+### Community 60 - "Community 60"
+Cohesion: 0.25
+Nodes (7): `core/data-access/` mirrors the backend's URLs, `core/` vs `shared/`: decide by instance count, Dependency direction, Features stay flat, `mock/` is scaffolding, not a fixture, Naming, Project Structure
+
 ## Knowledge Gaps
-- **487 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+482 more)
+- **494 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+489 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -292,13 +297,13 @@ Nodes (5): Constraints, `plan-v1.md` template, Procedure, Step file template, Wr
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `ng generate Command` connect `Angular Components & Services` to `Community 36`, `Angular CLI Commands`?**
-  _High betweenness centrality (0.037) - this node is a cross-community bridge._
+  _High betweenness centrality (0.036) - this node is a cross-community bridge._
 - **Why does `@Service Decorator` connect `Community 36` to `Angular Components & Services`?**
   _High betweenness centrality (0.027) - this node is a cross-community bridge._
 - **Why does `inject() Function (DI)` connect `Community 36` to `Angular Routing & Resolvers`?**
-  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _492 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _499 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.05094130675526024 - nodes in this community are weakly interconnected._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**

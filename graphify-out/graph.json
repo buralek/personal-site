@@ -1318,6 +1318,87 @@
       "norm_label": "app"
     },
     {
+      "label": "contacts-api.service.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
+      "source_location": "L1",
+      "id": "contacts_contacts_api_service",
+      "community": 40,
+      "norm_label": "contacts-api.service.ts"
+    },
+    {
+      "label": "ContactsApiService",
+      "file_type": "code",
+      "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
+      "source_location": "L21",
+      "id": "contacts_contacts_api_service_contactsapiservice",
+      "community": 40,
+      "norm_label": "contactsapiservice"
+    },
+    {
+      "label": "mock-contacts.interceptor.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
+      "source_location": "L1",
+      "id": "mock_mock_contacts_interceptor",
+      "community": 40,
+      "norm_label": "mock-contacts.interceptor.ts"
+    },
+    {
+      "label": "mockContactsInterceptor()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
+      "source_location": "L23",
+      "id": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
+      "community": 40,
+      "norm_label": "mockcontactsinterceptor()"
+    },
+    {
+      "label": "mock-contacts.spec.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
+      "source_location": "L1",
+      "id": "mock_mock_contacts_spec",
+      "community": 40,
+      "norm_label": "mock-contacts.spec.ts"
+    },
+    {
+      "label": "mock-contacts.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
+      "source_location": "L1",
+      "id": "mock_mock_contacts",
+      "community": 40,
+      "norm_label": "mock-contacts.ts"
+    },
+    {
+      "label": "MOCK_CONTACTS",
+      "file_type": "code",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
+      "source_location": "L10",
+      "id": "mock_mock_contacts_mock_contacts",
+      "community": 40,
+      "norm_label": "mock_contacts"
+    },
+    {
+      "label": "contact.model.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/core/data-access/contacts/model/contact.model.ts",
+      "source_location": "L1",
+      "id": "model_contact_model",
+      "community": 40,
+      "norm_label": "contact.model.ts"
+    },
+    {
+      "label": "Contact",
+      "file_type": "code",
+      "source_file": "frontend/src/app/core/data-access/contacts/model/contact.model.ts",
+      "source_location": "L8",
+      "id": "model_contact_model_contact",
+      "community": 40,
+      "norm_label": "contact"
+    },
+    {
       "label": "contact.spec.ts",
       "file_type": "code",
       "source_file": "frontend/src/app/features/contact/contact.spec.ts",
@@ -1507,90 +1588,9 @@
       "norm_label": "projects"
     },
     {
-      "label": "footer.spec.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/layout/footer/footer.spec.ts",
-      "source_location": "L1",
-      "id": "footer_footer_spec",
-      "community": 55,
-      "norm_label": "footer.spec.ts"
-    },
-    {
-      "label": "footer.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/layout/footer/footer.ts",
-      "source_location": "L1",
-      "id": "footer_footer",
-      "community": 55,
-      "norm_label": "footer.ts"
-    },
-    {
-      "label": "Footer",
-      "file_type": "code",
-      "source_file": "frontend/src/app/layout/footer/footer.ts",
-      "source_location": "L9",
-      "id": "footer_footer_footer",
-      "community": 55,
-      "norm_label": "footer"
-    },
-    {
-      "label": "header.spec.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/layout/header/header.spec.ts",
-      "source_location": "L1",
-      "id": "header_header_spec",
-      "community": 55,
-      "norm_label": "header.spec.ts"
-    },
-    {
-      "label": "header.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/layout/header/header.ts",
-      "source_location": "L1",
-      "id": "header_header",
-      "community": 55,
-      "norm_label": "header.ts"
-    },
-    {
-      "label": "Header",
-      "file_type": "code",
-      "source_file": "frontend/src/app/layout/header/header.ts",
-      "source_location": "L10",
-      "id": "header_header_header",
-      "community": 55,
-      "norm_label": "header"
-    },
-    {
-      "label": "shell.spec.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/layout/shell/shell.spec.ts",
-      "source_location": "L1",
-      "id": "shell_shell_spec",
-      "community": 55,
-      "norm_label": "shell.spec.ts"
-    },
-    {
-      "label": "shell.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/layout/shell/shell.ts",
-      "source_location": "L1",
-      "id": "shell_shell",
-      "community": 55,
-      "norm_label": "shell.ts"
-    },
-    {
-      "label": "Shell",
-      "file_type": "code",
-      "source_file": "frontend/src/app/layout/shell/shell.ts",
-      "source_location": "L13",
-      "id": "shell_shell_shell",
-      "community": 55,
-      "norm_label": "shell"
-    },
-    {
       "label": "building.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
       "source_location": "L1",
       "id": "building_building_spec",
       "community": 4,
@@ -1599,7 +1599,7 @@
     {
       "label": "SCENE",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
       "source_location": "L7",
       "id": "building_building_spec_scene",
       "community": 4,
@@ -1608,7 +1608,7 @@
     {
       "label": "placement()",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
       "source_location": "L14",
       "id": "building_building_spec_placement",
       "community": 4,
@@ -1617,7 +1617,7 @@
     {
       "label": "building.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/building/building.ts",
+      "source_file": "frontend/src/app/shared/components/building/building.ts",
       "source_location": "L1",
       "id": "building_building",
       "community": 4,
@@ -1626,7 +1626,7 @@
     {
       "label": "Building",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/building/building.ts",
+      "source_file": "frontend/src/app/shared/components/building/building.ts",
       "source_location": "L32",
       "id": "building_building_building",
       "community": 4,
@@ -1635,128 +1635,128 @@
     {
       "label": "buildings-catalog.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
       "source_location": "L1",
-      "id": "buildings_buildings_catalog_spec",
+      "id": "building_buildings_catalog_spec",
       "community": 4,
       "norm_label": "buildings-catalog.spec.ts"
     },
     {
       "label": "buildings-catalog.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
       "source_location": "L1",
-      "id": "buildings_buildings_catalog",
+      "id": "building_buildings_catalog",
       "community": 4,
       "norm_label": "buildings-catalog.ts"
     },
     {
       "label": "BuildingId",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
       "source_location": "L7",
-      "id": "buildings_buildings_catalog_buildingid",
+      "id": "building_buildings_catalog_buildingid",
       "community": 4,
       "norm_label": "buildingid"
     },
     {
       "label": "BuildingArt",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
       "source_location": "L22",
-      "id": "buildings_buildings_catalog_buildingart",
+      "id": "building_buildings_catalog_buildingart",
       "community": 4,
       "norm_label": "buildingart"
     },
     {
       "label": "BUILDINGS",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
       "source_location": "L35",
-      "id": "buildings_buildings_catalog_buildings",
+      "id": "building_buildings_catalog_buildings",
       "community": 4,
       "norm_label": "buildings"
     },
     {
-      "label": "contact.model.ts",
+      "label": "footer.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/contacts/contact.model.ts",
+      "source_file": "frontend/src/app/shared/components/footer/footer.spec.ts",
       "source_location": "L1",
-      "id": "contacts_contact_model",
-      "community": 40,
-      "norm_label": "contact.model.ts"
+      "id": "footer_footer_spec",
+      "community": 55,
+      "norm_label": "footer.spec.ts"
     },
     {
-      "label": "Contact",
+      "label": "footer.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/contacts/contact.model.ts",
-      "source_location": "L8",
-      "id": "contacts_contact_model_contact",
-      "community": 40,
-      "norm_label": "contact"
-    },
-    {
-      "label": "contacts.service.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/shared/contacts/contacts.service.ts",
+      "source_file": "frontend/src/app/shared/components/footer/footer.ts",
       "source_location": "L1",
-      "id": "contacts_contacts_service",
-      "community": 40,
-      "norm_label": "contacts.service.ts"
+      "id": "footer_footer",
+      "community": 55,
+      "norm_label": "footer.ts"
     },
     {
-      "label": "ContactsService",
+      "label": "Footer",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/contacts/contacts.service.ts",
-      "source_location": "L19",
-      "id": "contacts_contacts_service_contactsservice",
-      "community": 40,
-      "norm_label": "contactsservice"
+      "source_file": "frontend/src/app/shared/components/footer/footer.ts",
+      "source_location": "L9",
+      "id": "footer_footer_footer",
+      "community": 55,
+      "norm_label": "footer"
     },
     {
-      "label": "mock-contacts.interceptor.ts",
+      "label": "header.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
+      "source_file": "frontend/src/app/shared/components/header/header.spec.ts",
       "source_location": "L1",
-      "id": "contacts_mock_contacts_interceptor",
-      "community": 40,
-      "norm_label": "mock-contacts.interceptor.ts"
+      "id": "header_header_spec",
+      "community": 55,
+      "norm_label": "header.spec.ts"
     },
     {
-      "label": "mockContactsInterceptor()",
+      "label": "header.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
-      "source_location": "L19",
-      "id": "contacts_mock_contacts_interceptor_mockcontactsinterceptor",
-      "community": 40,
-      "norm_label": "mockcontactsinterceptor()"
-    },
-    {
-      "label": "mock-contacts.spec.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
+      "source_file": "frontend/src/app/shared/components/header/header.ts",
       "source_location": "L1",
-      "id": "contacts_mock_contacts_spec",
-      "community": 40,
-      "norm_label": "mock-contacts.spec.ts"
+      "id": "header_header",
+      "community": 55,
+      "norm_label": "header.ts"
     },
     {
-      "label": "mock-contacts.ts",
+      "label": "Header",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.ts",
-      "source_location": "L1",
-      "id": "contacts_mock_contacts",
-      "community": 40,
-      "norm_label": "mock-contacts.ts"
-    },
-    {
-      "label": "MOCK_CONTACTS",
-      "file_type": "code",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.ts",
+      "source_file": "frontend/src/app/shared/components/header/header.ts",
       "source_location": "L10",
-      "id": "contacts_mock_contacts_mock_contacts",
-      "community": 40,
-      "norm_label": "mock_contacts"
+      "id": "header_header_header",
+      "community": 55,
+      "norm_label": "header"
+    },
+    {
+      "label": "shell.spec.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/shared/components/shell/shell.spec.ts",
+      "source_location": "L1",
+      "id": "shell_shell_spec",
+      "community": 55,
+      "norm_label": "shell.spec.ts"
+    },
+    {
+      "label": "shell.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/shared/components/shell/shell.ts",
+      "source_location": "L1",
+      "id": "shell_shell",
+      "community": 55,
+      "norm_label": "shell.ts"
+    },
+    {
+      "label": "Shell",
+      "file_type": "code",
+      "source_file": "frontend/src/app/shared/components/shell/shell.ts",
+      "source_location": "L13",
+      "id": "shell_shell_shell",
+      "community": 55,
+      "norm_label": "shell"
     },
     {
       "label": "asset-typings.d.ts",
@@ -2947,6 +2947,78 @@
       "norm_label": "layout: prefer flexbox"
     },
     {
+      "label": "project-structure.md",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L1",
+      "id": "rules_project_structure",
+      "community": 60,
+      "norm_label": "project-structure.md"
+    },
+    {
+      "label": "Project Structure",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L1",
+      "id": "rules_project_structure_project_structure",
+      "community": 60,
+      "norm_label": "project structure"
+    },
+    {
+      "label": "`core/` vs `shared/`: decide by instance count",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L10",
+      "id": "rules_project_structure_core_vs_shared_decide_by_instance_count",
+      "community": 60,
+      "norm_label": "`core/` vs `shared/`: decide by instance count"
+    },
+    {
+      "label": "`core/data-access/` mirrors the backend's URLs",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L40",
+      "id": "rules_project_structure_core_data_access_mirrors_the_backend_s_urls",
+      "community": 60,
+      "norm_label": "`core/data-access/` mirrors the backend's urls"
+    },
+    {
+      "label": "`mock/` is scaffolding, not a fixture",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L61",
+      "id": "rules_project_structure_mock_is_scaffolding_not_a_fixture",
+      "community": 60,
+      "norm_label": "`mock/` is scaffolding, not a fixture"
+    },
+    {
+      "label": "Dependency direction",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L83",
+      "id": "rules_project_structure_dependency_direction",
+      "community": 60,
+      "norm_label": "dependency direction"
+    },
+    {
+      "label": "Naming",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L100",
+      "id": "rules_project_structure_naming",
+      "community": 60,
+      "norm_label": "naming"
+    },
+    {
+      "label": "Features stay flat",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L113",
+      "id": "rules_project_structure_features_stay_flat",
+      "community": 60,
+      "norm_label": "features stay flat"
+    },
+    {
       "label": "svg-assets.md",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
@@ -2986,16 +3058,34 @@
       "label": "Placement is data, not markup \u2014 owned by the scene, not by the artwork",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L59",
+      "source_location": "L50",
       "id": "rules_svg_assets_placement_is_data_not_markup_owned_by_the_scene_not_by_the_artwork",
       "community": 52,
       "norm_label": "placement is data, not markup \u2014 owned by the scene, not by the artwork"
     },
     {
+      "label": "Design units in, percentages out",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/svg-assets.md",
+      "source_location": "L85",
+      "id": "rules_svg_assets_design_units_in_percentages_out",
+      "community": 52,
+      "norm_label": "design units in, percentages out"
+    },
+    {
+      "label": "Reuse is the catalog, not the component",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/svg-assets.md",
+      "source_location": "L104",
+      "id": "rules_svg_assets_reuse_is_the_catalog_not_the_component",
+      "community": 52,
+      "norm_label": "reuse is the catalog, not the component"
+    },
+    {
       "label": "Ids inside a referenced asset need no convention",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L99",
+      "source_location": "L114",
       "id": "rules_svg_assets_ids_inside_a_referenced_asset_need_no_convention",
       "community": 52,
       "norm_label": "ids inside a referenced asset need no convention"
@@ -3004,7 +3094,7 @@
       "label": "Consequences to design around",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L110",
+      "source_location": "L125",
       "id": "rules_svg_assets_consequences_to_design_around",
       "community": 52,
       "norm_label": "consequences to design around"
@@ -3013,7 +3103,7 @@
       "label": "Scope",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L122",
+      "source_location": "L137",
       "id": "rules_svg_assets_scope",
       "community": 52,
       "norm_label": "scope"
@@ -8558,9 +8648,9 @@
       "source_file": "frontend/.vscode/settings.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "vscode_settings",
-      "target": "vscode_settings_editor_defaultformatter",
-      "confidence_score": 1.0
+      "target": "vscode_settings_editor_defaultformatter"
     },
     {
       "relation": "contains",
@@ -8568,9 +8658,9 @@
       "source_file": "frontend/.vscode/settings.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "vscode_settings",
-      "target": "vscode_settings_editor_formatonsave",
-      "confidence_score": 1.0
+      "target": "vscode_settings_editor_formatonsave"
     },
     {
       "relation": "contains",
@@ -8658,9 +8748,9 @@
       "source_file": "frontend/angular.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_angular_cli",
-      "target": "frontend_angular_cli_schematiccollections",
-      "confidence_score": 1.0
+      "target": "frontend_angular_cli_schematiccollections"
     },
     {
       "relation": "contains",
@@ -8748,9 +8838,9 @@
       "source_file": "frontend/angular.json",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_angular_frontend_architect",
-      "target": "frontend_angular_architect_lint",
-      "confidence_score": 1.0
+      "target": "frontend_angular_architect_lint"
     },
     {
       "relation": "contains",
@@ -9038,9 +9128,9 @@
       "source_file": "frontend/angular.json",
       "source_location": "L74",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_angular_architect_lint",
-      "target": "frontend_angular_lint_builder",
-      "confidence_score": 1.0
+      "target": "frontend_angular_lint_builder"
     },
     {
       "relation": "contains",
@@ -9048,9 +9138,9 @@
       "source_file": "frontend/angular.json",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_angular_architect_lint",
-      "target": "frontend_angular_lint_options",
-      "confidence_score": 1.0
+      "target": "frontend_angular_lint_options"
     },
     {
       "relation": "contains",
@@ -9058,9 +9148,9 @@
       "source_file": "frontend/angular.json",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_angular_lint_options",
-      "target": "frontend_angular_options_lintfilepatterns",
-      "confidence_score": 1.0
+      "target": "frontend_angular_options_lintfilepatterns"
     },
     {
       "relation": "contains",
@@ -9068,9 +9158,9 @@
       "source_file": "frontend/eslint.config.js",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_eslint_config",
-      "target": "frontend_eslint_config_angular",
-      "confidence_score": 1.0
+      "target": "frontend_eslint_config_angular"
     },
     {
       "relation": "contains",
@@ -9078,9 +9168,9 @@
       "source_file": "frontend/eslint.config.js",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_eslint_config",
-      "target": "frontend_eslint_config_defineconfig",
-      "confidence_score": 1.0
+      "target": "frontend_eslint_config_defineconfig"
     },
     {
       "relation": "contains",
@@ -9088,9 +9178,9 @@
       "source_file": "frontend/eslint.config.js",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_eslint_config",
-      "target": "frontend_eslint_config_eslint",
-      "confidence_score": 1.0
+      "target": "frontend_eslint_config_eslint"
     },
     {
       "relation": "contains",
@@ -9098,9 +9188,9 @@
       "source_file": "frontend/eslint.config.js",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_eslint_config",
-      "target": "frontend_eslint_config_prettierconfig",
-      "confidence_score": 1.0
+      "target": "frontend_eslint_config_prettierconfig"
     },
     {
       "relation": "contains",
@@ -9108,9 +9198,9 @@
       "source_file": "frontend/eslint.config.js",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_eslint_config",
-      "target": "frontend_eslint_config_tseslint",
-      "confidence_score": 1.0
+      "target": "frontend_eslint_config_tseslint"
     },
     {
       "relation": "contains",
@@ -9198,9 +9288,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_scripts",
-      "target": "frontend_package_scripts_format",
-      "confidence_score": 1.0
+      "target": "frontend_package_scripts_format"
     },
     {
       "relation": "contains",
@@ -9208,9 +9298,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_scripts",
-      "target": "frontend_package_scripts_format_check",
-      "confidence_score": 1.0
+      "target": "frontend_package_scripts_format_check"
     },
     {
       "relation": "contains",
@@ -9218,9 +9308,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_scripts",
-      "target": "frontend_package_scripts_lint",
-      "confidence_score": 1.0
+      "target": "frontend_package_scripts_lint"
     },
     {
       "relation": "contains",
@@ -9258,9 +9348,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_scripts",
-      "target": "frontend_package_scripts_verify",
-      "confidence_score": 1.0
+      "target": "frontend_package_scripts_verify"
     },
     {
       "relation": "contains",
@@ -9388,9 +9478,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_devdependencies",
-      "target": "frontend_package_devdependencies_angular_eslint",
-      "confidence_score": 1.0
+      "target": "frontend_package_devdependencies_angular_eslint"
     },
     {
       "relation": "contains",
@@ -9398,9 +9488,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_devdependencies",
-      "target": "frontend_package_devdependencies_eslint",
-      "confidence_score": 1.0
+      "target": "frontend_package_devdependencies_eslint"
     },
     {
       "relation": "contains",
@@ -9408,9 +9498,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_devdependencies",
-      "target": "frontend_package_devdependencies_eslint_config_prettier",
-      "confidence_score": 1.0
+      "target": "frontend_package_devdependencies_eslint_config_prettier"
     },
     {
       "relation": "contains",
@@ -9418,9 +9508,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_devdependencies",
-      "target": "frontend_package_devdependencies_eslint_js",
-      "confidence_score": 1.0
+      "target": "frontend_package_devdependencies_eslint_js"
     },
     {
       "relation": "contains",
@@ -9458,9 +9548,9 @@
       "source_file": "frontend/package.json",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_package_devdependencies",
-      "target": "frontend_package_devdependencies_typescript_eslint",
-      "confidence_score": 1.0
+      "target": "frontend_package_devdependencies_typescript_eslint"
     },
     {
       "relation": "contains",
@@ -9511,9 +9601,9 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L6",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_app_config",
-      "target": "contacts_mock_contacts_interceptor"
+      "target": "mock_mock_contacts_interceptor",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -9522,9 +9612,9 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L6",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_app_config",
-      "target": "contacts_mock_contacts_interceptor_mockcontactsinterceptor"
+      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -9819,6 +9909,233 @@
       "target": "app_app_app"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "contacts_contacts_api_service",
+      "target": "contacts_contacts_api_service_contactsapiservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "contacts_contacts_api_service",
+      "target": "model_contact_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "contacts_contacts_api_service",
+      "target": "model_contact_model_contact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "mock_mock_contacts_interceptor",
+      "target": "contacts_contacts_api_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "mock_mock_contacts_spec",
+      "target": "contacts_contacts_api_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "nearby_stations_nearby_stations",
+      "target": "contacts_contacts_api_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "nearby_stations_nearby_stations_spec",
+      "target": "contacts_contacts_api_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "nearby_stations_nearby_stations",
+      "target": "contacts_contacts_api_service_contactsapiservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "mock_mock_contacts_interceptor",
+      "target": "mock_mock_contacts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "mock_mock_contacts_interceptor",
+      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "mock_mock_contacts_interceptor",
+      "target": "mock_mock_contacts_mock_contacts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "mock_mock_contacts_spec",
+      "target": "mock_mock_contacts_interceptor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "mock_mock_contacts_spec",
+      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "mock_mock_contacts_spec",
+      "target": "mock_mock_contacts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "mock_mock_contacts_spec",
+      "target": "mock_mock_contacts_mock_contacts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "mock_mock_contacts",
+      "target": "mock_mock_contacts_mock_contacts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "mock_mock_contacts",
+      "target": "model_contact_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "mock_mock_contacts",
+      "target": "model_contact_model_contact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/core/data-access/contacts/model/contact.model.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "model_contact_model",
+      "target": "model_contact_model_contact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "nearby_stations_nearby_stations_spec",
+      "target": "model_contact_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "nearby_stations_nearby_stations_spec",
+      "target": "model_contact_model_contact",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -9900,9 +10217,9 @@
       "source_file": "frontend/src/app/features/home/home-buildings.ts",
       "source_location": "L1",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "home_home_buildings",
-      "target": "buildings_buildings_catalog"
+      "target": "building_buildings_catalog",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -9911,9 +10228,9 @@
       "source_file": "frontend/src/app/features/home/home-buildings.ts",
       "source_location": "L1",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "home_home_buildings",
-      "target": "buildings_buildings_catalog_buildingid"
+      "target": "building_buildings_catalog_buildingid",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -9941,9 +10258,9 @@
       "source_file": "frontend/src/app/features/home/home-buildings.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home_buildings",
-      "target": "home_home_buildings_home_scene",
-      "confidence_score": 1.0
+      "target": "home_home_buildings_home_scene"
     },
     {
       "relation": "imports_from",
@@ -9963,9 +10280,9 @@
       "source_file": "frontend/src/app/features/home/home.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home",
-      "target": "home_home_buildings_home_scene",
-      "confidence_score": 1.0
+      "target": "home_home_buildings_home_scene"
     },
     {
       "relation": "imports",
@@ -9974,20 +10291,20 @@
       "source_file": "frontend/src/app/features/home/home.spec.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home_spec",
-      "target": "home_home_buildings_home_scene",
-      "confidence_score": 1.0
+      "target": "home_home_buildings_home_scene"
     },
     {
       "relation": "references",
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/features/home/home-buildings.ts",
-      "source_location": "L5",
+      "source_location": "L12",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "home_home_buildings_buildingplacement",
-      "target": "buildings_buildings_catalog_buildingid"
+      "target": "building_buildings_catalog_buildingid",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -10019,7 +10336,7 @@
       "source_location": "L6",
       "weight": 1.0,
       "source": "home_home_spec",
-      "target": "buildings_buildings_catalog",
+      "target": "building_buildings_catalog",
       "confidence_score": 1.0
     },
     {
@@ -10030,7 +10347,7 @@
       "source_location": "L6",
       "weight": 1.0,
       "source": "home_home_spec",
-      "target": "buildings_buildings_catalog_buildings",
+      "target": "building_buildings_catalog_buildings",
       "confidence_score": 1.0
     },
     {
@@ -10114,39 +10431,6 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "nearby_stations_nearby_stations_spec",
-      "target": "contacts_contact_model"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "nearby_stations_nearby_stations_spec",
-      "target": "contacts_contact_model_contact"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "nearby_stations_nearby_stations_spec",
-      "target": "contacts_contacts_service"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -10183,28 +10467,6 @@
       "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
       "target": "nearby_stations_nearby_stations_spec_respondwith"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "nearby_stations_nearby_stations",
-      "target": "contacts_contacts_service"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "nearby_stations_nearby_stations",
-      "target": "contacts_contacts_service_contactsservice"
     },
     {
       "relation": "contains",
@@ -10247,6 +10509,187 @@
       "confidence_score": 1.0,
       "source": "projects_projects",
       "target": "projects_projects_projects"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "building_building_spec",
+      "target": "building_building"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "building_building_spec",
+      "target": "building_building_building"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "building_building_spec",
+      "target": "building_building_spec_placement"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "building_building_spec",
+      "target": "building_building_spec_scene"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "building_building_spec",
+      "target": "building_buildings_catalog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "building_building_spec",
+      "target": "building_buildings_catalog_buildings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/buildings/building/building.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "building_building",
+      "target": "building_building_building"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/building.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "building_building",
+      "target": "building_buildings_catalog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/building.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "building_building",
+      "target": "building_buildings_catalog_buildingid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/building.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "building_building",
+      "target": "building_buildings_catalog_buildings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "building_buildings_catalog_spec",
+      "target": "building_buildings_catalog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "building_buildings_catalog_spec",
+      "target": "building_buildings_catalog_buildingart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "building_buildings_catalog_spec",
+      "target": "building_buildings_catalog_buildingid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "building_buildings_catalog_spec",
+      "target": "building_buildings_catalog_buildings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "building_buildings_catalog",
+      "target": "building_buildings_catalog_buildingart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "building_buildings_catalog",
+      "target": "building_buildings_catalog_buildingid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "building_buildings_catalog",
+      "target": "building_buildings_catalog_buildings",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -10389,359 +10832,6 @@
       "target": "shell_shell_shell"
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "building_building_spec",
-      "target": "building_building"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "building_building_spec",
-      "target": "building_building_building"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
-      "source_location": "L14",
-      "weight": 1.0,
-      "source": "building_building_spec",
-      "target": "building_building_spec_placement",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "building_building_spec",
-      "target": "building_building_spec_scene",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "building_building_spec",
-      "target": "buildings_buildings_catalog"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "building_building_spec",
-      "target": "buildings_buildings_catalog_buildings"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.ts",
-      "source_location": "L16",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "building_building",
-      "target": "building_building_building"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "building_building",
-      "target": "buildings_buildings_catalog"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "building_building",
-      "target": "buildings_buildings_catalog_buildingid"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/building/building.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "building_building",
-      "target": "buildings_buildings_catalog_buildings"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "buildings_buildings_catalog_spec",
-      "target": "buildings_buildings_catalog"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "buildings_buildings_catalog_spec",
-      "target": "buildings_buildings_catalog_buildingart"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "buildings_buildings_catalog_spec",
-      "target": "buildings_buildings_catalog_buildingid"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.spec.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "buildings_buildings_catalog_spec",
-      "target": "buildings_buildings_catalog_buildings"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
-      "source_location": "L22",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "buildings_buildings_catalog",
-      "target": "buildings_buildings_catalog_buildingart"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "buildings_buildings_catalog",
-      "target": "buildings_buildings_catalog_buildingid"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/buildings/buildings-catalog.ts",
-      "source_location": "L35",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "buildings_buildings_catalog",
-      "target": "buildings_buildings_catalog_buildings"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/contact.model.ts",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_contact_model",
-      "target": "contacts_contact_model_contact"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/contacts.service.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_contacts_service",
-      "target": "contacts_contact_model"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts",
-      "target": "contacts_contact_model"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/contacts.service.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_contacts_service",
-      "target": "contacts_contact_model_contact"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts",
-      "target": "contacts_contact_model_contact"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/contacts.service.ts",
-      "source_location": "L19",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_contacts_service",
-      "target": "contacts_contacts_service_contactsservice"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts_interceptor",
-      "target": "contacts_contacts_service"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts_spec",
-      "target": "contacts_contacts_service"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts_interceptor",
-      "target": "contacts_mock_contacts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
-      "source_location": "L19",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts_interceptor",
-      "target": "contacts_mock_contacts_interceptor_mockcontactsinterceptor"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.interceptor.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts_interceptor",
-      "target": "contacts_mock_contacts_mock_contacts"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts_spec",
-      "target": "contacts_mock_contacts_interceptor"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts_spec",
-      "target": "contacts_mock_contacts_interceptor_mockcontactsinterceptor"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts_spec",
-      "target": "contacts_mock_contacts"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.spec.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts_spec",
-      "target": "contacts_mock_contacts_mock_contacts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/shared/contacts/mock-contacts.ts",
-      "source_location": "L10",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "contacts_mock_contacts",
-      "target": "contacts_mock_contacts_mock_contacts"
-    },
-    {
       "relation": "references",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
@@ -10877,9 +10967,9 @@
       "source_file": ".claude/rules/planning.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_planning",
-      "target": "rules_planning_task_planning",
-      "confidence_score": 1.0
+      "target": "rules_planning_task_planning"
     },
     {
       "relation": "contains",
@@ -10887,9 +10977,9 @@
       "source_file": ".claude/rules/planning.md",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_planning_task_planning",
-      "target": "rules_planning_claude_plans_is_gitignored",
-      "confidence_score": 1.0
+      "target": "rules_planning_claude_plans_is_gitignored"
     },
     {
       "relation": "contains",
@@ -10897,9 +10987,9 @@
       "source_file": ".claude/rules/planning.md",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_planning_task_planning",
-      "target": "rules_planning_finding_an_existing_plan",
-      "confidence_score": 1.0
+      "target": "rules_planning_finding_an_existing_plan"
     },
     {
       "relation": "contains",
@@ -10907,9 +10997,9 @@
       "source_file": ".claude/rules/planning.md",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_planning_task_planning",
-      "target": "rules_planning_layout",
-      "confidence_score": 1.0
+      "target": "rules_planning_layout"
     },
     {
       "relation": "contains",
@@ -10917,9 +11007,9 @@
       "source_file": ".claude/rules/planning.md",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_planning_task_planning",
-      "target": "rules_planning_versioning",
-      "confidence_score": 1.0
+      "target": "rules_planning_versioning"
     },
     {
       "relation": "contains",
@@ -11647,9 +11737,9 @@
       "source_file": ".claude/skills/task-planning/SKILL.md",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "task_planning_skill",
-      "target": "task_planning_skill_writing_a_task_plan",
-      "confidence_score": 1.0
+      "target": "task_planning_skill_writing_a_task_plan"
     },
     {
       "relation": "contains",
@@ -11657,9 +11747,9 @@
       "source_file": ".claude/skills/task-planning/SKILL.md",
       "source_location": "L114",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "task_planning_skill_writing_a_task_plan",
-      "target": "task_planning_skill_constraints",
-      "confidence_score": 1.0
+      "target": "task_planning_skill_constraints"
     },
     {
       "relation": "contains",
@@ -11667,9 +11757,9 @@
       "source_file": ".claude/skills/task-planning/SKILL.md",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "task_planning_skill_writing_a_task_plan",
-      "target": "task_planning_skill_plan_v1_md_template",
-      "confidence_score": 1.0
+      "target": "task_planning_skill_plan_v1_md_template"
     },
     {
       "relation": "contains",
@@ -11677,9 +11767,9 @@
       "source_file": ".claude/skills/task-planning/SKILL.md",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "task_planning_skill_writing_a_task_plan",
-      "target": "task_planning_skill_procedure",
-      "confidence_score": 1.0
+      "target": "task_planning_skill_procedure"
     },
     {
       "relation": "contains",
@@ -11687,9 +11777,9 @@
       "source_file": ".claude/skills/task-planning/SKILL.md",
       "source_location": "L87",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "task_planning_skill_writing_a_task_plan",
-      "target": "task_planning_skill_step_file_template",
-      "confidence_score": 1.0
+      "target": "task_planning_skill_step_file_template"
     },
     {
       "relation": "contains",
@@ -12144,6 +12234,76 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "rules_project_structure",
+      "target": "rules_project_structure_project_structure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_core_data_access_mirrors_the_backend_s_urls",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_core_vs_shared_decide_by_instance_count",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_dependency_direction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_features_stay_flat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_mock_is_scaffolding_not_a_fixture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_naming",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/.claude/rules/svg-assets.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -12220,6 +12380,26 @@
       "confidence_score": 1.0,
       "source": "rules_svg_assets_artwork_assets_svg_images",
       "target": "rules_svg_assets_scope"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/svg-assets.md",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "rules_svg_assets_placement_is_data_not_markup_owned_by_the_scene_not_by_the_artwork",
+      "target": "rules_svg_assets_design_units_in_percentages_out",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/svg-assets.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "rules_svg_assets_placement_is_data_not_markup_owned_by_the_scene_not_by_the_artwork",
+      "target": "rules_svg_assets_reuse_is_the_catalog_not_the_component",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -17452,5 +17632,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "5251da94103b39b8a4881486dc4a1b521aa988f8"
+  "built_at_commit": "6781609f126393bfca6a2c93fe073a8e61e9e6a5"
 }
