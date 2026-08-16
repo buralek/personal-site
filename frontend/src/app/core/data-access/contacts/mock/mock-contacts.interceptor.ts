@@ -1,7 +1,7 @@
 import { HttpInterceptorFn, HttpResponse } from '@angular/common/http';
 import { of } from 'rxjs';
 
-import { CONTACTS_URL } from './contacts.service';
+import { CONTACTS_URL } from '../contacts-api.service';
 import { MOCK_CONTACTS } from './mock-contacts';
 
 /**
@@ -9,7 +9,11 @@ import { MOCK_CONTACTS } from './mock-contacts';
  * renders during frontend-only development, and passes everything else
  * through. The mock lives at the transport layer precisely so the code above
  * it is already the real thing: when the backend serves this route, the whole
- * frontend change is dropping this interceptor from `app.config.ts`.
+ * frontend change is deleting this `mock/` folder and its line in
+ * `app.config.ts`. That is what the folder is for — this is scaffolding with
+ * an end date, not a fixture. Kept past its endpoint it becomes a second
+ * source of truth for the response shape, and the two drift silently, since
+ * only one of them is ever exercised in production.
  *
  * Scoped to this one URL on purpose. If it also answered `/api/station`, the
  * control panel's disconnected state would become unreachable in development —

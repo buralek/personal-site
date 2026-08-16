@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { BUILDINGS } from '../buildings-catalog';
+import { BUILDINGS } from './buildings-catalog';
 import { Building } from './building';
 
 /** An arbitrary scene box, so the percentage maths is visible in the numbers. */

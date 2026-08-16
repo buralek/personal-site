@@ -3,7 +3,7 @@ import { ApplicationConfig, isDevMode, provideBrowserGlobalErrorListeners } from
 import { provideRouter } from '@angular/router';
 
 import { routes } from './app.routes';
-import { mockContactsInterceptor } from './shared/contacts/mock-contacts.interceptor';
+import { mockContactsInterceptor } from './core/data-access/contacts/mock/mock-contacts.interceptor';
 
 export const appConfig: ApplicationConfig = {
   providers: [

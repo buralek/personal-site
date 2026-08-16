@@ -2,8 +2,8 @@ import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import backgroundSprite from '../../shared/buildings/assets/scene-background.svg';
-import { BUILDINGS } from '../../shared/buildings/buildings-catalog';
+import backgroundSprite from '../../shared/components/building/assets/scene-background.svg';
+import { BUILDINGS } from '../../shared/components/building/buildings-catalog';
 import { Home } from './home';
 import { HOME_BUILDINGS, HOME_SCENE } from './home-buildings';
 
