@@ -5,30 +5,61 @@ It absorbs the external article the layout was originally taken from — do not
 go looking for that link, and do not treat any blog post as overriding what is
 written here.
 
-## The three folders
+## The tree
+
+The shape, not an inventory — placeholders in `<angle brackets>` stand for
+whatever a given folder actually holds. Each section below explains one branch.
 
 ```
 src/app/
-  core/       # app-wide singletons: one instance each, injected, stateful
-  shared/     # reusable declarables: many instances, stateless
-  features/   # business capabilities, one folder per routed page
+  core/                            # ONE instance each: injected, stateful
+    data-access/<resource>/        # one folder per endpoint; name = URL segment
+      <resource>-api.service.ts    #   the client + its exported URL constant
+      model/                       #   response types
+      mock/                        #   TEMPORARY — dies when the backend lands
+    config/                        # environment + runtime config
+    http/                          # cross-cutting interceptors
+    auth/                          # auth service, guards, current user
+    access/                        # entitlements, feature flags
+    observability/                 # logging, metrics, tracing
+
+  shared/                          # MANY instances: stateless, coupling nothing
+    components/<component>/        # reusable UI + the app chassis
+    directives/                    # reusable DOM behaviour
+    pipes/                         # formatting
+
+  features/<feature>/              # one folder per routed page, flat
+    <feature>.ts / .html / .css    #   the page component
+    <child>/                       #   components used only by this feature
+    state/                         #   feature state
+    facade/                        #   orchestrates data-access + state
+    guards/                        #   feature-specific route guards
+    <feature>.routes.ts            #   child routes, once it has any
+
+  app.ts / app.html / app.css      # root component: renders <app-shell />
+  app.config.ts                    # providers: router, HTTP, interceptors
+  app.routes.ts                    # top-level routes; features lazy-loaded
 ```
+
+`src/styles.css`, a sibling of `app/`, holds the design tokens and the reset —
+global scope only. Component styling stays in each component's own `.css`.
 
 Mental model: **features use the engine; the engine does not know the features
 exist.**
 
 ## How to use this rule
 
-Most of what follows is a reference map of folders this project does not have
-yet. That is deliberate — the point is that the *next* folder name is already
+The tree is the vocabulary, not a checklist. Most of those folders don't exist
+here and may never — the point is that the *next* folder name is already
 decided, so nobody invents `helpers/` at 6pm. Two rules for reading it:
 
 1. **Only create a folder when you have a file to put in it.** An empty
-   `core/auth/` is noise, and git won't track it anyway. The map says where
-   auth *will* go, not that it exists.
+   `core/auth/` is noise, and git won't track it anyway.
 2. **When a listed folder is the right home, use that name exactly.** Don't
-   coin `core/api/` when the map says `core/http/`, or `shared/ui/` when it
+   coin `core/api/` when the tree says `core/http/`, or `shared/ui/` when it
    says `shared/components/`.
+
+Adding a folder that's already in the tree needs no change to this file.
 
 Deciding where a new file goes:
 
@@ -77,14 +108,14 @@ argument.
 
 ## `core/` — the full map
 
-| Folder           | Holds                                                  | Status     |
-| ---------------- | ------------------------------------------------------ | ---------- |
-| `data-access/`   | REST clients, response models, temporary mocks         | **in use** |
-| `config/`        | environment and runtime configuration                  | not yet    |
-| `http/`          | cross-cutting HTTP: error mapping, retry, auth headers | not yet    |
-| `auth/`          | authentication service, route guards, current user     | not yet    |
-| `access/`        | entitlements, feature flags, access-control service    | not yet    |
-| `observability/` | logging, metrics, tracing                              | not yet    |
+| Folder           | Holds                                                  |
+| ---------------- | ------------------------------------------------------ |
+| `data-access/`   | REST clients, response models, temporary mocks         |
+| `config/`        | environment and runtime configuration                  |
+| `http/`          | cross-cutting HTTP: error mapping, retry, auth headers |
+| `auth/`          | authentication service, route guards, current user     |
+| `access/`        | entitlements, feature flags, access-control service    |
+| `observability/` | logging, metrics, tracing                              |
 
 Nothing else belongs directly in `core/`. A singleton that fits none of these
 is a sign the map needs a new entry — add it here in the same change, don't
@@ -102,6 +133,12 @@ REST clients and their models live in `core/data-access/<resource>/`, where
 **the folder name is the URL segment**. `/api/contacts` →
 `core/data-access/contacts/`. Nothing to decide about singular vs plural — the
 backend already decided.
+
+What the URL may look like in the first place is not this rule's call: the
+route, its segments and its payload field names all follow the Zalando
+RESTful API Guidelines, which bind the frontend as much as the backend — see
+[api-design.md](../../../.claude/rules/api-design.md). Inventing a route in a
+frontend task is making a backend decision.
 
 ```
 core/data-access/<resource>/
@@ -122,10 +159,19 @@ three cannot drift.
 
 ### `mock/` is scaffolding, not a fixture
 
-Add `mock/` **only** when the backend cannot serve the route yet *and* the
-missing data blocks work you need to see. Delete it — the whole directory plus
-its line in `app.config.ts` — in the same change that first points the app at
-the real route.
+**No real backend means a mock.** If the backend does not serve a resource's
+route yet, that resource gets a `mock/`. This is not a judgment call about
+whether the data is "needed enough" — the frontend has to be buildable and
+reviewable ahead of the backend, which is the whole reason data-access sits
+behind its own layer. An endpoint that never answers leaves every component
+downstream of it impossible to build by eye and impossible to look at in a
+browser.
+
+Delete it — the whole directory plus its line in `app.config.ts` — in the same
+change that first points the app at the real route. That deletion is the entire
+frontend cost of the backend going live, which is why the mock sits at the
+transport layer (an `HttpInterceptorFn`) and never inside the service:
+everything above the interceptor is already the real code path.
 
 A mock that outlives its endpoint becomes a second source of truth for the
 response shape, and the two drift silently, because only one of them is ever
@@ -133,22 +179,41 @@ exercised in production. Keeping it in its own directory is what makes both the
 temporariness and the deletion obvious; mock files sitting beside the service
 read as permanent, and nobody deletes what looks load-bearing.
 
-Mock at the transport layer (an `HttpInterceptorFn`), never inside the service,
-so everything above the interceptor is already the real code path.
+**Scope each interceptor to exactly one URL**, importing that resource's URL
+constant from its service — one interceptor per resource, never a catch-all
+under `/api/`. Two consequences, which are what make the scoping worth the
+words:
 
-**"No backend yet" does not automatically mean "add a mock."** `/api/station`
-has no backend and deliberately has no mock: the control panel's disconnected
-rendering is itself a requirement, and mocking the route would make that state
-unreachable in development. Scope any mock interceptor to a single URL so it
-cannot take that choice away from a neighbouring endpoint.
+- **Endpoints fail independently.** One route's mock or backend misbehaving
+  cannot blank a component fed by another.
+- **A disconnected state stays checkable by toggling one mock off.** Loading
+  and error rendering — the "SIGNAL LOST" states — is a real requirement, and
+  the way to verify it is to comment that one resource's interceptor out of
+  `app.config.ts` and reload. Not by leaving the endpoint dead, which verifies
+  the error state at the price of making everything else unbuildable.
+
+**Never write specs for anything in `mock/`.** Not for the fixture, not for the
+interceptor. A mock is a stand-in with a delete date; a spec asserting that a
+hardcoded object still contains what it was typed with tests nothing, and it
+turns a one-line deletion into a two-file one — friction on exactly the change
+this whole section exists to make easy. If a mock file exists with a spec
+beside it, delete the spec. This is the one exception to **one spec per source
+file** in the Naming section below.
+
+What the mock's correctness rests on instead: it is typed as the response
+model, so a shape that drifts from the interface fails the build rather than a
+test, and the interceptor imports the URL constant rather than retyping it.
+
+`/api/contacts` and `/api/station` are both mocked today, and both mocks die in
+the changes that land their real endpoints.
 
 ## `shared/` — the full map
 
-| Folder        | Holds                                              | Status     |
-| ------------- | -------------------------------------------------- | ---------- |
-| `components/` | reusable UI: button, modal, badge, app chassis     | **in use** |
-| `directives/` | reusable DOM behaviour: autofocus, infinite scroll | not yet    |
-| `pipes/`      | formatting: money, dates, localisation             | not yet    |
+| Folder        | Holds                                              |
+| ------------- | -------------------------------------------------- |
+| `components/` | reusable UI: button, modal, badge, app chassis     |
+| `directives/` | reusable DOM behaviour: autofocus, infinite scroll |
+| `pipes/`      | formatting: money, dates, localisation             |
 
 The app chassis (`header/`, `footer/`, `shell/`) lives in
 `shared/components/`, not in a top-level `layout/`. It is stateless and couples
@@ -160,19 +225,20 @@ meant "extractable to a library". Here it means "shared within this app".
 
 ## `features/` — the full map
 
-The reference structure for a feature, and what we actually use:
+| Folder                | Holds                                     |
+| --------------------- | ----------------------------------------- |
+| *(feature root)*      | the page component                        |
+| `<child>/`            | components used only by this feature      |
+| `state/`              | feature state (signals, store)            |
+| `facade/`             | orchestrates data-access + state          |
+| `guards/`             | feature-specific route guards             |
+| `<feature>.routes.ts` | lazy-loaded child routes                  |
 
-| Folder                | Holds                                     | Status                         |
-| --------------------- | ----------------------------------------- | ------------------------------ |
-| *(feature root)*      | the page component                        | **in use** — flat, see below   |
-| `<child>/`            | components used only by this feature      | **in use**                     |
-| `pages/`              | smart container components                | not used                       |
-| `components/`         | dumb UI-only components                   | not used                       |
-| `data-access/`        | feature-specific API services             | **never** — hoisted to `core/` |
-| `state/`              | feature state (signals, store)            | not yet                        |
-| `facade/`             | orchestrates API + state + access control | not yet                        |
-| `guards/`             | feature-specific route guards             | not yet                        |
-| `<feature>.routes.ts` | lazy-loaded child routes                  | not yet                        |
+Two folders are **excluded** from a feature on purpose:
+
+- **`data-access/`** — hoisted to `core/data-access/`, so one feature never
+  imports another's client.
+- **`pages/` + `components/`** — the smart/dumb split, see below.
 
 ### Features stay flat
 
@@ -239,6 +305,7 @@ It never moves sideways.
   role isn't obvious from its name.
 - **One spec per source file**, named for it: `building.spec.ts` covers
   `building.ts`. A spec with two `describe` blocks for two modules should be
-  two files.
+  two files. The sole exception is `mock/`, which gets no specs at all — see
+  [`mock/` is scaffolding, not a fixture](#mock-is-scaffolding-not-a-fixture).
 - Feature folders are named for the page; `core/data-access/` folders are named
   for the URL.
