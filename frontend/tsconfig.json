@@ -18,7 +18,16 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "target": "ES2022",
-    "module": "preserve"
+    "module": "preserve",
+    /* One alias per tier, so an import says which slice of the app it crosses
+       into instead of counting `../`. `@app/*` is the shell and anything global;
+       `@station/*` is the station domain. Every new domain adds its own entry —
+       that alias is what makes the "no domain imports another domain" lint rule
+       expressible, since a relative path carries no segment to match on. */
+    "paths": {
+      "@app/*": ["./src/app/*"],
+      "@station/*": ["./src/app/domains/station/*"]
+    }
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,

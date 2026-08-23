@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 
-import backgroundSprite from '../../shared/components/building/assets/scene-background.svg';
-import { Building } from '../../shared/components/building/building';
+import backgroundSprite from '@station/shared/components/building/assets/scene-background.svg';
+import { Building } from '@station/shared/components/building/building';
 import { HOME_BUILDINGS, HOME_SCENE } from './home-buildings';
 import { NearbyStations } from './nearby-stations/nearby-stations';
 

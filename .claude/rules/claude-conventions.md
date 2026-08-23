@@ -14,6 +14,17 @@ When deciding where something belongs:
 - Constraints and conventions → rule
 - How-to workflows and code patterns → skill
 
+## Rules state the current state
+
+A rule says what is true now. It is read at the moment someone needs to place a file or make a call — not to learn how the decision was reached.
+
+- **No rejected alternatives.** Never "we chose X rather than Y because Y…". State what to do.
+- **No history.** When something changes, change the rule. Delete the superseded passage — don't annotate it, don't keep it as a record of what was agreed before.
+- **A *why* earns its place only when it changes what someone types.** State the consequence of a test that would otherwise look arbitrary; drop the rest.
+- **Don't let a rule grow because something changed.** Additions are paid for by deletions.
+
+The reasoning is not lost — it belongs in the step file under `.claude/plans/` (see [planning.md](planning.md)), which is where a questioned decision gets re-read.
+
 ## Links in Markdown files
 
 Always use relative markdown links when referencing other files from within `.md` files — never bare paths in backticks or plain text. This keeps references navigable and makes broken links detectable.
