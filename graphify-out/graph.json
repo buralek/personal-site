@@ -279,7 +279,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
       "source_location": "L1",
       "id": "backend_backendapplication",
-      "community": 55,
+      "community": 40,
       "norm_label": "backendapplication.java"
     },
     {
@@ -288,7 +288,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
       "source_location": "L6",
       "id": "backend_backendapplication_backendapplication",
-      "community": 55,
+      "community": 40,
       "norm_label": "backendapplication"
     },
     {
@@ -297,7 +297,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
       "source_location": "L9",
       "id": "backend_backendapplication_backendapplication_main",
-      "community": 55,
+      "community": 40,
       "norm_label": ".main()"
     },
     {
@@ -306,7 +306,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
       "source_location": "L9",
       "id": "string",
-      "community": 55,
+      "community": 40,
       "norm_label": "string"
     },
     {
@@ -315,7 +315,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L1",
       "id": "backend_backendapplicationtests",
-      "community": 55,
+      "community": 40,
       "norm_label": "backendapplicationtests.java"
     },
     {
@@ -324,7 +324,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L6",
       "id": "backend_backendapplicationtests_backendapplicationtests",
-      "community": 55,
+      "community": 40,
       "norm_label": "backendapplicationtests"
     },
     {
@@ -333,7 +333,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L9",
       "id": "backend_backendapplicationtests_backendapplicationtests_contextloads",
-      "community": 55,
+      "community": 40,
       "norm_label": ".contextloads()"
     },
     {
@@ -342,7 +342,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L9",
       "id": "test",
-      "community": 55,
+      "community": 40,
       "norm_label": "test"
     },
     {
@@ -1258,19 +1258,10 @@
       "label": "appConfig",
       "file_type": "code",
       "source_file": "frontend/src/app/app.config.ts",
-      "source_location": "L8",
+      "source_location": "L12",
       "id": "app_app_config_appconfig",
       "community": 55,
       "norm_label": "appconfig"
-    },
-    {
-      "label": "app.routes.spec.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L1",
-      "id": "app_app_routes_spec",
-      "community": 4,
-      "norm_label": "app.routes.spec.ts"
     },
     {
       "label": "app.routes.ts",
@@ -1285,9 +1276,9 @@
       "label": "routes",
       "file_type": "code",
       "source_file": "frontend/src/app/app.routes.ts",
-      "source_location": "L5",
+      "source_location": "L13",
       "id": "app_app_routes_routes",
-      "community": 4,
+      "community": 55,
       "norm_label": "routes"
     },
     {
@@ -1320,88 +1311,79 @@
     {
       "label": "contacts-api.service.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L1",
       "id": "contacts_contacts_api_service",
-      "community": 40,
+      "community": 55,
       "norm_label": "contacts-api.service.ts"
     },
     {
       "label": "ContactsApiService",
       "file_type": "code",
-      "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L21",
       "id": "contacts_contacts_api_service_contactsapiservice",
-      "community": 40,
+      "community": 55,
       "norm_label": "contactsapiservice"
     },
     {
       "label": "mock-contacts.interceptor.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L1",
       "id": "mock_mock_contacts_interceptor",
-      "community": 40,
+      "community": 55,
       "norm_label": "mock-contacts.interceptor.ts"
     },
     {
       "label": "mockContactsInterceptor()",
       "file_type": "code",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L23",
       "id": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
-      "community": 40,
+      "community": 55,
       "norm_label": "mockcontactsinterceptor()"
-    },
-    {
-      "label": "mock-contacts.spec.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
-      "source_location": "L1",
-      "id": "mock_mock_contacts_spec",
-      "community": 40,
-      "norm_label": "mock-contacts.spec.ts"
     },
     {
       "label": "mock-contacts.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L1",
       "id": "mock_mock_contacts",
-      "community": 40,
+      "community": 55,
       "norm_label": "mock-contacts.ts"
     },
     {
       "label": "MOCK_CONTACTS",
       "file_type": "code",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L10",
       "id": "mock_mock_contacts_mock_contacts",
-      "community": 40,
+      "community": 55,
       "norm_label": "mock_contacts"
     },
     {
       "label": "contact.model.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/core/data-access/contacts/model/contact.model.ts",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L1",
       "id": "model_contact_model",
-      "community": 40,
+      "community": 55,
       "norm_label": "contact.model.ts"
     },
     {
       "label": "Contact",
       "file_type": "code",
-      "source_file": "frontend/src/app/core/data-access/contacts/model/contact.model.ts",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L8",
       "id": "model_contact_model_contact",
-      "community": 40,
+      "community": 55,
       "norm_label": "contact"
     },
     {
       "label": "contact.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/contact/contact.spec.ts",
+      "source_file": "frontend/src/app/domains/station/features/contact/contact.spec.ts",
       "source_location": "L1",
       "id": "contact_contact_spec",
       "community": 4,
@@ -1410,7 +1392,7 @@
     {
       "label": "contact.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/contact/contact.ts",
+      "source_file": "frontend/src/app/domains/station/features/contact/contact.ts",
       "source_location": "L1",
       "id": "contact_contact",
       "community": 4,
@@ -1419,7 +1401,7 @@
     {
       "label": "Contact",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/contact/contact.ts",
+      "source_file": "frontend/src/app/domains/station/features/contact/contact.ts",
       "source_location": "L9",
       "id": "contact_contact_contact",
       "community": 4,
@@ -1428,7 +1410,7 @@
     {
       "label": "hobbies.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/hobbies/hobbies.spec.ts",
+      "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts",
       "source_location": "L1",
       "id": "hobbies_hobbies_spec",
       "community": 4,
@@ -1437,7 +1419,7 @@
     {
       "label": "hobbies.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/hobbies/hobbies.ts",
+      "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.ts",
       "source_location": "L1",
       "id": "hobbies_hobbies",
       "community": 4,
@@ -1446,7 +1428,7 @@
     {
       "label": "Hobbies",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/hobbies/hobbies.ts",
+      "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.ts",
       "source_location": "L9",
       "id": "hobbies_hobbies_hobbies",
       "community": 4,
@@ -1455,7 +1437,7 @@
     {
       "label": "home-buildings.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L1",
       "id": "home_home_buildings",
       "community": 4,
@@ -1464,7 +1446,7 @@
     {
       "label": "HOME_SCENE",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L8",
       "id": "home_home_buildings_home_scene",
       "community": 4,
@@ -1473,7 +1455,7 @@
     {
       "label": "BuildingPlacement",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L11",
       "id": "home_home_buildings_buildingplacement",
       "community": 4,
@@ -1482,7 +1464,7 @@
     {
       "label": "HOME_BUILDINGS",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/home-buildings.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L24",
       "id": "home_home_buildings_home_buildings",
       "community": 4,
@@ -1491,7 +1473,7 @@
     {
       "label": "home.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/home.spec.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/home.spec.ts",
       "source_location": "L1",
       "id": "home_home_spec",
       "community": 4,
@@ -1500,7 +1482,7 @@
     {
       "label": "home.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/home.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/home.ts",
       "source_location": "L1",
       "id": "home_home",
       "community": 4,
@@ -1509,7 +1491,7 @@
     {
       "label": "Home",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/home.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/home.ts",
       "source_location": "L14",
       "id": "home_home_home",
       "community": 4,
@@ -1518,52 +1500,52 @@
     {
       "label": "nearby-stations.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L1",
       "id": "nearby_stations_nearby_stations_spec",
-      "community": 40,
+      "community": 55,
       "norm_label": "nearby-stations.spec.ts"
     },
     {
       "label": "respondWith()",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L53",
       "id": "nearby_stations_nearby_stations_spec_respondwith",
-      "community": 40,
+      "community": 55,
       "norm_label": "respondwith()"
     },
     {
       "label": "links()",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L58",
       "id": "nearby_stations_nearby_stations_spec_links",
-      "community": 40,
+      "community": 55,
       "norm_label": "links()"
     },
     {
       "label": "nearby-stations.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L1",
       "id": "nearby_stations_nearby_stations",
-      "community": 40,
+      "community": 55,
       "norm_label": "nearby-stations.ts"
     },
     {
       "label": "NearbyStations",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
+      "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L21",
       "id": "nearby_stations_nearby_stations_nearbystations",
-      "community": 40,
+      "community": 55,
       "norm_label": "nearbystations"
     },
     {
       "label": "projects.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/projects/projects.spec.ts",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L1",
       "id": "projects_projects_spec",
       "community": 4,
@@ -1572,7 +1554,7 @@
     {
       "label": "projects.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/projects/projects.ts",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L1",
       "id": "projects_projects",
       "community": 4,
@@ -1581,7 +1563,7 @@
     {
       "label": "Projects",
       "file_type": "code",
-      "source_file": "frontend/src/app/features/projects/projects.ts",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L9",
       "id": "projects_projects_projects",
       "community": 4,
@@ -1590,7 +1572,7 @@
     {
       "label": "building.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/building.spec.ts",
       "source_location": "L1",
       "id": "building_building_spec",
       "community": 4,
@@ -1599,7 +1581,7 @@
     {
       "label": "SCENE",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/building.spec.ts",
       "source_location": "L7",
       "id": "building_building_spec_scene",
       "community": 4,
@@ -1608,7 +1590,7 @@
     {
       "label": "placement()",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/building.spec.ts",
       "source_location": "L14",
       "id": "building_building_spec_placement",
       "community": 4,
@@ -1617,7 +1599,7 @@
     {
       "label": "building.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/building.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/building.ts",
       "source_location": "L1",
       "id": "building_building",
       "community": 4,
@@ -1626,7 +1608,7 @@
     {
       "label": "Building",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/building.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/building.ts",
       "source_location": "L32",
       "id": "building_building_building",
       "community": 4,
@@ -1635,7 +1617,7 @@
     {
       "label": "buildings-catalog.spec.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.spec.ts",
       "source_location": "L1",
       "id": "building_buildings_catalog_spec",
       "community": 4,
@@ -1644,7 +1626,7 @@
     {
       "label": "buildings-catalog.ts",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
       "source_location": "L1",
       "id": "building_buildings_catalog",
       "community": 4,
@@ -1653,7 +1635,7 @@
     {
       "label": "BuildingId",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
       "source_location": "L7",
       "id": "building_buildings_catalog_buildingid",
       "community": 4,
@@ -1662,7 +1644,7 @@
     {
       "label": "BuildingArt",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
       "source_location": "L22",
       "id": "building_buildings_catalog_buildingart",
       "community": 4,
@@ -1671,11 +1653,47 @@
     {
       "label": "BUILDINGS",
       "file_type": "code",
-      "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
       "source_location": "L35",
       "id": "building_buildings_catalog_buildings",
       "community": 4,
       "norm_label": "buildings"
+    },
+    {
+      "label": "station.providers.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/station.providers.ts",
+      "source_location": "L1",
+      "id": "station_station_providers",
+      "community": 55,
+      "norm_label": "station.providers.ts"
+    },
+    {
+      "label": "station.routes.spec.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L1",
+      "id": "station_station_routes_spec",
+      "community": 4,
+      "norm_label": "station.routes.spec.ts"
+    },
+    {
+      "label": "station.routes.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/station.routes.ts",
+      "source_location": "L1",
+      "id": "station_station_routes",
+      "community": 4,
+      "norm_label": "station.routes.ts"
+    },
+    {
+      "label": "stationRoutes",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/station.routes.ts",
+      "source_location": "L14",
+      "id": "station_station_routes_stationroutes",
+      "community": 4,
+      "norm_label": "stationroutes"
     },
     {
       "label": "footer.spec.ts",
@@ -1804,6 +1822,78 @@
       "norm_label": "tsconfig.spec.json"
     },
     {
+      "label": "api.md",
+      "file_type": "document",
+      "source_file": ".claude/context/api.md",
+      "source_location": "L1",
+      "id": "context_api",
+      "community": 67,
+      "norm_label": "api.md"
+    },
+    {
+      "label": "Station API",
+      "file_type": "document",
+      "source_file": ".claude/context/api.md",
+      "source_location": "L1",
+      "id": "context_api_station_api",
+      "community": 67,
+      "norm_label": "station api"
+    },
+    {
+      "label": "Station",
+      "file_type": "document",
+      "source_file": ".claude/context/api.md",
+      "source_location": "L4",
+      "id": "context_api_station",
+      "community": 67,
+      "norm_label": "station"
+    },
+    {
+      "label": "Projects",
+      "file_type": "document",
+      "source_file": ".claude/context/api.md",
+      "source_location": "L13",
+      "id": "context_api_projects",
+      "community": 67,
+      "norm_label": "projects"
+    },
+    {
+      "label": "api-design.md",
+      "file_type": "document",
+      "source_file": ".claude/rules/api-design.md",
+      "source_location": "L1",
+      "id": "rules_api_design",
+      "community": 68,
+      "norm_label": "api-design.md"
+    },
+    {
+      "label": "REST API Design",
+      "file_type": "document",
+      "source_file": ".claude/rules/api-design.md",
+      "source_location": "L1",
+      "id": "rules_api_design_rest_api_design",
+      "community": 68,
+      "norm_label": "rest api design"
+    },
+    {
+      "label": "It binds the frontend too, not just the backend",
+      "file_type": "document",
+      "source_file": ".claude/rules/api-design.md",
+      "source_location": "L12",
+      "id": "rules_api_design_it_binds_the_frontend_too_not_just_the_backend",
+      "community": 68,
+      "norm_label": "it binds the frontend too, not just the backend"
+    },
+    {
+      "label": "No project-level adaptations have been adopted",
+      "file_type": "document",
+      "source_file": ".claude/rules/api-design.md",
+      "source_location": "L29",
+      "id": "rules_api_design_no_project_level_adaptations_have_been_adopted",
+      "community": 68,
+      "norm_label": "no project-level adaptations have been adopted"
+    },
+    {
       "label": "claude-conventions.md",
       "file_type": "document",
       "source_file": ".claude/rules/claude-conventions.md",
@@ -1831,10 +1921,19 @@
       "norm_label": "rules vs skills"
     },
     {
-      "label": "Links in Markdown files",
+      "label": "Rules state the current state",
       "file_type": "document",
       "source_file": ".claude/rules/claude-conventions.md",
       "source_location": "L17",
+      "id": "rules_claude_conventions_rules_state_the_current_state",
+      "community": 43,
+      "norm_label": "rules state the current state"
+    },
+    {
+      "label": "Links in Markdown files",
+      "file_type": "document",
+      "source_file": ".claude/rules/claude-conventions.md",
+      "source_location": "L28",
       "id": "rules_claude_conventions_links_in_markdown_files",
       "community": 43,
       "norm_label": "links in markdown files"
@@ -1843,7 +1942,7 @@
       "label": "`frontend/.claude/skills/angular-skills/` is a git submodule",
       "file_type": "document",
       "source_file": ".claude/rules/claude-conventions.md",
-      "source_location": "L29",
+      "source_location": "L40",
       "id": "rules_claude_conventions_frontend_claude_skills_angular_skills_is_a_git_submodule",
       "community": 43,
       "norm_label": "`frontend/.claude/skills/angular-skills/` is a git submodule"
@@ -2965,19 +3064,64 @@
       "norm_label": "project structure"
     },
     {
+      "label": "The tree",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L5",
+      "id": "rules_project_structure_the_tree",
+      "community": 60,
+      "norm_label": "the tree"
+    },
+    {
+      "label": "How to use this rule",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L53",
+      "id": "rules_project_structure_how_to_use_this_rule",
+      "community": 60,
+      "norm_label": "how to use this rule"
+    },
+    {
+      "label": "`domains/` \u2014 one folder per backend",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L82",
+      "id": "rules_project_structure_domains_one_folder_per_backend",
+      "community": 60,
+      "norm_label": "`domains/` \u2014 one folder per backend"
+    },
+    {
+      "label": "Root or domain: start in the domain",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L95",
+      "id": "rules_project_structure_root_or_domain_start_in_the_domain",
+      "community": 60,
+      "norm_label": "root or domain: start in the domain"
+    },
+    {
       "label": "`core/` vs `shared/`: decide by instance count",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/project-structure.md",
-      "source_location": "L10",
+      "source_location": "L107",
       "id": "rules_project_structure_core_vs_shared_decide_by_instance_count",
       "community": 60,
       "norm_label": "`core/` vs `shared/`: decide by instance count"
     },
     {
+      "label": "`core/` \u2014 the full map",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L132",
+      "id": "rules_project_structure_core_the_full_map",
+      "community": 60,
+      "norm_label": "`core/` \u2014 the full map"
+    },
+    {
       "label": "`core/data-access/` mirrors the backend's URLs",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/project-structure.md",
-      "source_location": "L40",
+      "source_location": "L153",
       "id": "rules_project_structure_core_data_access_mirrors_the_backend_s_urls",
       "community": 60,
       "norm_label": "`core/data-access/` mirrors the backend's urls"
@@ -2986,16 +3130,52 @@
       "label": "`mock/` is scaffolding, not a fixture",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/project-structure.md",
-      "source_location": "L61",
+      "source_location": "L177",
       "id": "rules_project_structure_mock_is_scaffolding_not_a_fixture",
       "community": 60,
       "norm_label": "`mock/` is scaffolding, not a fixture"
     },
     {
+      "label": "`shared/` \u2014 the full map",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L219",
+      "id": "rules_project_structure_shared_the_full_map",
+      "community": 60,
+      "norm_label": "`shared/` \u2014 the full map"
+    },
+    {
+      "label": "`features/` \u2014 the full map",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L231",
+      "id": "rules_project_structure_features_the_full_map",
+      "community": 60,
+      "norm_label": "`features/` \u2014 the full map"
+    },
+    {
+      "label": "Composition root",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L250",
+      "id": "rules_project_structure_composition_root",
+      "community": 60,
+      "norm_label": "composition root"
+    },
+    {
+      "label": "Path aliases",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L269",
+      "id": "rules_project_structure_path_aliases",
+      "community": 60,
+      "norm_label": "path aliases"
+    },
+    {
       "label": "Dependency direction",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/project-structure.md",
-      "source_location": "L83",
+      "source_location": "L280",
       "id": "rules_project_structure_dependency_direction",
       "community": 60,
       "norm_label": "dependency direction"
@@ -3004,19 +3184,10 @@
       "label": "Naming",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/project-structure.md",
-      "source_location": "L100",
+      "source_location": "L299",
       "id": "rules_project_structure_naming",
       "community": 60,
       "norm_label": "naming"
-    },
-    {
-      "label": "Features stay flat",
-      "file_type": "document",
-      "source_file": "frontend/.claude/rules/project-structure.md",
-      "source_location": "L113",
-      "id": "rules_project_structure_features_stay_flat",
-      "community": 60,
-      "norm_label": "features stay flat"
     },
     {
       "label": "svg-assets.md",
@@ -4005,7 +4176,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L1",
       "id": "references_creating_services",
-      "community": 36,
+      "community": 2,
       "norm_label": "creating-services.md"
     },
     {
@@ -4014,7 +4185,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L1",
       "id": "references_creating_services_creating_and_using_services",
-      "community": 36,
+      "community": 2,
       "norm_label": "creating and using services"
     },
     {
@@ -4023,7 +4194,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L5",
       "id": "references_creating_services_creating_a_service",
-      "community": 36,
+      "community": 2,
       "norm_label": "creating a service"
     },
     {
@@ -4032,7 +4203,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L32",
       "id": "references_creating_services_the_service_decorator",
-      "community": 36,
+      "community": 2,
       "norm_label": "the `@service` decorator"
     },
     {
@@ -4041,7 +4212,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L40",
       "id": "references_creating_services_the_autoprovided_option",
-      "community": 36,
+      "community": 2,
       "norm_label": "the `autoprovided` option"
     },
     {
@@ -4050,7 +4221,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L44",
       "id": "references_creating_services_injecting_a_service",
-      "community": 36,
+      "community": 2,
       "norm_label": "injecting a service"
     },
     {
@@ -4059,7 +4230,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L48",
       "id": "references_creating_services_injecting_into_a_component",
-      "community": 36,
+      "community": 2,
       "norm_label": "injecting into a component"
     },
     {
@@ -4068,7 +4239,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L69",
       "id": "references_creating_services_injecting_into_another_service",
-      "community": 36,
+      "community": 2,
       "norm_label": "injecting into another service"
     },
     {
@@ -4077,7 +4248,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L91",
       "id": "references_creating_services_advanced_service_patterns",
-      "community": 36,
+      "community": 2,
       "norm_label": "advanced service patterns"
     },
     {
@@ -4311,7 +4482,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L1",
       "id": "references_di_fundamentals",
-      "community": 36,
+      "community": 2,
       "norm_label": "di-fundamentals.md"
     },
     {
@@ -4320,7 +4491,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L1",
       "id": "references_di_fundamentals_dependency_injection_di_fundamentals",
-      "community": 36,
+      "community": 2,
       "norm_label": "dependency injection (di) fundamentals"
     },
     {
@@ -4329,7 +4500,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L5",
       "id": "references_di_fundamentals_how_di_works_in_angular",
-      "community": 36,
+      "community": 2,
       "norm_label": "how di works in angular"
     },
     {
@@ -4338,7 +4509,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L14",
       "id": "references_di_fundamentals_services",
-      "community": 36,
+      "community": 2,
       "norm_label": "services"
     },
     {
@@ -4347,7 +4518,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L18",
       "id": "references_di_fundamentals_creating_a_service",
-      "community": 36,
+      "community": 2,
       "norm_label": "creating a service"
     },
     {
@@ -4356,7 +4527,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L41",
       "id": "references_di_fundamentals_injecting_dependencies",
-      "community": 36,
+      "community": 2,
       "norm_label": "injecting dependencies"
     },
     {
@@ -4365,7 +4536,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L45",
       "id": "references_di_fundamentals_the_inject_function",
-      "community": 36,
+      "community": 2,
       "norm_label": "the `inject()` function"
     },
     {
@@ -4374,7 +4545,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L71",
       "id": "references_di_fundamentals_where_can_inject_be_used_injection_context",
-      "community": 36,
+      "community": 2,
       "norm_label": "where can `inject()` be used? (injection context)"
     },
     {
@@ -4815,7 +4986,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L1",
       "id": "references_loading_strategies",
-      "community": 2,
+      "community": 35,
       "norm_label": "loading-strategies.md"
     },
     {
@@ -4824,7 +4995,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L1",
       "id": "references_loading_strategies_route_loading_strategies",
-      "community": 2,
+      "community": 35,
       "norm_label": "route loading strategies"
     },
     {
@@ -4833,7 +5004,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L5",
       "id": "references_loading_strategies_eager_loading",
-      "community": 2,
+      "community": 35,
       "norm_label": "eager loading"
     },
     {
@@ -4842,7 +5013,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L16",
       "id": "references_loading_strategies_lazy_loading",
-      "community": 2,
+      "community": 35,
       "norm_label": "lazy loading"
     },
     {
@@ -4851,7 +5022,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L20",
       "id": "references_loading_strategies_lazy_loading_components",
-      "community": 2,
+      "community": 35,
       "norm_label": "lazy loading components"
     },
     {
@@ -4860,7 +5031,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L31",
       "id": "references_loading_strategies_lazy_loading_child_routes",
-      "community": 2,
+      "community": 35,
       "norm_label": "lazy loading child routes"
     },
     {
@@ -4869,7 +5040,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L42",
       "id": "references_loading_strategies_injection_context_and_lazy_loading",
-      "community": 2,
+      "community": 35,
       "norm_label": "injection context and lazy loading"
     },
     {
@@ -4878,7 +5049,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L58",
       "id": "references_loading_strategies_recommendation",
-      "community": 2,
+      "community": 35,
       "norm_label": "recommendation"
     },
     {
@@ -5229,7 +5400,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L1",
       "id": "references_reactive_forms",
-      "community": 11,
+      "community": 61,
       "norm_label": "reactive-forms.md"
     },
     {
@@ -5238,7 +5409,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L1",
       "id": "references_reactive_forms_reactive_forms",
-      "community": 11,
+      "community": 62,
       "norm_label": "reactive forms"
     },
     {
@@ -5247,7 +5418,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L5",
       "id": "references_reactive_forms_core_classes",
-      "community": 11,
+      "community": 62,
       "norm_label": "core classes"
     },
     {
@@ -5256,7 +5427,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L14",
       "id": "references_reactive_forms_setup",
-      "community": 11,
+      "community": 62,
       "norm_label": "setup"
     },
     {
@@ -5265,7 +5436,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L47",
       "id": "references_reactive_forms_template_binding",
-      "community": 11,
+      "community": 62,
       "norm_label": "template binding"
     },
     {
@@ -5274,7 +5445,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L75",
       "id": "references_reactive_forms_accessing_controls",
-      "community": 11,
+      "community": 62,
       "norm_label": "accessing controls"
     },
     {
@@ -5283,7 +5454,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L85",
       "id": "references_reactive_forms_updating_values",
-      "community": 11,
+      "community": 62,
       "norm_label": "updating values"
     },
     {
@@ -5292,7 +5463,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L99",
       "id": "references_reactive_forms_unified_change_events",
-      "community": 11,
+      "community": 62,
       "norm_label": "unified change events"
     },
     {
@@ -5301,7 +5472,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L113",
       "id": "references_reactive_forms_manual_state_management",
-      "community": 11,
+      "community": 62,
       "norm_label": "manual state management"
     },
     {
@@ -5373,7 +5544,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L1",
       "id": "references_resource",
-      "community": 0,
+      "community": 36,
       "norm_label": "resource.md"
     },
     {
@@ -5382,7 +5553,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L1",
       "id": "references_resource_async_reactivity_with_resource",
-      "community": 0,
+      "community": 36,
       "norm_label": "async reactivity with `resource`"
     },
     {
@@ -5391,7 +5562,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L5",
       "id": "references_resource_basic_usage",
-      "community": 0,
+      "community": 36,
       "norm_label": "basic usage"
     },
     {
@@ -5400,7 +5571,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L42",
       "id": "references_resource_aborting_requests",
-      "community": 0,
+      "community": 36,
       "norm_label": "aborting requests"
     },
     {
@@ -5409,7 +5580,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L46",
       "id": "references_resource_reloading_data",
-      "community": 0,
+      "community": 36,
       "norm_label": "reloading data"
     },
     {
@@ -5418,7 +5589,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L54",
       "id": "references_resource_resource_status_signals",
-      "community": 0,
+      "community": 36,
       "norm_label": "resource status signals"
     },
     {
@@ -5427,7 +5598,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L64",
       "id": "references_resource_local_mutation",
-      "community": 0,
+      "community": 36,
       "norm_label": "local mutation"
     },
     {
@@ -5436,7 +5607,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L72",
       "id": "references_resource_reactive_data_fetching_with_httpresource",
-      "community": 0,
+      "community": 36,
       "norm_label": "reactive data fetching with `httpresource`"
     },
     {
@@ -5517,7 +5688,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards_route_guards",
-      "community": 0,
+      "community": 65,
       "norm_label": "route guards"
     },
     {
@@ -5526,7 +5697,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L5",
       "id": "references_route_guards_types_of_guards",
-      "community": 0,
+      "community": 65,
       "norm_label": "types of guards"
     },
     {
@@ -5535,7 +5706,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L12",
       "id": "references_route_guards_creating_a_guard",
-      "community": 0,
+      "community": 65,
       "norm_label": "creating a guard"
     },
     {
@@ -5544,7 +5715,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L30",
       "id": "references_route_guards_applying_guards",
-      "community": 0,
+      "community": 65,
       "norm_label": "applying guards"
     },
     {
@@ -5553,7 +5724,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L44",
       "id": "references_route_guards_return_values",
-      "community": 0,
+      "community": 65,
       "norm_label": "return values"
     },
     {
@@ -5562,7 +5733,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L50",
       "id": "references_route_guards_security_note",
-      "community": 0,
+      "community": 65,
       "norm_label": "security note"
     },
     {
@@ -5571,7 +5742,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle",
-      "community": 0,
+      "community": 63,
       "norm_label": "router-lifecycle.md"
     },
     {
@@ -5580,7 +5751,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle_router_lifecycle_and_events",
-      "community": 0,
+      "community": 63,
       "norm_label": "router lifecycle and events"
     },
     {
@@ -5589,7 +5760,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L5",
       "id": "references_router_lifecycle_common_router_events_chronological",
-      "community": 0,
+      "community": 63,
       "norm_label": "common router events (chronological)"
     },
     {
@@ -5598,7 +5769,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L15",
       "id": "references_router_lifecycle_subscribing_to_events",
-      "community": 0,
+      "community": 63,
       "norm_label": "subscribing to events"
     },
     {
@@ -5607,7 +5778,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L33",
       "id": "references_router_lifecycle_debugging",
-      "community": 0,
+      "community": 63,
       "norm_label": "debugging"
     },
     {
@@ -5616,7 +5787,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L41",
       "id": "references_router_lifecycle_common_use_cases",
-      "community": 0,
+      "community": 63,
       "norm_label": "common use cases"
     },
     {
@@ -6084,7 +6255,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L1",
       "id": "references_signals_overview_angular_signals_overview",
-      "community": 0,
+      "community": 64,
       "norm_label": "angular signals overview"
     },
     {
@@ -6093,7 +6264,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L5",
       "id": "references_signals_overview_writable_signals_signal",
-      "community": 0,
+      "community": 64,
       "norm_label": "writable signals (`signal`)"
     },
     {
@@ -6102,7 +6273,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L25",
       "id": "references_signals_overview_exposing_as_readonly",
-      "community": 0,
+      "community": 64,
       "norm_label": "exposing as readonly"
     },
     {
@@ -6111,7 +6282,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L35",
       "id": "references_signals_overview_computed_signals_computed",
-      "community": 0,
+      "community": 64,
       "norm_label": "computed signals (`computed`)"
     },
     {
@@ -6120,7 +6291,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L52",
       "id": "references_signals_overview_reactive_contexts",
-      "community": 0,
+      "community": 64,
       "norm_label": "reactive contexts"
     },
     {
@@ -6129,7 +6300,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L63",
       "id": "references_signals_overview_untracked_reads_untracked",
-      "community": 0,
+      "community": 64,
       "norm_label": "untracked reads (`untracked`)"
     },
     {
@@ -6138,7 +6309,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L77",
       "id": "references_signals_overview_async_operations_in_reactive_contexts",
-      "community": 0,
+      "community": 64,
       "norm_label": "async operations in reactive contexts"
     },
     {
@@ -6228,7 +6399,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L1",
       "id": "references_template_driven_forms",
-      "community": 11,
+      "community": 61,
       "norm_label": "template-driven-forms.md"
     },
     {
@@ -6390,7 +6561,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L11",
       "id": "angular_skill_angular_how_to_approach_a_task",
-      "community": 0,
+      "community": 66,
       "norm_label": "angular \u2014 how to approach a task"
     },
     {
@@ -6399,7 +6570,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L13",
       "id": "angular_skill_1_consult_the_angular_developer_skill",
-      "community": 0,
+      "community": 66,
       "norm_label": "1. consult the angular developer skill"
     },
     {
@@ -6408,7 +6579,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L16",
       "id": "angular_skill_2_for_ui_components_use_the_angular_material_skill",
-      "community": 0,
+      "community": 66,
       "norm_label": "2. for ui components, use the angular material skill"
     },
     {
@@ -6417,7 +6588,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L19",
       "id": "angular_skill_3_build",
-      "community": 0,
+      "community": 66,
       "norm_label": "3. build"
     },
     {
@@ -6500,6 +6671,15 @@
       "id": "frontend_readme_additional_resources",
       "community": 16,
       "norm_label": "additional resources"
+    },
+    {
+      "label": "Features stay flat",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L113",
+      "community": 60,
+      "norm_label": "features stay flat",
+      "id": "rules_project_structure_features_stay_flat"
     },
     {
       "label": "Placement is data, not markup",
@@ -7558,7 +7738,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 2,
       "norm_label": "@service decorator",
       "id": "references_creating_services_service_decorator"
     },
@@ -7571,7 +7751,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 2,
       "norm_label": "inject() function (services)",
       "id": "references_creating_services_inject_fn"
     },
@@ -7688,7 +7868,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 2,
       "norm_label": "inject() function (di)",
       "id": "references_di_fundamentals_inject_fn"
     },
@@ -7701,7 +7881,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 2,
       "norm_label": "service class pattern",
       "id": "references_di_fundamentals_service_class"
     },
@@ -7922,7 +8102,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 2,
+      "community": 35,
       "norm_label": "eager loading strategy",
       "id": "references_loading_strategies_eager"
     },
@@ -7935,7 +8115,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 2,
+      "community": 35,
       "norm_label": "lazy loading strategy (loadcomponent/loadchildren)",
       "id": "references_loading_strategies_lazy"
     },
@@ -8039,7 +8219,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 61,
       "norm_label": "formcontrol class",
       "id": "references_form_control"
     },
@@ -8052,7 +8232,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 61,
       "norm_label": "formgroup class",
       "id": "references_form_group"
     },
@@ -8065,7 +8245,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 61,
       "norm_label": "formbuilder / nonnullableformbuilder",
       "id": "references_form_builder"
     },
@@ -8143,7 +8323,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 0,
+      "community": 36,
       "norm_label": "httpresource() for httpclient integration",
       "id": "references_http_resource"
     },
@@ -8182,7 +8362,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 0,
+      "community": 63,
       "norm_label": "angular router navigation events",
       "id": "references_navigation_events"
     },
@@ -8221,7 +8401,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 61,
       "norm_label": "signal forms api (@angular/forms/signals)",
       "id": "references_signal_forms_api"
     },
@@ -8312,7 +8492,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 61,
       "norm_label": "ngmodel two-way binding directive",
       "id": "references_ng_model"
     },
@@ -8325,7 +8505,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 61,
       "norm_label": "ngform directive",
       "id": "references_ng_form"
     },
@@ -9601,9 +9781,9 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app_config",
-      "target": "mock_mock_contacts_interceptor",
-      "confidence_score": 1.0
+      "target": "mock_mock_contacts_interceptor"
     },
     {
       "relation": "imports",
@@ -9612,8 +9792,19 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "app_app_config",
-      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
+      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.config.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "app_app_config",
+      "target": "station_station_providers",
       "confidence_score": 1.0
     },
     {
@@ -9637,116 +9828,6 @@
       "confidence_score": 1.0,
       "source": "src_main",
       "target": "app_app_config_appconfig"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "app_app_routes"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "app_app_routes_routes"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "contact_contact"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "contact_contact_contact"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "hobbies_hobbies"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "hobbies_hobbies_hobbies"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "home_home"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "home_home_home"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L9",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "projects_projects"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.routes.spec.ts",
-      "source_location": "L9",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_routes_spec",
-      "target": "projects_projects_projects"
     },
     {
       "relation": "contains",
@@ -9779,6 +9860,28 @@
       "confidence_score": 1.0,
       "source": "app_app_routes",
       "target": "home_home_home"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "app_app_routes",
+      "target": "station_station_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/app.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "app_app_routes",
+      "target": "station_station_routes_stationroutes",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -9914,9 +10017,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_api_service",
-      "target": "contacts_contacts_api_service_contactsapiservice",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_api_service_contactsapiservice"
     },
     {
       "relation": "imports_from",
@@ -9925,9 +10028,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_api_service",
-      "target": "model_contact_model",
-      "confidence_score": 1.0
+      "target": "model_contact_model"
     },
     {
       "relation": "imports",
@@ -9936,9 +10039,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_api_service",
-      "target": "model_contact_model_contact",
-      "confidence_score": 1.0
+      "target": "model_contact_model_contact"
     },
     {
       "relation": "imports_from",
@@ -9947,20 +10050,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_contacts_interceptor",
-      "target": "contacts_contacts_api_service",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "mock_mock_contacts_spec",
-      "target": "contacts_contacts_api_service",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_api_service"
     },
     {
       "relation": "imports_from",
@@ -9969,9 +10061,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations",
-      "target": "contacts_contacts_api_service",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_api_service"
     },
     {
       "relation": "imports_from",
@@ -9980,9 +10072,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "contacts_contacts_api_service",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_api_service"
     },
     {
       "relation": "imports",
@@ -9991,9 +10083,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations",
-      "target": "contacts_contacts_api_service_contactsapiservice",
-      "confidence_score": 1.0
+      "target": "contacts_contacts_api_service_contactsapiservice"
     },
     {
       "relation": "imports_from",
@@ -10002,9 +10094,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_contacts_interceptor",
-      "target": "mock_mock_contacts",
-      "confidence_score": 1.0
+      "target": "mock_mock_contacts"
     },
     {
       "relation": "contains",
@@ -10012,9 +10104,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_contacts_interceptor",
-      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
-      "confidence_score": 1.0
+      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor"
     },
     {
       "relation": "imports",
@@ -10023,18 +10115,18 @@
       "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_contacts_interceptor",
-      "target": "mock_mock_contacts_mock_contacts",
-      "confidence_score": 1.0
+      "target": "mock_mock_contacts_mock_contacts"
     },
     {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
-      "source_location": "L6",
+      "source_file": "frontend/src/app/domains/station/station.providers.ts",
+      "source_location": "L4",
       "weight": 1.0,
-      "source": "mock_mock_contacts_spec",
+      "source": "station_station_providers",
       "target": "mock_mock_contacts_interceptor",
       "confidence_score": 1.0
     },
@@ -10042,33 +10134,11 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
-      "source_location": "L6",
+      "source_file": "frontend/src/app/domains/station/station.providers.ts",
+      "source_location": "L4",
       "weight": 1.0,
-      "source": "mock_mock_contacts_spec",
+      "source": "station_station_providers",
       "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "mock_mock_contacts_spec",
-      "target": "mock_mock_contacts",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.spec.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "mock_mock_contacts_spec",
-      "target": "mock_mock_contacts_mock_contacts",
       "confidence_score": 1.0
     },
     {
@@ -10077,9 +10147,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_contacts",
-      "target": "mock_mock_contacts_mock_contacts",
-      "confidence_score": 1.0
+      "target": "mock_mock_contacts_mock_contacts"
     },
     {
       "relation": "imports_from",
@@ -10088,9 +10158,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_contacts",
-      "target": "model_contact_model",
-      "confidence_score": 1.0
+      "target": "model_contact_model"
     },
     {
       "relation": "imports",
@@ -10099,9 +10169,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_contacts",
-      "target": "model_contact_model_contact",
-      "confidence_score": 1.0
+      "target": "model_contact_model_contact"
     },
     {
       "relation": "contains",
@@ -10109,9 +10179,9 @@
       "source_file": "frontend/src/app/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "model_contact_model",
-      "target": "model_contact_model_contact",
-      "confidence_score": 1.0
+      "target": "model_contact_model_contact"
     },
     {
       "relation": "imports_from",
@@ -10120,9 +10190,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "model_contact_model",
-      "confidence_score": 1.0
+      "target": "model_contact_model"
     },
     {
       "relation": "imports",
@@ -10131,9 +10201,9 @@
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "model_contact_model_contact",
-      "confidence_score": 1.0
+      "target": "model_contact_model_contact"
     },
     {
       "relation": "imports_from",
@@ -10171,6 +10241,28 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "contact_contact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "contact_contact_contact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/features/hobbies/hobbies.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
@@ -10203,6 +10295,28 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "hobbies_hobbies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "hobbies_hobbies_hobbies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/features/home/home.ts",
       "source_location": "L5",
       "weight": 1.0,
@@ -10217,9 +10331,9 @@
       "source_file": "frontend/src/app/features/home/home-buildings.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home_buildings",
-      "target": "building_buildings_catalog",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog"
     },
     {
       "relation": "imports",
@@ -10228,9 +10342,9 @@
       "source_file": "frontend/src/app/features/home/home-buildings.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home_buildings",
-      "target": "building_buildings_catalog_buildingid",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildingid"
     },
     {
       "relation": "contains",
@@ -10302,9 +10416,9 @@
       "source_file": "frontend/src/app/features/home/home-buildings.ts",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home_buildings_buildingplacement",
-      "target": "building_buildings_catalog_buildingid",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildingid"
     },
     {
       "relation": "imports",
@@ -10335,9 +10449,9 @@
       "source_file": "frontend/src/app/features/home/home.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home_spec",
-      "target": "building_buildings_catalog",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog"
     },
     {
       "relation": "imports",
@@ -10346,9 +10460,9 @@
       "source_file": "frontend/src/app/features/home/home.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home_spec",
-      "target": "building_buildings_catalog_buildings",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildings"
     },
     {
       "relation": "imports_from",
@@ -10425,6 +10539,50 @@
       "confidence_score": 1.0,
       "source": "home_home",
       "target": "nearby_stations_nearby_stations_nearbystations"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "station_station_routes",
+      "target": "home_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "home_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "station_station_routes",
+      "target": "home_home_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "home_home_home",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -10514,6 +10672,28 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "projects_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "projects_projects_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/shared/buildings/building/building.spec.ts",
       "source_location": "L4",
       "weight": 1.0,
@@ -10559,9 +10739,9 @@
       "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_building_spec",
-      "target": "building_buildings_catalog",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog"
     },
     {
       "relation": "imports",
@@ -10570,9 +10750,9 @@
       "source_file": "frontend/src/app/shared/components/building/building.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_building_spec",
-      "target": "building_buildings_catalog_buildings",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildings"
     },
     {
       "relation": "contains",
@@ -10591,9 +10771,9 @@
       "source_file": "frontend/src/app/shared/components/building/building.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_building",
-      "target": "building_buildings_catalog",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog"
     },
     {
       "relation": "imports",
@@ -10602,9 +10782,9 @@
       "source_file": "frontend/src/app/shared/components/building/building.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_building",
-      "target": "building_buildings_catalog_buildingid",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildingid"
     },
     {
       "relation": "imports",
@@ -10613,9 +10793,9 @@
       "source_file": "frontend/src/app/shared/components/building/building.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_building",
-      "target": "building_buildings_catalog_buildings",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildings"
     },
     {
       "relation": "imports_from",
@@ -10624,9 +10804,9 @@
       "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_buildings_catalog_spec",
-      "target": "building_buildings_catalog",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog"
     },
     {
       "relation": "imports",
@@ -10635,9 +10815,9 @@
       "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_buildings_catalog_spec",
-      "target": "building_buildings_catalog_buildingart",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildingart"
     },
     {
       "relation": "imports",
@@ -10646,9 +10826,9 @@
       "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_buildings_catalog_spec",
-      "target": "building_buildings_catalog_buildingid",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildingid"
     },
     {
       "relation": "imports",
@@ -10657,9 +10837,9 @@
       "source_file": "frontend/src/app/shared/components/building/buildings-catalog.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_buildings_catalog_spec",
-      "target": "building_buildings_catalog_buildings",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildings"
     },
     {
       "relation": "contains",
@@ -10667,9 +10847,9 @@
       "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_buildings_catalog",
-      "target": "building_buildings_catalog_buildingart",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildingart"
     },
     {
       "relation": "contains",
@@ -10677,9 +10857,9 @@
       "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_buildings_catalog",
-      "target": "building_buildings_catalog_buildingid",
-      "confidence_score": 1.0
+      "target": "building_buildings_catalog_buildingid"
     },
     {
       "relation": "contains",
@@ -10687,8 +10867,40 @@
       "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "building_buildings_catalog",
-      "target": "building_buildings_catalog_buildings",
+      "target": "building_buildings_catalog_buildings"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "station_station_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "station_station_routes_spec",
+      "target": "station_station_routes_stationroutes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/station.routes.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "station_station_routes",
+      "target": "station_station_routes_stationroutes",
       "confidence_score": 1.0
     },
     {
@@ -10864,6 +11076,66 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": ".claude/context/api.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "context_api",
+      "target": "context_api_station_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/context/api.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "context_api_station_api",
+      "target": "context_api_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/context/api.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "context_api_station_api",
+      "target": "context_api_station",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/rules/api-design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "rules_api_design",
+      "target": "rules_api_design_rest_api_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/rules/api-design.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "rules_api_design_rest_api_design",
+      "target": "rules_api_design_it_binds_the_frontend_too_not_just_the_backend",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/rules/api-design.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "rules_api_design_rest_api_design",
+      "target": "rules_api_design_no_project_level_adaptations_have_been_adopted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": ".claude/rules/claude-conventions.md",
       "source_location": "L5",
       "weight": 1.0,
@@ -10890,6 +11162,16 @@
       "confidence_score": 1.0,
       "source": "rules_claude_conventions_claude_configuration_conventions",
       "target": "rules_claude_conventions_links_in_markdown_files"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/rules/claude-conventions.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "rules_claude_conventions_claude_configuration_conventions",
+      "target": "rules_claude_conventions_rules_state_the_current_state",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -12237,8 +12519,18 @@
       "source_file": "frontend/.claude/rules/project-structure.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_project_structure",
-      "target": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_project_structure"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L250",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_composition_root",
       "confidence_score": 1.0
     },
     {
@@ -12247,8 +12539,18 @@
       "source_file": "frontend/.claude/rules/project-structure.md",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_project_structure_project_structure",
-      "target": "rules_project_structure_core_data_access_mirrors_the_backend_s_urls",
+      "target": "rules_project_structure_core_data_access_mirrors_the_backend_s_urls"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L132",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_core_the_full_map",
       "confidence_score": 1.0
     },
     {
@@ -12257,9 +12559,9 @@
       "source_file": "frontend/.claude/rules/project-structure.md",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_project_structure_project_structure",
-      "target": "rules_project_structure_core_vs_shared_decide_by_instance_count",
-      "confidence_score": 1.0
+      "target": "rules_project_structure_core_vs_shared_decide_by_instance_count"
     },
     {
       "relation": "contains",
@@ -12267,8 +12569,18 @@
       "source_file": "frontend/.claude/rules/project-structure.md",
       "source_location": "L83",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_project_structure_project_structure",
-      "target": "rules_project_structure_dependency_direction",
+      "target": "rules_project_structure_dependency_direction"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_domains_one_folder_per_backend",
       "confidence_score": 1.0
     },
     {
@@ -12277,8 +12589,28 @@
       "source_file": "frontend/.claude/rules/project-structure.md",
       "source_location": "L113",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_project_structure_project_structure",
-      "target": "rules_project_structure_features_stay_flat",
+      "target": "rules_project_structure_features_stay_flat"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L231",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_features_the_full_map",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_how_to_use_this_rule",
       "confidence_score": 1.0
     },
     {
@@ -12287,9 +12619,9 @@
       "source_file": "frontend/.claude/rules/project-structure.md",
       "source_location": "L61",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_project_structure_project_structure",
-      "target": "rules_project_structure_mock_is_scaffolding_not_a_fixture",
-      "confidence_score": 1.0
+      "target": "rules_project_structure_mock_is_scaffolding_not_a_fixture"
     },
     {
       "relation": "contains",
@@ -12297,8 +12629,68 @@
       "source_file": "frontend/.claude/rules/project-structure.md",
       "source_location": "L100",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_project_structure_project_structure",
-      "target": "rules_project_structure_naming",
+      "target": "rules_project_structure_naming"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L269",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_path_aliases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_root_or_domain_start_in_the_domain",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L219",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_shared_the_full_map",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "rules_project_structure_project_structure",
+      "target": "rules_project_structure_the_tree",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L153",
+      "weight": 1.0,
+      "source": "rules_project_structure_core_the_full_map",
+      "target": "rules_project_structure_core_data_access_mirrors_the_backend_s_urls",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/project-structure.md",
+      "source_location": "L177",
+      "weight": 1.0,
+      "source": "rules_project_structure_core_the_full_map",
+      "target": "rules_project_structure_mock_is_scaffolding_not_a_fixture",
       "confidence_score": 1.0
     },
     {
@@ -12387,9 +12779,9 @@
       "source_file": "frontend/.claude/rules/svg-assets.md",
       "source_location": "L85",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_svg_assets_placement_is_data_not_markup_owned_by_the_scene_not_by_the_artwork",
-      "target": "rules_svg_assets_design_units_in_percentages_out",
-      "confidence_score": 1.0
+      "target": "rules_svg_assets_design_units_in_percentages_out"
     },
     {
       "relation": "contains",
@@ -12397,9 +12789,9 @@
       "source_file": "frontend/.claude/rules/svg-assets.md",
       "source_location": "L104",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_svg_assets_placement_is_data_not_markup_owned_by_the_scene_not_by_the_artwork",
-      "target": "rules_svg_assets_reuse_is_the_catalog_not_the_component",
-      "confidence_score": 1.0
+      "target": "rules_svg_assets_reuse_is_the_catalog_not_the_component"
     },
     {
       "relation": "contains",
@@ -17632,5 +18024,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "6781609f126393bfca6a2c93fe073a8e61e9e6a5"
+  "built_at_commit": "5ea41c18026ae9ea86b253499b41cbb31a11f074"
 }

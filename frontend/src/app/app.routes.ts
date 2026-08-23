@@ -1,22 +1,13 @@
 import { Routes } from '@angular/router';
 
-import { Home } from './features/home/home';
+import { stationRoutes } from '@station/station.routes';
 
-export const routes: Routes = [
-  { path: '', component: Home, title: 'Home' },
-  {
-    path: 'projects',
-    loadComponent: () => import('./features/projects/projects').then((m) => m.Projects),
-    title: 'Projects',
-  },
-  {
-    path: 'hobbies',
-    loadComponent: () => import('./features/hobbies/hobbies').then((m) => m.Hobbies),
-    title: 'Hobbies',
-  },
-  {
-    path: 'contact',
-    loadComponent: () => import('./features/contact/contact').then((m) => m.Contact),
-    title: 'Contact',
-  },
-];
+/**
+ * Composition root for routing: it mounts domains and owns nothing itself.
+ *
+ * Each project domain is added here as `projects/<slug>` with a real
+ * `loadChildren`, so it lands in its own chunk. The `projects` index page
+ * itself belongs to the station — it lists every project, so no single
+ * project's backend could serve it.
+ */
+export const routes: Routes = [...stationRoutes];

@@ -4,19 +4,19 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 
-import { routes } from './app.routes';
 import { Contact } from './features/contact/contact';
 import { Hobbies } from './features/hobbies/hobbies';
 import { Home } from './features/home/home';
 import { Projects } from './features/projects/projects';
+import { stationRoutes } from './station.routes';
 
-describe('app.routes', () => {
+describe('station.routes', () => {
   let harness: RouterTestingHarness;
 
   beforeEach(async () => {
     TestBed.configureTestingModule({
       // Home renders the nearby-stations card, which fetches its contacts.
-      providers: [provideRouter(routes), provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideRouter(stationRoutes), provideHttpClient(), provideHttpClientTesting()],
     });
 
     harness = await RouterTestingHarness.create();

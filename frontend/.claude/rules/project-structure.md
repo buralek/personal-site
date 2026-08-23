@@ -1,38 +1,76 @@
 # Project Structure
 
-This file is self-contained and is the **only** authority on where a file goes.
-It absorbs the external article the layout was originally taken from — do not
-go looking for that link, and do not treat any blog post as overriding what is
-written here.
+This file is the **only** authority on where a file goes under `frontend/src/app`.
 
-## The three folders
+## The tree
+
+The shape, not an inventory — placeholders in `<angle brackets>` stand for
+whatever a given folder actually holds. Each section below explains one branch.
 
 ```
 src/app/
-  core/       # app-wide singletons: one instance each, injected, stateful
-  shared/     # reusable declarables: many instances, stateless
-  features/   # business capabilities, one folder per routed page
+  app.ts / app.html / app.css      # root component: renders <app-shell />
+  app.config.ts                    # composition root: providers
+  app.routes.ts                    # composition root: mounts each domain
+
+  core/                            # app-wide. ONE instance each: injected, stateful
+    config/                        # environment + runtime config
+    http/                          # interceptors that apply to every request
+    auth/                          # auth service, guards, current user
+    access/                        # entitlements, feature flags
+    observability/                 # logging, metrics, tracing
+
+  shared/                          # app-wide. MANY instances: stateless
+    components/<component>/        # the app chassis + reusable UI
+    directives/                    # reusable DOM behaviour
+    pipes/                         # formatting
+
+  domains/<domain>/                # one folder per backend
+    core/                          # same meaning as above, scoped to this domain
+      data-access/<resource>/      #   one folder per endpoint; name = URL segment
+        <resource>-api.service.ts  #     the client + its exported URL constant
+        model/                     #     response types
+        mock/                      #     TEMPORARY — dies when the backend lands
+    shared/                        # same meaning as above, scoped to this domain
+      components/<component>/
+    features/<feature>/            # one folder per routed page, flat
+      <feature>.ts / .html / .css  #   the page component
+      <child>/                     #   components used only by this feature
+      state/                       #   feature state
+      facade/                      #   orchestrates data-access + state
+      guards/                      #   feature-specific route guards
+      <feature>.routes.ts          #   child routes, once it has any
+    <domain>.routes.ts             # the domain's route table
+    <domain>.providers.ts          # what the domain contributes to app providers
 ```
 
-Mental model: **features use the engine; the engine does not know the features
-exist.**
+`src/styles.css`, a sibling of `app/`, holds the design tokens and the reset —
+global scope only. Component styling stays in each component's own `.css`.
+
+Mental model: **features use their domain; a domain uses the app shell; neither
+looks the other way.**
 
 ## How to use this rule
 
-Most of what follows is a reference map of folders this project does not have
-yet. That is deliberate — the point is that the *next* folder name is already
-decided, so nobody invents `helpers/` at 6pm. Two rules for reading it:
+The tree is the vocabulary, not a checklist. Most of those folders don't exist
+here and may never — the point is that the *next* folder name is already
+decided. Two rules for reading it:
 
 1. **Only create a folder when you have a file to put in it.** An empty
-   `core/auth/` is noise, and git won't track it anyway. The map says where
-   auth *will* go, not that it exists.
+   `core/auth/` is noise, and git won't track it anyway.
 2. **When a listed folder is the right home, use that name exactly.** Don't
-   coin `core/api/` when the map says `core/http/`, or `shared/ui/` when it
+   coin `core/api/` when the tree says `core/http/`, or `shared/ui/` when it
    says `shared/components/`.
+
+Adding a folder that's already in the tree needs no change to this file.
 
 Deciding where a new file goes:
 
 ```
+Which backend is it for?
+  └─ one of them        → domains/<that domain>/
+  └─ none, or all of them → the app root
+Then, within that tier:
 Is it injected (@Service, interceptor, guard, config token)?
   └─ yes → core/…      (pick the sub-folder from the map below)
   └─ no  → Is it a component / directive / pipe?
@@ -41,13 +79,35 @@ Is it injected (@Service, interceptor, guard, config token)?
                   └─ no  → features/<that feature>/
 ```
 
-If that leaves you undecided, the tie-breaker is the instance-count test below,
-not taste.
+## `domains/` — one folder per backend
+
+A domain is everything the app holds for one backend: its REST clients, its
+pages, and its own `core/` and `shared/`. The station site is a domain; each
+project, having its own backend, is another.
+
+The rule is derived, not chosen: **a domain exists because a backend exists.**
+Nothing about how those backends are addressed — separate hosts, path prefixes,
+one origin — reaches this tier, because what it separates is ownership of code.
+
+A domain **contains** features; it is not one. "Features stay flat" holds
+inside a domain.
+
+## Root or domain: start in the domain
+
+> **Start in the domain. Promote to the root only when a second domain needs
+> it.**
+
+`app/core/` and `app/shared/` hold what belongs to every domain: the chassis,
+the router, interceptors that apply to every request. Everything else starts in
+the domain that uses it and moves up when a second one needs it — never
+sideways. The rule fails safe: something wrongly left in a domain is found the
+moment a second domain wants it, while something wrongly hoisted is never
+found.
 
 ## `core/` vs `shared/`: decide by instance count
 
-Both are reachable from every feature, so "is it reused?" cannot tell them
-apart. The rule that can:
+Both are reachable from every feature in their tier, so "is it reused?" cannot
+tell them apart. The rule that can:
 
 > **`core/` holds one instance. `shared/` holds many.**
 
@@ -62,59 +122,53 @@ through it** — same resource, same cache, same error state, shared between
 pages that never reference each other. `core/` is a coupling surface, `shared/`
 is not.
 
-**Do not use "no business logic in `shared/`" as the test**, which is how the
-original article phrased it. It sounds decisive and isn't: both folders serve
-every feature, and "business logic" has no agreed edge, so the question just
-moves. Instance count is observable; "business logic" is arguable.
-
 **Worked example.** `buildings-catalog.ts` looks like a `core/` candidate — it
 is domain knowledge — but it is a frozen constant: no instance, no state,
-nothing to couple through. It lives in `shared/components/building/`. If
-buildings ever came from the backend, the catalog would become
-`core/data-access/buildings/` while the `Building` component stayed in
-`shared/components/`. The split falls out of the rule instead of needing a new
-argument.
+nothing to couple through, so it sits beside its component in
+`domains/station/shared/components/building/`. If buildings ever came from the
+backend, the catalog would move to `core/data-access/buildings/` and the
+component would not.
 
 ## `core/` — the full map
 
-| Folder           | Holds                                                  | Status     |
-| ---------------- | ------------------------------------------------------ | ---------- |
-| `data-access/`   | REST clients, response models, temporary mocks         | **in use** |
-| `config/`        | environment and runtime configuration                  | not yet    |
-| `http/`          | cross-cutting HTTP: error mapping, retry, auth headers | not yet    |
-| `auth/`          | authentication service, route guards, current user     | not yet    |
-| `access/`        | entitlements, feature flags, access-control service    | not yet    |
-| `observability/` | logging, metrics, tracing                              | not yet    |
+| Folder           | Tier        | Holds                                                  |
+| ---------------- | ----------- | ------------------------------------------------------ |
+| `data-access/`   | domain      | REST clients, response models, temporary mocks         |
+| `config/`        | app         | environment and runtime configuration                  |
+| `http/`          | app         | interceptors that apply to *every* request             |
+| `auth/`          | app         | authentication service, route guards, current user     |
+| `access/`        | app         | entitlements, feature flags, access-control service    |
+| `observability/` | app         | logging, metrics, tracing                              |
 
-Nothing else belongs directly in `core/`. A singleton that fits none of these
+Nothing else belongs directly in a `core/`. A singleton that fits none of these
 is a sign the map needs a new entry — add it here in the same change, don't
 drop the file at `core/` root.
 
-Note the split between `data-access/` and `http/`: a client for one endpoint is
-`data-access/<resource>/`; an interceptor that applies to *every* request
-(auth headers, error mapping, retry policy) is `http/`. A mock interceptor is
-neither — it belongs to the one resource it fakes, so it stays in that
-resource's `mock/`.
+Note the split between `data-access/` and `http/`: a client for one endpoint
+belongs to one backend, so it is `domains/<domain>/core/data-access/<resource>/`;
+an interceptor that applies to *every* request is `app/core/http/`. A mock
+interceptor is neither — it fakes one resource, so it stays in that resource's
+`mock/`.
 
 ### `core/data-access/` mirrors the backend's URLs
 
 REST clients and their models live in `core/data-access/<resource>/`, where
-**the folder name is the URL segment**. `/api/contacts` →
-`core/data-access/contacts/`. Nothing to decide about singular vs plural — the
-backend already decided.
+**the folder name is the URL segment**. Nothing to decide about singular vs
+plural — the backend already decided. Because the folder sits inside a domain,
+two backends may both serve `/contacts` without colliding.
+
+What the URL may look like in the first place is not this rule's call: the
+route, its segments and its payload field names all follow the Zalando
+RESTful API Guidelines, which bind the frontend as much as the backend — see
+[api-design.md](../../../.claude/rules/api-design.md). Inventing a route in a
+frontend task is making a backend decision.
 
 ```
-core/data-access/<resource>/
+domains/<domain>/core/data-access/<resource>/
   <resource>-api.service.ts   # the client + its exported URL constant
   model/                      # response types
   mock/                       # TEMPORARY — see below
 ```
-
-**This is a deliberate deviation.** The original article puts `data-access/`
-inside each feature. We hoist it because an API client is often needed by more
-than one feature, and a feature importing another feature's service is exactly
-the dependency this structure exists to prevent. Mirroring the URL means the
-folder name is derived, not chosen.
 
 Export the URL as a constant from the service (`CONTACTS_URL`) so a mock
 responder — and the spec — import the same string the client uses, and the
@@ -122,105 +176,125 @@ three cannot drift.
 
 ### `mock/` is scaffolding, not a fixture
 
-Add `mock/` **only** when the backend cannot serve the route yet *and* the
-missing data blocks work you need to see. Delete it — the whole directory plus
-its line in `app.config.ts` — in the same change that first points the app at
-the real route.
+**No real backend means a mock.** If the backend does not serve a resource's
+route yet, that resource gets a `mock/`. Not a judgment call about whether the
+data is "needed enough": an endpoint that never answers leaves every component
+downstream of it impossible to build by eye, and the frontend has to be
+reviewable ahead of the backend.
+
+Delete it — the whole directory, plus its entry in the domain's
+`<domain>.providers.ts` — in the same change that first points the app at the
+real route. That deletion is the entire frontend cost of the backend going
+live, which is why the mock sits at the transport layer and never inside the
+service: everything above the interceptor is already the real code path.
 
 A mock that outlives its endpoint becomes a second source of truth for the
-response shape, and the two drift silently, because only one of them is ever
-exercised in production. Keeping it in its own directory is what makes both the
-temporariness and the deletion obvious; mock files sitting beside the service
-read as permanent, and nobody deletes what looks load-bearing.
+response shape, and the two drift silently, because only one is ever exercised
+in production. Its own directory is what makes the deletion obvious — mock
+files sitting beside the service read as permanent, and nobody deletes what
+looks load-bearing.
 
-Mock at the transport layer (an `HttpInterceptorFn`), never inside the service,
-so everything above the interceptor is already the real code path.
+**Scope each interceptor to exactly one URL**, importing that resource's URL
+constant from its service — one interceptor per resource, never a catch-all.
+Two consequences make that worth the words:
 
-**"No backend yet" does not automatically mean "add a mock."** `/api/station`
-has no backend and deliberately has no mock: the control panel's disconnected
-rendering is itself a requirement, and mocking the route would make that state
-unreachable in development. Scope any mock interceptor to a single URL so it
-cannot take that choice away from a neighbouring endpoint.
+- **Endpoints fail independently.** One route's mock or backend misbehaving
+  cannot blank a component fed by another.
+- **A disconnected state stays checkable by toggling one mock off.** Loading
+  and error rendering — the "SIGNAL LOST" states — is a real requirement, and
+  the way to verify it is to comment that one resource's interceptor out of the
+  domain's providers and reload. Not by leaving the endpoint dead, which
+  verifies the error state at the price of making everything else unbuildable.
+
+**Never write specs for anything in `mock/`.** A spec asserting that a
+hardcoded object still contains what it was typed with tests nothing, and it
+turns a one-line deletion into a two-file one. If a mock file has a spec beside
+it, delete the spec. This is the one exception to **one spec per source file**
+in the Naming section below.
+
+Its correctness rests on types instead: the fixture is typed as the response
+model, so a drifting shape fails the build, and the interceptor imports the URL
+constant rather than retyping it.
 
 ## `shared/` — the full map
 
-| Folder        | Holds                                              | Status     |
-| ------------- | -------------------------------------------------- | ---------- |
-| `components/` | reusable UI: button, modal, badge, app chassis     | **in use** |
-| `directives/` | reusable DOM behaviour: autofocus, infinite scroll | not yet    |
-| `pipes/`      | formatting: money, dates, localisation             | not yet    |
+| Folder        | Holds                                              |
+| ------------- | -------------------------------------------------- |
+| `components/` | reusable UI: button, modal, badge, app chassis     |
+| `directives/` | reusable DOM behaviour: autofocus, infinite scroll |
+| `pipes/`      | formatting: money, dates, localisation             |
 
 The app chassis (`header/`, `footer/`, `shell/`) lives in
-`shared/components/`, not in a top-level `layout/`. It is stateless and couples
-nothing, so the instance-count test puts it here. `Header` binding `routerLink`
-to this app's routes does not change that — route paths are configuration, and
-two consumers of `Header` could never affect each other. The only consequence
-is that it isn't portable to a *different* app, which would matter if `shared/`
-meant "extractable to a library". Here it means "shared within this app".
+`app/shared/components/` — it is the frame every domain renders inside.
+Artwork and UI belonging to one domain live in that domain's `shared/`.
 
 ## `features/` — the full map
 
-The reference structure for a feature, and what we actually use:
+| Folder                | Holds                                     |
+| --------------------- | ----------------------------------------- |
+| *(feature root)*      | the page component                        |
+| `<child>/`            | components used only by this feature      |
+| `state/`              | feature state (signals, store)            |
+| `facade/`             | orchestrates data-access + state          |
+| `guards/`             | feature-specific route guards             |
+| `<feature>.routes.ts` | lazy-loaded child routes                  |
 
-| Folder                | Holds                                     | Status                         |
-| --------------------- | ----------------------------------------- | ------------------------------ |
-| *(feature root)*      | the page component                        | **in use** — flat, see below   |
-| `<child>/`            | components used only by this feature      | **in use**                     |
-| `pages/`              | smart container components                | not used                       |
-| `components/`         | dumb UI-only components                   | not used                       |
-| `data-access/`        | feature-specific API services             | **never** — hoisted to `core/` |
-| `state/`              | feature state (signals, store)            | not yet                        |
-| `facade/`             | orchestrates API + state + access control | not yet                        |
-| `guards/`             | feature-specific route guards             | not yet                        |
-| `<feature>.routes.ts` | lazy-loaded child routes                  | not yet                        |
+Two folders are **excluded** from a feature on purpose:
 
-### Features stay flat
+- **`data-access/`** — it lives at the domain's `core/`, so one feature never
+  imports another's client.
+- **`pages/` + `components/`** — no smart/dumb split. Every feature here has
+  exactly one page component, so `pages/` would hold one file. Introduce the
+  split *inside a single feature* if that one grows enough to need it.
 
-One folder per feature, page component at its root, child components as sibling
-folders:
+## Composition root
 
-```
-features/home/
-  home.ts / .html / .css / .spec.ts
-  home-buildings.ts
-  nearby-stations/
-  station-control-panel/
-```
+`app.routes.ts` and `app.config.ts` are the only files that may name a domain.
+`app/core/` and `app/shared/` must never reach into one.
 
-**No `pages/` + `components/` split.** Every feature here has exactly one page
-component, so `pages/` would be a directory holding one file. This is a
-deviation from the article, and it is scoped: introduce the split *inside a
-single feature* if that one grows enough to need it. It is not a whole-app
-decision, and adopting it in one feature does not oblige the others.
+Each domain declares what it contributes and the root spreads it:
 
-### Routing and lazy loading
+- `<domain>.routes.ts` exports a `Routes` array. `app.routes.ts` spreads it.
+- `<domain>.providers.ts` exports what the domain adds to app-wide providers.
+  `app.config.ts` spreads it.
 
-Top-level routes lazy-load their feature via `loadComponent`, so each feature
-is its own bundle — `Home` is the exception, eagerly loaded because it is the
-landing page. A feature that grows child routes gets a `<feature>.routes.ts`
-and switches to `loadChildren`; until then `app.routes.ts` owns them.
+**Import a domain's route table statically, not behind `loadChildren`**, when
+any of its routes must stay eager — `Home` is the landing page and belongs in
+the initial bundle; lazy loading is then decided per route with `loadComponent`.
+A project domain has no eager route, so it mounts with a real `loadChildren` at
+`projects/<slug>` and lands in its own chunk. The `/projects` index belongs to
+the station: it lists every project, so no single project's backend could serve
+it.
+
+## Path aliases
+
+`tsconfig.json` maps one alias per tier: `@app/*` for the shell, `@station/*`
+for the station domain. Every new domain adds its own entry.
+
+Use the alias for any import that crosses a tier — a feature reaching its
+domain's `core/` or `shared/`, anything reaching `@app/`. Keep relative paths
+within a folder and its subfolders, where they survive the folder moving as a
+unit. Aliases are also what make the boundary lintable: a relative path to a
+sibling domain carries no segment a glob can match.
 
 ## Dependency direction
 
 ```
-features → core        features → shared        shared → core
-core ↛ features        shared ↛ features        feature ↛ feature
+features → domain core        features → domain shared
+domain   → app core           domain   → app shared
+app core ↛ domain             app shared ↛ domain
+domain   ↛ domain             feature   ↛ feature
+core     ↛ features           shared    ↛ features
 ```
 
-The first three arrows are the point of the layout; the bans are what keep it
-from decaying into folders-with-nice-names. `core/` must never depend on
-`features/`: that inverts the model, creates cycles, and defeats lazy loading
-by pulling feature code into the initial bundle.
+`core ↛ features` and `app ↛ domain` are enforced by `no-restricted-imports` in
+[eslint.config.js](../../eslint.config.js), at both tiers. `domain ↛ domain`
+becomes enforceable the moment a second domain has an alias — add its block
+then. `feature ↛ feature` is **not** enforced: sibling features are reached by
+relative path, which no glob can match, so it stays a review item.
 
-`core/` and `shared/` importing `features/` is enforced by
-`no-restricted-imports` in [eslint.config.js](../../eslint.config.js). The
-cross-feature ban is **not** enforced — relative-path globs are depth-dependent
-and would report legal imports as violations. It needs `eslint-plugin-boundaries`,
-worth adding when a fifth feature appears or the first cross-feature import is
-attempted. Until then it is a review item.
-
-When two features need the same thing, it moves *up* to `core/` or `shared/`.
-It never moves sideways.
+When two features need the same thing it moves *up* to the domain; when two
+domains do, up to the app. Never sideways.
 
 ## Naming
 
@@ -233,12 +307,10 @@ It never moves sideways.
   not `home.component.ts` — matching the file to its primary export, per
   current Angular guidance.
 - **Services keep `.service.ts`**, prefixed by their resource:
-  `contacts-api.service.ts` exporting `ContactsApiService`. This is
-  deliberately inconsistent with the component rule, and it is settled — do not
-  "fix" it in passing. The suffix earns its place on the one file type whose
-  role isn't obvious from its name.
+  `contacts-api.service.ts` exporting `ContactsApiService`.
 - **One spec per source file**, named for it: `building.spec.ts` covers
   `building.ts`. A spec with two `describe` blocks for two modules should be
-  two files.
-- Feature folders are named for the page; `core/data-access/` folders are named
-  for the URL.
+  two files. The sole exception is `mock/`, which gets no specs at all — see
+  [`mock/` is scaffolding, not a fixture](#mock-is-scaffolding-not-a-fixture).
+- Domain folders are named for their backend; feature folders for the page;
+  `core/data-access/` folders for the URL segment.

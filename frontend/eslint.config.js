@@ -54,19 +54,12 @@ module.exports = defineConfig([
     },
   },
   {
-    // The dependency direction the folder layout exists to express: features
-    // may reach into core/ and shared/, never the reverse. Enforced rather
-    // than documented because an unenforced arrow is just a naming convention
-    // — and because the first violation is the cheapest one to catch, when a
-    // shared component quietly injects something that ties it to one page.
-    //
-    // The matching cross-feature rule ("no feature imports another feature")
-    // is deliberately absent: expressing it in relative-path globs is
-    // depth-dependent, so `../../*/**` catches a sibling feature from
-    // features/home/nearby-stations/ but catches shared/ from
-    // features/home/home.ts. False positives on legal imports would be worse
-    // than no rule. It needs eslint-plugin-boundaries, which is worth adding
-    // when a fifth feature appears or the first cross-feature import is tried.
+    // The dependency direction the folder layout exists to express: the app
+    // shell may not reach down into a domain, and neither tier's core/ or
+    // shared/ may reach into features/. Enforced rather than documented
+    // because an unenforced arrow is just a naming convention — and because
+    // the first violation is the cheapest one to catch, when a shared
+    // component quietly injects something that ties it to one page.
     files: ['src/app/core/**/*.ts', 'src/app/shared/**/*.ts'],
     rules: {
       'no-restricted-imports': [
@@ -77,6 +70,46 @@ module.exports = defineConfig([
               group: ['**/features/**'],
               message:
                 'core/ and shared/ must not depend on features/. Features use the engine; the engine does not know the features exist.',
+            },
+            {
+              group: ['**/domains/**', '@station/**'],
+              message:
+                'The app-wide core/ and shared/ must not depend on a domain. Only app.routes.ts and app.config.ts compose domains.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    // The same arrow one tier down, inside a domain.
+    //
+    // When a second domain lands, add its alias to tsconfig.json and one block
+    // per domain banning the others, which is the rule that keeps domains from
+    // fusing:
+    //
+    //   files: ['src/app/domains/station/**/*.ts'],
+    //   rules: { 'no-restricted-imports': ['error', { patterns: [{
+    //     group: ['@amazing-project/**'],
+    //     message: 'Domains must not import each other. Shared code moves up to app/core or app/shared.',
+    //   }] }] },
+    //
+    // Aliases are what make that expressible: a relative path to a sibling
+    // domain (`../../../amazing-project/x`) contains no segment to match on.
+    // The cross-feature ban inside a domain has that same problem and no
+    // alias to fix it — sibling features are reached as `../projects/projects`
+    // — so it stays a review item until eslint-plugin-boundaries is worth
+    // adding.
+    files: ['src/app/domains/*/core/**/*.ts', 'src/app/domains/*/shared/**/*.ts'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              group: ['**/features/**', '@station/features/**'],
+              message:
+                "A domain's core/ and shared/ must not depend on its features/. Features use the domain; the domain does not know the features exist.",
             },
           ],
         },

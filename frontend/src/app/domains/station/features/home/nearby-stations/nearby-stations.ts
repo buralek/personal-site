@@ -1,6 +1,6 @@
 import { Component, computed, inject } from '@angular/core';
 
-import { ContactsApiService } from '../../../core/data-access/contacts/contacts-api.service';
+import { ContactsApiService } from '@station/core/data-access/contacts/contacts-api.service';
 
 /**
  * Contact card sitting in the home page's right-hand frame. The frame itself
