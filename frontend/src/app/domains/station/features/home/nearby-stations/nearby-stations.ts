@@ -21,7 +21,7 @@ import { ContactsApiService } from '@station/core/data-access/contacts/contacts-
 export class NearbyStations {
   private readonly contactsService = inject(ContactsApiService);
 
-  protected readonly contacts = this.contactsService.contacts.value;
+  protected readonly contacts = this.contactsService.contacts;
 
-  protected readonly failed = computed(() => this.contactsService.contacts.error() !== undefined);
+  protected readonly failed = computed(() => this.contactsService.resource.error() !== undefined);
 }

@@ -2,7 +2,10 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Contact } from '@station/core/data-access/contacts/model/contact.model';
+import {
+  Contact,
+  ContactsResponse,
+} from '@station/core/data-access/contacts/model/contact.model';
 import { CONTACTS_URL } from '@station/core/data-access/contacts/contacts-api.service';
 import { NearbyStations } from './nearby-stations';
 
@@ -49,9 +52,14 @@ describe('NearbyStations', () => {
     httpMock.verify();
   });
 
-  /** Answers the card's one request, then waits for the render it triggers. */
+  /**
+   * Answers the card's one request, then waits for the render it triggers.
+   * Flushes the wire payload — the `items` envelope and all — because here the
+   * spec stands in for the backend; the component still only ever sees the
+   * unwrapped `Contact[]` the service hands it.
+   */
   async function respondWith(contacts: Contact[]): Promise<void> {
-    httpMock.expectOne(CONTACTS_URL).flush(contacts);
+    httpMock.expectOne(CONTACTS_URL).flush({ items: contacts } satisfies ContactsResponse);
     await fixture.whenStable();
   }
 
