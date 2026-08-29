@@ -1,0 +1,156 @@
+/* ============================================================
+   STATION STATE — CRT readout
+   ------------------------------------------------------------
+   The mock gives this instrument markup but no CSS: its
+   `styles.css` was never handed over, and the inline <style>
+   defines only the other two instruments' screens. So the
+   screen here is built from the one screen the mock does
+   define — `.v-screen`, used by the heatmap and the equalizer —
+   with its gradient, inset shadows and scanline overlay copied
+   value for value. Three dark screens sitting side by side have
+   to be the same dark.
+
+   Those values are literals rather than tokens because the mock
+   states them as literals and no token was ever derived for the
+   screen navy. Everything drawn in the palette proper uses its
+   token.
+   ============================================================ */
+/* A host has no display of its own; without one this instrument would be a
+   flex item sized by its content inside the plate's `.body`. */
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 0.56rem;
+  width: 100%;
+}
+.crt-screen {
+  position: relative;
+  overflow: hidden;
+  padding: 1.13rem 1.25rem;
+  border-radius: 0.88rem;
+  background: radial-gradient(ellipse at 50% 45%, #0e2030, #050d18 78%);
+  box-shadow:
+    inset 0 0 0 2px #0a141f,
+    inset 0 0 26px rgba(0, 0, 0, 0.7),
+    inset 0 0 4px rgba(136, 174, 161, 0.18);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.81rem;
+  line-height: 1.85;
+}
+/* The scanlines, laid over everything and catching no clicks. */
+.crt-screen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.16) 0 1px, transparent 1px 3px);
+  opacity: 0.5;
+}
+.line {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  /* The project name is the one value that can outgrow the frame; it wraps
+     under its own key rather than being cut off, since a truncated repo name
+     is the value on this screen you can least afford to lose. */
+  overflow-wrap: break-word;
+}
+/* The prompt is punctuation the screen prints, not something the station
+   reports, so it is drawn rather than bound. */
+.line::before {
+  content: '> ';
+  color: var(--cream);
+  opacity: 0.55;
+}
+.k {
+  color: var(--cream);
+}
+/* Every value the station reports is amber, so what it says is separable at a
+   glance from the screen's own furniture. */
+.v {
+  color: var(--mustard);
+}
+/* Angular drops whitespace-only text nodes between elements, so the space
+   between a key and its value has to be drawn. One character wide, which in a
+   monospace screen is exactly the space it replaces. */
+.k + .v {
+  margin-left: 1ch;
+}
+.blink {
+  animation: crt-blink 1.1s steps(1) infinite;
+}
+@keyframes crt-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blink {
+    animation: none;
+  }
+}
+/* Printed on the screen rather than replacing it: a readout reporting its own
+   silence is still doing its job, where an unlit screen and a broken one look
+   the same. Wording matches the contact card and the gauge so every failure on
+   the page reads as one system. */
+.signal-lost {
+  color: var(--coral-light);
+  letter-spacing: 0.22em;
+}
+.crt-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.63rem;
+  padding: 0 0.13rem;
+}
+.knob {
+  position: relative;
+  width: 1.63rem;
+  height: 1.63rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 28%, var(--cream-2), var(--cream-3) 62%, #b8ac92);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.22),
+    0 1px 2px rgba(0, 0, 0, 0.2);
+}
+/* The slot, so a turned knob reads as turned. */
+.knob::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 2px;
+  height: 0.63rem;
+  border-radius: 1px;
+  background: var(--ink);
+  transform: translate(-50%, -50%) rotate(-24deg);
+  transform-origin: 50% 50%;
+}
+.knob.turned::after {
+  transform: translate(-50%, -50%) rotate(32deg);
+}
+/* Filled lamps, not outlined ones: on the console they read as lit buttons,
+   which is why their labels are dark rather than the panel's grey. */
+.btn-led {
+  padding: 0.44rem 0.75rem;
+  border-radius: 0.19rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--ink);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.18),
+    0 1px 2px rgba(0, 0, 0, 0.18);
+}
+.btn-led.green {
+  background: var(--sage);
+}
+.btn-led.amber {
+  background: var(--mustard);
+}

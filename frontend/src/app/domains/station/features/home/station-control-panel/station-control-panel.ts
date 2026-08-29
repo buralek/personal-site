@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 
 import { AvailabilityGauge } from './availability-gauge/availability-gauge';
+import { StationStateCrt } from './station-state-crt/station-state-crt';
 
 /**
  * The station's control panel: a console plate below the status strip holding
@@ -19,7 +20,7 @@ import { AvailabilityGauge } from './availability-gauge/availability-gauge';
  */
 @Component({
   selector: 'app-station-control-panel',
-  imports: [AvailabilityGauge],
+  imports: [AvailabilityGauge, StationStateCrt],
   templateUrl: './station-control-panel.html',
   styleUrl: './station-control-panel.css',
 })

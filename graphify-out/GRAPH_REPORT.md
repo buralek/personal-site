@@ -1,16 +1,16 @@
 # Graph Report - personal-site  (2026-08-29)
 
 ## Corpus Check
-- 131 files · ~53,252 words
+- 133 files · ~54,050 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 913 nodes · 995 edges · 66 communities (52 shown, 14 thin omitted)
+- 918 nodes · 1009 edges · 66 communities (52 shown, 14 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `909b68a8`
+- Built from commit: `6d25ef78`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -247,7 +247,7 @@ Nodes (11): Angular Material — Patterns, Buttons, Cards & Chips, Dialog, Form 
 
 ### Community 40 - "Community 40"
 Cohesion: 0.12
-Nodes (13): AvailabilityGauge, needleAngle(), needleRotation(), ControlPanelsApiService, mockControlPanelsInterceptor(), MOCK_CONTROL_PANELS, AvailabilityLevel, AvailabilityPanel (+5 more)
+Nodes (14): AvailabilityGauge, needleAngle(), needleRotation(), ControlPanelsApiService, mockControlPanelsInterceptor(), MOCK_CONTROL_PANELS, AvailabilityLevel, AvailabilityPanel (+6 more)
 
 ### Community 41 - "Community 41"
 Cohesion: 0.25
@@ -282,7 +282,7 @@ Cohesion: 0.33
 Nodes (5): angular, { defineConfig }, eslint, prettierConfig, tseslint
 
 ### Community 55 - "Community 55"
-Cohesion: 0.11
+Cohesion: 0.10
 Nodes (15): App, appConfig, routes, App Component Tests, Angular Standalone Component with Signals, ContactsApiService, Footer, Header (+7 more)
 
 ### Community 56 - "Community 56"
@@ -314,7 +314,7 @@ Cohesion: 0.29
 Nodes (6): It binds the frontend too, not just the backend, Naming: the case depends on the position, Naming: what decides the URL itself, No project-level adaptations have been adopted, REST API Design, The shape this repo serves
 
 ## Knowledge Gaps
-- **514 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+509 more)
+- **513 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+508 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -328,7 +328,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `inject() Function (DI)` connect `Community 36` to `Angular Routing & Resolvers`?**
   _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _519 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _518 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.05094130675526024 - nodes in this community are weakly interconnected._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**

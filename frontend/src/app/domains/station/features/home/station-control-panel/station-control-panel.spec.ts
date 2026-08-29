@@ -92,7 +92,8 @@ describe('StationControlPanel', () => {
     await respond();
 
     expect(labels()).toEqual(LABELS);
-    expect(el.querySelectorAll('.inst .screws span').length).toBe(LABELS.length * 2);
+    // Four to a frame, one at each corner.
+    expect(el.querySelectorAll('.inst .screws span').length).toBe(LABELS.length * 4);
   });
 
   it('shows the gauge in the first frame reading the same request', async () => {
@@ -110,9 +111,9 @@ describe('StationControlPanel', () => {
   it('leaves the frames that have no instrument yet empty', async () => {
     await respond();
 
-    // The three that have no component yet draw as empty frames rather than
+    // The two that have no component yet draw as empty frames rather than
     // reserving space with placeholder text.
-    const empty = Array.from(el.querySelectorAll('.inst')).slice(1);
+    const empty = Array.from(el.querySelectorAll('.inst')).slice(2);
 
     empty.forEach((inst) => {
       expect(inst.querySelector('.body')?.textContent?.trim()).toBe('');
@@ -126,6 +127,7 @@ describe('StationControlPanel', () => {
     // nothing to report and decides for itself how to sit empty, so the plate
     // never changes shape when the response arrives.
     expect(el.querySelector('app-availability-gauge')).toBeTruthy();
+    expect(el.querySelector('app-station-state-crt')).toBeTruthy();
   });
 
   it('keeps its whole chassis when the endpoint fails', async () => {

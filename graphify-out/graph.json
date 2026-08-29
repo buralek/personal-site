@@ -1341,7 +1341,7 @@
       "source_file": "frontend/src/app/core/config/api.ts",
       "source_location": "L1",
       "id": "config_api",
-      "community": 40,
+      "community": 55,
       "norm_label": "api.ts"
     },
     {
@@ -1852,10 +1852,55 @@
       "label": "StationControlPanel",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
-      "source_location": "L26",
+      "source_location": "L27",
       "id": "station_control_panel_station_control_panel_stationcontrolpanel",
       "community": 40,
       "norm_label": "stationcontrolpanel"
+    },
+    {
+      "label": "station-state-crt.spec.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L1",
+      "id": "station_state_crt_station_state_crt_spec",
+      "community": 40,
+      "norm_label": "station-state-crt.spec.ts"
+    },
+    {
+      "label": "show()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L55",
+      "id": "station_state_crt_station_state_crt_spec_show",
+      "community": 40,
+      "norm_label": "show()"
+    },
+    {
+      "label": "textsOf()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L60",
+      "id": "station_state_crt_station_state_crt_spec_textsof",
+      "community": 40,
+      "norm_label": "textsof()"
+    },
+    {
+      "label": "station-state-crt.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.ts",
+      "source_location": "L1",
+      "id": "station_state_crt_station_state_crt",
+      "community": 40,
+      "norm_label": "station-state-crt.ts"
+    },
+    {
+      "label": "StationStateCrt",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.ts",
+      "source_location": "L23",
+      "id": "station_state_crt_station_state_crt_stationstatecrt",
+      "community": 40,
+      "norm_label": "stationstatecrt"
     },
     {
       "label": "projects.spec.ts",
@@ -10864,6 +10909,28 @@
       "target": "control_panels_control_panels_api_service"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt",
+      "target": "control_panels_control_panels_api_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt_spec",
+      "target": "control_panels_control_panels_api_service",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -10895,6 +10962,28 @@
       "confidence_score": 1.0,
       "source": "station_control_panel_station_control_panel",
       "target": "control_panels_control_panels_api_service_controlpanelsapiservice"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt",
+      "target": "control_panels_control_panels_api_service_controlpanelsapiservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt_spec",
+      "target": "control_panels_control_panels_api_service_controlpanelsapiservice",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -11086,6 +11175,17 @@
       "target": "model_control_panel_model"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt_spec",
+      "target": "model_control_panel_model",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -11111,6 +11211,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt_spec",
+      "target": "model_control_panel_model_stationstatepanel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
@@ -11128,6 +11239,17 @@
       "confidence_score": 1.0,
       "source": "station_control_panel_station_control_panel_spec",
       "target": "model_control_panel_model_controlpanelsresponse"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt_spec",
+      "target": "model_control_panel_model_controlpanelsresponse",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -11620,9 +11742,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "availability_gauge_availability_gauge_spec",
-      "target": "availability_gauge_availability_gauge_spec_needlerotation",
-      "confidence_score": 1.0
+      "target": "availability_gauge_availability_gauge_spec_needlerotation"
     },
     {
       "relation": "contains",
@@ -11661,9 +11783,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "availability_gauge_availability_gauge_spec_needleangle",
-      "target": "availability_gauge_availability_gauge_spec_needlerotation",
-      "confidence_score": 1.0
+      "target": "availability_gauge_availability_gauge_spec_needlerotation"
     },
     {
       "relation": "contains",
@@ -11758,6 +11880,80 @@
       "confidence_score": 1.0,
       "source": "station_control_panel_station_control_panel",
       "target": "station_control_panel_station_control_panel_stationcontrolpanel"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "station_control_panel_station_control_panel",
+      "target": "station_state_crt_station_state_crt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "station_control_panel_station_control_panel",
+      "target": "station_state_crt_station_state_crt_stationstatecrt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt_spec",
+      "target": "station_state_crt_station_state_crt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt_spec",
+      "target": "station_state_crt_station_state_crt_spec_show",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt_spec",
+      "target": "station_state_crt_station_state_crt_spec_textsof",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.spec.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt_spec",
+      "target": "station_state_crt_station_state_crt_stationstatecrt",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-state-crt/station-state-crt.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "station_state_crt_station_state_crt",
+      "target": "station_state_crt_station_state_crt_stationstatecrt",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -19237,5 +19433,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "909b68a81a402583c7aaebcc34fbb6be631f6444"
+  "built_at_commit": "6d25ef785f12c9a634e701a204770b45b72f10a8"
 }
