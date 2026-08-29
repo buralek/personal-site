@@ -4,10 +4,11 @@ import backgroundSprite from '@station/shared/components/building/assets/scene-b
 import { Building } from '@station/shared/components/building/building';
 import { HOME_BUILDINGS, HOME_SCENE } from './home-buildings';
 import { NearbyStations } from './nearby-stations/nearby-stations';
+import { StationControlPanel } from './station-control-panel/station-control-panel';
 
 @Component({
   selector: 'app-home',
-  imports: [Building, NearbyStations],
+  imports: [Building, NearbyStations, StationControlPanel],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
