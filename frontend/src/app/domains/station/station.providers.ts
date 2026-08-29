@@ -1,7 +1,7 @@
 import { HttpInterceptorFn } from '@angular/common/http';
-import { isDevMode } from '@angular/core';
 
 import { mockContactsInterceptor } from './core/data-access/contacts/mock/mock-contacts.interceptor';
+import { mockControlPanelsInterceptor } from './core/data-access/control-panels/mock/mock-control-panels.interceptor';
 
 /**
  * What the station domain contributes to the app's HTTP pipeline.
@@ -12,11 +12,18 @@ import { mockContactsInterceptor } from './core/data-access/contacts/mock/mock-c
  * either way: `app.config.ts` names the domain, never a file inside it, so
  * adding a domain touches one line instead of growing an import list.
  *
- * Development-only. A production build registers nothing here, so the same
- * `HttpClient` calls the real contacts' endpoint. Nothing else is faked —
- * requests to routes the backend doesn't serve yet must keep failing, so their
- * error states stay honest.
+ * Registered unconditionally, not behind `isDevMode()`. What decides whether a
+ * mock answers is whether the backend serves that route yet, and that is not
+ * the same question as which build is running: the site is deployed ahead of
+ * its API, so a production build gated off would render SIGNAL LOST where a
+ * reader should see a station. Each entry is deleted with its `mock/` folder in
+ * the same change that points the app at the real route — that deletion is the
+ * whole frontend cost of the endpoint going live.
+ *
+ * Nothing else is faked. A route with no mock here must keep failing, so its
+ * error state stays honest.
  */
-export const stationInterceptors: HttpInterceptorFn[] = isDevMode()
-  ? [mockContactsInterceptor]
-  : [];
+export const stationInterceptors: HttpInterceptorFn[] = [
+  mockContactsInterceptor,
+  mockControlPanelsInterceptor,
+];
