@@ -57,14 +57,15 @@ covered by 129. Write them kebab-case anyway — `{project-id}`, not
   [135](https://opensource.zalando.com/restful-api-guidelines/#135) SHOULD.
   Resources sit at the root of their host, and the base path belongs to the
   OpenAPI `servers` object rather than to any resource path.
-- **Collections are plural, and a singleton is a collection of one** —
+- **Collection names are plural** —
   [134](https://opensource.zalando.com/restful-api-guidelines/#134) **MUST**.
-  A single-instance resource is served as a one-element collection with
-  `minItems` = `maxItems` = 1, never as a bare object.
+  Plural even when the resource holds exactly one thing.
 - **Every payload is an object, never an array** —
   [110](https://opensource.zalando.com/restful-api-guidelines/#110) **MUST**.
-  Collections are `{ "items": [ … ] }`, which is what lets one grow a cursor
-  or a total later without breaking its clients.
+  A collection is `{ "items": [ … ] }`, which is what lets one grow a cursor
+  or a total later without breaking its clients. A single-instance resource is
+  its own representation at the top level — its fields, no wrapper — not a
+  one-element array; see the deviation below.
 
 ## The shape this repo serves
 
@@ -78,7 +79,7 @@ origin cannot answer a single path with both `index.html` and JSON.
 | `https://api.buralek.site` | every resource, at root   |
 
 ```
-GET /control-panels            { "items": [ … ] }   one item
+GET /control-panels            { "availability": { … }, … }   singleton
 GET /contacts                  { "items": [ … ] }
 GET /hobbies                   { "items": [ … ] }
 GET /projects                  { "items": [ … ] }   station-owned summaries
@@ -104,7 +105,29 @@ follow". If a guideline turns out to be wrong for this project, the deviation
 gets written **here**, with its reason, in the same change that takes it —
 never left implicit in code.
 
-One deviation stands.
+Two deviations stand.
+
+**No one-element collections.**
+[134](https://opensource.zalando.com/restful-api-guidelines/#134)'s second
+sentence requires a *resource singleton* to be "modeled as a collection with
+cardinality 1 including definition of `maxItems` = `minItems` = 1 for the
+returned `array` structure". A singleton is served here as its own
+representation at the top level instead:
+
+```
+GET /control-panels   →   { "availability": { … }, "station_state": { … }, … }
+```
+
+The array-of-one buys one thing: room to reach N without a breaking change.
+Nothing served as a singleton here is headed for N — one station has one
+control panel — so the array would be a permanently empty degree of freedom,
+paid for on every read by an `items[0]` that is typed `undefined` where the
+contract says it cannot be. Nor is a named wrapper property any better: it
+costs the same unwrap to buy the same unwanted room. 110 still holds — the top
+level is an object, so a field can still be added — and so does 134's first
+sentence: the path stays `/control-panels`, plural.
+
+**One host for every service.**
 [224](https://opensource.zalando.com/restful-api-guidelines/#224) names each
 API's host for its function (`shipment-orders.zalandoapis.com`).
 `api.buralek.site` fronts every service here, so no functional name would be
