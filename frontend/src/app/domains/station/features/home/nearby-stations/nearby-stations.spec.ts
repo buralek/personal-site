@@ -2,10 +2,7 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import {
-  Contact,
-  ContactsResponse,
-} from '@station/core/data-access/contacts/model/contact.model';
+import { Contact, ContactsResponse } from '@station/core/data-access/contacts/model/contact.model';
 import { CONTACTS_URL } from '@station/core/data-access/contacts/contacts-api.service';
 import { NearbyStations } from './nearby-stations';
 
