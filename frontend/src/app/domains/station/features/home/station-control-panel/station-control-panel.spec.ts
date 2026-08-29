@@ -86,29 +86,56 @@ describe('StationControlPanel', () => {
     httpMock.expectOne(CONTROL_PANELS_URL);
 
     expect(labels()).toEqual(LABELS);
-    expect(el.querySelector('.panel-lost')).toBeNull();
   });
 
-  it('keeps the frames, their screws and empty bodies once the readings land', async () => {
+  it('keeps the frames and their screws once the readings land', async () => {
     await respond();
 
     expect(labels()).toEqual(LABELS);
     expect(el.querySelectorAll('.inst .screws span').length).toBe(LABELS.length * 2);
-    // The instruments themselves arrive one at a time; until then every body
-    // is an empty frame.
-    Array.from(el.querySelectorAll('.inst .body')).forEach((body) => {
-      expect(body.textContent?.trim()).toBe('');
-    });
-    expect(el.querySelector('.panel-lost')).toBeNull();
   });
 
-  it('reports a lost signal once for the whole panel when the endpoint fails', async () => {
+  it('shows the gauge in the first frame reading the same request', async () => {
+    await respond();
+
+    // The plate binds nothing to the gauge — both read the same root service —
+    // so this is the assertion that the two are looking at one request. What
+    // the gauge draws with it is the gauge's own spec to assert.
+    const gauge = el.querySelector('.inst .body app-availability-gauge');
+
+    expect(gauge).toBeTruthy();
+    expect(gauge?.textContent).toContain('OPEN · 12%');
+  });
+
+  it('leaves the frames that have no instrument yet empty', async () => {
+    await respond();
+
+    // The three that have no component yet draw as empty frames rather than
+    // reserving space with placeholder text.
+    const empty = Array.from(el.querySelectorAll('.inst')).slice(1);
+
+    empty.forEach((inst) => {
+      expect(inst.querySelector('.body')?.textContent?.trim()).toBe('');
+    });
+  });
+
+  it('mounts its instruments before the readings land', () => {
+    httpMock.expectOne(CONTROL_PANELS_URL);
+
+    // An instrument is furniture like the frame around it: it is mounted with
+    // nothing to report and decides for itself how to sit empty, so the plate
+    // never changes shape when the response arrives.
+    expect(el.querySelector('app-availability-gauge')).toBeTruthy();
+  });
+
+  it('keeps its whole chassis when the endpoint fails', async () => {
     await fail();
 
-    expect(el.querySelectorAll('.panel-lost').length).toBe(1);
-    expect(el.querySelector('.panel-lost')?.textContent).toContain('SIGNAL LOST');
-    expect(el.querySelectorAll('.inst').length).toBe(0);
-    // The plate stays put — a failed fetch must not collapse the console.
+    // A failed fetch must not collapse the console. The plate says nothing
+    // about the failure itself: each instrument reports its own, because what
+    // an instrument shows with no reading is the instrument's to decide.
     expect(el.querySelector('.panel-head .title')).toBeTruthy();
+    expect(labels()).toEqual(LABELS);
+    expect(el.querySelector('app-availability-gauge')).toBeTruthy();
   });
 });

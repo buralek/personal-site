@@ -1,33 +1,26 @@
-import { Component, computed, inject } from '@angular/core';
+import { Component } from '@angular/core';
 
-import { ControlPanelsApiService } from '@station/core/data-access/control-panels/control-panels-api.service';
+import { AvailabilityGauge } from './availability-gauge/availability-gauge';
 
 /**
  * The station's control panel: a console plate below the status strip holding
  * four instruments.
  *
- * This component owns the panel's one request. No instrument fetches anything
- * of its own — the four are views of a single moment, and four calls could
- * show four different moments side by side — so each instrument takes its
- * reading as an input from here.
+ * Chassis only. It binds nothing to its instruments and reads no data of its
+ * own — each instrument takes its slice off the shared service and decides for
+ * itself what to draw when there is none, because a dial, a readout and a heat
+ * grid each sit empty differently. All four read one `httpResource` on one
+ * root singleton, so they remain four views of a single moment rather than
+ * four requests that could disagree.
  *
- * The chassis is furniture: the plate, its head and the four framed boxes draw
- * while the request is in flight, and only the bodies fill when it lands. That
- * is what keeps the page from reflowing under the reader as data arrives.
+ * Everything here is furniture: the plate, its head and the four framed boxes
+ * draw before any reading lands, so the page does not reflow under the reader
+ * when one arrives.
  */
 @Component({
   selector: 'app-station-control-panel',
+  imports: [AvailabilityGauge],
   templateUrl: './station-control-panel.html',
   styleUrl: './station-control-panel.css',
 })
-export class StationControlPanel {
-  private readonly controlPanelsService = inject(ControlPanelsApiService);
-
-  /**
-   * Rendered once for the whole panel rather than once per instrument: the
-   * four share a request, so they can only ever fail together.
-   */
-  protected readonly failed = computed(
-    () => this.controlPanelsService.resource.error() !== undefined,
-  );
-}
+export class StationControlPanel {}

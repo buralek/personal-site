@@ -115,17 +115,3 @@
   padding-top: 0.75rem;
   border-top: 1px dashed rgba(0, 0, 0, 0.15);
 }
-/* Shown when the control-panel endpoint can't be reached. Wording and
-   treatment match the contact card's failure state so the two read as one
-   system — the darker coral because this one sits on beige, not on night sky.
-   The padding is what keeps the plate its own shape when it has nothing to
-   show. */
-.panel-lost {
-  margin: 0;
-  padding: 3.5rem 0;
-  text-align: center;
-  font-family: 'Space Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.28em;
-  color: var(--coral-dark);
-}

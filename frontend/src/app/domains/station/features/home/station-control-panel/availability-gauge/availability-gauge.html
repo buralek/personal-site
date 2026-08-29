@@ -1,0 +1,20 @@
+<div class="gauge">
+  @if (availability(); as reading) {
+    <!-- Decorative: the reading below states everything the dial shows. -->
+    <div class="dial" aria-hidden="true">
+      <img class="face" [src]="dial" alt="" />
+      <img class="needle" [src]="needle" alt="" [style.transform]="needleRotation()" />
+
+      <span class="zone-name open">OPEN</span>
+      <span class="zone-name soon">SOON</span>
+      <span class="zone-name busy">BUSY</span>
+    </div>
+
+    <div class="reading">{{ reading.level }} &middot; {{ reading.percent }}%</div>
+  } @else {
+    <!-- No reading means nothing honest to draw: a dial with no needle still
+         claims a working instrument, and a needle parked at a default claims a
+         measurement the station never made. -->
+    <p class="signal-lost">SIGNAL LOST</p>
+  }
+</div>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Drawn in the dial's own 200x140 box, pointing straight up, so overlaying
+       the two registers them exactly and the needle's rotation is the only
+       difference between them.
+
+       The pivot cap belongs to this file rather than the dial's: the mock
+       draws it over the needle's tail, and only a sprite above the needle can
+       do that. It sits on the centre of rotation, so turning it is invisible. -->
+  <line x1="100" y1="110" x2="100" y2="42" stroke="#000000" stroke-width="3" stroke-linecap="round" />
+  <polygon points="100,40 96,50 104,50" fill="#000000" />
+  <circle cx="100" cy="110" r="8" fill="#000000" />
+  <circle cx="100" cy="110" r="3" fill="#d9a847" />
+</svg>

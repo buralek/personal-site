@@ -4,36 +4,34 @@
     <div class="stamp">SER. 1991-A</div>
   </div>
 
-  @if (failed()) {
-    <p class="panel-lost">SIGNAL LOST</p>
-  } @else {
-    <!-- Drawn while the request is in flight too: the four frames are fixed
-         furniture and must not pop in when the readings land. Only the bodies
-         fill. -->
-    <div class="panel-grid">
-      <div class="inst">
-        <div class="screws"><span></span><span></span></div>
-        <div class="body"></div>
-        <div class="label">AVAILABILITY</div>
+  <!-- Drawn before any reading lands: the four frames are fixed furniture and
+       must not pop in. Each instrument fills its own body, and says its own
+       piece when it has nothing to show. -->
+  <div class="panel-grid">
+    <div class="inst">
+      <div class="screws"><span></span><span></span></div>
+      <div class="body">
+        <app-availability-gauge />
       </div>
-
-      <div class="inst">
-        <div class="screws"><span></span><span></span></div>
-        <div class="body"></div>
-        <div class="label">STATION STATE</div>
-      </div>
-
-      <div class="inst">
-        <div class="screws"><span></span><span></span></div>
-        <div class="body"></div>
-        <div class="label">COMMITS &middot; 52W</div>
-      </div>
-
-      <div class="inst">
-        <div class="screws"><span></span><span></span></div>
-        <div class="body"></div>
-        <div class="label">STACK &middot; LEVELS</div>
-      </div>
+      <div class="label">AVAILABILITY</div>
     </div>
-  }
+
+    <div class="inst">
+      <div class="screws"><span></span><span></span></div>
+      <div class="body"></div>
+      <div class="label">STATION STATE</div>
+    </div>
+
+    <div class="inst">
+      <div class="screws"><span></span><span></span></div>
+      <div class="body"></div>
+      <div class="label">COMMITS &middot; 52W</div>
+    </div>
+
+    <div class="inst">
+      <div class="screws"><span></span><span></span></div>
+      <div class="body"></div>
+      <div class="label">STACK &middot; LEVELS</div>
+    </div>
+  </div>
 </section>
