@@ -1,7 +1,11 @@
 <div class="crt-screen">
   @if (stationState(); as reading) {
-    <p class="line"><span class="k">project</span><span class="v">{{ reading.project }}</span></p>
-    <p class="line"><span class="k">branch</span><span class="v">{{ reading.branch }}</span></p>
+    <p class="line">
+      <span class="k">project</span><span class="v">{{ reading.project }}</span>
+    </p>
+    <p class="line">
+      <span class="k">branch</span><span class="v">{{ reading.branch }}</span>
+    </p>
     <p class="line">
       <span class="k">commits</span>
       <span class="v">+{{ reading.commits_this_week }} this week</span>

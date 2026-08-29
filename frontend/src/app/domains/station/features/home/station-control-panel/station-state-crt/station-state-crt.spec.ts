@@ -62,7 +62,7 @@ describe('StationStateCrt', () => {
     return nodes.map((node) => node.textContent?.trim() ?? '');
   }
 
-  it('prints every field the station reports, each on its key's line', async () => {
+  it('prints every field the station reports, each on its keys line', async () => {
     await show(READING);
 
     expect(textsOf('.k')).toEqual(['project', 'branch', 'commits', 'tests', 'status']);
