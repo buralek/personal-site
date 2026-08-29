@@ -49,9 +49,7 @@ export class AvailabilityGauge {
    * grid each sit empty differently, and nothing above them has an answer that
    * is right for all three.
    */
-  protected readonly availability = computed(
-    () => this.controlPanelsService.panel()?.availability,
-  );
+  protected readonly availability = computed(() => this.controlPanelsService.panel()?.availability);
 
   /**
    * The needle sprite's CSS rotation, or `null` while there is nothing to point
