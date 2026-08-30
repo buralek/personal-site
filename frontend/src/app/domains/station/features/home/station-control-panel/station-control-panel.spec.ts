@@ -28,7 +28,7 @@ describe('StationControlPanel', () => {
   };
 
   /** The four instrument frames, in the order the plate lays them out. */
-  const LABELS = ['AVAILABILITY', 'STATION STATE', 'COMMITS', 'STACK · LEVELS'];
+  const LABELS = ['AVAILABILITY', 'STATION STATE', 'COMMITS', 'STACK LEVELS'];
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
@@ -108,18 +108,6 @@ describe('StationControlPanel', () => {
     expect(gauge?.textContent).toContain('OPEN · 12%');
   });
 
-  it('leaves the frames that have no instrument yet empty', async () => {
-    await respond();
-
-    // The one that has no component yet draws as an empty frame rather than
-    // reserving space with placeholder text.
-    const empty = Array.from(el.querySelectorAll('.inst')).slice(3);
-
-    empty.forEach((inst) => {
-      expect(inst.querySelector('.body')?.textContent?.trim()).toBe('');
-    });
-  });
-
   it('mounts its instruments before the readings land', () => {
     httpMock.expectOne(CONTROL_PANELS_URL);
 
@@ -129,6 +117,17 @@ describe('StationControlPanel', () => {
     expect(el.querySelector('app-availability-gauge')).toBeTruthy();
     expect(el.querySelector('app-station-state-crt')).toBeTruthy();
     expect(el.querySelector('app-commit-activity-heatmap')).toBeTruthy();
+    expect(el.querySelector('app-stack-levels-eq')).toBeTruthy();
+  });
+
+  it('fills every frame it draws', async () => {
+    await respond();
+
+    // The plate is complete: no frame is left as an empty box, which is what
+    // would show if an instrument were built and never mounted.
+    Array.from(el.querySelectorAll('.inst .body')).forEach((body) => {
+      expect(body.childElementCount).toBeGreaterThan(0);
+    });
   });
 
   it('keeps its whole chassis when the endpoint fails', async () => {

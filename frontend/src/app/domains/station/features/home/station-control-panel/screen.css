@@ -39,3 +39,28 @@
   position: relative;
   z-index: 1;
 }
+/* The header and footer rows a screen prints around whatever it shows. */
+.hd,
+.ft {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.ft {
+  opacity: 0.72;
+}
+.hd b {
+  color: var(--mustard);
+  font-weight: 700;
+}
+/* What a screen prints when it has no reading. Placement is each instrument's
+   own — a readout prints it in its own left-aligned line, a screen with a
+   figure in the middle centres it — but the words and their treatment are the
+   screen's, and match the contact card so every failure on the page reads as
+   one system. */
+.signal-lost {
+  margin: 0;
+  color: var(--coral-light);
+  letter-spacing: 0.28em;
+}

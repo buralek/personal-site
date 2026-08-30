@@ -73,11 +73,3 @@
     animation: none;
   }
 }
-/* Printed on the screen rather than replacing it: a readout reporting its own
-   silence is still doing its job, where an unlit screen and a broken one look
-   the same. Wording matches the contact card and the gauge so every failure on
-   the page reads as one system. */
-.signal-lost {
-  color: var(--coral-light);
-  letter-spacing: 0.22em;
-}

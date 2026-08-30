@@ -32,20 +32,6 @@
   letter-spacing: 0.22em;
   color: var(--sage);
 }
-.hd,
-.ft {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-}
-.ft {
-  opacity: 0.72;
-}
-.hd b {
-  color: var(--mustard);
-  font-weight: 700;
-}
 /* Flex rather than grid, per the project's layout rule. `flex-wrap` has no
    notion of a column count, so the count is restated as an explicit basis:
    each cell takes an equal share of the row once the gaps between them are
@@ -73,13 +59,9 @@
   border-radius: 2px;
   background: var(--sage);
 }
-/* Printed on the screen rather than replacing it, as on the readout beside
-   this one. Wording matches the contact card and the gauge so every failure on
-   the page reads as one system. */
+/* Centred, unlike the readout's, because this screen shows a figure in the
+   middle rather than lines printed from the top. */
 .signal-lost {
-  margin: 0;
   padding: 2rem 0;
   text-align: center;
-  color: var(--coral-light);
-  letter-spacing: 0.28em;
 }

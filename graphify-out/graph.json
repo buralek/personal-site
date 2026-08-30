@@ -1861,10 +1861,55 @@
       "label": "CommitActivityHeatmap",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/commit-activity-heatmap/commit-activity-heatmap.ts",
-      "source_location": "L49",
+      "source_location": "L36",
       "id": "commit_activity_heatmap_commit_activity_heatmap_commitactivityheatmap",
       "community": 40,
       "norm_label": "commitactivityheatmap"
+    },
+    {
+      "label": "stack-levels-eq.spec.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L1",
+      "id": "stack_levels_eq_stack_levels_eq_spec",
+      "community": 40,
+      "norm_label": "stack-levels-eq.spec.ts"
+    },
+    {
+      "label": "show()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L61",
+      "id": "stack_levels_eq_stack_levels_eq_spec_show",
+      "community": 40,
+      "norm_label": "show()"
+    },
+    {
+      "label": "columns()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L66",
+      "id": "stack_levels_eq_stack_levels_eq_spec_columns",
+      "community": 40,
+      "norm_label": "columns()"
+    },
+    {
+      "label": "stack-levels-eq.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.ts",
+      "source_location": "L1",
+      "id": "stack_levels_eq_stack_levels_eq",
+      "community": 40,
+      "norm_label": "stack-levels-eq.ts"
+    },
+    {
+      "label": "StackLevelsEq",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.ts",
+      "source_location": "L23",
+      "id": "stack_levels_eq_stack_levels_eq_stacklevelseq",
+      "community": 40,
+      "norm_label": "stacklevelseq"
     },
     {
       "label": "station-control-panel.spec.ts",
@@ -1915,7 +1960,7 @@
       "label": "StationControlPanel",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
-      "source_location": "L28",
+      "source_location": "L29",
       "id": "station_control_panel_station_control_panel_stationcontrolpanel",
       "community": 40,
       "norm_label": "stationcontrolpanel"
@@ -5850,7 +5895,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L1",
       "id": "references_reactive_forms",
-      "community": 11,
+      "community": 64,
       "norm_label": "reactive-forms.md"
     },
     {
@@ -5859,7 +5904,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L1",
       "id": "references_reactive_forms_reactive_forms",
-      "community": 11,
+      "community": 66,
       "norm_label": "reactive forms"
     },
     {
@@ -5868,7 +5913,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L5",
       "id": "references_reactive_forms_core_classes",
-      "community": 11,
+      "community": 66,
       "norm_label": "core classes"
     },
     {
@@ -5877,7 +5922,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L14",
       "id": "references_reactive_forms_setup",
-      "community": 11,
+      "community": 66,
       "norm_label": "setup"
     },
     {
@@ -5886,7 +5931,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L47",
       "id": "references_reactive_forms_template_binding",
-      "community": 11,
+      "community": 66,
       "norm_label": "template binding"
     },
     {
@@ -5895,7 +5940,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L75",
       "id": "references_reactive_forms_accessing_controls",
-      "community": 11,
+      "community": 66,
       "norm_label": "accessing controls"
     },
     {
@@ -5904,7 +5949,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L85",
       "id": "references_reactive_forms_updating_values",
-      "community": 11,
+      "community": 66,
       "norm_label": "updating values"
     },
     {
@@ -5913,7 +5958,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L99",
       "id": "references_reactive_forms_unified_change_events",
-      "community": 11,
+      "community": 66,
       "norm_label": "unified change events"
     },
     {
@@ -5922,7 +5967,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L113",
       "id": "references_reactive_forms_manual_state_management",
-      "community": 11,
+      "community": 66,
       "norm_label": "manual state management"
     },
     {
@@ -5994,7 +6039,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L1",
       "id": "references_resource",
-      "community": 0,
+      "community": 62,
       "norm_label": "resource.md"
     },
     {
@@ -6003,7 +6048,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L1",
       "id": "references_resource_async_reactivity_with_resource",
-      "community": 0,
+      "community": 62,
       "norm_label": "async reactivity with `resource`"
     },
     {
@@ -6012,7 +6057,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L5",
       "id": "references_resource_basic_usage",
-      "community": 0,
+      "community": 62,
       "norm_label": "basic usage"
     },
     {
@@ -6021,7 +6066,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L42",
       "id": "references_resource_aborting_requests",
-      "community": 0,
+      "community": 62,
       "norm_label": "aborting requests"
     },
     {
@@ -6030,7 +6075,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L46",
       "id": "references_resource_reloading_data",
-      "community": 0,
+      "community": 62,
       "norm_label": "reloading data"
     },
     {
@@ -6039,7 +6084,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L54",
       "id": "references_resource_resource_status_signals",
-      "community": 0,
+      "community": 62,
       "norm_label": "resource status signals"
     },
     {
@@ -6048,7 +6093,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L64",
       "id": "references_resource_local_mutation",
-      "community": 0,
+      "community": 62,
       "norm_label": "local mutation"
     },
     {
@@ -6057,7 +6102,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L72",
       "id": "references_resource_reactive_data_fetching_with_httpresource",
-      "community": 0,
+      "community": 62,
       "norm_label": "reactive data fetching with `httpresource`"
     },
     {
@@ -6129,7 +6174,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards",
-      "community": 0,
+      "community": 65,
       "norm_label": "route-guards.md"
     },
     {
@@ -6138,7 +6183,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards_route_guards",
-      "community": 0,
+      "community": 70,
       "norm_label": "route guards"
     },
     {
@@ -6147,7 +6192,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L5",
       "id": "references_route_guards_types_of_guards",
-      "community": 0,
+      "community": 70,
       "norm_label": "types of guards"
     },
     {
@@ -6156,7 +6201,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L12",
       "id": "references_route_guards_creating_a_guard",
-      "community": 0,
+      "community": 70,
       "norm_label": "creating a guard"
     },
     {
@@ -6165,7 +6210,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L30",
       "id": "references_route_guards_applying_guards",
-      "community": 0,
+      "community": 70,
       "norm_label": "applying guards"
     },
     {
@@ -6174,7 +6219,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L44",
       "id": "references_route_guards_return_values",
-      "community": 0,
+      "community": 70,
       "norm_label": "return values"
     },
     {
@@ -6183,7 +6228,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L50",
       "id": "references_route_guards_security_note",
-      "community": 0,
+      "community": 70,
       "norm_label": "security note"
     },
     {
@@ -6192,7 +6237,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle",
-      "community": 0,
+      "community": 65,
       "norm_label": "router-lifecycle.md"
     },
     {
@@ -6201,7 +6246,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle_router_lifecycle_and_events",
-      "community": 0,
+      "community": 65,
       "norm_label": "router lifecycle and events"
     },
     {
@@ -6210,7 +6255,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L5",
       "id": "references_router_lifecycle_common_router_events_chronological",
-      "community": 0,
+      "community": 65,
       "norm_label": "common router events (chronological)"
     },
     {
@@ -6219,7 +6264,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L15",
       "id": "references_router_lifecycle_subscribing_to_events",
-      "community": 0,
+      "community": 65,
       "norm_label": "subscribing to events"
     },
     {
@@ -6228,7 +6273,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L33",
       "id": "references_router_lifecycle_debugging",
-      "community": 0,
+      "community": 65,
       "norm_label": "debugging"
     },
     {
@@ -6237,7 +6282,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L41",
       "id": "references_router_lifecycle_common_use_cases",
-      "community": 0,
+      "community": 65,
       "norm_label": "common use cases"
     },
     {
@@ -6705,7 +6750,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L1",
       "id": "references_signals_overview_angular_signals_overview",
-      "community": 0,
+      "community": 69,
       "norm_label": "angular signals overview"
     },
     {
@@ -6714,7 +6759,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L5",
       "id": "references_signals_overview_writable_signals_signal",
-      "community": 0,
+      "community": 69,
       "norm_label": "writable signals (`signal`)"
     },
     {
@@ -6723,7 +6768,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L25",
       "id": "references_signals_overview_exposing_as_readonly",
-      "community": 0,
+      "community": 69,
       "norm_label": "exposing as readonly"
     },
     {
@@ -6732,7 +6777,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L35",
       "id": "references_signals_overview_computed_signals_computed",
-      "community": 0,
+      "community": 69,
       "norm_label": "computed signals (`computed`)"
     },
     {
@@ -6741,7 +6786,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L52",
       "id": "references_signals_overview_reactive_contexts",
-      "community": 0,
+      "community": 69,
       "norm_label": "reactive contexts"
     },
     {
@@ -6750,7 +6795,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L63",
       "id": "references_signals_overview_untracked_reads_untracked",
-      "community": 0,
+      "community": 69,
       "norm_label": "untracked reads (`untracked`)"
     },
     {
@@ -6759,7 +6804,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L77",
       "id": "references_signals_overview_async_operations_in_reactive_contexts",
-      "community": 0,
+      "community": 69,
       "norm_label": "async operations in reactive contexts"
     },
     {
@@ -6849,7 +6894,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L1",
       "id": "references_template_driven_forms",
-      "community": 11,
+      "community": 64,
       "norm_label": "template-driven-forms.md"
     },
     {
@@ -7011,7 +7056,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L11",
       "id": "angular_skill_angular_how_to_approach_a_task",
-      "community": 0,
+      "community": 71,
       "norm_label": "angular \u2014 how to approach a task"
     },
     {
@@ -7020,7 +7065,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L13",
       "id": "angular_skill_1_consult_the_angular_developer_skill",
-      "community": 0,
+      "community": 71,
       "norm_label": "1. consult the angular developer skill"
     },
     {
@@ -7029,7 +7074,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L16",
       "id": "angular_skill_2_for_ui_components_use_the_angular_material_skill",
-      "community": 0,
+      "community": 71,
       "norm_label": "2. for ui components, use the angular material skill"
     },
     {
@@ -7038,7 +7083,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L19",
       "id": "angular_skill_3_build",
-      "community": 0,
+      "community": 71,
       "norm_label": "3. build"
     },
     {
@@ -8714,7 +8759,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 64,
       "norm_label": "formcontrol class",
       "id": "references_form_control"
     },
@@ -8727,7 +8772,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 64,
       "norm_label": "formgroup class",
       "id": "references_form_group"
     },
@@ -8740,7 +8785,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 64,
       "norm_label": "formbuilder / nonnullableformbuilder",
       "id": "references_form_builder"
     },
@@ -8818,7 +8863,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 0,
+      "community": 62,
       "norm_label": "httpresource() for httpclient integration",
       "id": "references_http_resource"
     },
@@ -8857,7 +8902,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 0,
+      "community": 65,
       "norm_label": "angular router navigation events",
       "id": "references_navigation_events"
     },
@@ -8896,7 +8941,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 64,
       "norm_label": "signal forms api (@angular/forms/signals)",
       "id": "references_signal_forms_api"
     },
@@ -8987,7 +9032,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 64,
       "norm_label": "ngmodel two-way binding directive",
       "id": "references_ng_model"
     },
@@ -9000,7 +9045,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 64,
       "norm_label": "ngform directive",
       "id": "references_ng_form"
     },
@@ -10975,6 +11020,28 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq",
+      "target": "control_panels_control_panels_api_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq_spec",
+      "target": "control_panels_control_panels_api_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
       "source_location": "L3",
       "weight": 1.0,
@@ -11058,6 +11125,28 @@
       "confidence_score": 1.0,
       "source": "commit_activity_heatmap_commit_activity_heatmap_spec",
       "target": "control_panels_control_panels_api_service_controlpanelsapiservice"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq",
+      "target": "control_panels_control_panels_api_service_controlpanelsapiservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq_spec",
+      "target": "control_panels_control_panels_api_service_controlpanelsapiservice",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -11285,6 +11374,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq_spec",
+      "target": "model_control_panel_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
@@ -11351,6 +11451,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq_spec",
+      "target": "model_control_panel_model_stackpanel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
@@ -11368,6 +11479,17 @@
       "confidence_score": 1.0,
       "source": "commit_activity_heatmap_commit_activity_heatmap_spec",
       "target": "model_control_panel_model_controlpanelsresponse"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq_spec",
+      "target": "model_control_panel_model_controlpanelsresponse",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -12052,6 +12174,80 @@
       "confidence_score": 1.0,
       "source": "station_control_panel_station_control_panel",
       "target": "commit_activity_heatmap_commit_activity_heatmap_commitactivityheatmap"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq_spec",
+      "target": "stack_levels_eq_stack_levels_eq",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq_spec",
+      "target": "stack_levels_eq_stack_levels_eq_spec_columns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq_spec",
+      "target": "stack_levels_eq_stack_levels_eq_spec_show",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.spec.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq_spec",
+      "target": "stack_levels_eq_stack_levels_eq_stacklevelseq",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/stack-levels-eq/stack-levels-eq.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "stack_levels_eq_stack_levels_eq",
+      "target": "stack_levels_eq_stack_levels_eq_stacklevelseq",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "station_control_panel_station_control_panel",
+      "target": "stack_levels_eq_stack_levels_eq",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "station_control_panel_station_control_panel",
+      "target": "stack_levels_eq_stack_levels_eq_stacklevelseq",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -19667,5 +19863,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "0ee120b805879b91aa13afc236ffdfa9502006dc"
+  "built_at_commit": "c6c154d4c5ea7acb118b758ec6c86721421397a8"
 }
