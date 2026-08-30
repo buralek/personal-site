@@ -26,7 +26,7 @@ describe('StationStateCrt', () => {
   /** The three readings this instrument never looks at. */
   const OTHER_INSTRUMENTS = {
     availability: { level: 'OPEN' as const, percent: 12 },
-    commit_activity: { weeks: 4, total: 21, streak_days: 2, heatmap: [0.1, 0.5, 1] },
+    commit_activity: { total: 21, heatmap: [0.1, 0.5, 1] },
     stack: { channels: [{ label: 'ADA', level: 55 }] },
   };
 
@@ -106,13 +106,13 @@ describe('StationStateCrt', () => {
   });
 
   it('keeps its screen and its controls whatever it has to report', async () => {
-    expect(el.querySelector('.crt-screen')).toBeTruthy();
-    expect(el.querySelectorAll('.crt-controls .knob').length).toBe(2);
+    expect(el.querySelector('.screen')).toBeTruthy();
+    expect(el.querySelectorAll('.controls .knob').length).toBe(2);
     expect(textsOf('.btn-led')).toEqual(['TUNE', 'SYNC']);
 
     await show(READING);
 
-    expect(el.querySelector('.crt-screen')).toBeTruthy();
-    expect(el.querySelectorAll('.crt-controls .knob').length).toBe(2);
+    expect(el.querySelector('.screen')).toBeTruthy();
+    expect(el.querySelectorAll('.controls .knob').length).toBe(2);
   });
 });

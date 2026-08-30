@@ -1,4 +1,4 @@
-<div class="crt-screen">
+<div class="screen">
   @if (stationState(); as reading) {
     <p class="line">
       <span class="k">project</span><span class="v">{{ reading.project }}</span>
@@ -29,7 +29,7 @@
 
 <!-- Decorative: knobs and lamps that carry nothing to read, so they stay put
      whatever the screen says. -->
-<div class="crt-controls" aria-hidden="true">
+<div class="controls" aria-hidden="true">
   <span class="knob"></span>
   <span class="knob turned"></span>
   <span class="btn-led green">TUNE</span>

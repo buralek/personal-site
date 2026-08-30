@@ -1,16 +1,16 @@
-# Graph Report - personal-site  (2026-08-29)
+# Graph Report - personal-site  (2026-08-30)
 
 ## Corpus Check
-- 133 files · ~54,050 words
+- 135 files · ~55,446 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 918 nodes · 1009 edges · 66 communities (52 shown, 14 thin omitted)
+- 925 nodes · 1025 edges · 65 communities (51 shown, 14 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6d25ef78`
+- Built from commit: `0ee120b8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -73,7 +73,6 @@
 - [[_COMMUNITY_Community 59|Community 59]]
 - [[_COMMUNITY_Community 60|Community 60]]
 - [[_COMMUNITY_Community 61|Community 61]]
-- [[_COMMUNITY_Community 62|Community 62]]
 - [[_COMMUNITY_Community 63|Community 63]]
 - [[_COMMUNITY_Community 67|Community 67]]
 - [[_COMMUNITY_Community 68|Community 68]]
@@ -119,7 +118,7 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (66 total, 14 thin omitted)
+## Communities (65 total, 14 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.05
@@ -246,8 +245,8 @@ Cohesion: 0.17
 Nodes (11): Angular Material — Patterns, Buttons, Cards & Chips, Dialog, Form fields, Navigation, Progress indicators, Setup (+3 more)
 
 ### Community 40 - "Community 40"
-Cohesion: 0.12
-Nodes (14): AvailabilityGauge, needleAngle(), needleRotation(), ControlPanelsApiService, mockControlPanelsInterceptor(), MOCK_CONTROL_PANELS, AvailabilityLevel, AvailabilityPanel (+6 more)
+Cohesion: 0.10
+Nodes (16): AvailabilityGauge, needleAngle(), needleRotation(), CommitActivityHeatmap, MONTHS, ControlPanelsApiService, mockControlPanelsInterceptor(), MOCK_CONTROL_PANELS (+8 more)
 
 ### Community 41 - "Community 41"
 Cohesion: 0.25
@@ -282,8 +281,8 @@ Cohesion: 0.33
 Nodes (5): angular, { defineConfig }, eslint, prettierConfig, tseslint
 
 ### Community 55 - "Community 55"
-Cohesion: 0.10
-Nodes (15): App, appConfig, routes, App Component Tests, Angular Standalone Component with Signals, ContactsApiService, Footer, Header (+7 more)
+Cohesion: 0.08
+Nodes (19): App, appConfig, routes, App Component Tests, BackendApplication, BackendApplicationTests, Angular Standalone Component with Signals, ContactsApiService (+11 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.33
@@ -296,10 +295,6 @@ Nodes (5): Constraints, `plan-v1.md` template, Procedure, Step file template, Wr
 ### Community 60 - "Community 60"
 Cohesion: 0.13
 Nodes (16): Composition root, `core/data-access/` mirrors the backend's URLs, `core/` — the full map, `core/` vs `shared/`: decide by instance count, Dependency direction, `domains/` — one folder per backend, Features stay flat, `features/` — the full map (+8 more)
-
-### Community 62 - "Community 62"
-Cohesion: 0.29
-Nodes (4): BackendApplication, BackendApplicationTests, String, Test
 
 ### Community 63 - "Community 63"
 Cohesion: 0.22

@@ -23,7 +23,7 @@ describe('StationControlPanel', () => {
       tests_total: 9,
       status: 'idling',
     },
-    commit_activity: { weeks: 4, total: 21, streak_days: 2, heatmap: [0.1, 0.5, 1] },
+    commit_activity: { total: 21, heatmap: [0.1, 0.5, 1] },
     stack: { channels: [{ label: 'ADA', level: 55 }] },
   };
 
@@ -111,9 +111,9 @@ describe('StationControlPanel', () => {
   it('leaves the frames that have no instrument yet empty', async () => {
     await respond();
 
-    // The two that have no component yet draw as empty frames rather than
+    // The one that has no component yet draws as an empty frame rather than
     // reserving space with placeholder text.
-    const empty = Array.from(el.querySelectorAll('.inst')).slice(2);
+    const empty = Array.from(el.querySelectorAll('.inst')).slice(3);
 
     empty.forEach((inst) => {
       expect(inst.querySelector('.body')?.textContent?.trim()).toBe('');
@@ -128,6 +128,7 @@ describe('StationControlPanel', () => {
     // never changes shape when the response arrives.
     expect(el.querySelector('app-availability-gauge')).toBeTruthy();
     expect(el.querySelector('app-station-state-crt')).toBeTruthy();
+    expect(el.querySelector('app-commit-activity-heatmap')).toBeTruthy();
   });
 
   it('keeps its whole chassis when the endpoint fails', async () => {

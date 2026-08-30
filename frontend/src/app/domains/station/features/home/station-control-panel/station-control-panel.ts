@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 
 import { AvailabilityGauge } from './availability-gauge/availability-gauge';
+import { CommitActivityHeatmap } from './commit-activity-heatmap/commit-activity-heatmap';
 import { StationStateCrt } from './station-state-crt/station-state-crt';
 
 /**
@@ -20,7 +21,7 @@ import { StationStateCrt } from './station-state-crt/station-state-crt';
  */
 @Component({
   selector: 'app-station-control-panel',
-  imports: [AvailabilityGauge, StationStateCrt],
+  imports: [AvailabilityGauge, CommitActivityHeatmap, StationStateCrt],
   templateUrl: './station-control-panel.html',
   styleUrl: './station-control-panel.css',
 })

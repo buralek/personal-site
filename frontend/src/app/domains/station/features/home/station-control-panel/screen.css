@@ -1,0 +1,41 @@
+/* ============================================================
+   INSTRUMENT SCREEN — shared chassis for the panel's dark screens
+   ------------------------------------------------------------
+   Two instruments show readings on a lit screen, and three dark
+   screens sitting side by side on one plate have to be the same
+   dark. So the screen's identity lives here and each instrument
+   adds only what it prints on it — its own padding, type and
+   layout.
+
+   The values are the mock's `.v-screen` (Home.html:319-342),
+   copied exactly. They stay hex literals: the mock states them
+   as literals and no token was ever derived for the screen navy.
+
+   Listed by each instrument in `styleUrls` alongside its own
+   sheet. View encapsulation scopes a copy to each component, so
+   this is shared source, not a global rule.
+   ============================================================ */
+.screen {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.88rem;
+  background: radial-gradient(ellipse at 50% 45%, #0e2030, #050d18 78%);
+  box-shadow:
+    inset 0 0 0 2px #0a141f,
+    inset 0 0 26px rgba(0, 0, 0, 0.7),
+    inset 0 0 4px rgba(136, 174, 161, 0.18);
+}
+/* The scanlines, laid over everything and catching no clicks. */
+.screen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.16) 0 1px, transparent 1px 3px);
+  opacity: 0.5;
+}
+/* Everything printed on a screen sits above its scanlines. */
+.screen > * {
+  position: relative;
+  z-index: 1;
+}

@@ -23,7 +23,7 @@ describe('AvailabilityGauge', () => {
       tests_total: 9,
       status: 'idling',
     },
-    commit_activity: { weeks: 4, total: 21, streak_days: 2, heatmap: [0.1, 0.5, 1] },
+    commit_activity: { total: 21, heatmap: [0.1, 0.5, 1] },
     stack: { channels: [{ label: 'ADA', level: 55 }] },
   };
 

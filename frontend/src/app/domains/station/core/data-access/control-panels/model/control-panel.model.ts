@@ -48,17 +48,17 @@ export interface StationStatePanel {
   status: string;
 }
 
-/** The contribution heat grid and the totals printed around it. */
+/** The contribution heat grid and the total printed above it. */
 export interface CommitActivityPanel {
-  /** The window the totals cover, as the instrument's label states it. */
-  weeks: number;
-  /** Commits across that whole window. */
+  /** Commits across the window the heat grid covers. */
   total: number;
-  streak_days: number;
   /**
-   * One intensity per cell, in fill order. Its length is what decides how many
-   * cells the grid draws — the grid is seven rows tall, so the column count
-   * follows from the array rather than from `weeks`.
+   * One intensity per cell, in fill order, one cell per day. Its length is the
+   * only statement of how much history this is: the grid is seven rows tall,
+   * so both the column count and the months named above it are counted off the
+   * array. A separate window field would be a second claim about the same
+   * data, and the design shows what that costs — its header says 52 weeks over
+   * a grid drawing 18 columns.
    */
   heatmap: number[];
 }

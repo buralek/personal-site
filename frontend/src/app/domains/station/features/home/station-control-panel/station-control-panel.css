@@ -13,6 +13,9 @@
    ============================================================ */
 :host {
   display: block;
+  /* The one spacing value inside an instrument frame. Declared here so it
+     inherits into the instruments, which space themselves by it too. */
+  --frame-inset: 1.13rem;
 }
 .panel-wrap {
   position: relative;
@@ -72,11 +75,14 @@
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  /* One frame inset, used on all four sides and as the gap between the
+     instrument and its label. Every gap a reader can see inside a frame is
+     this number, so nothing has to be measured against anything else. */
+  gap: var(--frame-inset);
+  padding: var(--frame-inset);
   background: var(--cream-2);
   border: 1px solid var(--cream-3);
   border-radius: 0.38rem;
-  padding: 1.5rem 1.13rem 1rem;
   box-shadow:
     0 2px 0 rgba(0, 0, 0, 0.06),
     0 8px 20px -10px rgba(0, 0, 0, 0.2);
@@ -112,11 +118,16 @@
   right: 0;
 }
 /* Holds its height while empty, so the plate is already the size it will be
-   once an instrument is drawn into it. */
+   once an instrument is drawn into it.
+   `stretch`, not `center`: the frames in a grid row are as tall as the tallest,
+   and centring would hand the slack to the space above and below the
+   instrument, where it reads as two more gaps of some other size. Stretched,
+   the instrument itself absorbs it — a screen grows, a dial stays centred
+   inside its own box. */
 .body {
   display: flex;
   flex: 1;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
   min-height: 10rem;
 }

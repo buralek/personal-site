@@ -18,7 +18,7 @@ import { ControlPanelsApiService } from '@station/core/data-access/control-panel
 @Component({
   selector: 'app-station-state-crt',
   templateUrl: './station-state-crt.html',
-  styleUrl: './station-state-crt.css',
+  styleUrls: ['../screen.css', '../controls.css', './station-state-crt.css'],
 })
 export class StationStateCrt {
   private readonly controlPanelsService = inject(ControlPanelsApiService);

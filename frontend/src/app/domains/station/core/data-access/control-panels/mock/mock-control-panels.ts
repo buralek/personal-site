@@ -1,7 +1,7 @@
 import { ControlPanelsResponse } from '../model/control-panel.model';
 
-/** Columns in the design's heat grid. The grid is seven rows tall. */
-const HEATMAP_WEEKS = 18;
+/** Weeks of history the grid shows — three months. It is seven rows tall. */
+const HEATMAP_WEEKS = 13;
 
 /**
  * The design's own heat pattern, reproduced rather than re-invented.
@@ -44,9 +44,7 @@ export const MOCK_CONTROL_PANELS: ControlPanelsResponse = {
     status: 'deploying',
   },
   commit_activity: {
-    weeks: 52,
     total: 1284,
-    streak_days: 41,
     heatmap: designHeatmap(),
   },
   stack: {
