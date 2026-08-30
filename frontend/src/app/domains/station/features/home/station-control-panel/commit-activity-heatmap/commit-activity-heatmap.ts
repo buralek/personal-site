@@ -11,20 +11,7 @@ const HEATMAP_ROWS = 7;
  * `toLocaleString`, so the screen reads the same on every machine — this is
  * stencilled panel lettering, not localised prose.
  */
-const MONTHS = [
-  'JAN',
-  'FEB',
-  'MAR',
-  'APR',
-  'MAY',
-  'JUN',
-  'JUL',
-  'AUG',
-  'SEP',
-  'OCT',
-  'NOV',
-  'DEC',
-];
+const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 
 /**
  * Commit activity as a heat grid, with the totals printed around it.
