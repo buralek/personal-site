@@ -1,0 +1,69 @@
+/* ============================================================
+   INSTRUMENT CONTROLS — shared knob and lamp row
+   ------------------------------------------------------------
+   The row of knobs and lit buttons that sits under a lit
+   instrument's screen. Shared for the same reason the screen is:
+   two consoles on one plate have to be built from the same
+   parts, or the plate reads as two plates.
+
+   The mock gives these no CSS — its `styles.css` was never
+   handed over — so they are drawn here from its markup and the
+   design renders of the finished panel.
+
+   Listed by each instrument in `styleUrls` alongside its own
+   sheet. View encapsulation scopes a copy to each component, so
+   this is shared source, not a global rule.
+   ============================================================ */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.63rem;
+  padding: 0 0.13rem;
+}
+.knob {
+  position: relative;
+  width: 1.63rem;
+  height: 1.63rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 28%, var(--cream-2), var(--cream-3) 62%, #b8ac92);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.22),
+    0 1px 2px rgba(0, 0, 0, 0.2);
+}
+/* The slot, so a turned knob reads as turned. */
+.knob::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 2px;
+  height: 0.63rem;
+  border-radius: 1px;
+  background: var(--ink);
+  transform: translate(-50%, -50%) rotate(-24deg);
+  transform-origin: 50% 50%;
+}
+.knob.turned::after {
+  transform: translate(-50%, -50%) rotate(32deg);
+}
+/* Filled lamps, not outlined ones: on the console they read as lit buttons,
+   which is why their labels are dark rather than the panel's grey. */
+.btn-led {
+  padding: 0.44rem 0.75rem;
+  border-radius: 0.19rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--ink);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.18),
+    0 1px 2px rgba(0, 0, 0, 0.18);
+}
+.btn-led.green {
+  background: var(--sage);
+}
+.btn-led.amber {
+  background: var(--mustard);
+}

@@ -26,9 +26,110 @@ structure from them:
 A URL is agreed once and spelled twice. Neither side picks it alone, and a
 frontend task that invents a route is making a backend decision.
 
+## Naming: the case depends on the position
+
+Four cases, and they differ by where the word sits. Check the position before
+spelling the word.
+
+| Position             | Case                                     | Rule                                                                      |
+| -------------------- | ---------------------------------------- | ------------------------------------------------------------------------- |
+| Path segments        | `kebab-case` — `^[a-z][a-z\-0-9]*$`      | [129](https://opensource.zalando.com/restful-api-guidelines/#129) **MUST** |
+| Query parameters     | `snake_case`                             | [130](https://opensource.zalando.com/restful-api-guidelines/#130) **MUST** |
+| JSON property names  | `snake_case` — `^[a-z_][a-z_0-9]*$`      | [118](https://opensource.zalando.com/restful-api-guidelines/#118) **MUST** |
+| Enum values          | `UPPER_SNAKE_CASE`                       | [240](https://opensource.zalando.com/restful-api-guidelines/#240) SHOULD   |
+
+All four in one line:
+
+```
+GET /control-panels?sort_by=updated_at   →   { "commits_this_week": 7, "level": "BUSY" }
+```
+
+Kebab-case binds *concrete* path segments; path parameter names are not
+covered by 129. Write them kebab-case anyway — `{project-id}`, not
+`{project_id}` — so one path reads one way throughout.
+
+## Naming: what decides the URL itself
+
+- **No version in the path** —
+  [115](https://opensource.zalando.com/restful-api-guidelines/#115) **MUST**.
+  There is no `/v1`; versioning is by media type.
+- **No `/api` base path** —
+  [135](https://opensource.zalando.com/restful-api-guidelines/#135) SHOULD.
+  Resources sit at the root of their host, and the base path belongs to the
+  OpenAPI `servers` object rather than to any resource path.
+- **Collection names are plural** —
+  [134](https://opensource.zalando.com/restful-api-guidelines/#134) **MUST**.
+  Plural even when the resource holds exactly one thing.
+- **Every payload is an object, never an array** —
+  [110](https://opensource.zalando.com/restful-api-guidelines/#110) **MUST**.
+  A collection is `{ "items": [ … ] }`, which is what lets one grow a cursor
+  or a total later without breaking its clients. A single-instance resource is
+  its own representation at the top level — its fields, no wrapper — not a
+  one-element array; see the deviation below.
+
+## The shape this repo serves
+
+Two origins. The API gets its own host because the SPA owns client-side routes
+named after the same things the API serves — `/projects`, `/hobbies` — and one
+origin cannot answer a single path with both `index.html` and JSON.
+
+| Origin                     | Serves                    |
+| -------------------------- | ------------------------- |
+| `https://buralek.site`     | the Angular SPA           |
+| `https://api.buralek.site` | every resource, at root   |
+
+```
+GET /control-panels            { "availability": { … }, … }   singleton
+GET /contacts                  { "items": [ … ] }
+GET /hobbies                   { "items": [ … ] }
+GET /projects                  { "items": [ … ] }   station-owned summaries
+GET /projects/{project-id}     one project
+GET /projects/{project-id}/…   that project's own resources
+```
+
+`/projects` and `/projects/{project-id}` are the station's: the index lists
+every project, so no single project's backend could serve it. Everything
+deeper belongs to that project's own backend. One deployment answers all of it
+today, so nothing routes between them yet — the split is what a gateway will
+need when the first project backend ships on its own.
+
+Because the API host is absolute, the frontend cannot reach it through a dev
+proxy: proxying `/hobbies` from `ng serve` would recreate the collision the
+separate host exists to prevent. Dev calls the same absolute URLs and the
+backend allows the `ng serve` origin via CORS.
+
 ## No project-level adaptations have been adopted
 
-The guide is taken as-is. There is no local subset, no "the parts we follow",
-no recorded deviations. If a guideline turns out to be wrong for this project,
-the deviation gets written **here**, with its reason, in the same change that
-takes it — never left implicit in code.
+The guide is taken as-is. There is no local subset and no "the parts we
+follow". If a guideline turns out to be wrong for this project, the deviation
+gets written **here**, with its reason, in the same change that takes it —
+never left implicit in code.
+
+Two deviations stand.
+
+**No one-element collections.**
+[134](https://opensource.zalando.com/restful-api-guidelines/#134)'s second
+sentence requires a *resource singleton* to be "modeled as a collection with
+cardinality 1 including definition of `maxItems` = `minItems` = 1 for the
+returned `array` structure". A singleton is served here as its own
+representation at the top level instead:
+
+```
+GET /control-panels   →   { "availability": { … }, "station_state": { … }, … }
+```
+
+The array-of-one buys one thing: room to reach N without a breaking change.
+Nothing served as a singleton here is headed for N — one station has one
+control panel — so the array would be a permanently empty degree of freedom,
+paid for on every read by an `items[0]` that is typed `undefined` where the
+contract says it cannot be. Nor is a named wrapper property any better: it
+costs the same unwrap to buy the same unwanted room. 110 still holds — the top
+level is an object, so a field can still be added — and so does 134's first
+sentence: the path stays `/control-panels`, plural.
+
+**One host for every service.**
+[224](https://opensource.zalando.com/restful-api-guidelines/#224) names each
+API's host for its function (`shipment-orders.zalandoapis.com`).
+`api.buralek.site` fronts every service here, so no functional name would be
+true of it — there is one deployment, and splitting the hostname would mean
+splitting that first.

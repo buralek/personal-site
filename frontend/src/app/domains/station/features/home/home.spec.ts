@@ -92,4 +92,16 @@ describe('Home', () => {
     // What the card itself contains is nearby-stations' own spec to assert.
     expect(el.querySelector('app-nearby-stations')).toBeTruthy();
   });
+
+  it('mounts the control panel below the status strip', () => {
+    // The guard against the panel being built and never put on the page. Its
+    // contents are the panel's own spec to assert; what matters here is that
+    // it exists and that it follows the strip, which is the page's order.
+    const sections = Array.from(el.children);
+    const strip = el.querySelector('section.strip')!;
+    const panel = el.querySelector('app-station-control-panel')!;
+
+    expect(panel).toBeTruthy();
+    expect(sections.indexOf(panel)).toBeGreaterThan(sections.indexOf(strip));
+  });
 });

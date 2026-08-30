@@ -1,0 +1,75 @@
+/* ============================================================
+   STATION STATE — CRT readout
+   ------------------------------------------------------------
+   The screen itself comes from screen.css, shared with the
+   panel's other lit instrument. What is here is only what this
+   one prints on it, plus the knobs and lamps under it — none of
+   which the mock gives any CSS for, its `styles.css` never
+   having been handed over.
+   ============================================================ */
+/* A host has no display of its own; without one this instrument would be a
+   flex item sized by its content inside the plate's `.body`. */
+:host {
+  display: flex;
+  flex-direction: column;
+  /* The frame's own inset, so the gap between the screen and its controls is
+     the same as the one above the screen and the one below the controls. The
+     fallback is what the plate declares, for a screen used anywhere else. */
+  gap: var(--frame-inset, 1.13rem);
+  width: 100%;
+}
+/* Fills whatever height the frame has: a screen sitting in a bezel with slack
+   above and below it reads as a mistake. */
+.screen {
+  flex: 1;
+  padding: 1.13rem 1.25rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 1rem;
+  line-height: 1.85;
+}
+.line {
+  margin: 0;
+  /* The project name is the one value that can outgrow the frame; it wraps
+     under its own key rather than being cut off, since a truncated repo name
+     is the value on this screen you can least afford to lose. */
+  overflow-wrap: break-word;
+}
+/* The prompt is punctuation the screen prints, not something the station
+   reports, so it is drawn rather than bound. */
+.line::before {
+  content: '> ';
+  color: var(--cream);
+  opacity: 0.55;
+}
+.k {
+  color: var(--cream);
+}
+/* Every value the station reports is amber, so what it says is separable at a
+   glance from the screen's own furniture. */
+.v {
+  color: var(--mustard);
+}
+/* Angular drops whitespace-only text nodes between elements, so the space
+   between a key and its value has to be drawn. One character wide, which in a
+   monospace screen is exactly the space it replaces. */
+.k + .v {
+  margin-left: 1ch;
+}
+.blink {
+  animation: crt-blink 1.1s steps(1) infinite;
+}
+@keyframes crt-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blink {
+    animation: none;
+  }
+}

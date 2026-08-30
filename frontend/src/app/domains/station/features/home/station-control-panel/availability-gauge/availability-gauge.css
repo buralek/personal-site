@@ -1,0 +1,93 @@
+/* ============================================================
+   AVAILABILITY GAUGE
+   ------------------------------------------------------------
+   The dial and the needle are two referenced sprites stacked in
+   one box, not markup: the needle is rotated by CSS on its
+   <img>, which is the one thing about this instrument that is
+   computed rather than drawn.
+
+   Both sprites carry the same 200x140 artwork box, so the
+   percentages below — the pivot, the zone names — are read
+   straight off that box and stay registered to the artwork at
+   every width.
+   ============================================================ */
+/* Without this the host is an inline element blockified into a flex item, and
+   a flex item's width comes from its content — which here is nothing, since
+   the dial, the needle and the zone names are all absolutely positioned. The
+   instrument would collapse to the width of its reading text. */
+:host {
+  display: block;
+  width: 100%;
+}
+/* A dial is a fixed shape rather than a screen, so it centres in whatever
+   height the frame has instead of stretching to fill it. */
+.gauge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+.dial {
+  position: relative;
+  width: 100%;
+  /* The artwork's own proportions, so the overlay never drifts off it. */
+  aspect-ratio: 200 / 140;
+}
+.face,
+.needle {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.needle {
+  /* The pivot, at (100, 110) of the artwork's box. */
+  transform-origin: 50% 78.57%;
+}
+/* The three zone names, placed at the centres of the artwork's own labels.
+   HTML rather than <text> inside the sprite, because a referenced sprite is
+   its own document and the page's webfonts never reach it. */
+.zone-name {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+}
+.zone-name.open {
+  left: 10%;
+  top: 86.4%;
+}
+.zone-name.soon {
+  left: 50%;
+  top: 13.6%;
+}
+.zone-name.busy {
+  left: 90%;
+  top: 86.4%;
+}
+.reading {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  color: var(--ink);
+}
+/* Stands in for the whole dial when the instrument has no reading — whether
+   the request is still in flight or the endpoint is down. Wording and
+   treatment match the contact card's failure so the two read as one system;
+   the darker coral because this one sits on the console's cream, not on night
+   sky. The padding is what holds the frame's height, so the plate does not
+   change shape when a reading arrives. */
+.signal-lost {
+  margin: 0;
+  padding: 2.5rem 0;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  color: var(--coral-dark);
+}

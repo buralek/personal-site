@@ -1,0 +1,67 @@
+/* ============================================================
+   COMMITS — contribution heat grid
+   ------------------------------------------------------------
+   The screen itself comes from screen.css. What is here is the
+   heat area and the header and footer printed around it, ported
+   from the mock's `.v-screen .hd` / `.ft` / `.legend` and
+   `.v-heat` (Home.html:319-342).
+   ============================================================ */
+/* A host has no display of its own; without one this instrument would be a
+   flex item sized by its content inside the plate's `.body`. */
+:host {
+  display: flex;
+  flex-direction: column;
+  /* The frame's own inset, so this console's screen sits the same distance
+     from its controls as the readout's does — which, with the same controls
+     row under both, is what makes the two screens the same height. */
+  gap: var(--frame-inset, 1.13rem);
+  width: 100%;
+}
+/* Fills whatever height the frame has, like the readout beside it, and spreads
+   its header, grid and footer through that height rather than leaving the
+   slack under the footer. */
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.56rem;
+  padding: 0.75rem 0.81rem 0.69rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.53rem;
+  letter-spacing: 0.22em;
+  color: var(--sage);
+}
+/* Flex rather than grid, per the project's layout rule. `flex-wrap` has no
+   notion of a column count, so the count is restated as an explicit basis:
+   each cell takes an equal share of the row once the gaps between them are
+   taken out. The count arrives from the component, since the payload decides
+   how much history it sends. */
+.v-heat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+.v-heat i {
+  flex: 0 0 calc((100% - (var(--heat-columns) - 1) * 3px) / var(--heat-columns));
+  aspect-ratio: 1;
+  border-radius: 2px;
+  background: var(--sage);
+}
+.legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.legend i {
+  width: 0.44rem;
+  height: 0.44rem;
+  border-radius: 2px;
+  background: var(--sage);
+}
+/* Centred, unlike the readout's, because this screen shows a figure in the
+   middle rather than lines printed from the top. */
+.signal-lost {
+  padding: 2rem 0;
+  text-align: center;
+}

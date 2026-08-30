@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" width="200" height="140">
+  <!-- Face -->
+  <path d="M 20 110 A 80 80 0 0 1 180 110" fill="#f7f2e6" stroke="#201a12" stroke-width="2" />
+  <path
+    d="M 20 110 A 80 80 0 0 1 180 110"
+    fill="none"
+    stroke="#201a12"
+    stroke-width="1"
+    stroke-dasharray="0,8,4,8"
+    opacity=".25"
+    transform="translate(0,4)"
+  />
+
+  <!-- Zones: open, soon, busy -->
+  <path d="M 28 110 A 72 72 0 0 1 80 42" fill="none" stroke="#88aea1" stroke-width="6" />
+  <path d="M 80 42 A 72 72 0 0 1 120 42" fill="none" stroke="#d9a847" stroke-width="6" />
+  <path d="M 120 42 A 72 72 0 0 1 172 110" fill="none" stroke="#b8503f" stroke-width="6" />
+
+  <!-- Ticks -->
+  <g stroke="#201a12" stroke-width="1.5">
+    <line x1="20" y1="110" x2="28" y2="106" />
+    <line x1="34" y1="78" x2="42" y2="82" />
+    <line x1="64" y1="50" x2="68" y2="58" />
+    <line x1="100" y1="32" x2="100" y2="42" />
+    <line x1="136" y1="50" x2="132" y2="58" />
+    <line x1="166" y1="78" x2="158" y2="82" />
+    <line x1="180" y1="110" x2="172" y2="106" />
+  </g>
+</svg>

@@ -182,6 +182,11 @@ data is "needed enough": an endpoint that never answers leaves every component
 downstream of it impossible to build by eye, and the frontend has to be
 reviewable ahead of the backend.
 
+**Register it unconditionally**, never behind `isDevMode()`. What decides
+whether a mock answers is whether the backend serves that route yet, which is
+not the same question as which build is running: the site is deployed ahead of
+its API, so a dev-gated mock leaves the live page rendering its error state.
+
 Delete it — the whole directory, plus its entry in the domain's
 `<domain>.providers.ts` — in the same change that first points the app at the
 real route. That deletion is the entire frontend cost of the backend going

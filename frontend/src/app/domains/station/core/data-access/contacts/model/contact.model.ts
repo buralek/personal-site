@@ -15,3 +15,15 @@ export interface Contact {
   /** Where it points, protocol included (`https://…`). */
   href: string;
 }
+
+/**
+ * The payload `GET /contacts` answers with.
+ *
+ * An object wrapping the list, never a bare array: an envelope is what lets
+ * the collection grow a cursor or a total later without breaking its clients.
+ * It stops at {@link ContactsApiService}, which unwraps it — nothing
+ * downstream of the service knows it exists.
+ */
+export interface ContactsResponse {
+  items: Contact[];
+}

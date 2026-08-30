@@ -1,0 +1,37 @@
+<div class="screen">
+  @if (stationState(); as reading) {
+    <p class="line">
+      <span class="k">project</span><span class="v">{{ reading.project }}</span>
+    </p>
+    <p class="line">
+      <span class="k">branch</span><span class="v">{{ reading.branch }}</span>
+    </p>
+    <p class="line">
+      <span class="k">commits</span>
+      <span class="v">+{{ reading.commits_this_week }} this week</span>
+    </p>
+    <p class="line">
+      <span class="k">tests</span>
+      <!-- Composed here, never served pre-joined: two numbers are two facts,
+           and a backend that sends "384/384" has decided how to render them. -->
+      <span class="v">passing {{ reading.tests_passing }}/{{ reading.tests_total }}</span>
+    </p>
+    <p class="line">
+      <span class="k">status</span>
+      <span class="v">{{ reading.status }}<span class="blink">_</span></span>
+    </p>
+  } @else {
+    <!-- The screen is the readout, so it reports its own silence rather than
+         being taken down: an unlit CRT and a broken one look the same. -->
+    <p class="line signal-lost">SIGNAL LOST</p>
+  }
+</div>
+
+<!-- Decorative: knobs and lamps that carry nothing to read, so they stay put
+     whatever the screen says. -->
+<div class="controls" aria-hidden="true">
+  <span class="knob"></span>
+  <span class="knob turned"></span>
+  <span class="btn-led green">TUNE</span>
+  <span class="btn-led amber">SYNC</span>
+</div>

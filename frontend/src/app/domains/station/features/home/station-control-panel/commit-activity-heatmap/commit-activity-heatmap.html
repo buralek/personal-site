@@ -1,0 +1,40 @@
+<div class="screen">
+  @if (commitActivity(); as reading) {
+    <div class="hd">
+      <span>CONTRIB {{ window() }}</span>
+      <b>{{ reading.total | number }} &uarr;</b>
+    </div>
+
+    <!-- Decorative: the window and the total above say what the cells say, and
+         ninety-odd unlabelled squares say it worse. -->
+    <div class="v-heat" [style.--heat-columns]="columns()" aria-hidden="true">
+      @for (cell of reading.heatmap; track $index) {
+        <i [style.opacity]="cell"></i>
+      }
+    </div>
+
+    <div class="ft">
+      <span class="legend">
+        LESS
+        <i style="opacity: 0.12"></i>
+        <i style="opacity: 0.32"></i>
+        <i style="opacity: 0.6"></i>
+        <i style="opacity: 1"></i>
+        MORE
+      </span>
+    </div>
+  } @else {
+    <!-- The screen is the readout, so it reports its own silence rather than
+         being taken down: an unlit screen and a broken one look the same. -->
+    <p class="signal-lost">SIGNAL LOST</p>
+  }
+</div>
+
+<!-- Decorative: knobs and lamps that carry nothing to read, so they stay put
+     whatever the screen says. The same row the readout beside this one wears,
+     which is what makes the two consoles the same height. -->
+<div class="controls" aria-hidden="true">
+  <span class="knob"></span>
+  <span class="knob turned"></span>
+  <span class="btn-led green">SYNC</span>
+</div>

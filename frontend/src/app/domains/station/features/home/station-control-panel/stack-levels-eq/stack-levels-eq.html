@@ -1,0 +1,37 @@
+<div class="screen">
+  @if (stack(); as reading) {
+    <div class="hd">
+      <span>STACK LEVELS</span>
+      <b>{{ channelCount() }} CH</b>
+    </div>
+
+    <!-- Decorative: the labels under the bars name every channel, and the
+         heights are a self-rating rather than a measurement worth reading off
+         to a decimal. -->
+    <div class="v-eq" aria-hidden="true">
+      @for (channel of reading.channels; track channel.label) {
+        <div class="v-eqcol">
+          <span class="v-bar" [style.height.%]="channel.level"></span>
+          <em>{{ channel.label }}</em>
+        </div>
+      }
+    </div>
+
+    <div class="ft">
+      <span>PROFICIENCY</span>
+    </div>
+  } @else {
+    <!-- The screen is the readout, so it reports its own silence rather than
+         being taken down: an unlit screen and a broken one look the same. -->
+    <p class="signal-lost">SIGNAL LOST</p>
+  }
+</div>
+
+<!-- Decorative: knobs and lamps that carry nothing to read, so they stay put
+     whatever the screen says. The same row the other two consoles wear, which
+     is what makes all three the same height. -->
+<div class="controls" aria-hidden="true">
+  <span class="knob turned"></span>
+  <span class="knob"></span>
+  <span class="btn-led green">EQ</span>
+</div>
