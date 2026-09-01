@@ -1,16 +1,16 @@
-# Graph Report - personal-site  (2026-08-30)
+# Graph Report - personal-site  (2026-09-01)
 
 ## Corpus Check
-- 137 files · ~56,289 words
+- 137 files · ~56,333 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 930 nodes · 1039 edges · 72 communities (58 shown, 14 thin omitted)
+- 930 nodes · 1039 edges · 71 communities (57 shown, 14 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c6c154d4`
+- Built from commit: `94bde51f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -82,7 +82,6 @@
 - [[_COMMUNITY_Community 68|Community 68]]
 - [[_COMMUNITY_Community 69|Community 69]]
 - [[_COMMUNITY_Community 70|Community 70]]
-- [[_COMMUNITY_Community 71|Community 71]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `Project Structure` - 16 edges
@@ -125,10 +124,10 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (72 total, 14 thin omitted)
+## Communities (71 total, 14 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.33
+Cohesion: 0.36
 Nodes (6): Computed Signal (computed()), FormField Directive ([formField]), Reactive Context and Untracked Reads, resource() API, validateAsync() Async Validation, Writable Signal (signal())
 
 ### Community 1 - "Angular Build Configuration"
@@ -145,7 +144,7 @@ Nodes (36): dependencies, @angular/common, @angular/compiler, @angular/core, @an
 
 ### Community 4 - "Angular App Bootstrap"
 Cohesion: 0.14
-Nodes (13): Building, SCENE, BuildingArt, BuildingId, BUILDINGS, Contact, Hobbies, BuildingPlacement (+5 more)
+Nodes (13): Building, SCENE, BuildingArt, BuildingId, BUILDINGS, Contacts, Hobbies, BuildingPlacement (+5 more)
 
 ### Community 5 - "Angular Components & Services"
 Cohesion: 0.06
@@ -160,8 +159,8 @@ Cohesion: 0.06
 Nodes (35): 1. Managing Dependencies, 2. Generating Code (`ng generate` or `ng g`), 3. Development Server & Proxying, 4. Building the Application, 5. Testing, 6. Deployment, Angular CLI Guide for Agents, Backend API Proxying (+27 more)
 
 ### Community 8 - "Angular Project Config"
-Cohesion: 0.06
-Nodes (34): Accessing State, Async Validation, Big Form Example, Binding, Common Pitfalls (DO NOT DO THESE), Conditional Validation, Context, Creating a Form (+26 more)
+Cohesion: 0.18
+Nodes (11): Accessing State, Binding, Common Pitfalls (DO NOT DO THESE), Creating a Form, Disabled / Readonly / Hidden, FieldState vs FormField: The Parental Requirement, Imports, Reactive Forms (+3 more)
 
 ### Community 9 - "Angular CDK Accessibility"
 Cohesion: 0.08
@@ -172,8 +171,8 @@ Cohesion: 0.06
 Nodes (32): Angular Developer Guidelines Skill, Angular Material Patterns Skill, Angular Skills, Available Skills, Contributions, Features & Changes (Pull Requests), Feedback & Issues, Using Agent Skills (+24 more)
 
 ### Community 11 - "Angular Workspace Config"
-Cohesion: 0.22
-Nodes (9): Building the Form Template, Core Directives, Form and Control State, Resetting the Form, Setup, Submitting the Form, Template-Driven Forms, Two-Way Binding with `[(ngModel)]` (+1 more)
+Cohesion: 0.08
+Nodes (23): FormBuilder / NonNullableFormBuilder, FormControl Class, FormGroup Class, NgForm Directive, NgModel Two-Way Binding Directive, Accessing Controls, Core Classes, Manual State Management (+15 more)
 
 ### Community 12 - "Claude Settings & Plugins"
 Cohesion: 0.17
@@ -240,8 +239,8 @@ Cohesion: 0.10
 Nodes (19): Advanced Service Patterns, Creating a Service, Creating and Using Services, inject() Function (Services), Injecting a Service, Injecting into a Component, Injecting into Another Service, @Service Decorator (+11 more)
 
 ### Community 37 - "Community 37"
-Cohesion: 0.10
-Nodes (18): App Root Template (app.html), Frontend Entry HTML (index.html), CanActivateFn Functional Guard, Declarative Navigation (`RouterLink`), Navigate to Routes, Programmatic Navigation (`Router`), `router.navigate()`, `router.navigateByUrl()` (+10 more)
+Cohesion: 0.05
+Nodes (34): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task, App Root Template (app.html), Frontend Entry HTML (index.html), CanActivateFn Functional Guard, Declarative Navigation (`RouterLink`) (+26 more)
 
 ### Community 38 - "Community 38"
 Cohesion: 0.15
@@ -252,8 +251,8 @@ Cohesion: 0.17
 Nodes (11): Angular Material — Patterns, Buttons, Cards & Chips, Dialog, Form fields, Navigation, Progress indicators, Setup (+3 more)
 
 ### Community 40 - "Community 40"
-Cohesion: 0.09
-Nodes (17): AvailabilityGauge, needleAngle(), needleRotation(), CommitActivityHeatmap, MONTHS, ControlPanelsApiService, mockControlPanelsInterceptor(), MOCK_CONTROL_PANELS (+9 more)
+Cohesion: 0.10
+Nodes (16): AvailabilityGauge, needleAngle(), needleRotation(), CommitActivityHeatmap, MONTHS, ControlPanelsApiService, MOCK_CONTROL_PANELS, AvailabilityLevel (+8 more)
 
 ### Community 41 - "Community 41"
 Cohesion: 0.25
@@ -288,8 +287,8 @@ Cohesion: 0.33
 Nodes (5): angular, { defineConfig }, eslint, prettierConfig, tseslint
 
 ### Community 55 - "Community 55"
-Cohesion: 0.08
-Nodes (19): App, appConfig, routes, App Component Tests, BackendApplication, BackendApplicationTests, Angular Standalone Component with Signals, ContactsApiService (+11 more)
+Cohesion: 0.10
+Nodes (16): App, appConfig, routes, App Component Tests, Angular Standalone Component with Signals, ContactsApiService, Footer, Header (+8 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.33
@@ -312,16 +311,16 @@ Cohesion: 0.22
 Nodes (7): appConfig, routes (Angular Router), Angular Workspace Config, Frontend Package (Angular 22), tsconfig.json (root TypeScript config), bootstrapApplication (main entry), Angular CLI MCP Server
 
 ### Community 64 - "Community 64"
-Cohesion: 0.29
-Nodes (6): FormBuilder / NonNullableFormBuilder, FormControl Class, FormGroup Class, NgForm Directive, NgModel Two-Way Binding Directive, Signal Forms API (@angular/forms/signals)
+Cohesion: 0.18
+Nodes (11): `Expected 3 arguments, but got 2` for applyWhen, `Module has no exported member 'FormState'`, `NG8022: Setting the 'readonly/min/max/value' attribute is not allowed`, `No pipe found with name 'number'` / `'json'` / `'date'`, `$parent.$index` in nested @for loops, `Property 'set' does not exist on type 'FieldTree'`, `Property 'value' does not exist on type 'FieldTree'`, Recovering from Build Errors (+3 more)
 
 ### Community 65 - "Community 65"
-Cohesion: 0.25
-Nodes (6): Angular Router Navigation Events, Common Router Events (Chronological), Common Use Cases, Debugging, Router Lifecycle and Events, Subscribing to Events
+Cohesion: 0.22
+Nodes (9): Async Validation, Conditional Validation, Context, Disabling Form Button, Handling Errors, IMPORTANT: Paths are NOT Signals, Multiple Items, Nested @for Loops (+1 more)
 
 ### Community 66 - "Community 66"
-Cohesion: 0.25
-Nodes (8): Accessing Controls, Core Classes, Manual State Management, Reactive Forms, Setup, Template Binding, Unified Change Events, Updating Values
+Cohesion: 0.29
+Nodes (4): BackendApplication, BackendApplicationTests, String, Test
 
 ### Community 67 - "Community 67"
 Cohesion: 0.50
@@ -336,12 +335,8 @@ Cohesion: 0.29
 Nodes (7): Angular Signals Overview, Async Operations in Reactive Contexts, Computed Signals (`computed`), Exposing as Readonly, Reactive Contexts, Untracked Reads (`untracked`), Writable Signals (`signal`)
 
 ### Community 70 - "Community 70"
-Cohesion: 0.33
-Nodes (6): Applying Guards, Creating a Guard, Return Values, Route Guards, Security Note, Types of Guards
-
-### Community 71 - "Community 71"
-Cohesion: 0.50
-Nodes (4): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task
+Cohesion: 0.67
+Nodes (3): Big Form Example, `src/app/app.html`, `src/app/app.ts`
 
 ## Knowledge Gaps
 - **512 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+507 more)

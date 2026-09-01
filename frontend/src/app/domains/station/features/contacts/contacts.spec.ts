@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Contact } from './contact';
+import { Contacts } from './contacts';
 
-describe('Contact', () => {
-  let component: Contact;
-  let fixture: ComponentFixture<Contact>;
+describe('Contacts', () => {
+  let component: Contacts;
+  let fixture: ComponentFixture<Contacts>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Contact],
+      imports: [Contacts],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Contact);
+    fixture = TestBed.createComponent(Contacts);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
@@ -22,7 +22,7 @@ describe('Contact', () => {
 
   it('renders the page title and work-in-progress log line', () => {
     const el = fixture.nativeElement as HTMLElement;
-    expect(el.querySelector('.stub-title')?.textContent).toContain('CONTACT');
+    expect(el.querySelector('.stub-title')?.textContent).toContain('CONTACTS');
     expect(el.querySelector('.stub-log')?.textContent).toContain('Station log — work in progress');
   });
 });

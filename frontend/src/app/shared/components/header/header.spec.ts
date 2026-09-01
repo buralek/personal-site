@@ -1,7 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { Router, provideRouter } from '@angular/router';
 
-import { routes } from '../../../app.routes';
+import { routes } from '@app/app.routes';
 import { Header } from './header';
 
 describe('Header', () => {
@@ -33,13 +33,13 @@ describe('Header', () => {
       '/',
       '/projects',
       '/hobbies',
-      '/contact',
+      '/contacts',
     ]);
   });
 
   it('labels each link with its number and name', () => {
     const text = links.map((a) => a.textContent?.replace(/\s+/g, ' ').trim());
-    expect(text).toEqual(['01HOME', '02PROJECTS', '03HOBBIES', '04CONTACT']);
+    expect(text).toEqual(['01HOME', '02PROJECTS', '03HOBBIES', '04CONTACTS']);
   });
 });
 
