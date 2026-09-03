@@ -1402,7 +1402,7 @@
       "label": "MOCK_CONTACTS",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
-      "source_location": "L10",
+      "source_location": "L15",
       "id": "mock_mock_contacts_mock_contacts",
       "community": 55,
       "norm_label": "mock_contacts"
@@ -1417,10 +1417,19 @@
       "norm_label": "contact.model.ts"
     },
     {
+      "label": "ContactState",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
+      "source_location": "L2",
+      "id": "model_contact_model_contactstate",
+      "community": 55,
+      "norm_label": "contactstate"
+    },
+    {
       "label": "Contact",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
-      "source_location": "L8",
+      "source_location": "L21",
       "id": "model_contact_model_contact",
       "community": 55,
       "norm_label": "contact"
@@ -1429,7 +1438,7 @@
       "label": "ContactsResponse",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
-      "source_location": "L27",
+      "source_location": "L57",
       "id": "model_contact_model_contactsresponse",
       "community": 55,
       "norm_label": "contactsresponse"
@@ -1476,7 +1485,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/mock/mock-control-panels.interceptor.ts",
       "source_location": "L24",
       "id": "mock_mock_control_panels_interceptor_mockcontrolpanelsinterceptor",
-      "community": 40,
+      "community": 55,
       "norm_label": "mockcontrolpanelsinterceptor()"
     },
     {
@@ -1699,7 +1708,7 @@
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
-      "source_location": "L58",
+      "source_location": "L86",
       "id": "nearby_stations_nearby_stations_spec_respondwith",
       "community": 55,
       "norm_label": "respondwith()"
@@ -1708,7 +1717,7 @@
       "label": "links()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
-      "source_location": "L63",
+      "source_location": "L91",
       "id": "nearby_stations_nearby_stations_spec_links",
       "community": 55,
       "norm_label": "links()"
@@ -1726,7 +1735,7 @@
       "label": "NearbyStations",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
-      "source_location": "L21",
+      "source_location": "L26",
       "id": "nearby_stations_nearby_stations_nearbystations",
       "community": 55,
       "norm_label": "nearbystations"
@@ -2367,7 +2376,7 @@
       "source_file": "frontend/tsconfig.app.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_app",
-      "community": 64,
+      "community": 55,
       "norm_label": "tsconfig.app.json"
     },
     {
@@ -2385,7 +2394,7 @@
       "source_file": "frontend/tsconfig.spec.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_spec",
-      "community": 64,
+      "community": 55,
       "norm_label": "tsconfig.spec.json"
     },
     {
@@ -2437,7 +2446,7 @@
       "label": "The shape this repo serves",
       "file_type": "document",
       "source_file": ".claude/rules/api-design.md",
-      "source_location": "L70",
+      "source_location": "L72",
       "id": "rules_api_design_the_shape_this_repo_serves",
       "community": 68,
       "norm_label": "the shape this repo serves"
@@ -2446,7 +2455,7 @@
       "label": "No project-level adaptations have been adopted",
       "file_type": "document",
       "source_file": ".claude/rules/api-design.md",
-      "source_location": "L101",
+      "source_location": "L103",
       "id": "rules_api_design_no_project_level_adaptations_have_been_adopted",
       "community": 68,
       "norm_label": "no project-level adaptations have been adopted"
@@ -7386,7 +7395,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 64,
+      "community": 55,
       "norm_label": "angular cli mcp server",
       "id": "vscode_mcp_angularcliserver"
     },
@@ -7412,7 +7421,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 64,
+      "community": 55,
       "norm_label": "angular workspace config",
       "id": "frontend_angularjson_angularworkspace"
     },
@@ -7425,7 +7434,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 64,
+      "community": 55,
       "norm_label": "frontend package (angular 22)",
       "id": "frontend_packagejson_frontendpackage"
     },
@@ -7438,7 +7447,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 64,
+      "community": 55,
       "norm_label": "appconfig",
       "id": "app_appconfig_appconfig"
     },
@@ -7451,7 +7460,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 64,
+      "community": 55,
       "norm_label": "routes (angular router)",
       "id": "app_approutes_routes"
     },
@@ -7477,7 +7486,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 64,
+      "community": 55,
       "norm_label": "bootstrapapplication (main entry)",
       "id": "src_main_bootstrapapplication"
     },
@@ -7490,7 +7499,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 64,
+      "community": 55,
       "norm_label": "tsconfig.json (root typescript config)",
       "id": "frontend_tsconfigjson_tsconfig"
     },
@@ -10952,6 +10961,16 @@
       "target": "model_contact_model_contactsresponse"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "model_contact_model",
+      "target": "model_contact_model_contactstate"
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -11684,9 +11703,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts",
-      "target": "status_strip_status_strip_station_readings",
-      "confidence_score": 1.0
+      "target": "status_strip_status_strip_station_readings"
     },
     {
       "relation": "imports",
@@ -12064,9 +12083,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/home.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home",
-      "target": "status_strip_status_strip_station_readings",
-      "confidence_score": 1.0
+      "target": "status_strip_status_strip_station_readings"
     },
     {
       "relation": "imports",
@@ -12921,9 +12940,9 @@
       "source_file": "frontend/src/app/domains/station/shared/components/status-strip/status-strip.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "status_strip_status_strip_spec",
-      "target": "status_strip_status_strip_station_readings",
-      "confidence_score": 1.0
+      "target": "status_strip_status_strip_station_readings"
     },
     {
       "relation": "imports",
@@ -12942,9 +12961,9 @@
       "source_file": "frontend/src/app/domains/station/shared/components/status-strip/status-strip.ts",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "status_strip_status_strip",
-      "target": "status_strip_status_strip_station_readings",
-      "confidence_score": 1.0
+      "target": "status_strip_status_strip_station_readings"
     },
     {
       "relation": "contains",
@@ -20219,5 +20238,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "a4e214ced27cc6c0451b22bc123319e3620648ab"
+  "built_at_commit": "d0c236a77e757805bc340043aa64db2c67feebf5"
 }
