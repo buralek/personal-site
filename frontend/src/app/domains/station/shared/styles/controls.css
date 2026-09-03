@@ -10,9 +10,10 @@
    handed over — so they are drawn here from its markup and the
    design renders of the finished panel.
 
-   Listed by each instrument in `styleUrls` alongside its own
-   sheet. View encapsulation scopes a copy to each component, so
-   this is shared source, not a global rule.
+   Listed in `styleUrls` alongside its own sheet by any station
+   component carrying a control row. View encapsulation scopes a
+   copy to each component, so this is shared source, not a
+   global rule.
    ============================================================ */
 .controls {
   display: flex;

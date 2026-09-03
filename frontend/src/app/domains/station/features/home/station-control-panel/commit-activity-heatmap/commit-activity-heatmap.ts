@@ -31,7 +31,11 @@ const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', '
   selector: 'app-commit-activity-heatmap',
   imports: [DecimalPipe],
   templateUrl: './commit-activity-heatmap.html',
-  styleUrls: ['../screen.css', '../controls.css', './commit-activity-heatmap.css'],
+  styleUrls: [
+    '../../../../shared/styles/screen.css',
+    '../../../../shared/styles/controls.css',
+    './commit-activity-heatmap.css',
+  ],
 })
 export class CommitActivityHeatmap {
   private readonly controlPanelsService = inject(ControlPanelsApiService);

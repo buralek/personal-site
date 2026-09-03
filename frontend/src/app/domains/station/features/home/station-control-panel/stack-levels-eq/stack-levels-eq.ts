@@ -18,7 +18,11 @@ import { ControlPanelsApiService } from '@station/core/data-access/control-panel
 @Component({
   selector: 'app-stack-levels-eq',
   templateUrl: './stack-levels-eq.html',
-  styleUrls: ['../screen.css', '../controls.css', './stack-levels-eq.css'],
+  styleUrls: [
+    '../../../../shared/styles/screen.css',
+    '../../../../shared/styles/controls.css',
+    './stack-levels-eq.css',
+  ],
 })
 export class StackLevelsEq {
   private readonly controlPanelsService = inject(ControlPanelsApiService);

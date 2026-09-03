@@ -24,6 +24,6 @@ import { StationStateCrt } from './station-state-crt/station-state-crt';
   selector: 'app-station-control-panel',
   imports: [AvailabilityGauge, CommitActivityHeatmap, StackLevelsEq, StationStateCrt],
   templateUrl: './station-control-panel.html',
-  styleUrl: './station-control-panel.css',
+  styleUrls: ['../../../shared/styles/panel.css', './station-control-panel.css'],
 })
 export class StationControlPanel {}

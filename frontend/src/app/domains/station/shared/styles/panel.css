@@ -1,0 +1,124 @@
+/* ============================================================
+   CONSOLE PANEL — the plate, its head, and the frames on it
+   ------------------------------------------------------------
+   The station's console chassis: a riveted beige plate carrying
+   cream frames with screws at their corners. Shared because two
+   pages are built on it — the home page's control panel and the
+   contacts page's transmission console — and two plates on one
+   site have to be the same plate.
+
+   The design mock links a `styles.css` that was never handed
+   over, so these classes (.panel-wrap, .panel-head, .frame,
+   .screws) have no source CSS — only their markup and a
+   screenshot of the panel's head. What follows is authored to
+   match that screenshot and to stay in the idiom the mock does
+   define: a console plate in beige, carrying cream cards built
+   like the mock's facility cards.
+
+   What is *not* here is anything about instruments: the
+   four-column grid, the instrument body and its label stay with
+   the control panel, because they describe that one page's
+   layout rather than the chassis.
+
+   Listed in `styleUrls` by any station component built on the
+   plate. View encapsulation scopes a copy to each component, so
+   this is shared source, not a global rule.
+   ============================================================ */
+.panel-wrap {
+  position: relative;
+  background: var(--cream-3);
+  color: var(--ink);
+  padding: 2.75rem 3.75rem 3.25rem;
+}
+/* The row of rivets across the plate's top edge. One repeating dot rather than
+   a row of elements: it is texture, and carries nothing to read. */
+.panel-wrap::before {
+  content: '';
+  position: absolute;
+  top: 0.88rem;
+  left: 0;
+  right: 0;
+  height: 0.38rem;
+  background-image: radial-gradient(circle, var(--ink-mute) 38%, transparent 42%);
+  background-size: 2.5rem 0.38rem;
+  background-repeat: repeat-x;
+  opacity: 0.5;
+}
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.panel-head .title {
+  font-family: 'Space Mono', monospace;
+  font-size: 1.13rem;
+  letter-spacing: 0.3em;
+  color: var(--ink);
+}
+.panel-head .stamp {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.69rem;
+  letter-spacing: 0.22em;
+  color: var(--ink-mute);
+  padding: 0.38rem 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 0.13rem;
+}
+/* A cream card on the plate. Named for what it is rather than what sits in it:
+   an instrument is one thing a frame can hold, a contact card is another. */
+.frame {
+  position: relative;
+  /* Grid items default to min-content width; without this a frame wide enough
+     to overflow would push the plate sideways instead of shrinking. */
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  /* One frame inset, used on all four sides and as the gap between the frame's
+     contents. Every gap a reader can see inside a frame is this number, so
+     nothing has to be measured against anything else.
+
+     The fallback is what lets a frame stand on its own: a host that declares
+     `--frame-inset` overrides it, and one that forgets would otherwise collapse
+     the padding to zero without saying so. */
+  gap: var(--frame-inset, 1.13rem);
+  padding: var(--frame-inset, 1.13rem);
+  background: var(--cream-2);
+  border: 1px solid var(--cream-3);
+  border-radius: 0.38rem;
+  box-shadow:
+    0 2px 0 rgba(0, 0, 0, 0.06),
+    0 8px 20px -10px rgba(0, 0, 0, 0.2);
+}
+/* One at each corner of the frame, as on an instrument's own front plate. */
+.screws {
+  position: absolute;
+  inset: 0.56rem;
+  pointer-events: none;
+}
+.screws span {
+  position: absolute;
+  width: 0.44rem;
+  height: 0.44rem;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, var(--cream-3), var(--ink-mute));
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25);
+}
+.screws span:nth-child(1) {
+  top: 0;
+  left: 0;
+}
+.screws span:nth-child(2) {
+  top: 0;
+  right: 0;
+}
+.screws span:nth-child(3) {
+  bottom: 0;
+  left: 0;
+}
+.screws span:nth-child(4) {
+  bottom: 0;
+  right: 0;
+}
