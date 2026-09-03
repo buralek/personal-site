@@ -3,10 +3,14 @@
    ------------------------------------------------------------
    Flex layout centering the station identity (motto + est. date).
    ============================================================ */
+/* Two children now — the livery and the identity band under it — so the host
+   has to stack them rather than lay them out inline. */
+:host {
+  display: block;
+}
 .chassis-foot {
   display: flex;
   background: var(--sky-1);
-  border-top: 1px solid rgba(240, 230, 210, 0.12);
 }
 .chassis-foot .row {
   display: flex;

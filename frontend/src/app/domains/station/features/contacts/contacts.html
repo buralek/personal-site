@@ -1,4 +1,29 @@
-<section class="stub-page">
-  <h1 class="stub-title">CONTACTS</h1>
-  <p class="stub-log"><span class="prompt">&gt;</span> Station log &mdash; work in progress</p>
+<app-page-head
+  kicker="SECTION 04 · OPEN FREQUENCY · CALL SIGN BURALEK"
+  heading="TRANSMISSION"
+  lede="The station is listening. Type something, choose a return frequency, press the red key."
+  ledeEmphasis="Replies within 72 hours of next sunrise over Haarlem"
+>
+  <img headArt class="head-comet" [src]="comet" alt="" />
+</app-page-head>
+
+<app-status-strip
+  pip="RECEIVER LIVE · CARRIER STEADY"
+  center="TYPE · TUNE · TRANSMIT"
+  [readings]="readings"
+/>
+
+<section class="panel-wrap" aria-label="Transmission console">
+  <div class="panel-head">
+    <div class="title">TRANSMISSION CONSOLE</div>
+    <div class="right">
+      <span class="live">SIGNAL LIVE</span>
+      <span>ENCRYPTION READY</span>
+      <span class="stamp">SER. 1740-C</span>
+    </div>
+  </div>
+
+  <!-- The composer and the channel patch land here. Empty for now, and drawn
+       anyway: the plate is fixed furniture and must not pop in. -->
+  <div class="tc-grid"></div>
 </section>

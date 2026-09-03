@@ -37,6 +37,15 @@ describe('Header', () => {
     ]);
   });
 
+  it('closes with the station livery band', () => {
+    const el = fixture.nativeElement as HTMLElement;
+    const livery = el.querySelector('.livery')!;
+
+    expect(livery).toBeTruthy();
+    // Under the nav, not over it — the band closes the header.
+    expect(Array.from(el.children).indexOf(livery)).toBe(1);
+  });
+
   it('labels each link with its number and name', () => {
     const text = links.map((a) => a.textContent?.replace(/\s+/g, ' ').trim());
     expect(text).toEqual(['01HOME', '02PROJECTS', '03HOBBIES', '04CONTACTS']);

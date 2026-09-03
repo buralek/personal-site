@@ -32,12 +32,6 @@
   <app-nearby-stations />
 </section>
 
-<section class="strip">
-  <span class="pip">SIGNAL LIVE &middot; ALL SYSTEMS GO</span>
-  <span class="right">
-    <span>52.387&deg; N - 4.646&deg; E</span>
-    <span>LOCAL <b>14:22</b> UTC+1</span>
-  </span>
-</section>
+<app-status-strip pip="SIGNAL LIVE · ALL SYSTEMS GO" [readings]="readings" />
 
 <app-station-control-panel />

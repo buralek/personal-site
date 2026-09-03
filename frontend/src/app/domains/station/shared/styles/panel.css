@@ -67,6 +67,34 @@
   border: 1px solid rgba(0, 0, 0, 0.2);
   border-radius: 0.13rem;
 }
+/* The head's right-hand group: status words and the plate's serial stamp. A
+   panel that has nothing to say on the right simply renders none of it. */
+.panel-head .right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.69rem;
+  letter-spacing: 0.22em;
+  color: var(--ink-mute);
+}
+/* A lit indicator, drawn like the status strip's pip so "this is live" reads
+   the same on the dark bar and on the beige plate. */
+.panel-head .live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--sage-deep);
+}
+.panel-head .live::before {
+  content: '';
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--sage-deep);
+  box-shadow: 0 0 0 2px rgba(136, 174, 161, 0.25);
+}
 /* A cream card on the plate. Named for what it is rather than what sits in it:
    an instrument is one thing a frame can hold, a contact card is another. */
 .frame {

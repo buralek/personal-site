@@ -1,28 +1,37 @@
 /* ============================================================
-   CONTACTS — stub page
+   CONTACTS — the transmission console
    ------------------------------------------------------------
-   No design mock exists for this page yet; reuses the chassis's
-   monospace terminal-log styling rather than a full CRT component.
+   The plate, its head and the cream frames on it are the
+   station's chassis and live in `shared/styles/panel.css`,
+   listed alongside this sheet. What is here is only what this
+   page adds: where its two columns sit, and where its comet
+   flies.
    ============================================================ */
-.stub-page {
-  padding: 4rem 2.25rem;
-  min-height: 20rem;
+:host {
+  display: block;
+  /* The one spacing value inside a frame on this plate, matching the control
+     panel's. Declared here so it inherits into the console's cards. */
+  --frame-inset: 1.13rem;
 }
-.stub-title {
-  margin: 0 0 1rem;
-  font-family: 'Big Shoulders Display', sans-serif;
-  font-weight: 800;
-  font-size: 2rem;
-  letter-spacing: 0.08em;
-  color: var(--coral);
+/* The console's two columns: the composer takes the space left over and the
+   channel patch keeps the design's narrower width.
+
+   Flex rather than a two-column grid so the patch drops under the composer as
+   the window narrows, instead of holding a fixed track and forcing the page
+   sideways. Each column declares its own basis. */
+.tc-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.13rem;
 }
-.stub-log {
-  margin: 0;
-  font-family: 'Space Mono', monospace;
-  font-size: 0.94rem;
-  letter-spacing: 0.05em;
-  color: var(--cream-3);
-}
-.stub-log .prompt {
-  color: var(--sage);
+/* Flown over the page head, which is the positioned ancestor. The band clips
+   it, so the tail runs off the left edge exactly as the design draws it. */
+.head-comet {
+  position: absolute;
+  left: 66%;
+  top: 20%;
+  width: 15.63rem;
+  height: 7.19rem;
+  z-index: 1;
+  pointer-events: none;
 }

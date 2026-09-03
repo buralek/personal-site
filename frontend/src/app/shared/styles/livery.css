@@ -1,0 +1,31 @@
+/* ============================================================
+   CHASSIS LIVERY — the station's colour band
+   ------------------------------------------------------------
+   A thin stripe of the three accents, run under the header and
+   over the footer so every page is bracketed by the same band.
+
+   No design source defines it: the mock's `styles.css` was
+   never handed over, so `.chassis-nav` and `.chassis-foot` have
+   only override rules in the mocks and no base styling at all.
+   The order and the 42% break are taken from the one place the
+   mock does put the three accents together — the equaliser
+   bars' `linear-gradient(180deg, coral 0%, mustard 42%, sage
+   100%)` — turned on its side and given hard stops, so the band
+   reads as painted livery rather than as a glow.
+
+   Listed in `styleUrls` by the header and the footer. View
+   encapsulation scopes a copy to each, so this is shared
+   source, not a global rule.
+   ============================================================ */
+.livery {
+  height: 0.19rem;
+  /* Hard stops, not a blend: each accent holds its own segment. Coral takes
+     the larger share, as it does in the mock's gradient; the other two split
+     what is left. */
+  background: linear-gradient(
+    90deg,
+    var(--coral) 0 42%,
+    var(--mustard) 42% 71%,
+    var(--sage) 71% 100%
+  );
+}

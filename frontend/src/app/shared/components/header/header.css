@@ -5,13 +5,17 @@
    right-aligned nav list, styled to match the mock's dark
    station-console aesthetic.
    ============================================================ */
+/* Two children now — the nav and the livery under it — so the host has to
+   stack them rather than lay them out inline. */
+:host {
+  display: block;
+}
 .chassis-nav {
   display: flex;
   align-items: center;
   gap: 2rem;
   padding: 1rem 2.25rem;
   background: var(--sky-1);
-  border-bottom: 1px solid rgba(240, 230, 210, 0.12);
 }
 
 /* ── BRAND ─────────────────────────────────────────────────── */

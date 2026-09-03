@@ -98,7 +98,7 @@ describe('Home', () => {
     // contents are the panel's own spec to assert; what matters here is that
     // it exists and that it follows the strip, which is the page's order.
     const sections = Array.from(el.children);
-    const strip = el.querySelector('section.strip')!;
+    const strip = el.querySelector('app-status-strip')!;
     const panel = el.querySelector('app-station-control-panel')!;
 
     expect(panel).toBeTruthy();

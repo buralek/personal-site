@@ -1,21 +1,20 @@
 # Graph Report - personal-site  (2026-09-03)
 
 ## Corpus Check
-- 137 files · ~56,532 words
+- 141 files · ~58,244 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 931 nodes · 1040 edges · 72 communities (58 shown, 14 thin omitted)
+- 941 nodes · 1063 edges · 66 communities (52 shown, 14 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `14ddb89a`
+- Built from commit: `a4e214ce`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- [[_COMMUNITY_Community 0|Community 0]]
 - [[_COMMUNITY_Angular Build Configuration|Angular Build Configuration]]
 - [[_COMMUNITY_Angular Routing & Resolvers|Angular Routing & Resolvers]]
 - [[_COMMUNITY_Frontend Package Dependencies|Frontend Package Dependencies]]
@@ -74,15 +73,10 @@
 - [[_COMMUNITY_Community 60|Community 60]]
 - [[_COMMUNITY_Community 61|Community 61]]
 - [[_COMMUNITY_Community 62|Community 62]]
-- [[_COMMUNITY_Community 63|Community 63]]
 - [[_COMMUNITY_Community 64|Community 64]]
-- [[_COMMUNITY_Community 65|Community 65]]
 - [[_COMMUNITY_Community 66|Community 66]]
 - [[_COMMUNITY_Community 67|Community 67]]
 - [[_COMMUNITY_Community 68|Community 68]]
-- [[_COMMUNITY_Community 69|Community 69]]
-- [[_COMMUNITY_Community 70|Community 70]]
-- [[_COMMUNITY_Community 71|Community 71]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `Project Structure` - 16 edges
@@ -125,11 +119,7 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (72 total, 14 thin omitted)
-
-### Community 0 - "Community 0"
-Cohesion: 0.33
-Nodes (6): Computed Signal (computed()), FormField Directive ([formField]), Reactive Context and Untracked Reads, resource() API, validateAsync() Async Validation, Writable Signal (signal())
+## Communities (66 total, 14 thin omitted)
 
 ### Community 1 - "Angular Build Configuration"
 Cohesion: 0.05
@@ -144,8 +134,8 @@ Cohesion: 0.05
 Nodes (36): dependencies, @angular/common, @angular/compiler, @angular/core, @angular/forms, @angular/platform-browser, @angular/router, rxjs (+28 more)
 
 ### Community 4 - "Angular App Bootstrap"
-Cohesion: 0.14
-Nodes (13): Building, SCENE, BuildingArt, BuildingId, BUILDINGS, Contacts, Hobbies, BuildingPlacement (+5 more)
+Cohesion: 0.11
+Nodes (19): Building, SCENE, BuildingArt, BuildingId, BUILDINGS, Contacts, Hobbies, BuildingPlacement (+11 more)
 
 ### Community 5 - "Angular Components & Services"
 Cohesion: 0.06
@@ -172,8 +162,8 @@ Cohesion: 0.06
 Nodes (32): Angular Developer Guidelines Skill, Angular Material Patterns Skill, Angular Skills, Available Skills, Contributions, Features & Changes (Pull Requests), Feedback & Issues, Using Agent Skills (+24 more)
 
 ### Community 11 - "Angular Workspace Config"
-Cohesion: 0.22
-Nodes (9): Building the Form Template, Core Directives, Form and Control State, Resetting the Form, Setup, Submitting the Form, Template-Driven Forms, Two-Way Binding with `[(ngModel)]` (+1 more)
+Cohesion: 0.08
+Nodes (23): FormBuilder / NonNullableFormBuilder, FormControl Class, FormGroup Class, NgForm Directive, NgModel Two-Way Binding Directive, Accessing Controls, Core Classes, Manual State Management (+15 more)
 
 ### Community 12 - "Claude Settings & Plugins"
 Cohesion: 0.17
@@ -252,8 +242,8 @@ Cohesion: 0.17
 Nodes (11): Angular Material — Patterns, Buttons, Cards & Chips, Dialog, Form fields, Navigation, Progress indicators, Setup (+3 more)
 
 ### Community 40 - "Community 40"
-Cohesion: 0.10
-Nodes (16): AvailabilityGauge, needleAngle(), needleRotation(), CommitActivityHeatmap, MONTHS, ControlPanelsApiService, MOCK_CONTROL_PANELS, AvailabilityLevel (+8 more)
+Cohesion: 0.09
+Nodes (17): AvailabilityGauge, needleAngle(), needleRotation(), CommitActivityHeatmap, MONTHS, ControlPanelsApiService, mockControlPanelsInterceptor(), MOCK_CONTROL_PANELS (+9 more)
 
 ### Community 41 - "Community 41"
 Cohesion: 0.25
@@ -288,8 +278,8 @@ Cohesion: 0.33
 Nodes (5): angular, { defineConfig }, eslint, prettierConfig, tseslint
 
 ### Community 55 - "Community 55"
-Cohesion: 0.07
-Nodes (23): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, Angular Standalone Component with Signals, ContactsApiService (+15 more)
+Cohesion: 0.10
+Nodes (15): App, appConfig, routes, App Component Tests, Angular Standalone Component with Signals, ContactsApiService, Footer, Header (+7 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.33
@@ -304,20 +294,12 @@ Cohesion: 0.12
 Nodes (17): Composition root, `core/data-access/` mirrors the backend's URLs, `core/` — the full map, `core/` vs `shared/`: decide by instance count, Dependency direction, `domains/` — one folder per backend, Features stay flat, `features/` — the full map (+9 more)
 
 ### Community 62 - "Community 62"
-Cohesion: 0.22
-Nodes (8): httpResource() for HttpClient Integration, Aborting Requests, Async Reactivity with `resource`, Basic Usage, Local Mutation, Reactive Data Fetching with `httpResource`, Reloading Data, Resource Status Signals
-
-### Community 63 - "Community 63"
-Cohesion: 0.29
-Nodes (6): FormBuilder / NonNullableFormBuilder, FormControl Class, FormGroup Class, NgForm Directive, NgModel Two-Way Binding Directive, Signal Forms API (@angular/forms/signals)
+Cohesion: 0.05
+Nodes (37): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task, Computed Signal (computed()), FormField Directive ([formField]), httpResource() for HttpClient Integration, Angular Router Navigation Events (+29 more)
 
 ### Community 64 - "Community 64"
-Cohesion: 0.25
-Nodes (6): Angular Router Navigation Events, Common Router Events (Chronological), Common Use Cases, Debugging, Router Lifecycle and Events, Subscribing to Events
-
-### Community 65 - "Community 65"
-Cohesion: 0.25
-Nodes (8): Accessing Controls, Core Classes, Manual State Management, Reactive Forms, Setup, Template Binding, Unified Change Events, Updating Values
+Cohesion: 0.22
+Nodes (7): appConfig, routes (Angular Router), Angular Workspace Config, Frontend Package (Angular 22), tsconfig.json (root TypeScript config), bootstrapApplication (main entry), Angular CLI MCP Server
 
 ### Community 66 - "Community 66"
 Cohesion: 0.29
@@ -331,20 +313,8 @@ Nodes (3): Projects, Station, Station API
 Cohesion: 0.29
 Nodes (6): It binds the frontend too, not just the backend, Naming: the case depends on the position, Naming: what decides the URL itself, No project-level adaptations have been adopted, REST API Design, The shape this repo serves
 
-### Community 69 - "Community 69"
-Cohesion: 0.29
-Nodes (7): Angular Signals Overview, Async Operations in Reactive Contexts, Computed Signals (`computed`), Exposing as Readonly, Reactive Contexts, Untracked Reads (`untracked`), Writable Signals (`signal`)
-
-### Community 70 - "Community 70"
-Cohesion: 0.33
-Nodes (6): Applying Guards, Creating a Guard, Return Values, Route Guards, Security Note, Types of Guards
-
-### Community 71 - "Community 71"
-Cohesion: 0.50
-Nodes (4): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task
-
 ## Knowledge Gaps
-- **512 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+507 more)
+- **514 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+509 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -352,13 +322,13 @@ Nodes (4): 1. Consult the Angular developer skill, 2. For UI components, use the
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `ng generate Command` connect `Angular Components & Services` to `Community 36`, `Angular CLI Commands`?**
-  _High betweenness centrality (0.030) - this node is a cross-community bridge._
+  _High betweenness centrality (0.029) - this node is a cross-community bridge._
 - **Why does `@Service Decorator` connect `Community 36` to `Angular Components & Services`?**
   _High betweenness centrality (0.022) - this node is a cross-community bridge._
 - **Why does `inject() Function (DI)` connect `Community 36` to `Angular Routing & Resolvers`?**
   _High betweenness centrality (0.019) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _517 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _519 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
   _Cohesion score 0.04541062801932367 - nodes in this community are weakly interconnected._
 - **Should `Angular Routing & Resolvers` be split into smaller, more focused modules?**

@@ -16,6 +16,15 @@ describe('Footer', () => {
     await fixture.whenStable();
   });
 
+  it('opens with the station livery band', () => {
+    const el = fixture.nativeElement as HTMLElement;
+    const livery = el.querySelector('.livery')!;
+
+    expect(livery).toBeTruthy();
+    // Over the identity band, not under it — the band opens the footer.
+    expect(Array.from(el.children).indexOf(livery)).toBe(0);
+  });
+
   it('should create', () => {
     expect(component).toBeTruthy();
   });

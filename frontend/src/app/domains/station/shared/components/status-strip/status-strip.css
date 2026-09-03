@@ -1,0 +1,65 @@
+/* ============================================================
+   STATUS STRIP — the instrument bar under a page's main band
+   ------------------------------------------------------------
+   No design source exists for this bar's CSS (only the mock's
+   body markup for it), so it is styled to match the station-
+   console look the header and the panel already establish.
+
+   Moved here from the home page, unchanged, when a second page
+   needed the same bar.
+   ============================================================ */
+:host {
+  display: block;
+}
+.strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.75rem 2.25rem;
+  background: var(--sky-1);
+  border-bottom: 1px solid rgba(240, 230, 210, 0.12);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.69rem;
+  letter-spacing: 0.18em;
+  color: var(--cream-3);
+}
+.strip .pip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--sage);
+}
+.strip .pip::before {
+  content: '';
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--sage);
+  box-shadow: 0 0 0 2px rgba(136, 174, 161, 0.25);
+}
+/* The motto is the one line on the bar that is a statement rather than a
+   reading, so it takes the accent colour while the pip stays sage and the
+   readings stay cream. Coral on the navy is the same accent the page head's
+   full stop and the send key use. */
+.strip .center {
+  text-align: center;
+  color: var(--coral);
+}
+.strip .right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+/* A reading's parts are spaced by a gap rather than by literal spaces in the
+   template: Angular drops whitespace-only text nodes between elements, so a
+   space typed there would not survive the build. */
+.strip .reading {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.31rem;
+}
+.strip .right b {
+  color: var(--cream);
+}

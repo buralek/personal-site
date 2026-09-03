@@ -5,6 +5,7 @@ import { Contacts } from './contacts';
 describe('Contacts', () => {
   let component: Contacts;
   let fixture: ComponentFixture<Contacts>;
+  let el: HTMLElement;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
@@ -14,15 +15,48 @@ describe('Contacts', () => {
     fixture = TestBed.createComponent(Contacts);
     component = fixture.componentInstance;
     await fixture.whenStable();
+    el = fixture.nativeElement as HTMLElement;
   });
 
   it('should create', () => {
     expect(component).toBeTruthy();
   });
 
-  it('renders the page title and work-in-progress log line', () => {
-    const el = fixture.nativeElement as HTMLElement;
-    expect(el.querySelector('.stub-title')?.textContent).toContain('CONTACTS');
-    expect(el.querySelector('.stub-log')?.textContent).toContain('Station log — work in progress');
+  it('opens with the page head, naming the section and the transmission', () => {
+    // What the band itself renders is PageHead's own spec to assert; what
+    // matters here is that this page mounts one and tells it what to say.
+    expect(el.querySelector('app-page-head')).toBeTruthy();
+    expect(el.querySelector('.kicker')?.textContent).toContain('SECTION 04');
+    expect(el.querySelector('h1')?.textContent).toContain('TRANSMISSION');
+  });
+
+  it('flies its comet over the head as referenced artwork', () => {
+    const comet = el.querySelector<HTMLImageElement>('.head-comet');
+
+    expect(comet).toBeTruthy();
+    // Decorative — it says nothing the band's own words don't.
+    expect(comet?.getAttribute('alt')).toBe('');
+    // An <img> pointed at a file, never inline <svg> markup.
+    expect(el.querySelector('.page-head svg')).toBeNull();
+  });
+
+  it('carries the status strip between the head and the console', () => {
+    const children = Array.from(el.children);
+    const strip = el.querySelector('app-status-strip')!;
+    const head = el.querySelector('app-page-head')!;
+    const console = el.querySelector('section.panel-wrap')!;
+
+    expect(children.indexOf(strip)).toBeGreaterThan(children.indexOf(head));
+    expect(children.indexOf(console)).toBeGreaterThan(children.indexOf(strip));
+  });
+
+  it('draws the console plate and its head before anything fills it', () => {
+    // The plate is fixed furniture: it must be the size it will be once the
+    // composer and the patch arrive, so the page does not reflow under a
+    // reader when they do.
+    expect(el.querySelector('.panel-head .title')?.textContent).toContain('TRANSMISSION CONSOLE');
+    expect(el.querySelector('.panel-head .live')?.textContent).toContain('SIGNAL LIVE');
+    expect(el.querySelector('.panel-head .stamp')?.textContent).toContain('SER. 1740-C');
+    expect(el.querySelector('.tc-grid')).toBeTruthy();
   });
 });
