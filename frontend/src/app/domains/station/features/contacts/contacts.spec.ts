@@ -1,3 +1,5 @@
+import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { Contacts } from './contacts';
@@ -10,6 +12,9 @@ describe('Contacts', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [Contacts],
+      // The channel patch fetches its contacts; this spec never answers that
+      // request, since what the patch renders is its own spec's business.
+      providers: [provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
 
     fixture = TestBed.createComponent(Contacts);
@@ -58,5 +63,11 @@ describe('Contacts', () => {
     expect(el.querySelector('.panel-head .live')?.textContent).toContain('SIGNAL LIVE');
     expect(el.querySelector('.panel-head .stamp')?.textContent).toContain('SER. 1740-C');
     expect(el.querySelector('.tc-grid')).toBeTruthy();
+  });
+
+  it('mounts the channel patch in the console', () => {
+    // What the patch draws is its own spec's business; what matters here is
+    // that the page puts one on the plate rather than leaving the grid empty.
+    expect(el.querySelector('.tc-grid app-channel-patch')).toBeTruthy();
   });
 });

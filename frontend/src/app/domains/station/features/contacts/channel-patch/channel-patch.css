@@ -1,0 +1,131 @@
+/* ============================================================
+   CHANNEL PATCH — the console's return-channel list
+   ------------------------------------------------------------
+   The card itself is `.frame` from `shared/styles/panel.css`,
+   the same cream plate the home page's instruments sit in —
+   the design mock asks for a `--bezel-in` that nothing defines,
+   and the frame that already shipped is what it was asking for.
+   What follows is only what the patch adds inside that frame.
+
+   The mock's `.tc-chan.primary` is not ported: it bought a
+   `background: none` on an element with no background, and an
+   LED differing from every other LED by a ring alpha and an
+   8px glow. Every live channel draws the same lamp.
+
+   `.tc-note` is not ported either — the mock styles it and
+   draws it nowhere.
+   ============================================================ */
+:host {
+  display: block;
+  /* The patch keeps the design's narrower column and gives up its width first
+     as the console narrows; below that it drops under the composer rather than
+     pushing the page sideways. */
+  flex: 0 1 22.5rem;
+  min-width: 0;
+}
+.tc-patch {
+  height: 100%;
+}
+/* The header: what the column is, and how many channels are on it. */
+.phd {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.25rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  letter-spacing: 0.26em;
+  color: var(--ink-mute);
+}
+.phd b {
+  color: var(--sage-deep);
+}
+/* A row: lamp, three lines, state. `flex: 1` so the rows share the frame's
+   height evenly however tall the console's other column makes it. */
+.tc-chan {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.88rem 0.38rem;
+  border-top: 1px dashed rgba(0, 0, 0, 0.12);
+  text-decoration: none;
+}
+.tc-chan:first-of-type {
+  border-top: none;
+}
+.tc-chan .lines {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.31rem;
+  /* Long addresses shrink rather than widening the column. */
+  min-width: 0;
+}
+.tc-chan .led {
+  flex: none;
+  width: 0.81rem;
+  height: 0.81rem;
+  border-radius: 50%;
+  background: var(--sage);
+  box-shadow: 0 0 0 2px rgba(136, 174, 161, 0.25);
+}
+/* A shut channel's lamp is coral and unlit — the same colour the page uses for
+   a lost signal, so "not answering" reads the same wherever it appears. */
+.tc-chan.off .led {
+  background: var(--coral);
+  box-shadow: 0 0 0 2px rgba(224, 114, 96, 0.25);
+}
+.tc-chan .lab {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 800;
+  font-size: 1.06rem;
+  letter-spacing: 0.18em;
+  line-height: 1;
+  color: var(--ink);
+}
+.tc-chan .val {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.69rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-2);
+  /* An address is one token and would otherwise force the column wider. */
+  overflow-wrap: anywhere;
+}
+.tc-chan .hint {
+  font-size: 0.69rem;
+  font-style: italic;
+  color: var(--ink-mute);
+}
+.tc-chan .state {
+  flex: none;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--sage-deep);
+}
+.tc-chan.off .state {
+  color: var(--ink-mute);
+}
+/* Only the rows that are links respond — `.tc-chan.off` is not one. */
+a.tc-chan:hover .lab {
+  color: var(--coral-dark);
+}
+a.tc-chan:focus-visible {
+  outline: 2px solid var(--coral-dark);
+  outline-offset: -2px;
+}
+/* Said the same way as the home page's card and the panel's instruments, so
+   every failure on the site reads as one system — but in the dark coral, not
+   the light one those use. They print on a navy screen where `--coral-light`
+   is the readable end of the ramp; this card is cream, where it is the
+   unreadable one. */
+.signal-lost {
+  margin: auto 0;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  color: var(--coral-dark);
+  text-align: center;
+}
