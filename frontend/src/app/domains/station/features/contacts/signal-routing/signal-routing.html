@@ -1,0 +1,15 @@
+<p class="lbl" id="routing-label">SIGNAL ROUTING &middot; WHERE YOUR MESSAGE GOES</p>
+
+<!-- `role="list"` because `list-style: none` drops list semantics in WebKit,
+     and the sequence is the point of the strip. `track $index` because `YOU`
+     is the name of two stages, so nothing here is a unique key. -->
+<ol class="stages" role="list" aria-labelledby="routing-label">
+  @for (stage of stages; track $index) {
+    <li class="stage" [class.you]="stage.you">
+      <span class="box">
+        <span class="name">{{ stage.name }}</span>
+        <span class="detail">{{ stage.detail }}</span>
+      </span>
+    </li>
+  }
+</ol>

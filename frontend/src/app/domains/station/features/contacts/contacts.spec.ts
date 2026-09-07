@@ -72,4 +72,19 @@ describe('Contacts', () => {
 
     expect(columns).toEqual(['APP-TRANSMISSION-COMPOSER', 'APP-CHANNEL-PATCH']);
   });
+
+  it('closes the console with the routing strip, below both columns', () => {
+    const onThePlate = Array.from(el.querySelector('section.panel-wrap')!.children);
+    const routing = el.querySelector('app-signal-routing')!;
+    const grid = el.querySelector('.tc-grid')!;
+
+    // Both have to be on the plate before their order means anything —
+    // `indexOf` answers -1 for something that isn't, which would let a strip
+    // that escaped the plate pass a comparison against it.
+    expect(onThePlate).toContain(routing);
+    expect(onThePlate).toContain(grid);
+    // Inside the plate, not after it: the strip explains the console above it
+    // and reads as part of the same instrument.
+    expect(onThePlate.indexOf(routing)).toBeGreaterThan(onThePlate.indexOf(grid));
+  });
 });
