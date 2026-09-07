@@ -7,6 +7,7 @@ import {
 } from '@station/shared/components/status-strip/status-strip';
 import cometSprite from './assets/head-comet.svg';
 import { ChannelPatch } from './channel-patch/channel-patch';
+import { TransmissionComposer } from './transmission-composer/transmission-composer';
 
 /**
  * The station's transmission console: the page behind nav item 04, where a
@@ -18,7 +19,7 @@ import { ChannelPatch } from './channel-patch/channel-patch';
  */
 @Component({
   selector: 'app-contacts',
-  imports: [ChannelPatch, PageHead, StatusStrip],
+  imports: [ChannelPatch, PageHead, StatusStrip, TransmissionComposer],
   templateUrl: './contacts.html',
   styleUrls: ['../../shared/styles/panel.css', './contacts.css'],
 })

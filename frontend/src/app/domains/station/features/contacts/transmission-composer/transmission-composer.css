@@ -1,0 +1,209 @@
+/* ============================================================
+   TRANSMISSION COMPOSER — the console's left column
+   ------------------------------------------------------------
+   The card is `.frame` from `shared/styles/panel.css` and the
+   dark field is `.screen` from `shared/styles/screen.css` —
+   the same plate and the same glass as the home page's
+   instruments, so the two consoles read as one workshop.
+
+   The mock's `DRAFT SAVED` indicator is not here, in markup or
+   in CSS: nothing is stored, and an indicator saying otherwise
+   would be a claim the page cannot keep.
+   ============================================================ */
+:host {
+  display: block;
+  /* Takes the space the patch leaves, and wraps above it when the console is
+     too narrow for both. */
+  flex: 1 1 26rem;
+  min-width: 0;
+}
+.tc-card {
+  height: 100%;
+}
+/* ── ENVELOPE FIELDS ────────────────────────────────────────── */
+.tc-fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.88rem;
+}
+.tc-label {
+  flex: 0 0 6.88rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  letter-spacing: 0.24em;
+  color: var(--ink-mute);
+}
+.tc-fields .val {
+  flex: 1 1 12rem;
+  min-width: 0;
+  padding: 0.5rem 0.75rem;
+  background: var(--cream);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 0.25rem;
+  font-family: inherit;
+  font-size: 0.81rem;
+  color: var(--ink);
+}
+.tc-fields .val::placeholder {
+  color: var(--ink-mute);
+}
+.tc-fields .val:focus-visible {
+  outline: 2px solid var(--coral-dark);
+  outline-offset: 1px;
+}
+/* ── THE SCREEN ─────────────────────────────────────────────── */
+.tc-crt {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1.13rem 1.38rem 1rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.81rem;
+  line-height: 1.8;
+}
+.crt-line {
+  margin: 0;
+}
+.k {
+  color: var(--sage);
+}
+.v {
+  margin-left: 0.75rem;
+  color: var(--mustard);
+}
+/* The letter itself: a field that looks like the screen it sits on, so the
+   reader types where the message appears rather than into a box beside it. */
+.crt-input {
+  flex: 1;
+  min-height: 8rem;
+  padding: 0;
+  border: none;
+  background: none;
+  resize: vertical;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: var(--cream);
+}
+.crt-input::placeholder {
+  color: var(--cream-3);
+  opacity: 0.5;
+}
+.crt-input:focus-visible {
+  outline: 2px solid var(--sage);
+  outline-offset: 0.25rem;
+}
+/* ── CONTROLS ───────────────────────────────────────────────── */
+.tc-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.88rem;
+  margin-top: 0.88rem;
+  padding-top: 0.88rem;
+  border-top: 1px dashed rgba(0, 0, 0, 0.15);
+}
+.tc-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  letter-spacing: 0.18em;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.tc-check input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--coral);
+  cursor: pointer;
+}
+/* The red key. `margin-left: auto` holds the right edge whatever sits left of
+   it, which is what let the mock's draft indicator be dropped without
+   relaying the row. */
+.tc-send {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.63rem;
+  height: 2.25rem;
+  margin-left: auto;
+  padding: 0 1rem;
+  background: var(--coral);
+  color: var(--sky-1);
+  border: 1px solid var(--coral-dark);
+  border-radius: 0.25rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transition: filter 0.12s;
+}
+.tc-send:hover:not([aria-disabled='true']) {
+  filter: brightness(1.08);
+}
+/* Keyed on the ARIA state rather than `:disabled`, which this button no
+   longer carries — it stays focusable and hoverable so it can explain itself. */
+.tc-send[aria-disabled='true'] {
+  cursor: not-allowed;
+  filter: grayscale(0.6);
+  opacity: 0.6;
+}
+.tc-send:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.tc-send .dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--sky-1);
+}
+.tc-send .arr {
+  font-size: 0.88rem;
+}
+/* ── OUTCOMES ───────────────────────────────────────────────── */
+.tc-failed:empty {
+  display: none;
+}
+.tc-failed {
+  margin: 0.75rem 0 0;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.69rem;
+  letter-spacing: 0.14em;
+  color: var(--coral-dark);
+}
+.tc-done {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 18rem;
+  text-align: center;
+}
+.tc-done-line {
+  margin: 0;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.81rem;
+  letter-spacing: 0.22em;
+  color: var(--sage-deep);
+}
+.tc-done-note {
+  margin: 0;
+  max-width: 24rem;
+  font-size: 0.88rem;
+  color: var(--ink-2);
+}
+.tc-done .tc-send {
+  margin-left: 0;
+}

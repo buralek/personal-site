@@ -65,9 +65,11 @@ describe('Contacts', () => {
     expect(el.querySelector('.tc-grid')).toBeTruthy();
   });
 
-  it('mounts the channel patch in the console', () => {
-    // What the patch draws is its own spec's business; what matters here is
-    // that the page puts one on the plate rather than leaving the grid empty.
-    expect(el.querySelector('.tc-grid app-channel-patch')).toBeTruthy();
+  it('mounts the composer and the patch in the console, in that order', () => {
+    // What each draws is its own spec's business; what matters here is that
+    // the page puts both on the plate, composer first as the design lays it out.
+    const columns = Array.from(el.querySelectorAll('.tc-grid > *')).map((c) => c.tagName);
+
+    expect(columns).toEqual(['APP-TRANSMISSION-COMPOSER', 'APP-CHANNEL-PATCH']);
   });
 });
