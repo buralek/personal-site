@@ -24,8 +24,8 @@ export const stationRoutes: Routes = [
     title: 'Hobbies',
   },
   {
-    path: 'contact',
-    loadComponent: () => import('./features/contact/contact').then((m) => m.Contact),
-    title: 'Contact',
+    path: 'contacts',
+    loadComponent: () => import('./features/contacts/contacts').then((m) => m.Contacts),
+    title: 'Contacts',
   },
 ];

@@ -4,7 +4,7 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 
-import { Contact } from './features/contact/contact';
+import { Contacts } from './features/contacts/contacts';
 import { Hobbies } from './features/hobbies/hobbies';
 import { Home } from './features/home/home';
 import { Projects } from './features/projects/projects';
@@ -37,8 +37,8 @@ describe('station.routes', () => {
     expect(hobbies).toBeInstanceOf(Hobbies);
   });
 
-  it('resolves /contact to Contact', async () => {
-    const contact = await harness.navigateByUrl('/contact', Contact);
-    expect(contact).toBeInstanceOf(Contact);
+  it('resolves /contacts to Contacts', async () => {
+    const contacts = await harness.navigateByUrl('/contacts', Contacts);
+    expect(contacts).toBeInstanceOf(Contacts);
   });
 });

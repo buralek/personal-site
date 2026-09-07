@@ -1,0 +1,23 @@
+<section class="strip">
+  <span class="pip">{{ pip() }}</span>
+
+  @if (center(); as motto) {
+    <span class="center">{{ motto }}</span>
+  }
+
+  @if (readings().length) {
+    <span class="right">
+      @for (reading of readings(); track reading.label) {
+        <span class="reading">
+          <span>{{ reading.label }}</span>
+          @if (reading.value) {
+            <b>{{ reading.value }}</b>
+          }
+          @if (reading.suffix) {
+            <span>{{ reading.suffix }}</span>
+          }
+        </span>
+      }
+    </span>
+  }
+</section>

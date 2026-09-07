@@ -14,14 +14,31 @@ describe('ContactsApiService', () => {
   /**
    * A payload with values nothing else in the app knows about: whatever comes
    * back out of the service can then only have come from the wire.
+   *
+   * One channel is `OFF` and not high-priority on purpose. Each consumer
+   * subsets this list for itself — the console draws all of it, the home
+   * card only its high-priority live entries — so the envelope test below
+   * doubles as the guard that the service itself filters nothing.
    */
   const PAYLOAD: ContactsResponse = {
-    items: [
+    contacts: [
       {
         id: 'github',
         channel: 'GITHUB',
         label: 'github.com/someone',
         href: 'https://github.com/someone',
+        hint: 'for code',
+        state: 'LIVE',
+        high_priority: true,
+      },
+      {
+        id: 'post',
+        channel: 'POST',
+        label: 'somewhere',
+        href: '',
+        hint: 'the slow lane',
+        state: 'OFF',
+        high_priority: false,
       },
     ],
   };
@@ -57,11 +74,11 @@ describe('ContactsApiService', () => {
     expect(service.contacts()).toEqual([]);
   });
 
-  it('unwraps the items envelope so consumers see a plain array', async () => {
+  it('unwraps the envelope so consumers see a plain array', async () => {
     httpMock.expectOne(CONTACTS_URL).flush(PAYLOAD);
     await appRef.whenStable();
 
-    expect(service.contacts()).toEqual(PAYLOAD.items);
+    expect(service.contacts()).toEqual(PAYLOAD.contacts);
   });
 
   it('reports the failure and keeps the list empty when the endpoint is down', async () => {

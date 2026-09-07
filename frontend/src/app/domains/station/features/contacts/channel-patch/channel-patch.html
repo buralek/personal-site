@@ -1,0 +1,47 @@
+<aside class="frame tc-patch">
+  <div class="screws"><span></span><span></span><span></span><span></span></div>
+
+  <div class="phd">
+    <span>RETURN CHANNEL &middot; PICK ONE</span>
+    <b>{{ openCount() }} OPEN</b>
+  </div>
+
+  @if (failed()) {
+    <p class="signal-lost">SIGNAL LOST</p>
+  } @else {
+    <!-- Empty while loading: the card is fixed furniture and must not pop in. -->
+    @for (channel of channels(); track channel.id) {
+      @if (channel.live) {
+        <a
+          class="tc-chan"
+          [href]="channel.href"
+          [attr.target]="channel.offSite ? '_blank' : null"
+          [attr.rel]="channel.offSite ? 'noopener' : null"
+        >
+          <ng-container *ngTemplateOutlet="row; context: { $implicit: channel }" />
+          <span class="state">&#9679; LIVE</span>
+        </a>
+      } @else {
+        <!-- A plain element, not a link with its interactivity styled away:
+             styling only removes the look, leaving the link role in the
+             accessibility tree, so a channel that goes nowhere would still be
+             announced as somewhere to go and still take a tab stop. -->
+        <div class="tc-chan off">
+          <ng-container *ngTemplateOutlet="row; context: { $implicit: channel }" />
+          <span class="state">&#9675; OFF</span>
+        </div>
+      }
+    }
+  }
+</aside>
+
+<!-- The lamp and the three lines of a row, identical whichever wrapper carries
+     them. Shared so a field added to a channel is added once. -->
+<ng-template #row let-channel>
+  <span class="led"></span>
+  <span class="lines">
+    <span class="lab">{{ channel.channel }}</span>
+    <span class="val">{{ channel.label }}</span>
+    <span class="hint">{{ channel.hint }}</span>
+  </span>
+</ng-template>

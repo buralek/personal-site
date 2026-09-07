@@ -4,14 +4,22 @@
 
 ## Always run from the repo root
 
-Run every `graphify` command (`update`, `query`, `path`, `explain`, etc.)
-with the shell's working directory at the repository root, never from
-`frontend/`, `backend/`, or any other subdirectory. Graphify anchors a new
-graph wherever it's invoked, marked by a `.graphify_root` file — running it
-from a subdirectory creates a second, independent `graphify-out/` scoped to
-just that subtree instead of extending the single project-wide graph. If a
-stray `graphify-out/` shows up outside the repo root, delete it rather than
-committing or merging it.
+Prefix every `graphify` command (`update`, `query`, `path`, `explain`, etc.)
+with an explicit `cd` to the repo root, in the same invocation:
+
+```bash
+cd "$(git rev-parse --show-toplevel)" && graphify update .
+```
+
+Never rely on the shell's inherited working directory. It persists between
+commands, so an earlier `cd` into `frontend/` or a plan folder silently decides
+where the next `graphify` lands. Graphify anchors a new graph wherever it's
+invoked, marked by a `.graphify_root` file — off-root that means a second,
+independent `graphify-out/` scoped to just that subtree instead of the single
+project-wide graph. A stray `graphify-out/` outside the repo root gets deleted
+rather than committed or merged — by absolute path, for the same reason: a
+relative `rm -rf` from an inherited working directory exits 0 having deleted
+nothing.
 
 ## What to commit from `graphify-out/`
 

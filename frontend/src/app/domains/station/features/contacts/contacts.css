@@ -1,0 +1,37 @@
+/* ============================================================
+   CONTACTS — the transmission console
+   ------------------------------------------------------------
+   The plate, its head and the cream frames on it are the
+   station's chassis and live in `shared/styles/panel.css`,
+   listed alongside this sheet. What is here is only what this
+   page adds: where its two columns sit, and where its comet
+   flies.
+   ============================================================ */
+:host {
+  display: block;
+  /* The one spacing value inside a frame on this plate, matching the control
+     panel's. Declared here so it inherits into the console's cards. */
+  --frame-inset: 1.13rem;
+}
+/* The console's two columns: the composer takes the space left over and the
+   channel patch keeps the design's narrower width.
+
+   Flex rather than a two-column grid so the patch drops under the composer as
+   the window narrows, instead of holding a fixed track and forcing the page
+   sideways. Each column declares its own basis. */
+.tc-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.13rem;
+}
+/* Flown over the page head, which is the positioned ancestor. The band clips
+   it, so the tail runs off the left edge exactly as the design draws it. */
+.head-comet {
+  position: absolute;
+  left: 66%;
+  top: 20%;
+  width: 15.63rem;
+  height: 7.19rem;
+  z-index: 1;
+  pointer-events: none;
+}

@@ -23,12 +23,40 @@ describe('NearbyStations', () => {
       channel: 'GITHUB',
       label: 'github.com/someone',
       href: 'https://github.com/someone',
+      hint: 'for code',
+      state: 'LIVE',
+      high_priority: true,
     },
     {
       id: 'linkedin',
       channel: 'LINKEDIN',
       label: '/in/someone',
       href: 'https://linkedin.com/in/someone',
+      hint: 'recruiters welcome',
+      state: 'LIVE',
+      high_priority: true,
+    },
+  ];
+
+  /** Served by the same endpoint, and none of the card's business. */
+  const NOT_FOR_THE_CARD: Contact[] = [
+    {
+      id: 'email',
+      channel: 'E-MAIL',
+      label: 'someone@example.test',
+      href: 'mailto:someone@example.test',
+      hint: 'usually within 3 days',
+      state: 'LIVE',
+      high_priority: false,
+    },
+    {
+      id: 'post',
+      channel: 'POST',
+      label: 'somewhere',
+      href: '',
+      hint: 'the slow lane',
+      state: 'OFF',
+      high_priority: true,
     },
   ];
 
@@ -51,12 +79,12 @@ describe('NearbyStations', () => {
 
   /**
    * Answers the card's one request, then waits for the render it triggers.
-   * Flushes the wire payload — the `items` envelope and all — because here the
+   * Flushes the wire payload — the envelope and all — because here the
    * spec stands in for the backend; the component still only ever sees the
    * unwrapped `Contact[]` the service hands it.
    */
   async function respondWith(contacts: Contact[]): Promise<void> {
-    httpMock.expectOne(CONTACTS_URL).flush({ items: contacts } satisfies ContactsResponse);
+    httpMock.expectOne(CONTACTS_URL).flush({ contacts } satisfies ContactsResponse);
     await fixture.whenStable();
   }
 
@@ -83,7 +111,7 @@ describe('NearbyStations', () => {
     expect(el.querySelector('.slot-lost')).toBeNull();
   });
 
-  it('renders one entry per contact the endpoint serves', async () => {
+  it('renders one entry per high-priority live contact', async () => {
     await respondWith(PAYLOAD);
 
     expect(el.querySelectorAll('.slot-contacts li').length).toBe(PAYLOAD.length);
@@ -96,6 +124,25 @@ describe('NearbyStations', () => {
     expect(links().map((a) => a.textContent?.trim())).toEqual(
       PAYLOAD.map((contact) => contact.label),
     );
+  });
+
+  it('leaves out channels the station does not put on its landing page', async () => {
+    // Both are served by the endpoint the console draws in full. A live
+    // channel that is not high-priority, and a high-priority one that is off,
+    // each fail the filter for their own reason.
+    await respondWith([...PAYLOAD, ...NOT_FOR_THE_CARD]);
+
+    expect(
+      Array.from(el.querySelectorAll('.slot-contacts .ch')).map((ch) => ch.textContent),
+    ).toEqual(['GITHUB', 'LINKEDIN']);
+  });
+
+  it('shows nothing rather than everything when no channel qualifies', async () => {
+    // The guard against a filter that silently falls back to the full list.
+    await respondWith(NOT_FOR_THE_CARD);
+
+    expect(el.querySelectorAll('.slot-contacts li').length).toBe(0);
+    expect(el.querySelector('.slot-lost')).toBeNull();
   });
 
   it('opens every off-site profile safely in a new tab', async () => {

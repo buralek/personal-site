@@ -11,9 +11,11 @@
    copied exactly. They stay hex literals: the mock states them
    as literals and no token was ever derived for the screen navy.
 
-   Listed by each instrument in `styleUrls` alongside its own
-   sheet. View encapsulation scopes a copy to each component, so
-   this is shared source, not a global rule.
+   Listed in `styleUrls` alongside its own sheet by any station
+   component that prints on a screen — the panel's instruments,
+   and the contacts page's transmission CRT. View encapsulation
+   scopes a copy to each component, so this is shared source,
+   not a global rule.
    ============================================================ */
 .screen {
   position: relative;

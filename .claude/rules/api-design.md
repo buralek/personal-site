@@ -62,10 +62,12 @@ covered by 129. Write them kebab-case anyway — `{project-id}`, not
   Plural even when the resource holds exactly one thing.
 - **Every payload is an object, never an array** —
   [110](https://opensource.zalando.com/restful-api-guidelines/#110) **MUST**.
-  A collection is `{ "items": [ … ] }`, which is what lets one grow a cursor
-  or a total later without breaking its clients. A single-instance resource is
-  its own representation at the top level — its fields, no wrapper — not a
-  one-element array; see the deviation below.
+  A collection is `{ "<resource>": [ … ] }`, which is what lets one grow a
+  cursor or a total later without breaking its clients. The array is named for
+  what it holds rather than the guidelines' generic `items` — see the deviation
+  below. A single-instance resource is its own representation at the top level
+  — its fields, no wrapper — not a one-element array; see the deviation below
+  for that too.
 
 ## The shape this repo serves
 
@@ -80,9 +82,9 @@ origin cannot answer a single path with both `index.html` and JSON.
 
 ```
 GET /control-panels            { "availability": { … }, … }   singleton
-GET /contacts                  { "items": [ … ] }
-GET /hobbies                   { "items": [ … ] }
-GET /projects                  { "items": [ … ] }   station-owned summaries
+GET /contacts                  { "contacts": [ … ] }
+GET /hobbies                   { "hobbies":  [ … ] }
+GET /projects                  { "projects": [ … ] }   station-owned summaries
 GET /projects/{project-id}     one project
 GET /projects/{project-id}/…   that project's own resources
 ```
@@ -105,7 +107,7 @@ follow". If a guideline turns out to be wrong for this project, the deviation
 gets written **here**, with its reason, in the same change that takes it —
 never left implicit in code.
 
-Two deviations stand.
+Three deviations stand.
 
 **No one-element collections.**
 [134](https://opensource.zalando.com/restful-api-guidelines/#134)'s second
@@ -126,6 +128,26 @@ contract says it cannot be. Nor is a named wrapper property any better: it
 costs the same unwrap to buy the same unwanted room. 110 still holds — the top
 level is an object, so a field can still be added — and so does 134's first
 sentence: the path stays `/control-panels`, plural.
+
+**A collection array is named for its resource, not `items`.** The pagination
+section of the guidelines names a collection's array `items`
+([248](https://opensource.zalando.com/restful-api-guidelines/#248)), which is
+generic on purpose — it lets one client walk any paginated collection without
+knowing what it holds. Nothing here walks collections generically: every
+consumer is written against one endpoint and already knows what came back. So
+the name is spent on saying what the array holds instead, and
+`response.contacts` reads at the call site where `response.items` needs the URL
+above it to be understood.
+
+The cost is real and accepted: a generic pagination client, or a shared
+envelope type over `items`, would have to be written per resource. Neither
+exists, and 110's actual requirement — a top-level object, so a cursor or a
+total can be added later — is untouched, because that is about the wrapper
+being an object rather than about what the array inside it is called.
+
+Applies to every collection this API serves, not only `/contacts`. One
+endpoint spelling it one way and the next another would cost the consistency
+that is the only thing a generic name was buying.
 
 **One host for every service.**
 [224](https://opensource.zalando.com/restful-api-guidelines/#224) names each

@@ -24,6 +24,7 @@ src/app/
     components/<component>/        # the app chassis + reusable UI
     directives/                    # reusable DOM behaviour
     pipes/                         # formatting
+    styles/                        # stylesheets listed by many components
 
   domains/<domain>/                # one folder per backend
     core/                          # same meaning as above, scoped to this domain
@@ -33,6 +34,7 @@ src/app/
         mock/                      #     TEMPORARY — dies when the backend lands
     shared/                        # same meaning as above, scoped to this domain
       components/<component>/
+      styles/                      #   stylesheets listed by many components
     features/<feature>/            # one folder per routed page, flat
       <feature>.ts / .html / .css  #   the page component
       <child>/                     #   components used only by this feature
@@ -228,10 +230,34 @@ constant rather than retyping it.
 | `components/` | reusable UI: button, modal, badge, app chassis     |
 | `directives/` | reusable DOM behaviour: autofocus, infinite scroll |
 | `pipes/`      | formatting: money, dates, localisation             |
+| `styles/`     | stylesheets more than one component lists          |
 
 The app chassis (`header/`, `footer/`, `shell/`) lives in
 `app/shared/components/` — it is the frame every domain renders inside.
 Artwork and UI belonging to one domain live in that domain's `shared/`.
+
+### `styles/` — a stylesheet two components list
+
+A `.css` file with no component of its own, named in the `styleUrls` of every
+component built from it. It belongs here once a **second feature** lists it;
+until then it sits beside the one component that uses it.
+
+```ts
+styleUrls: ['../../../shared/styles/panel.css', './station-control-panel.css'],
+```
+
+`styleUrls` are resolved relative to the component file — the `@station/*`
+path aliases do **not** apply — so each depth spells its own `../`.
+
+This is shared *source*, not a global rule: view encapsulation scopes a
+separate copy to each component that lists it, so a sheet here can never leak
+into a component that didn't ask for it. Global scope is `src/styles.css`, and
+the two are not interchangeable.
+
+Reach for a shared component instead whenever the thing being shared has
+markup of its own. `styles/` is for the case where the markup differs per
+consumer and only the styling is common — a plate that holds instruments on one
+page and contact cards on another.
 
 ## `features/` — the full map
 

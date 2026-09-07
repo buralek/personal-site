@@ -29,13 +29,13 @@ export class ContactsApiService {
    * what a failed fetch looks like, and reads `error()` here to know.
    */
   readonly resource = httpResource<ContactsResponse>(() => CONTACTS_URL, {
-    defaultValue: { items: [] },
+    defaultValue: { contacts: [] },
   });
 
   /**
    * The channels themselves, with the envelope stripped. Unwrapped here rather
-   * than in each consumer, so the wire's `items` wrapper never reaches a
+   * than in each consumer, so the wire's envelope never reaches a
    * template.
    */
-  readonly contacts = computed<Contact[]>(() => this.resource.value().items);
+  readonly contacts = computed<Contact[]>(() => this.resource.value().contacts);
 }

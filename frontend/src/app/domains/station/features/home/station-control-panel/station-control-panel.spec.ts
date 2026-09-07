@@ -61,7 +61,7 @@ describe('StationControlPanel', () => {
   }
 
   function labels(): string[] {
-    const nodes = Array.from(el.querySelectorAll('.inst .label'));
+    const nodes = Array.from(el.querySelectorAll('.frame .label'));
     return nodes.map((label) => label.textContent?.trim() ?? '');
   }
 
@@ -93,7 +93,7 @@ describe('StationControlPanel', () => {
 
     expect(labels()).toEqual(LABELS);
     // Four to a frame, one at each corner.
-    expect(el.querySelectorAll('.inst .screws span').length).toBe(LABELS.length * 4);
+    expect(el.querySelectorAll('.frame .screws span').length).toBe(LABELS.length * 4);
   });
 
   it('shows the gauge in the first frame reading the same request', async () => {
@@ -102,7 +102,7 @@ describe('StationControlPanel', () => {
     // The plate binds nothing to the gauge — both read the same root service —
     // so this is the assertion that the two are looking at one request. What
     // the gauge draws with it is the gauge's own spec to assert.
-    const gauge = el.querySelector('.inst .body app-availability-gauge');
+    const gauge = el.querySelector('.frame .body app-availability-gauge');
 
     expect(gauge).toBeTruthy();
     expect(gauge?.textContent).toContain('OPEN · 12%');
@@ -125,7 +125,7 @@ describe('StationControlPanel', () => {
 
     // The plate is complete: no frame is left as an empty box, which is what
     // would show if an instrument were built and never mounted.
-    Array.from(el.querySelectorAll('.inst .body')).forEach((body) => {
+    Array.from(el.querySelectorAll('.frame .body')).forEach((body) => {
       expect(body.childElementCount).toBeGreaterThan(0);
     });
   });

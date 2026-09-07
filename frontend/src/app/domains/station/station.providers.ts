@@ -2,6 +2,7 @@ import { HttpInterceptorFn } from '@angular/common/http';
 
 import { mockContactsInterceptor } from './core/data-access/contacts/mock/mock-contacts.interceptor';
 import { mockControlPanelsInterceptor } from './core/data-access/control-panels/mock/mock-control-panels.interceptor';
+import { mockTransmissionsInterceptor } from './core/data-access/transmissions/mock/mock-transmissions.interceptor';
 
 /**
  * What the station domain contributes to the app's HTTP pipeline.
@@ -26,4 +27,5 @@ import { mockControlPanelsInterceptor } from './core/data-access/control-panels/
 export const stationInterceptors: HttpInterceptorFn[] = [
   mockContactsInterceptor,
   mockControlPanelsInterceptor,
+  mockTransmissionsInterceptor,
 ];

@@ -1,64 +1,19 @@
 /* ============================================================
-   STATION CONTROL PANEL — the chassis the instruments slot into
+   STATION CONTROL PANEL — how the instruments sit on the plate
    ------------------------------------------------------------
-   The design mock links a `styles.css` that was never handed
-   over, so the chassis classes it uses (.panel-wrap, .panel-head,
-   .panel-grid, .inst, .screws, .label) have no source CSS —
-   only their markup and a screenshot of the panel's head. What
-   follows is authored to match that screenshot and to stay in
-   the idiom the mock does define: a riveted console plate in
-   beige, carrying cream instrument cards built like the mock's
-   facility cards, with dark instrument screens to come inside
-   them.
+   The plate itself, its head and the cream frames on it are the
+   station's console chassis and live in
+   `shared/styles/panel.css`, listed alongside this sheet. What
+   is left here is only what makes this panel a panel of
+   *instruments*: the grid they wrap in, the body each one fills
+   and the label under it.
    ============================================================ */
 :host {
   display: block;
   /* The one spacing value inside an instrument frame. Declared here so it
-     inherits into the instruments, which space themselves by it too. */
+     inherits into the instruments, which space themselves by it too, and so it
+     overrides the fallback `.frame` carries for hosts that declare nothing. */
   --frame-inset: 1.13rem;
-}
-.panel-wrap {
-  position: relative;
-  background: var(--cream-3);
-  color: var(--ink);
-  padding: 2.75rem 3.75rem 3.25rem;
-}
-/* The row of rivets across the plate's top edge. One repeating dot rather than
-   a row of elements: it is texture, and carries nothing to read. */
-.panel-wrap::before {
-  content: '';
-  position: absolute;
-  top: 0.88rem;
-  left: 0;
-  right: 0;
-  height: 0.38rem;
-  background-image: radial-gradient(circle, var(--ink-mute) 38%, transparent 42%);
-  background-size: 2.5rem 0.38rem;
-  background-repeat: repeat-x;
-  opacity: 0.5;
-}
-.panel-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-bottom: 2rem;
-}
-.panel-head .title {
-  font-family: 'Space Mono', monospace;
-  font-size: 1.13rem;
-  letter-spacing: 0.3em;
-  color: var(--ink);
-}
-.panel-head .stamp {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.69rem;
-  letter-spacing: 0.22em;
-  color: var(--ink-mute);
-  padding: 0.38rem 0.75rem;
-  border: 1px solid rgba(0, 0, 0, 0.2);
-  border-radius: 0.13rem;
 }
 /* `auto-fit` rather than four fixed columns: the instruments wrap to three, two
    and one as the window narrows, which is what keeps the plate off a horizontal
@@ -67,55 +22,6 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
   gap: 1.5rem;
-}
-.inst {
-  position: relative;
-  /* Grid items default to min-content width; without this an instrument wide
-     enough to overflow would push the plate sideways instead of shrinking. */
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  /* One frame inset, used on all four sides and as the gap between the
-     instrument and its label. Every gap a reader can see inside a frame is
-     this number, so nothing has to be measured against anything else. */
-  gap: var(--frame-inset);
-  padding: var(--frame-inset);
-  background: var(--cream-2);
-  border: 1px solid var(--cream-3);
-  border-radius: 0.38rem;
-  box-shadow:
-    0 2px 0 rgba(0, 0, 0, 0.06),
-    0 8px 20px -10px rgba(0, 0, 0, 0.2);
-}
-/* One at each corner of the frame, as on the instrument's own front plate. */
-.screws {
-  position: absolute;
-  inset: 0.56rem;
-  pointer-events: none;
-}
-.screws span {
-  position: absolute;
-  width: 0.44rem;
-  height: 0.44rem;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, var(--cream-3), var(--ink-mute));
-  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25);
-}
-.screws span:nth-child(1) {
-  top: 0;
-  left: 0;
-}
-.screws span:nth-child(2) {
-  top: 0;
-  right: 0;
-}
-.screws span:nth-child(3) {
-  bottom: 0;
-  left: 0;
-}
-.screws span:nth-child(4) {
-  bottom: 0;
-  right: 0;
 }
 /* Holds its height while empty, so the plate is already the size it will be
    once an instrument is drawn into it.

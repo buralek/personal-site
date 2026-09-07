@@ -1,0 +1,98 @@
+<form class="frame tc-card" (submit)="submit($event)">
+  <div class="screws"><span></span><span></span><span></span><span></span></div>
+
+  @if (sent()) {
+    <!-- Replaces the form rather than sitting above it: the message is gone,
+         and leaving the filled fields there invites sending it twice. -->
+    <div class="tc-done" role="status">
+      <p class="tc-done-line">&#9679; TRANSMISSION ACCEPTED</p>
+      <p class="tc-done-note">The station has your message and will answer the address you gave.</p>
+      <button class="tc-send" type="button" (click)="retry()">
+        <span class="dot"></span>
+        SEND ANOTHER
+      </button>
+    </div>
+  } @else {
+    <div class="tc-fields">
+      <label class="tc-label" for="reply-to">FROM</label>
+      <input
+        class="val"
+        id="reply-to"
+        type="email"
+        name="reply-to"
+        autocomplete="email"
+        placeholder="your.callsign@somewhere.net"
+        [value]="replyTo()"
+        (input)="replyTo.set($any($event.target).value)"
+      />
+
+      <label class="tc-label" for="subject">SUBJECT</label>
+      <input
+        class="val"
+        id="subject"
+        type="text"
+        name="subject"
+        placeholder="a line about why you're transmitting"
+        [value]="subject()"
+        (input)="subject.set($any($event.target).value)"
+      />
+    </div>
+
+    <!-- The screen is where the message is typed, not a preview of it: the
+         two lines above the field are the envelope, the field is the letter. -->
+    <div class="screen tc-crt">
+      <p class="crt-line"><span class="k">&gt; to</span>:<span class="v">HAARLEM STATION</span></p>
+      <p class="crt-line">
+        <span class="k">&gt; re</span>:<span class="v">{{ subject() || '—' }}</span>
+      </p>
+      <label class="crt-line k" for="body">&gt; body:</label>
+      <textarea
+        class="crt-input"
+        id="body"
+        name="body"
+        rows="7"
+        placeholder="Type here."
+        [value]="body()"
+        (input)="body.set($any($event.target).value)"
+      ></textarea>
+    </div>
+
+    <div class="tc-controls">
+      <label class="tc-check">
+        <input
+          type="checkbox"
+          name="copy-to-sender"
+          [checked]="copyToSender()"
+          (change)="copyToSender.set($any($event.target).checked)"
+        />
+        SEND ME A COPY
+      </label>
+
+      <!-- `aria-disabled`, not `disabled`: a disabled button fires no mouse
+           events, so it could carry no tooltip, and it drops out of the tab
+           order. The tooltip shows the reason on hover and on focus, and
+           describes the button to a screen reader; an empty message shows
+           nothing, so the key that works is left alone. -->
+      <button
+        class="tc-send"
+        type="submit"
+        [attr.aria-disabled]="canSend() ? null : 'true'"
+        [matTooltip]="blockedReason()"
+        matTooltipPosition="above"
+        matTooltipClass="screen-tip"
+      >
+        <span class="dot"></span>
+        {{ sending() ? 'SENDING…' : 'SEND TRANSMISSION' }}
+        <span class="arr">&rarr;</span>
+      </button>
+    </div>
+
+    <!-- Announced, not merely coloured: a reader who is not watching the
+         button still learns the message did not go. -->
+    <p class="tc-failed" role="alert">
+      @if (failure()) {
+        &#9679; NOT SENT &mdash; {{ failure() }}
+      }
+    </p>
+  }
+</form>
