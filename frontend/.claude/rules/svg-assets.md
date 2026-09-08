@@ -12,7 +12,31 @@ import warehouseSprite from './assets/warehouse.svg';
 ```
 
 Requires `"loader": { ".svg": "file", ".png": "file" }` in `angular.json`.
-The build emits the file with a content hash and returns its URL.
+The build emits the file into `media/` and returns its URL — content-hashed in
+`production`, which is what `outputHashing` buys; plain basenames elsewhere.
+
+### Basenames are globally unique — folders give no isolation
+
+The loader emits every asset into one flat `media/` directory, keyed by its
+**basename only**. Two files with the same name in different folders collide,
+and the build fails outright:
+
+```
+✘ Two output files share the same path but have different contents: media/warehouse.svg
+```
+
+So a name is unique across the whole app, not within its folder. Group assets in
+folders as usual — but carry the distinction in the **filename** too, because
+that is the only part the output keeps:
+
+```
+assets/side-view/warehouse-side-view.svg
+assets/isometric/warehouse-isometric.svg
+```
+
+Only `production` sets `outputHashing`, so hashing never disambiguates during
+development. A layout that builds in production and fails in `ng serve` is not a
+layout that works.
 
 **Never put artwork in `public/`.** Those files are copied verbatim and are
 never content-hashed — even with `"outputHashing": "all"`, which covers

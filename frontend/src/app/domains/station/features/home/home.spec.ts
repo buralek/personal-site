@@ -85,7 +85,9 @@ describe('Home', () => {
       img.getAttribute('src'),
     );
 
-    expect(sprites).toEqual(HOME_BUILDINGS.map((placement) => BUILDINGS[placement.id].sprite));
+    expect(sprites).toEqual(
+      HOME_BUILDINGS.map((placement) => BUILDINGS[placement.id].sideView.sprite),
+    );
   });
 
   it('places the nearby-stations card alongside the scene', () => {

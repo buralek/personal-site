@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-95 -124 190 125"><defs><linearGradient id="rp-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d3c6a9"></stop>
+      <stop offset="1" stop-color="#b3a584"></stop>
+    </linearGradient><radialGradient id="rp-dome" cx=".4" cy=".25" r=".9">
+      <stop offset="0" stop-color="#2a3a5a"></stop>
+      <stop offset="1" stop-color="#080d20"></stop>
+    </radialGradient></defs><g>
+            <!-- armored bunker, chamfered top (recolored to the map's light cream palette; geometry unchanged) -->
+            <path d="M -94 0 L -94 -66 L -76 -86 L 76 -86 L 94 -66 L 94 0 Z" fill="url(#rp-wall)" stroke="#dfd3ba" stroke-width="2"></path>
+            <!-- chamfer roof face, slightly brighter for solidity -->
+            <path d="M -76 -86 L 76 -86 L 94 -66 L -94 -66 Z" fill="#dccfb2"></path>
+            <!-- reinforced band + bolts (muted/bright cream) -->
+            <rect x="-94" y="-64" width="188" height="6" fill="#9a8d70"></rect>
+            <g fill="#dfd3ba"><circle cx="-78" cy="-61" r="1.7"></circle><circle cx="-52" cy="-61" r="1.7"></circle><circle cx="-26" cy="-61" r="1.7"></circle><circle cx="0" cy="-61" r="1.7"></circle><circle cx="26" cy="-61" r="1.7"></circle><circle cx="52" cy="-61" r="1.7"></circle><circle cx="78" cy="-61" r="1.7"></circle></g>
+            <!-- card-vault blast door (left) -->
+            <circle cx="-50" cy="-34" r="24" fill="url(#rp-dome)" stroke="#9a8d70" stroke-width="1.5"></circle>
+            <circle cx="-50" cy="-34" r="16" fill="none" stroke="#9a8d70" stroke-width="1"></circle>
+            <g stroke="#9a8d70" stroke-width="2" stroke-linecap="round">
+              <line x1="-50" y1="-54" x2="-50" y2="-14"></line><line x1="-70" y1="-34" x2="-30" y2="-34"></line>
+              <line x1="-64" y1="-48" x2="-36" y2="-20"></line><line x1="-64" y1="-20" x2="-36" y2="-48"></line>
+            </g>
+            <circle cx="-50" cy="-34" r="4.5" fill="#ffd58a"></circle>
+            <!-- security keypad beside the vault -->
+            <rect x="-21" y="-42" width="9" height="14" rx="1.5" fill="#161020" stroke="#9a8d70" stroke-width="1"></rect>
+            <g fill="#88aea1"><circle cx="-18.5" cy="-38" r="1.1"></circle><circle cx="-14.5" cy="-38" r="1.1"></circle><circle cx="-18.5" cy="-34" r="1.1"></circle><circle cx="-14.5" cy="-34" r="1.1" fill="#e07260"></circle></g>
+            <!-- garage bay doors (right) -->
+            <rect x="8" y="-54" width="36" height="54" fill="url(#rp-dome)"></rect>
+            <g stroke="#9a8d70" stroke-width="1"><line x1="8" y1="-44" x2="44" y2="-44"></line><line x1="8" y1="-34" x2="44" y2="-34"></line><line x1="8" y1="-24" x2="44" y2="-24"></line><line x1="8" y1="-14" x2="44" y2="-14"></line></g>
+            <rect x="52" y="-54" width="36" height="54" fill="url(#rp-dome)"></rect>
+            <rect x="55" y="-6" width="30" height="6" fill="#d9a847" opacity=".55"></rect>
+            <g fill="#ffd58a" opacity=".8"><rect x="58" y="-34" width="10" height="13"></rect><rect x="72" y="-34" width="10" height="13"></rect></g>
+            <!-- drone lifting off with a card -->
+            <g transform="translate(50,-120)">
+              <g stroke="#9a8d70" stroke-width="2"><line x1="-22" y1="0" x2="22" y2="0"></line></g>
+              <ellipse cx="-22" cy="0" rx="12" ry="3" fill="#88aea1" opacity=".85"></ellipse>
+              <ellipse cx="22" cy="0" rx="12" ry="3" fill="#88aea1" opacity=".85"></ellipse>
+              <rect x="-11" y="0" width="22" height="10" rx="2.5" fill="url(#rp-dome)" stroke="#9a8d70" stroke-width="1"></rect>
+              <circle cx="0" cy="3" r="2.6" fill="#e07260"></circle>
+              <rect x="-7" y="13" width="14" height="10" rx="1.5" fill="#d9a847"></rect>
+              <g stroke="#d9a847" stroke-width="1" opacity=".4"><line x1="-3" y1="26" x2="-3" y2="36"></line><line x1="3" y1="26" x2="3" y2="36"></line></g>
+            </g>
+          </g></svg>

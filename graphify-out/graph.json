@@ -1305,7 +1305,7 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L12",
       "id": "app_app_config_appconfig",
-      "community": 55,
+      "community": 0,
       "norm_label": "appconfig"
     },
     {
@@ -2425,6 +2425,15 @@
       "norm_label": "buildings-catalog.spec.ts"
     },
     {
+      "label": "views()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.spec.ts",
+      "source_location": "L7",
+      "id": "building_buildings_catalog_spec_views",
+      "community": 4,
+      "norm_label": "views()"
+    },
+    {
       "label": "buildings-catalog.ts",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
@@ -2437,16 +2446,25 @@
       "label": "BuildingId",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
-      "source_location": "L7",
+      "source_location": "L16",
       "id": "building_buildings_catalog_buildingid",
       "community": 4,
       "norm_label": "buildingid"
     },
     {
+      "label": "BuildingView",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
+      "source_location": "L33",
+      "id": "building_buildings_catalog_buildingview",
+      "community": 4,
+      "norm_label": "buildingview"
+    },
+    {
       "label": "BuildingArt",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
-      "source_location": "L22",
+      "source_location": "L56",
       "id": "building_buildings_catalog_buildingart",
       "community": 4,
       "norm_label": "buildingart"
@@ -2455,7 +2473,7 @@
       "label": "BUILDINGS",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
-      "source_location": "L35",
+      "source_location": "L67",
       "id": "building_buildings_catalog_buildings",
       "community": 4,
       "norm_label": "buildings"
@@ -2691,7 +2709,7 @@
       "source_file": "frontend/src/main.ts",
       "source_location": "L1",
       "id": "src_main",
-      "community": 55,
+      "community": 0,
       "norm_label": "main.ts"
     },
     {
@@ -4144,10 +4162,19 @@
       "norm_label": "assets are imported, never put in `public/`"
     },
     {
+      "label": "Basenames are globally unique \u2014 folders give no isolation",
+      "file_type": "document",
+      "source_file": "frontend/.claude/rules/svg-assets.md",
+      "source_location": "L18",
+      "id": "rules_svg_assets_basenames_are_globally_unique_folders_give_no_isolation",
+      "community": 52,
+      "norm_label": "basenames are globally unique \u2014 folders give no isolation"
+    },
+    {
       "label": "Rendering",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L22",
+      "source_location": "L46",
       "id": "rules_svg_assets_rendering",
       "community": 52,
       "norm_label": "rendering"
@@ -4156,7 +4183,7 @@
       "label": "Placement is data, not markup \u2014 owned by the scene, not by the artwork",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L50",
+      "source_location": "L74",
       "id": "rules_svg_assets_placement_is_data_not_markup_owned_by_the_scene_not_by_the_artwork",
       "community": 52,
       "norm_label": "placement is data, not markup \u2014 owned by the scene, not by the artwork"
@@ -4165,7 +4192,7 @@
       "label": "Design units in, percentages out",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L85",
+      "source_location": "L109",
       "id": "rules_svg_assets_design_units_in_percentages_out",
       "community": 52,
       "norm_label": "design units in, percentages out"
@@ -4174,7 +4201,7 @@
       "label": "Reuse is the catalog, not the component",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L104",
+      "source_location": "L128",
       "id": "rules_svg_assets_reuse_is_the_catalog_not_the_component",
       "community": 52,
       "norm_label": "reuse is the catalog, not the component"
@@ -4183,7 +4210,7 @@
       "label": "Ids inside a referenced asset need no convention",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L114",
+      "source_location": "L138",
       "id": "rules_svg_assets_ids_inside_a_referenced_asset_need_no_convention",
       "community": 52,
       "norm_label": "ids inside a referenced asset need no convention"
@@ -4192,7 +4219,7 @@
       "label": "Consequences to design around",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L125",
+      "source_location": "L149",
       "id": "rules_svg_assets_consequences_to_design_around",
       "community": 52,
       "norm_label": "consequences to design around"
@@ -4201,7 +4228,7 @@
       "label": "Scope",
       "file_type": "document",
       "source_file": "frontend/.claude/rules/svg-assets.md",
-      "source_location": "L137",
+      "source_location": "L161",
       "id": "rules_svg_assets_scope",
       "community": 52,
       "norm_label": "scope"
@@ -6327,7 +6354,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L1",
       "id": "references_reactive_forms",
-      "community": 70,
+      "community": 65,
       "norm_label": "reactive-forms.md"
     },
     {
@@ -6336,7 +6363,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L1",
       "id": "references_reactive_forms_reactive_forms",
-      "community": 72,
+      "community": 69,
       "norm_label": "reactive forms"
     },
     {
@@ -6345,7 +6372,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L5",
       "id": "references_reactive_forms_core_classes",
-      "community": 72,
+      "community": 69,
       "norm_label": "core classes"
     },
     {
@@ -6354,7 +6381,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L14",
       "id": "references_reactive_forms_setup",
-      "community": 72,
+      "community": 69,
       "norm_label": "setup"
     },
     {
@@ -6363,7 +6390,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L47",
       "id": "references_reactive_forms_template_binding",
-      "community": 72,
+      "community": 69,
       "norm_label": "template binding"
     },
     {
@@ -6372,7 +6399,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L75",
       "id": "references_reactive_forms_accessing_controls",
-      "community": 72,
+      "community": 69,
       "norm_label": "accessing controls"
     },
     {
@@ -6381,7 +6408,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L85",
       "id": "references_reactive_forms_updating_values",
-      "community": 72,
+      "community": 69,
       "norm_label": "updating values"
     },
     {
@@ -6390,7 +6417,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L99",
       "id": "references_reactive_forms_unified_change_events",
-      "community": 72,
+      "community": 69,
       "norm_label": "unified change events"
     },
     {
@@ -6399,7 +6426,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L113",
       "id": "references_reactive_forms_manual_state_management",
-      "community": 72,
+      "community": 69,
       "norm_label": "manual state management"
     },
     {
@@ -6471,7 +6498,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L1",
       "id": "references_resource",
-      "community": 66,
+      "community": 11,
       "norm_label": "resource.md"
     },
     {
@@ -6480,7 +6507,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L1",
       "id": "references_resource_async_reactivity_with_resource",
-      "community": 66,
+      "community": 11,
       "norm_label": "async reactivity with `resource`"
     },
     {
@@ -6489,7 +6516,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L5",
       "id": "references_resource_basic_usage",
-      "community": 66,
+      "community": 11,
       "norm_label": "basic usage"
     },
     {
@@ -6498,7 +6525,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L42",
       "id": "references_resource_aborting_requests",
-      "community": 66,
+      "community": 11,
       "norm_label": "aborting requests"
     },
     {
@@ -6507,7 +6534,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L46",
       "id": "references_resource_reloading_data",
-      "community": 66,
+      "community": 11,
       "norm_label": "reloading data"
     },
     {
@@ -6516,7 +6543,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L54",
       "id": "references_resource_resource_status_signals",
-      "community": 66,
+      "community": 11,
       "norm_label": "resource status signals"
     },
     {
@@ -6525,7 +6552,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L64",
       "id": "references_resource_local_mutation",
-      "community": 66,
+      "community": 11,
       "norm_label": "local mutation"
     },
     {
@@ -6534,7 +6561,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/resource.md",
       "source_location": "L72",
       "id": "references_resource_reactive_data_fetching_with_httpresource",
-      "community": 66,
+      "community": 11,
       "norm_label": "reactive data fetching with `httpresource`"
     },
     {
@@ -6606,7 +6633,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards",
-      "community": 71,
+      "community": 66,
       "norm_label": "route-guards.md"
     },
     {
@@ -6615,7 +6642,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards_route_guards",
-      "community": 75,
+      "community": 71,
       "norm_label": "route guards"
     },
     {
@@ -6624,7 +6651,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L5",
       "id": "references_route_guards_types_of_guards",
-      "community": 75,
+      "community": 71,
       "norm_label": "types of guards"
     },
     {
@@ -6633,7 +6660,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L12",
       "id": "references_route_guards_creating_a_guard",
-      "community": 75,
+      "community": 71,
       "norm_label": "creating a guard"
     },
     {
@@ -6642,7 +6669,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L30",
       "id": "references_route_guards_applying_guards",
-      "community": 75,
+      "community": 71,
       "norm_label": "applying guards"
     },
     {
@@ -6651,7 +6678,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L44",
       "id": "references_route_guards_return_values",
-      "community": 75,
+      "community": 71,
       "norm_label": "return values"
     },
     {
@@ -6660,7 +6687,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L50",
       "id": "references_route_guards_security_note",
-      "community": 75,
+      "community": 71,
       "norm_label": "security note"
     },
     {
@@ -6669,7 +6696,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle",
-      "community": 71,
+      "community": 66,
       "norm_label": "router-lifecycle.md"
     },
     {
@@ -6678,7 +6705,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle_router_lifecycle_and_events",
-      "community": 71,
+      "community": 66,
       "norm_label": "router lifecycle and events"
     },
     {
@@ -6687,7 +6714,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L5",
       "id": "references_router_lifecycle_common_router_events_chronological",
-      "community": 71,
+      "community": 66,
       "norm_label": "common router events (chronological)"
     },
     {
@@ -6696,7 +6723,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L15",
       "id": "references_router_lifecycle_subscribing_to_events",
-      "community": 71,
+      "community": 66,
       "norm_label": "subscribing to events"
     },
     {
@@ -6705,7 +6732,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L33",
       "id": "references_router_lifecycle_debugging",
-      "community": 71,
+      "community": 66,
       "norm_label": "debugging"
     },
     {
@@ -6714,7 +6741,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L41",
       "id": "references_router_lifecycle_common_use_cases",
-      "community": 71,
+      "community": 66,
       "norm_label": "common use cases"
     },
     {
@@ -7182,7 +7209,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L1",
       "id": "references_signals_overview_angular_signals_overview",
-      "community": 73,
+      "community": 70,
       "norm_label": "angular signals overview"
     },
     {
@@ -7191,7 +7218,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L5",
       "id": "references_signals_overview_writable_signals_signal",
-      "community": 73,
+      "community": 70,
       "norm_label": "writable signals (`signal`)"
     },
     {
@@ -7200,7 +7227,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L25",
       "id": "references_signals_overview_exposing_as_readonly",
-      "community": 73,
+      "community": 70,
       "norm_label": "exposing as readonly"
     },
     {
@@ -7209,7 +7236,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L35",
       "id": "references_signals_overview_computed_signals_computed",
-      "community": 73,
+      "community": 70,
       "norm_label": "computed signals (`computed`)"
     },
     {
@@ -7218,7 +7245,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L52",
       "id": "references_signals_overview_reactive_contexts",
-      "community": 73,
+      "community": 70,
       "norm_label": "reactive contexts"
     },
     {
@@ -7227,7 +7254,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L63",
       "id": "references_signals_overview_untracked_reads_untracked",
-      "community": 73,
+      "community": 70,
       "norm_label": "untracked reads (`untracked`)"
     },
     {
@@ -7236,7 +7263,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md",
       "source_location": "L77",
       "id": "references_signals_overview_async_operations_in_reactive_contexts",
-      "community": 73,
+      "community": 70,
       "norm_label": "async operations in reactive contexts"
     },
     {
@@ -7326,7 +7353,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L1",
       "id": "references_template_driven_forms",
-      "community": 70,
+      "community": 65,
       "norm_label": "template-driven-forms.md"
     },
     {
@@ -7335,7 +7362,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L1",
       "id": "references_template_driven_forms_template_driven_forms",
-      "community": 11,
+      "community": 64,
       "norm_label": "template-driven forms"
     },
     {
@@ -7344,7 +7371,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L5",
       "id": "references_template_driven_forms_core_directives",
-      "community": 11,
+      "community": 64,
       "norm_label": "core directives"
     },
     {
@@ -7353,7 +7380,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L13",
       "id": "references_template_driven_forms_setup",
-      "community": 11,
+      "community": 64,
       "norm_label": "setup"
     },
     {
@@ -7362,7 +7389,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L35",
       "id": "references_template_driven_forms_building_the_form_template",
-      "community": 11,
+      "community": 64,
       "norm_label": "building the form template"
     },
     {
@@ -7371,7 +7398,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L37",
       "id": "references_template_driven_forms_two_way_binding_with_ngmodel",
-      "community": 11,
+      "community": 64,
       "norm_label": "two-way binding with `[(ngmodel)]`"
     },
     {
@@ -7380,7 +7407,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L63",
       "id": "references_template_driven_forms_form_and_control_state",
-      "community": 11,
+      "community": 64,
       "norm_label": "form and control state"
     },
     {
@@ -7389,7 +7416,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L86",
       "id": "references_template_driven_forms_validation_and_error_messages",
-      "community": 11,
+      "community": 64,
       "norm_label": "validation and error messages"
     },
     {
@@ -7398,7 +7425,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L103",
       "id": "references_template_driven_forms_submitting_the_form",
-      "community": 11,
+      "community": 64,
       "norm_label": "submitting the form"
     },
     {
@@ -7407,7 +7434,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/template-driven-forms.md",
       "source_location": "L108",
       "id": "references_template_driven_forms_resetting_the_form",
-      "community": 11,
+      "community": 64,
       "norm_label": "resetting the form"
     },
     {
@@ -7488,7 +7515,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L11",
       "id": "angular_skill_angular_how_to_approach_a_task",
-      "community": 77,
+      "community": 72,
       "norm_label": "angular \u2014 how to approach a task"
     },
     {
@@ -7497,7 +7524,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L13",
       "id": "angular_skill_1_consult_the_angular_developer_skill",
-      "community": 77,
+      "community": 72,
       "norm_label": "1. consult the angular developer skill"
     },
     {
@@ -7506,7 +7533,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L16",
       "id": "angular_skill_2_for_ui_components_use_the_angular_material_skill",
-      "community": 77,
+      "community": 72,
       "norm_label": "2. for ui components, use the angular material skill"
     },
     {
@@ -7515,7 +7542,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L19",
       "id": "angular_skill_3_build",
-      "community": 77,
+      "community": 72,
       "norm_label": "3. build"
     },
     {
@@ -9191,7 +9218,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 70,
+      "community": 65,
       "norm_label": "formcontrol class",
       "id": "references_form_control"
     },
@@ -9204,7 +9231,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 70,
+      "community": 65,
       "norm_label": "formgroup class",
       "id": "references_form_group"
     },
@@ -9217,7 +9244,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 70,
+      "community": 65,
       "norm_label": "formbuilder / nonnullableformbuilder",
       "id": "references_form_builder"
     },
@@ -9295,7 +9322,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 66,
+      "community": 11,
       "norm_label": "httpresource() for httpclient integration",
       "id": "references_http_resource"
     },
@@ -9334,7 +9361,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 71,
+      "community": 66,
       "norm_label": "angular router navigation events",
       "id": "references_navigation_events"
     },
@@ -9373,7 +9400,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 70,
+      "community": 65,
       "norm_label": "signal forms api (@angular/forms/signals)",
       "id": "references_signal_forms_api"
     },
@@ -9464,7 +9491,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 70,
+      "community": 65,
       "norm_label": "ngmodel two-way binding directive",
       "id": "references_ng_model"
     },
@@ -9477,7 +9504,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 70,
+      "community": 65,
       "norm_label": "ngform directive",
       "id": "references_ng_form"
     },
@@ -12370,9 +12397,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts",
-      "target": "signal_routing_signal_routing",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing"
     },
     {
       "relation": "imports",
@@ -12381,9 +12408,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts",
-      "target": "signal_routing_signal_routing_signalrouting",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing_signalrouting"
     },
     {
       "relation": "imports_from",
@@ -12491,9 +12518,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "signal_routing_signal_routing_spec",
-      "target": "signal_routing_signal_routing",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing"
     },
     {
       "relation": "imports",
@@ -12502,9 +12529,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "signal_routing_signal_routing_spec",
-      "target": "signal_routing_signal_routing_signalrouting",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing_signalrouting"
     },
     {
       "relation": "contains",
@@ -12512,9 +12539,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "signal_routing_signal_routing_spec",
-      "target": "signal_routing_signal_routing_spec_stages",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing_spec_stages"
     },
     {
       "relation": "contains",
@@ -12522,9 +12549,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "signal_routing_signal_routing_spec",
-      "target": "signal_routing_signal_routing_spec_textof",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing_spec_textof"
     },
     {
       "relation": "calls",
@@ -12533,9 +12560,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "signal_routing_signal_routing_spec_textof",
-      "target": "signal_routing_signal_routing_spec_stages",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing_spec_stages"
     },
     {
       "relation": "contains",
@@ -12543,9 +12570,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "signal_routing_signal_routing",
-      "target": "signal_routing_signal_routing_signalrouting",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing_signalrouting"
     },
     {
       "relation": "contains",
@@ -12553,9 +12580,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "signal_routing_signal_routing",
-      "target": "signal_routing_signal_routing_stage",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing_stage"
     },
     {
       "relation": "contains",
@@ -12563,9 +12590,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "signal_routing_signal_routing",
-      "target": "signal_routing_signal_routing_stages",
-      "confidence_score": 1.0
+      "target": "signal_routing_signal_routing_stages"
     },
     {
       "relation": "imports_from",
@@ -13821,6 +13848,27 @@
       "target": "building_buildings_catalog_buildings"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "building_buildings_catalog_spec",
+      "target": "building_buildings_catalog_buildingview"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "building_buildings_catalog_spec",
+      "target": "building_buildings_catalog_spec_views"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/shared/components/building/buildings-catalog.ts",
@@ -13849,6 +13897,16 @@
       "confidence_score": 1.0,
       "source": "building_buildings_catalog",
       "target": "building_buildings_catalog_buildings"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/shared/components/building/buildings-catalog.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "building_buildings_catalog",
+      "target": "building_buildings_catalog_buildingview"
     },
     {
       "relation": "imports_from",
@@ -15936,6 +15994,16 @@
       "confidence_score": 1.0,
       "source": "rules_svg_assets_artwork_assets_svg_images",
       "target": "rules_svg_assets_scope"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/.claude/rules/svg-assets.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "rules_svg_assets_assets_are_imported_never_put_in_public",
+      "target": "rules_svg_assets_basenames_are_globally_unique_folders_give_no_isolation"
     },
     {
       "relation": "contains",
@@ -21218,5 +21286,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "d1aadf34aa810bacc07a04e059eb01466b72e1ad"
+  "built_at_commit": "43262520faa56d89a8c256122bc6abe804782515"
 }
