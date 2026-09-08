@@ -17,7 +17,7 @@ interface Stage {
 
 const STAGES: readonly Stage[] = [
   { name: 'YOU', detail: 'INPUT', you: true },
-  { name: 'TRANSMIT', detail: 'TLS 1.3', you: false },
+  { name: 'TRANSMIT', detail: 'ENCRYPTED', you: false },
   { name: 'INBOX', detail: 'HAARLEM · STN', you: false },
   { name: 'TRIAGE', detail: '06:00 · 18:00', you: false },
   { name: 'REPLY', detail: '< 72h MEDIAN', you: false },

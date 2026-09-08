@@ -29,7 +29,7 @@ describe('SignalRouting', () => {
   it('labels every stage with what happens there', () => {
     expect(textOf('.detail')).toEqual([
       'INPUT',
-      'TLS 1.3',
+      'ENCRYPTED',
       'HAARLEM · STN',
       '06:00 · 18:00',
       '< 72h MEDIAN',
