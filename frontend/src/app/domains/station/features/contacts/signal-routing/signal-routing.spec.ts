@@ -19,7 +19,10 @@ describe('SignalRouting', () => {
   }
 
   function textOf(selector: string): string[] {
-    return stages().map((stage) => stage.querySelector(selector)!.textContent!.trim());
+    // Optional rather than asserted: a stage missing the element makes the
+    // comparison below fail with a readable diff, where a `!` would throw a
+    // TypeError from inside a helper and name neither the stage nor the field.
+    return stages().map((stage) => stage.querySelector(selector)?.textContent?.trim() ?? '');
   }
 
   it('walks the message through six stages, in order', () => {

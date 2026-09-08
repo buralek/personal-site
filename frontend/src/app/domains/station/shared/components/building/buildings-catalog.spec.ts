@@ -3,7 +3,7 @@ import { BUILDINGS, BuildingArt, BuildingId, BuildingView } from './buildings-ca
 describe('BUILDINGS catalog', () => {
   const entries = Object.entries(BUILDINGS) as [BuildingId, BuildingArt][];
 
-  /** Both views, named, so a failure says which drawing is wrong. */
+  /** Both drawings of one building, each named, so a failure can say which. */
   function views(art: BuildingArt): [string, BuildingView][] {
     return [
       ['sideView', art.sideView],
@@ -22,27 +22,31 @@ describe('BUILDINGS catalog', () => {
   });
 
   it('gives every building both views, each with a sprite and a positive size', () => {
-    // The point of two required views: a building added for one page but not
-    // drawn for the other fails here rather than rendering a hole on whichever
-    // page wanted the missing drawing.
-    for (const [id, art] of entries) {
-      for (const [view, drawing] of views(art)) {
-        expect(typeof drawing.sprite)
-          .withContext(`${id}.${view}.sprite`)
-          .toBe('string');
-        expect(drawing.sprite.length).withContext(`${id}.${view}.sprite`).toBeGreaterThan(0);
-        expect(drawing.width).withContext(`${id}.${view}.width`).toBeGreaterThan(0);
-        expect(drawing.height).withContext(`${id}.${view}.height`).toBeGreaterThan(0);
-      }
-    }
+    // The offenders are collected and compared as a list rather than asserted
+    // one at a time inside two loops: a bare expectation in there fails with
+    // "expected false to be true" and no way to tell which drawing it meant,
+    // whereas an empty-list comparison prints exactly what is wrong.
+    //
+    // What it guards is the point of requiring both views: a building added for
+    // one page but never drawn for the other fails here, not as a hole on
+    // whichever page wanted the missing drawing.
+    const broken = entries.flatMap(([id, art]) =>
+      views(art)
+        .filter(([, drawing]) => !drawing.sprite || drawing.width <= 0 || drawing.height <= 0)
+        .map(([view]) => `${id}.${view}`),
+    );
+
+    expect(broken).toEqual([]);
   });
 
   it('draws each view from its own asset', () => {
     // Guards a copy-paste between the two view literals, which would otherwise
     // show up only as a card and a map drawing that look oddly alike.
-    for (const [id, art] of entries) {
-      expect(art.sideView.sprite).withContext(id).not.toBe(art.isometric.sprite);
-    }
+    const shared = entries
+      .filter(([, art]) => art.sideView.sprite === art.isometric.sprite)
+      .map(([id]) => id);
+
+    expect(shared).toEqual([]);
   });
 
   it('carries no scene coordinates', () => {
@@ -51,6 +55,7 @@ describe('BUILDINGS catalog', () => {
     for (const [, art] of entries) {
       expect('x' in art).toBe(false);
       expect('y' in art).toBe(false);
+
       for (const [, drawing] of views(art)) {
         expect('x' in drawing).toBe(false);
         expect('y' in drawing).toBe(false);
