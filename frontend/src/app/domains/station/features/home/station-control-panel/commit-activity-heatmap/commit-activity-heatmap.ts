@@ -32,8 +32,8 @@ const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', '
   imports: [DecimalPipe],
   templateUrl: './commit-activity-heatmap.html',
   styleUrls: [
-    '../../../../shared/styles/screen.css',
-    '../../../../shared/styles/controls.css',
+    '../../../../core/styles/screen.css',
+    '../../../../core/styles/controls.css',
     './commit-activity-heatmap.css',
   ],
 })

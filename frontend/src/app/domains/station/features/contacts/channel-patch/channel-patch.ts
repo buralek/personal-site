@@ -15,7 +15,7 @@ import { ContactsApiService } from '@station/core/data-access/contacts/contacts-
 @Component({
   selector: 'app-channel-patch',
   imports: [NgTemplateOutlet],
-  styleUrls: ['../../../shared/styles/panel.css', './channel-patch.css'],
+  styleUrls: ['../../../core/styles/panel.css', './channel-patch.css'],
   templateUrl: './channel-patch.html',
 })
 export class ChannelPatch {

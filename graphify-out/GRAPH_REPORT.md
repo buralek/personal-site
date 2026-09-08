@@ -1,16 +1,16 @@
 # Graph Report - personal-site  (2026-09-08)
 
 ## Corpus Check
-- 151 files · ~69,786 words
+- 151 files · ~69,853 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 981 nodes · 1130 edges · 73 communities (59 shown, 14 thin omitted)
+- 982 nodes · 1132 edges · 73 communities (59 shown, 14 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `43262520`
+- Built from commit: `f176bc21`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -86,7 +86,7 @@
 - [[_COMMUNITY_Community 72|Community 72]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `Project Structure` - 16 edges
+1. `Project Structure` - 17 edges
 2. `Signal Forms` - 14 edges
 3. `Angular Aria` - 13 edges
 4. `Angular Developer Guidelines` - 12 edges
@@ -302,7 +302,7 @@ Nodes (5): Constraints, `plan-v1.md` template, Procedure, Step file template, Wr
 
 ### Community 60 - "Community 60"
 Cohesion: 0.12
-Nodes (17): Composition root, `core/data-access/` mirrors the backend's URLs, `core/` — the full map, `core/` vs `shared/`: decide by instance count, Dependency direction, `domains/` — one folder per backend, Features stay flat, `features/` — the full map (+9 more)
+Nodes (18): Composition root, `core/data-access/` mirrors the backend's URLs, `core/` holds everything a feature may reach for, `core/` — the full map, `core/` vs `shared/`: decide by instance count, Dependency direction, `domains/` — one folder per backend, Features stay flat (+10 more)
 
 ### Community 62 - "Community 62"
 Cohesion: 0.33

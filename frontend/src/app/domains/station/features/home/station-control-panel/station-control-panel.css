@@ -3,7 +3,7 @@
    ------------------------------------------------------------
    The plate itself, its head and the cream frames on it are the
    station's console chassis and live in
-   `shared/styles/panel.css`, listed alongside this sheet. What
+   `core/styles/panel.css`, listed alongside this sheet. What
    is left here is only what makes this panel a panel of
    *instruments*: the grid they wrap in, the body each one fills
    and the label under it.

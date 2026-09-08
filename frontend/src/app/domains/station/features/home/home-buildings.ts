@@ -1,4 +1,4 @@
-import { BuildingId } from '@station/shared/components/building/buildings-catalog';
+import { BuildingId } from '@station/core/components/building/buildings-catalog';
 
 /**
  * The design-unit box every number in HOME_BUILDINGS is expressed in. Consumers

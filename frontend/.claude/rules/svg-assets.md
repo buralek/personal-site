@@ -78,7 +78,7 @@ strings. They are facts that outlive any art style; the rendering technique is
 not. But they are facts about **different things**, so they live in different
 places:
 
-- **Shared artwork data** (`shared/**/…-catalog.ts`) carries id, name, sprite
+- **Shared artwork data** (`core/**/…-catalog.ts`) carries id, name, sprite
   and the artwork's own natural `width`/`height` from its `viewBox`. It is
   keyed by id, not an ordered list — it says what exists, never what a page
   draws. It must contain **no scene coordinates**: a position is only
@@ -121,7 +121,8 @@ what a `viewBox` used to supply implicitly.
 Percentages are what keep artwork and placement locked together: both scale
 with the same container, so a horizon drawn *into* a backdrop stays under the
 sprites standing on it. That contract is real and easy to break — see the
-`.canvas` rule in [home.css](../../src/app/features/home/home.css), where
+`.canvas` rule in
+[home.css](../../src/app/domains/station/features/home/home.css), where
 `width: max(100%, 1440px)` deliberately crops rather than squeezes below the
 design width, because squeezing would slide the sprites off the horizon.
 
