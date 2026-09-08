@@ -1,10 +1,7 @@
 import { Component } from '@angular/core';
 
 import { PageHead } from '@station/core/components/page-head/page-head';
-import {
-  STATION_READINGS,
-  StatusStrip,
-} from '@station/core/components/status-strip/status-strip';
+import { STATION_READINGS, StatusStrip } from '@station/core/components/status-strip/status-strip';
 import cometSprite from './assets/head-comet.svg';
 import { ChannelPatch } from './channel-patch/channel-patch';
 import { SignalRouting } from './signal-routing/signal-routing';
