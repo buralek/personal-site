@@ -3,7 +3,7 @@
   heading="PROJECTS"
   lede="The Tharsis colony — seven facilities staked out across the surface."
   ledeEmphasis="Walk the regolith."
-  [stats]="stats"
+  [stats]="stats()"
 />
 
 <section class="city-map">
@@ -54,7 +54,7 @@
   </div>
 
   <div class="map-sector">
-    THARSIS · <b>7 STRUCTURES STAKED</b><br />
+    THARSIS · <b>{{ projects().length }} STRUCTURES STAKED</b><br />
     ATM 0.6kPa · GRAV 0.38g
   </div>
 </section>

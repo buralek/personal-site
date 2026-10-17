@@ -1,52 +1,193 @@
+import { provideHttpClient } from '@angular/common/http';
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
+import {
+  ProjectDto,
+  ProjectsResponseDto,
+} from '@station/core/data-access/projects/model/project.dto';
+import { PROJECTS_URL } from '@station/core/data-access/projects/projects-api.service';
 import { Projects } from './projects';
 
+/**
+ * One dossier's worth of filler, so each case states only what it varies.
+ *
+ * Typed as the wire DTO — the one place outside the service that may be, since
+ * a spec here stands in for the backend and has to be able to serve a payload
+ * the backend should never send.
+ */
+function project(overrides: Partial<ProjectDto> = {}): ProjectDto {
+  return {
+    url: 'tide-gauge',
+    number: '11',
+    building_id: 'signal-relay-tower',
+    facility_type: 'TIDE GAUGE · TYPE-Q',
+    short_label: 'TIDE GAUGE',
+    name: 'Tide Gauge Array',
+    state: 'LIVE',
+    state_note: 'COASTAL TELEMETRY',
+    summary: 'Reading the water.',
+    year_from: 2020,
+    year_to: null,
+    team: 'SOLO',
+    stack: ['RUST'],
+    ...overrides,
+  };
+}
+
 describe('Projects', () => {
+  let component: Projects;
   let fixture: ComponentFixture<Projects>;
   let el: HTMLElement;
+  let httpMock: HttpTestingController;
+
+  /**
+   * Three facilities, and the earliest year is deliberately not the first
+   * entry: the span has to be the minimum across the list rather than whatever
+   * the payload happened to put first.
+   */
+  const PAYLOAD: ProjectDto[] = [
+    project({ url: 'kiln', year_from: 2027 }),
+    project({ url: 'tide-gauge', year_from: 2019 }),
+    project({ url: 'mast', year_from: 2024 }),
+  ];
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      imports: [Projects],
+      providers: [provideHttpClient(), provideHttpClientTesting()],
+    }).compileComponents();
+
+    httpMock = TestBed.inject(HttpTestingController);
+    fixture = TestBed.createComponent(Projects);
+    component = fixture.componentInstance;
+    el = fixture.nativeElement as HTMLElement;
+    await fixture.whenStable();
+  });
+
+  afterEach(() => {
+    httpMock.verify();
+  });
+
+  /**
+   * Answers the page's one request, then waits for the render it triggers.
+   * Flushes the wire payload — envelope and all — because here the spec stands
+   * in for the backend; the page still only ever sees the unwrapped
+   * `Project[]` the service hands it.
+   */
+  async function respondWith(projects: ProjectDto[]): Promise<void> {
+    httpMock.expectOne(PROJECTS_URL).flush({ projects } satisfies ProjectsResponseDto);
+    await fixture.whenStable();
+  }
 
   /** Collapses the whitespace a template adds, so copy can be compared whole. */
   function text(selector: string): string {
     return (el.querySelector(selector)?.textContent ?? '').replace(/\s+/g, ' ').trim();
   }
 
-  beforeEach(async () => {
-    await TestBed.configureTestingModule({
-      imports: [Projects],
-    }).compileComponents();
+  /** The figure under one caption, found by the caption rather than by index. */
+  function stat(label: string): string {
+    const pairs = [...el.querySelectorAll('.stats .stat')];
+    const match = pairs.find((pair) => pair.querySelector('dt')?.textContent?.trim() === label);
 
-    fixture = TestBed.createComponent(Projects);
-    el = fixture.nativeElement as HTMLElement;
-    await fixture.whenStable();
-  });
+    return match?.querySelector('dd')?.textContent?.trim() ?? '';
+  }
 
   it('should create', () => {
-    expect(fixture.componentInstance).toBeTruthy();
+    httpMock.expectOne(PROJECTS_URL);
+
+    expect(component).toBeTruthy();
   });
 
   it('opens with the page head, carrying the section copy', () => {
+    httpMock.expectOne(PROJECTS_URL);
+
     expect(text('.kicker')).toContain('SECTION 02 · THE FACILITIES · MARS SURFACE');
     expect(text('h1')).toContain('PROJECTS');
     expect(text('.lede')).toContain('The Tharsis colony — seven facilities staked out');
     expect(text('.lede em')).toBe('Walk the regolith.');
   });
 
-  it('shows the four figures beside the heading', () => {
-    const labels = [...el.querySelectorAll('.stats dt')].map((n) => n.textContent?.trim());
-    const values = [...el.querySelectorAll('.stats dd')].map((n) => n.textContent?.trim());
+  it('counts the facilities it was served, zero-padded like the design', async () => {
+    await respondWith(PAYLOAD);
 
-    expect(labels).toEqual(['FACILITIES', 'REGION', 'SURVEYED', 'SPAN']);
-    expect(values).toEqual(['07', 'MONS', '100%', '2017 →']);
+    expect(stat('FACILITIES')).toBe('03');
   });
 
-  it('writes the span in digits, never Roman numerals', () => {
+  it('spans from the earliest year across the payload, not the first entry', async () => {
+    await respondWith(PAYLOAD);
+
+    expect(stat('SPAN')).toBe('2019 →');
+  });
+
+  it('writes the span in digits, never Roman numerals', async () => {
     // The design sets it as MMXVII. A year a reader has to decode is costume,
     // and the point of the row is to be read at a glance.
+    await respondWith(PAYLOAD);
+
     expect(text('.stats')).not.toContain('MMXVII');
   });
 
+  it('keeps the plate figures as its own copy', async () => {
+    // Facts about the plate being surveyed, not about any facility, so these
+    // two stay written here rather than derived from the payload.
+    await respondWith(PAYLOAD);
+
+    expect(stat('REGION')).toBe('MONS');
+    expect(stat('SURVEYED')).toBe('100%');
+  });
+
+  it('counts the staked structures in the sector readout', async () => {
+    await respondWith(PAYLOAD);
+
+    expect(text('.map-sector')).toContain('THARSIS · 3 STRUCTURES STAKED');
+  });
+
+  it('counts only the facilities it can draw', async () => {
+    // The structures on the map and the figures above them come from one list,
+    // filtered at the boundary, so they cannot disagree about how many there
+    // are. The span proves the drop happens before anything is derived: 1999
+    // belongs to the facility that was thrown away.
+    await respondWith([
+      project({ url: 'tide-gauge', year_from: 2019 }),
+      project({ url: 'ghost', building_id: 'no-such-building', year_from: 1999 }),
+    ]);
+
+    expect(stat('FACILITIES')).toBe('01');
+    expect(stat('SPAN')).toBe('2019 →');
+    expect(text('.map-sector')).toContain('THARSIS · 1 STRUCTURES STAKED');
+  });
+
+  it('admits it knows nothing when the endpoint serves nothing', async () => {
+    // What a reader sees when the endpoint is down. The span is the case worth
+    // writing down: `Math.min` of no arguments is `Infinity`, and a head
+    // reading `Infinity →` would be worse than a dash.
+    await respondWith([]);
+
+    expect(stat('FACILITIES')).toBe('00');
+    expect(stat('SPAN')).toBe('—');
+    expect(text('.map-sector')).toContain('THARSIS · 0 STRUCTURES STAKED');
+  });
+
+  it('still draws head, terrain and chrome with nothing served', async () => {
+    await respondWith([]);
+
+    expect(text('h1')).toContain('PROJECTS');
+    expect(el.querySelector('.city-map .canvas .terrain')).toBeTruthy();
+    expect(el.querySelectorAll('.map-legend span').length).toBe(4);
+  });
+
+  it('shows the chrome with a dash and zeroes while the request is in flight', () => {
+    // No flush: the resource's `defaultValue` is what lets the band draw at all
+    // before an answer lands.
+    httpMock.expectOne(PROJECTS_URL);
+
+    expect(stat('FACILITIES')).toBe('00');
+    expect(stat('SPAN')).toBe('—');
+  });
+
   it('draws the terrain inside the canvas, as decoration', () => {
+    httpMock.expectOne(PROJECTS_URL);
     const terrain = el.querySelector<HTMLImageElement>('.city-map .canvas .terrain');
 
     expect(terrain).toBeTruthy();
@@ -56,6 +197,7 @@ describe('Projects', () => {
   });
 
   it('prints the legend as the four states and nothing else', () => {
+    httpMock.expectOne(PROJECTS_URL);
     const keys = [...el.querySelectorAll('.map-legend span')].map((n) => n.textContent?.trim());
 
     // EXPERIMENT is here with no facility on it; the design's fifth key, a
@@ -64,19 +206,21 @@ describe('Projects', () => {
   });
 
   it('pins the instrument chrome to all four corners', () => {
+    httpMock.expectOne(PROJECTS_URL);
+
     expect(text('.map-meta .compass')).toBe('N');
     expect(text('.map-meta .scale')).toContain('0 ── 2km');
     expect(text('.map-meta .stamp')).toBe('PLATE 02 / 04 · THARSIS COLONY');
     expect(text('.map-coord')).toContain('14.6°N · 184.2°W');
     expect(text('.map-coord')).toContain('ELEV −2.1km · SOL 1042');
     expect(text('.map-hint')).toContain('CLICK ANY STRUCTURE TO INSPECT');
-    expect(text('.map-sector')).toContain('THARSIS · 7 STRUCTURES STAKED');
     expect(text('.map-sector')).toContain('ATM 0.6kPa · GRAV 0.38g');
   });
 
   it('announces none of the chrome', () => {
     // It is instrument dressing around one interactive surface. The structures
     // that land on that surface are what get announced.
+    httpMock.expectOne(PROJECTS_URL);
     const chrome = el.querySelectorAll(
       '.map-meta, .map-coord, .map-hint, .map-legend, .map-sector',
     );
@@ -91,9 +235,12 @@ describe('Projects', () => {
   it('puts nothing between the head and the map', () => {
     // The other pages below Home open with a status strip; this one does not,
     // because the map's own chrome already reads as instrumentation.
-    expect(el.querySelector('app-status-strip')).toBeNull();
+    httpMock.expectOne(PROJECTS_URL);
 
-    const sections = [...el.children].map((n) => n.tagName.toLowerCase());
-    expect(sections).toEqual(['app-page-head', 'section']);
+    expect(el.querySelector('app-status-strip')).toBeNull();
+    expect([...el.children].map((n) => n.tagName.toLowerCase())).toEqual([
+      'app-page-head',
+      'section',
+    ]);
   });
 });
