@@ -1,16 +1,16 @@
-# Graph Report - personal-site  (2026-09-08)
+# Graph Report - personal-site  (2026-10-17)
 
 ## Corpus Check
-- 151 files · ~69,853 words
+- 151 files · ~73,016 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 982 nodes · 1132 edges · 73 communities (59 shown, 14 thin omitted)
+- 985 nodes · 1139 edges · 73 communities (59 shown, 14 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f176bc21`
+- Built from commit: `1e363698`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -129,8 +129,8 @@
 ## Communities (73 total, 14 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.14
-Nodes (11): appConfig, ChannelPatch, ContactsApiService, mockContactsInterceptor(), MOCK_CONTACTS, mockTransmissionsInterceptor(), Contact, ContactsResponse (+3 more)
+Cohesion: 0.24
+Nodes (6): ChannelPatch, ContactsApiService, Contact, ContactsResponse, ContactState, NearbyStations
 
 ### Community 1 - "Angular Build Configuration"
 Cohesion: 0.05
@@ -146,7 +146,7 @@ Nodes (38): dependencies, @angular/cdk, @angular/common, @angular/compiler, @ang
 
 ### Community 4 - "Angular App Bootstrap"
 Cohesion: 0.08
-Nodes (25): Building, SCENE, BuildingArt, BuildingId, BUILDINGS, BuildingView, Contacts, Hobbies (+17 more)
+Nodes (27): Building, SCENE, BuildingArt, BuildingId, BUILDINGS, BuildingView, Contacts, Hobbies (+19 more)
 
 ### Community 5 - "Angular Components & Services"
 Cohesion: 0.06
@@ -289,8 +289,8 @@ Cohesion: 0.33
 Nodes (5): angular, { defineConfig }, eslint, prettierConfig, tseslint
 
 ### Community 55 - "Community 55"
-Cohesion: 0.08
-Nodes (18): App, routes, appConfig, routes (Angular Router), App Component Tests, BackendApplication, BackendApplicationTests, Angular Standalone Component with Signals (+10 more)
+Cohesion: 0.07
+Nodes (23): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, BackendApplication, BackendApplicationTests (+15 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.33
@@ -349,7 +349,7 @@ Cohesion: 0.50
 Nodes (4): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task
 
 ## Knowledge Gaps
-- **521 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+516 more)
+- **522 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+517 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -363,10 +363,10 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `inject() Function (DI)` connect `Community 36` to `Angular Routing & Resolvers`?**
   _High betweenness centrality (0.017) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _526 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+  _527 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
   _Cohesion score 0.04541062801932367 - nodes in this community are weakly interconnected._
 - **Should `Angular Routing & Resolvers` be split into smaller, more focused modules?**
   _Cohesion score 0.06050420168067227 - nodes in this community are weakly interconnected._
+- **Should `Frontend Package Dependencies` be split into smaller, more focused modules?**
+  _Cohesion score 0.05128205128205128 - nodes in this community are weakly interconnected._

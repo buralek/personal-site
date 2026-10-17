@@ -1,13 +1,32 @@
 <section class="page-head">
   <div class="row">
-    <div class="kicker">{{ kicker() }}</div>
-    <h1>{{ heading() }}<span class="dot">.</span></h1>
-    <p class="lede">
-      {{ lede() }}
-      @if (ledeEmphasis(); as emphasis) {
-        <em>{{ emphasis }}</em>
-      }
-    </p>
+    <div class="text">
+      <div class="kicker">{{ kicker() }}</div>
+      <h1>{{ heading() }}<span class="dot">.</span></h1>
+      <p class="lede">
+        {{ lede() }}
+        @if (ledeEmphasis(); as emphasis) {
+          <em>{{ emphasis }}</em>
+        }
+      </p>
+    </div>
+
+    @if (stats().length) {
+      <dl class="stats">
+        @for (stat of stats(); track stat.label) {
+          <!--
+            Each pair is wrapped so the label stays with its figure. A flat
+            `dt dt dt dd dd dd` list would need a grid to put labels in one row
+            and figures in the next, and a stat added in the middle would have
+            to be inserted twice, in two places, in the right order.
+          -->
+          <div class="stat">
+            <dt>{{ stat.label }}</dt>
+            <dd>{{ stat.value }}</dd>
+          </div>
+        }
+      </dl>
+    }
   </div>
 
   <!-- Decorative artwork, positioned by the page that supplies it. -->

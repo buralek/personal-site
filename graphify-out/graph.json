@@ -1296,7 +1296,7 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L1",
       "id": "app_app_config",
-      "community": 0,
+      "community": 55,
       "norm_label": "app.config.ts"
     },
     {
@@ -1305,7 +1305,7 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L12",
       "id": "app_app_config_appconfig",
-      "community": 0,
+      "community": 55,
       "norm_label": "appconfig"
     },
     {
@@ -1573,10 +1573,19 @@
       "label": "HostWithEmphasis",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
-      "source_location": "L65",
+      "source_location": "L71",
       "id": "page_head_page_head_spec_hostwithemphasis",
       "community": 4,
       "norm_label": "hostwithemphasis"
+    },
+    {
+      "label": "HostWithStats",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
+      "source_location": "L95",
+      "id": "page_head_page_head_spec_hostwithstats",
+      "community": 4,
+      "norm_label": "hostwithstats"
     },
     {
       "label": "page-head.ts",
@@ -1588,10 +1597,19 @@
       "norm_label": "page-head.ts"
     },
     {
+      "label": "HeadStat",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
+      "source_location": "L7",
+      "id": "page_head_page_head_headstat",
+      "community": 4,
+      "norm_label": "headstat"
+    },
+    {
       "label": "PageHead",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
-      "source_location": "L27",
+      "source_location": "L41",
       "id": "page_head_page_head_pagehead",
       "community": 4,
       "norm_label": "pagehead"
@@ -1674,7 +1692,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L1",
       "id": "mock_mock_contacts_interceptor",
-      "community": 0,
+      "community": 55,
       "norm_label": "mock-contacts.interceptor.ts"
     },
     {
@@ -1683,7 +1701,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L24",
       "id": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
-      "community": 0,
+      "community": 55,
       "norm_label": "mockcontactsinterceptor()"
     },
     {
@@ -1701,7 +1719,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L15",
       "id": "mock_mock_contacts_mock_contacts",
-      "community": 0,
+      "community": 55,
       "norm_label": "mock_contacts"
     },
     {
@@ -1881,7 +1899,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/mock/mock-transmissions.interceptor.ts",
       "source_location": "L1",
       "id": "mock_mock_transmissions_interceptor",
-      "community": 0,
+      "community": 55,
       "norm_label": "mock-transmissions.interceptor.ts"
     },
     {
@@ -1890,7 +1908,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/mock/mock-transmissions.interceptor.ts",
       "source_location": "L21",
       "id": "mock_mock_transmissions_interceptor_mocktransmissionsinterceptor",
-      "community": 0,
+      "community": 55,
       "norm_label": "mocktransmissionsinterceptor()"
     },
     {
@@ -2014,7 +2032,7 @@
       "label": "Contacts",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
-      "source_location": "L28",
+      "source_location": "L25",
       "id": "contacts_contacts_contacts",
       "community": 4,
       "norm_label": "contacts"
@@ -2293,7 +2311,7 @@
       "label": "Home",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/home.ts",
-      "source_location": "L19",
+      "source_location": "L16",
       "id": "home_home_home",
       "community": 4,
       "norm_label": "home"
@@ -2632,6 +2650,15 @@
       "norm_label": "projects.spec.ts"
     },
     {
+      "label": "text()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
+      "source_location": "L10",
+      "id": "projects_projects_spec_text",
+      "community": 4,
+      "norm_label": "text()"
+    },
+    {
       "label": "projects.ts",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
@@ -2644,7 +2671,7 @@
       "label": "Projects",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
-      "source_location": "L9",
+      "source_location": "L21",
       "id": "projects_projects_projects",
       "community": 4,
       "norm_label": "projects"
@@ -2655,7 +2682,7 @@
       "source_file": "frontend/src/app/domains/station/station.providers.ts",
       "source_location": "L1",
       "id": "station_station_providers",
-      "community": 0,
+      "community": 55,
       "norm_label": "station.providers.ts"
     },
     {
@@ -2664,7 +2691,7 @@
       "source_file": "frontend/src/app/domains/station/station.providers.ts",
       "source_location": "L27",
       "id": "station_station_providers_stationinterceptors",
-      "community": 0,
+      "community": 55,
       "norm_label": "stationinterceptors"
     },
     {
@@ -2709,7 +2736,7 @@
       "source_file": "frontend/src/main.ts",
       "source_location": "L1",
       "id": "src_main",
-      "community": 0,
+      "community": 55,
       "norm_label": "main.ts"
     },
     {
@@ -11575,6 +11602,16 @@
       "target": "page_head_page_head_spec_hostwithoutemphasis"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "page_head_page_head_spec",
+      "target": "page_head_page_head_spec_hostwithstats",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -11588,12 +11625,55 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "page_head_page_head",
+      "target": "page_head_page_head_headstat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/shared/components/page-head/page-head.ts",
       "source_location": "L27",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "page_head_page_head",
       "target": "page_head_page_head_pagehead"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "projects_projects",
+      "target": "page_head_page_head",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "projects_projects",
+      "target": "page_head_page_head_headstat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "projects_projects_projects",
+      "target": "page_head_page_head_headstat",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -11605,6 +11685,17 @@
       "confidence_score": 1.0,
       "source": "contacts_contacts",
       "target": "page_head_page_head_pagehead"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "projects_projects",
+      "target": "page_head_page_head_pagehead",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -14143,6 +14234,16 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "projects_projects_spec",
+      "target": "projects_projects_spec_text",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/features/projects/projects.ts",
       "source_location": "L9",
       "weight": 1.0,
@@ -15770,9 +15871,9 @@
       "source_file": "frontend/.claude/rules/project-structure.md",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_project_structure_project_structure",
-      "target": "rules_project_structure_core_holds_everything_a_feature_may_reach_for",
-      "confidence_score": 1.0
+      "target": "rules_project_structure_core_holds_everything_a_feature_may_reach_for"
     },
     {
       "relation": "contains",
@@ -15930,9 +16031,9 @@
       "source_file": "frontend/.claude/rules/project-structure.md",
       "source_location": "L230",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "rules_project_structure_core_the_full_map",
-      "target": "rules_project_structure_styles_a_stylesheet_two_components_list",
-      "confidence_score": 1.0
+      "target": "rules_project_structure_styles_a_stylesheet_two_components_list"
     },
     {
       "relation": "contains",
@@ -21315,5 +21416,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "f176bc213dbb7ed1d4b73644850422ba1b2fe7f7"
+  "built_at_commit": "1e3636986971d9908f0b2a612a27e79d4567c8ab"
 }
