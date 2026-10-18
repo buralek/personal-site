@@ -47,9 +47,9 @@ describe('Projects', () => {
    * the payload happened to put first.
    */
   const PAYLOAD: ProjectDto[] = [
-    project({ url: 'kiln', year_from: 2027 }),
-    project({ url: 'tide-gauge', year_from: 2019 }),
-    project({ url: 'mast', year_from: 2024 }),
+    project({ url: 'kiln', building_id: 'warehouse', year_from: 2027 }),
+    project({ url: 'tide-gauge', building_id: 'signal-relay-tower', year_from: 2019 }),
+    project({ url: 'mast', building_id: 'order-entry-needle', year_from: 2024 }),
   ];
 
   beforeEach(async () => {
@@ -83,6 +83,23 @@ describe('Projects', () => {
   /** Collapses the whitespace a template adds, so copy can be compared whole. */
   function text(selector: string): string {
     return (el.querySelector(selector)?.textContent ?? '').replace(/\s+/g, ' ').trim();
+  }
+
+  function pads(): HTMLElement[] {
+    return [...el.querySelectorAll<HTMLElement>('app-facility-pad')];
+  }
+
+  /**
+   * Which structures are drawn as selected, by their position in the payload.
+   *
+   * By index rather than by name: these fixtures differ only in `url` and
+   * building, and the tag copy they share is what a reader sees, so there is
+   * nothing on the page that would tell two of them apart.
+   */
+  function activePads(): number[] {
+    return pads().flatMap((pad, index) =>
+      pad.querySelector('button')?.classList.contains('is-active') ? [index] : [],
+    );
   }
 
   /** The figure under one caption, found by the caption rather than by index. */
@@ -167,6 +184,48 @@ describe('Projects', () => {
     expect(stat('FACILITIES')).toBe('00');
     expect(stat('SPAN')).toBe('—');
     expect(text('.map-sector')).toContain('THARSIS · 0 STRUCTURES STAKED');
+  });
+
+  it('stands one structure on the map per staked facility', async () => {
+    await respondWith(PAYLOAD);
+
+    expect(pads().length).toBe(3);
+    // Inside the canvas, which is the coordinate space the terrain fills —
+    // anywhere else and a structure would not scale with the ground under it.
+    expect(el.querySelectorAll('.canvas app-facility-pad').length).toBe(3);
+  });
+
+  it('moves the selection rather than accumulating it', async () => {
+    // One selection exists on the map, and the page is what holds it.
+    await respondWith(PAYLOAD);
+
+    pads()[0].querySelector('button')!.click();
+    await fixture.whenStable();
+
+    expect(activePads()).toEqual([0]);
+
+    pads()[2].querySelector('button')!.click();
+    await fixture.whenStable();
+
+    expect(activePads()).toEqual([2]);
+  });
+
+  it('retires the hint once a structure has been picked', async () => {
+    // It is instruction text, and the instruction has been followed.
+    await respondWith(PAYLOAD);
+
+    expect(el.querySelector('.map-hint')?.classList.contains('is-followed')).toBe(false);
+
+    pads()[0].querySelector('button')!.click();
+    await fixture.whenStable();
+
+    expect(el.querySelector('.map-hint')?.classList.contains('is-followed')).toBe(true);
+  });
+
+  it('stands no structures when nothing was served', async () => {
+    await respondWith([]);
+
+    expect(pads().length).toBe(0);
   });
 
   it('still draws head, terrain and chrome with nothing served', async () => {

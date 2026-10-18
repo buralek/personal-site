@@ -1,16 +1,16 @@
-# Graph Report - personal-site  (2026-10-17)
+# Graph Report - personal-site  (2026-10-18)
 
 ## Corpus Check
-- 157 files · ~76,554 words
+- 161 files · ~79,055 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1005 nodes · 1190 edges · 71 communities (57 shown, 14 thin omitted)
+- 1023 nodes · 1240 edges · 73 communities (59 shown, 14 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `667d9e81`
+- Built from commit: `e05a5986`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -77,10 +77,12 @@
 - [[_COMMUNITY_Community 63|Community 63]]
 - [[_COMMUNITY_Community 64|Community 64]]
 - [[_COMMUNITY_Community 65|Community 65]]
+- [[_COMMUNITY_Community 66|Community 66]]
 - [[_COMMUNITY_Community 67|Community 67]]
 - [[_COMMUNITY_Community 68|Community 68]]
 - [[_COMMUNITY_Community 69|Community 69]]
 - [[_COMMUNITY_Community 70|Community 70]]
+- [[_COMMUNITY_Community 71|Community 71]]
 - [[_COMMUNITY_Community 72|Community 72]]
 
 ## God Nodes (most connected - your core abstractions)
@@ -124,7 +126,7 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (71 total, 14 thin omitted)
+## Communities (73 total, 14 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.24
@@ -135,16 +137,16 @@ Cohesion: 0.05
 Nodes (45): build, lint, serve, test, builder, configurations, defaultConfiguration, options (+37 more)
 
 ### Community 2 - "Angular Routing & Resolvers"
-Cohesion: 0.05
-Nodes (41): Advanced Service Patterns, Creating a Service, Creating and Using Services, inject() Function (Services), Injecting a Service, Injecting into a Component, Injecting into Another Service, @Service Decorator (+33 more)
+Cohesion: 0.06
+Nodes (31): Automatic Provision, Defining Dependency Providers, InjectionToken, Library Pattern: `provide*` functions, Manual Provision, provide* Library Pattern Functions, Provider Types (useClass, useValue, useFactory, useExisting), Scopes of Providers (+23 more)
 
 ### Community 3 - "Frontend Package Dependencies"
 Cohesion: 0.05
 Nodes (38): dependencies, @angular/cdk, @angular/common, @angular/compiler, @angular/core, @angular/forms, @angular/material, @angular/platform-browser (+30 more)
 
 ### Community 4 - "Angular App Bootstrap"
-Cohesion: 0.07
-Nodes (32): Building, SCENE, BuildingArt, BuildingId, BUILDINGS, BuildingView, Contacts, Hobbies (+24 more)
+Cohesion: 0.06
+Nodes (42): Building, SCENE, BuildingArt, BuildingId, BUILDINGS, BuildingView, Contacts, FacilityPad (+34 more)
 
 ### Community 5 - "Angular Components & Services"
 Cohesion: 0.06
@@ -231,16 +233,16 @@ Cohesion: 0.25
 Nodes (7): Advanced Control, Best Practices, Customizing with CSS, Enabling View Transitions, How it Works, Route Transition Animations, View Transitions API for Route Animations
 
 ### Community 35 - "Community 35"
-Cohesion: 0.06
-Nodes (31): 1. Via `ActivatedRoute` (Traditional), 2. Via Component Inputs (Modern), Accessing Resolved Data, ActivatedRoute (Resolver Data Access), Best Practices, withComponentInputBinding (Resolver), Configuring the Route, Creating a Resolver (+23 more)
+Cohesion: 0.09
+Nodes (22): 1. Via `ActivatedRoute` (Traditional), 2. Via Component Inputs (Modern), Accessing Resolved Data, ActivatedRoute (Resolver Data Access), Best Practices, withComponentInputBinding (Resolver), Configuring the Route, Creating a Resolver (+14 more)
 
 ### Community 36 - "Community 36"
-Cohesion: 0.38
-Nodes (5): SignalRouting, stages(), textOf(), Stage, STAGES
+Cohesion: 0.10
+Nodes (19): Advanced Service Patterns, Creating a Service, Creating and Using Services, inject() Function (Services), Injecting a Service, Injecting into a Component, Injecting into Another Service, @Service Decorator (+11 more)
 
 ### Community 37 - "Community 37"
-Cohesion: 0.06
-Nodes (30): App Root Template (app.html), Frontend Entry HTML (index.html), CanActivateFn Functional Guard, Declarative Navigation (`RouterLink`), Navigate to Routes, Programmatic Navigation (`Router`), `router.navigate()`, `router.navigateByUrl()` (+22 more)
+Cohesion: 0.10
+Nodes (18): App Root Template (app.html), Frontend Entry HTML (index.html), CanActivateFn Functional Guard, Declarative Navigation (`RouterLink`), Navigate to Routes, Programmatic Navigation (`Router`), `router.navigate()`, `router.navigateByUrl()` (+10 more)
 
 ### Community 38 - "Community 38"
 Cohesion: 0.15
@@ -287,8 +289,8 @@ Cohesion: 0.33
 Nodes (5): angular, { defineConfig }, eslint, prettierConfig, tseslint
 
 ### Community 55 - "Community 55"
-Cohesion: 0.07
-Nodes (23): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, BackendApplication, BackendApplicationTests (+15 more)
+Cohesion: 0.06
+Nodes (25): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, BackendApplication, BackendApplicationTests (+17 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.33
@@ -303,12 +305,12 @@ Cohesion: 0.12
 Nodes (18): Composition root, `core/data-access/` mirrors the backend's URLs, `core/` holds everything a feature may reach for, `core/` — the full map, `core/` vs `shared/`: decide by instance count, Dependency direction, `domains/` — one folder per backend, Features stay flat (+10 more)
 
 ### Community 62 - "Community 62"
-Cohesion: 0.36
+Cohesion: 0.33
 Nodes (6): Computed Signal (computed()), FormField Directive ([formField]), Reactive Context and Untracked Reads, resource() API, validateAsync() Async Validation, Writable Signal (signal())
 
 ### Community 63 - "Community 63"
-Cohesion: 0.15
-Nodes (9): TransmissionRequest, ComposerState, LIST, field(), refuses(), sendButton(), type(), TransmissionComposer (+1 more)
+Cohesion: 0.10
+Nodes (14): TransmissionRequest, SignalRouting, stages(), textOf(), Stage, STAGES, ComposerState, LIST (+6 more)
 
 ### Community 64 - "Community 64"
 Cohesion: 0.22
@@ -317,6 +319,10 @@ Nodes (9): Building the Form Template, Core Directives, Form and Control State, 
 ### Community 65 - "Community 65"
 Cohesion: 0.29
 Nodes (6): FormBuilder / NonNullableFormBuilder, FormControl Class, FormGroup Class, NgForm Directive, NgModel Two-Way Binding Directive, Signal Forms API (@angular/forms/signals)
+
+### Community 66 - "Community 66"
+Cohesion: 0.25
+Nodes (6): Angular Router Navigation Events, Common Router Events (Chronological), Common Use Cases, Debugging, Router Lifecycle and Events, Subscribing to Events
 
 ### Community 67 - "Community 67"
 Cohesion: 0.50
@@ -334,29 +340,33 @@ Nodes (8): Accessing Controls, Core Classes, Manual State Management, Reactive F
 Cohesion: 0.29
 Nodes (7): Angular Signals Overview, Async Operations in Reactive Contexts, Computed Signals (`computed`), Exposing as Readonly, Reactive Contexts, Untracked Reads (`untracked`), Writable Signals (`signal`)
 
+### Community 71 - "Community 71"
+Cohesion: 0.33
+Nodes (6): Applying Guards, Creating a Guard, Return Values, Route Guards, Security Note, Types of Guards
+
 ### Community 72 - "Community 72"
-Cohesion: 0.40
+Cohesion: 0.50
 Nodes (4): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task
 
 ## Knowledge Gaps
-- **523 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+518 more)
+- **525 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+520 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ng generate Command` connect `Angular Components & Services` to `Angular Routing & Resolvers`, `Angular CLI Commands`?**
+- **Why does `ng generate Command` connect `Angular Components & Services` to `Community 36`, `Angular CLI Commands`?**
   _High betweenness centrality (0.022) - this node is a cross-community bridge._
-- **Why does `@Service Decorator` connect `Angular Routing & Resolvers` to `Angular Components & Services`?**
+- **Why does `@Service Decorator` connect `Community 36` to `Angular Components & Services`?**
   _High betweenness centrality (0.016) - this node is a cross-community bridge._
+- **Why does `inject() Function (DI)` connect `Community 36` to `Angular Routing & Resolvers`?**
+  _High betweenness centrality (0.014) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _528 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _530 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
   _Cohesion score 0.04541062801932367 - nodes in this community are weakly interconnected._
 - **Should `Angular Routing & Resolvers` be split into smaller, more focused modules?**
-  _Cohesion score 0.0463768115942029 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06050420168067227 - nodes in this community are weakly interconnected._
 - **Should `Frontend Package Dependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.05128205128205128 - nodes in this community are weakly interconnected._
-- **Should `Angular App Bootstrap` be split into smaller, more focused modules?**
-  _Cohesion score 0.06875 - nodes in this community are weakly interconnected._

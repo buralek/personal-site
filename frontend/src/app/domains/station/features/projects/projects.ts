@@ -1,8 +1,17 @@
-import { Component, computed, inject } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 
 import { HeadStat, PageHead } from '@station/core/components/page-head/page-head';
+import { Project } from '@station/core/data-access/projects/model/project.model';
 import { ProjectsApiService } from '@station/core/data-access/projects/projects-api.service';
 import surfaceSprite from './assets/surface.svg';
+import { FacilityPad } from './facility-pad/facility-pad';
+import { PROJECT_STRUCTURES, PROJECTS_SCENE, StructurePlacement } from './projects-buildings';
+
+/** A facility paired with the plot it stands on. */
+interface StakedFacility {
+  project: Project;
+  placement: StructurePlacement;
+}
 
 /**
  * The surface map: the page behind nav item 02, where the station's facilities
@@ -21,7 +30,7 @@ import surfaceSprite from './assets/surface.svg';
  */
 @Component({
   selector: 'app-projects',
-  imports: [PageHead],
+  imports: [FacilityPad, PageHead],
   templateUrl: './projects.html',
   styleUrl: './projects.css',
 })
@@ -30,6 +39,37 @@ export class Projects {
 
   protected readonly surface = surfaceSprite;
   protected readonly projects = this.api.projects;
+  protected readonly scene = PROJECTS_SCENE;
+
+  /**
+   * Which structure a reader has picked, by `url`, or `null` for none.
+   *
+   * Held here rather than in each pad: one selection exists on the map, so
+   * picking a second structure releases the first without either pad knowing
+   * the other is there.
+   */
+  protected readonly selected = signal<string | null>(null);
+
+  /**
+   * The facilities that have a plot on this map, each with it.
+   *
+   * A facility whose building has no placement is not drawn — the structure
+   * would have nowhere to stand. That cannot happen from bad data, since the
+   * service already dropped the rows whose building the catalog does not hold,
+   * but it can happen from a placement list that has fallen behind the
+   * catalog, and `.find` is what makes that a missing structure rather than a
+   * thrown page: `noUncheckedIndexedAccess` is off, so indexing would hand
+   * back an object the compiler believes in and `undefined` at runtime.
+   */
+  protected readonly staked = computed<StakedFacility[]>(() =>
+    this.projects().flatMap((project) => {
+      const placement = PROJECT_STRUCTURES.find(
+        (structure) => structure.id === project.building_id,
+      );
+
+      return placement ? [{ project, placement }] : [];
+    }),
+  );
 
   /** Zero-padded to two digits, so it reads `07` beside the design's `01`. */
   private readonly facilityCount = computed(() => String(this.projects().length).padStart(2, '0'));
@@ -61,4 +101,8 @@ export class Projects {
     { label: 'SURVEYED', value: '100%' },
     { label: 'SPAN', value: this.span() },
   ]);
+
+  protected pick(url: string): void {
+    this.selected.set(url);
+  }
 }

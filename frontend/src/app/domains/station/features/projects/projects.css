@@ -136,6 +136,14 @@
   letter-spacing: 0.3em;
   text-align: center;
   color: var(--cream-3);
+  transition: opacity 0.25s;
+}
+/* Instruction text, so it goes once it has been followed — a reader who has
+   picked a structure does not need to be told to pick one. Faded rather than
+   removed: the band's layout must not shift under the click that did it. */
+.map-hint.is-followed {
+  opacity: 0;
+  pointer-events: none;
 }
 .map-hint .arr {
   margin: 0 0.5rem;
@@ -167,24 +175,24 @@
   height: 0.5rem;
   border-radius: 50%;
 }
-/* The four state colours. Green and teal are literals because the palette has
-   no token for either — the token set carries the station's own accents, and
-   these two exist only to tell facility states apart. The halo is a spread in
-   `px` on purpose: it is a hairline ring, not a scaling dimension. */
+/* The four state colours, from the shared tokens the structures' LEDs read
+   too — the legend is what explains those dots, so neither may define its own.
+   The halo is a spread in `px` on purpose: it is a hairline ring, not a
+   scaling dimension. */
 .map-legend .live::before {
-  background: #3fcc6e;
+  background: var(--state-live);
   box-shadow: 0 0 0 2px rgba(63, 204, 110, 0.3);
 }
 .map-legend .ship::before {
-  background: var(--mustard);
+  background: var(--state-shipping);
   box-shadow: 0 0 0 2px rgba(217, 168, 71, 0.25);
 }
 .map-legend .exp::before {
-  background: #2f6f7d;
+  background: var(--state-experiment);
   box-shadow: 0 0 0 2px rgba(47, 111, 125, 0.25);
 }
 .map-legend .arc::before {
-  background: var(--coral);
+  background: var(--state-archived);
   box-shadow: 0 0 0 2px rgba(224, 114, 96, 0.25);
 }
 

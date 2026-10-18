@@ -14,6 +14,17 @@
   -->
   <div class="canvas">
     <img class="terrain" [src]="surface" alt="" />
+
+    @for (facility of staked(); track facility.project.url) {
+      <app-facility-pad
+        [project]="facility.project"
+        [placement]="facility.placement"
+        [sceneWidth]="scene.width"
+        [sceneHeight]="scene.height"
+        [selected]="selected() === facility.project.url"
+        (picked)="pick($event)"
+      />
+    }
   </div>
 
   <!--
@@ -35,7 +46,7 @@
     ELEV −2.1km · SOL 1042
   </div>
 
-  <div class="map-hint">
+  <div class="map-hint" [class.is-followed]="selected() !== null">
     <span class="arr">◎</span>CLICK ANY STRUCTURE TO INSPECT<span class="arr">◎</span>
   </div>
 
