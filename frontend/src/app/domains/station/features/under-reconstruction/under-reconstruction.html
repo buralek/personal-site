@@ -1,0 +1,38 @@
+<app-page-head
+  [kicker]="kicker()"
+  heading="UNDER RECONSTRUCTION"
+  [lede]="lede()"
+  ledeEmphasis="Come back when the dust settles."
+/>
+
+<section class="panel-wrap">
+  <div class="panel-head">
+    <div class="title">RECONSTRUCTION NOTICE</div>
+    <div class="right">
+      <span class="stamp">THARSIS COLONY · WORKS IN PROGRESS</span>
+    </div>
+  </div>
+
+  <div class="frame">
+    <div class="screws" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <p class="notice">
+      <span class="subject">{{ subject() }}</span> is closed to visitors while its structure is
+      rebuilt. There is nothing to tour yet and no date to promise — the station posts work when
+      it stands up, not before.
+    </p>
+
+    <!--
+      A link, not a history-back control: a reader who arrived from a shared
+      URL has nothing behind them, and a button calling `history.back()` would
+      sometimes leave the site entirely. Being a real link is also what makes
+      middle-click and open-in-new-tab work.
+    -->
+    <a class="back" routerLink="/projects">RETURN TO THE SURFACE MAP</a>
+  </div>
+</section>

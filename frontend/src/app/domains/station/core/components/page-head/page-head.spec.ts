@@ -7,12 +7,19 @@ import { PageHead } from './page-head';
   imports: [PageHead],
   template: `
     <app-page-head kicker="SECTION 04 · OPEN FREQUENCY" heading="TRANSMISSION" [lede]="lede">
-      <img headArt class="art" src="comet.svg" alt="" />
+      <img headArt class="art" [src]="art" alt="" />
     </app-page-head>
   `,
 })
 class HostWithoutEmphasis {
   protected readonly lede = 'The station is listening.';
+  /**
+   * Bound rather than written as a literal `src`, which is also how a real
+   * page supplies its artwork: an imported asset's URL is only known at
+   * runtime. The value itself is never loaded — these cases are about what the
+   * band projects, not about the drawing.
+   */
+  protected readonly art = 'head-comet.svg';
 }
 
 describe('PageHead', () => {
