@@ -1,0 +1,27 @@
+<!--
+  `aria-expanded` is false and stays false for now: the button will open a
+  dossier card, and until it has one there is nothing expanded to report.
+
+  The sprite carries an empty alt because the button is already named — the
+  drawing is how the facility looks, not information a reader is missing.
+-->
+<button
+  type="button"
+  [class.is-active]="selected()"
+  [attr.aria-label]="accessibleName()"
+  aria-expanded="false"
+  (click)="picked.emit(project().url)"
+>
+  <img class="sprite" [src]="art().sprite" alt="" />
+
+  <span [class]="'tag ' + stateClass()">
+    <span class="dot"></span>
+    {{ tagLabel() }}
+  </span>
+
+  <span class="pad-hint">{{ project().name }}</span>
+
+  <!-- Decorative: the targeting frame says "selected", which the button's own
+       state already carries. -->
+  <span class="reticle" aria-hidden="true"></span>
+</button>
