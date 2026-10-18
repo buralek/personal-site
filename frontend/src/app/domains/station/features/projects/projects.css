@@ -1,28 +1,214 @@
 /* ============================================================
-   PROJECTS — stub page
+   PROJECTS — the surface map
    ------------------------------------------------------------
-   No design mock exists for this page yet; reuses the chassis's
-   monospace terminal-log styling rather than a full CRT component.
+   A band of fixed proportions holding the terrain, with
+   instrument chrome pinned to its four corners.
    ============================================================ */
-.stub-page {
-  padding: 4rem 2.25rem;
-  min-height: 20rem;
+
+/* The band's own gradient is the sky. The terrain asset draws stars, a moon
+   and the ground over transparency and paints no backdrop of its own, so this
+   is not just the colour behind a loading image — remove it and the top of the
+   map loses its night. It doubles as the load-gap colour the artwork needs. */
+.city-map {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1440 / 760;
+  /* Holding the scene's own height below the design width is what makes the
+     canvas below match the terrain's 1440×760 box exactly. Without it the band
+     would get shorter as the window narrows while the canvas stayed 1440 wide,
+     and the art would have to squash to fill it — sliding every structure off
+     its mark. The same trade as the home page's horizon. */
+  min-height: 47.5rem;
+  background: linear-gradient(180deg, #1c2547 0%, #3a3a5e 58%, #5a4456 100%);
+  border-bottom: 0.38rem solid #050a18;
 }
-.stub-title {
-  margin: 0 0 1rem;
-  font-family: 'Big Shoulders Display', sans-serif;
-  font-weight: 800;
-  font-size: 2rem;
-  letter-spacing: 0.08em;
-  color: var(--coral);
+/* `max(100%, 1440px)` crops the sides rather than squeezing the scene below
+   the design width: squeezing would move the ground out from under the
+   structures that stand on it. Above 1440px the band already matches the
+   scene's ratio and everything scales together. */
+.city-map .canvas {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max(100%, 1440px);
 }
-.stub-log {
-  margin: 0;
+.city-map .terrain {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── Chrome: compass, scale and plate stamp (top left) ───── */
+.map-meta {
+  position: absolute;
+  top: 1.13rem;
+  left: 3.75rem;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
   font-family: 'Space Mono', monospace;
-  font-size: 0.94rem;
-  letter-spacing: 0.05em;
+  font-size: 0.63rem;
+  letter-spacing: 0.26em;
   color: var(--cream-3);
 }
-.stub-log .prompt {
+.map-meta .compass {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid rgba(240, 230, 210, 0.35);
+  border-radius: 50%;
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 900;
+  font-size: 0.81rem;
+  color: var(--coral);
+}
+/* The needle: a triangle drawn out of borders, pointing north. */
+.map-meta .compass::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0.25rem;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border: 0.25rem solid transparent;
+  border-bottom-color: var(--coral);
+}
+.map-meta .scale {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+/* Four alternating segments, drawn as hard gradient stops — a surveyor's bar. */
+.map-meta .scale .bar {
+  width: 5.63rem;
+  height: 0.31rem;
+  border: 1px solid rgba(240, 230, 210, 0.4);
+  background: linear-gradient(
+    90deg,
+    var(--cream-3) 0%,
+    var(--cream-3) 25%,
+    var(--sky-1) 25%,
+    var(--sky-1) 50%,
+    var(--cream-3) 50%,
+    var(--cream-3) 75%,
+    var(--sky-1) 75%,
+    var(--sky-1) 100%
+  );
+}
+.map-meta .stamp {
+  color: rgba(240, 230, 210, 0.5);
+}
+
+/* ── Chrome: coordinates (top right) ────────────────────── */
+.map-coord {
+  position: absolute;
+  top: 1.13rem;
+  right: 3.75rem;
+  z-index: 4;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  letter-spacing: 0.28em;
+  text-align: right;
+  color: rgba(240, 230, 210, 0.55);
+}
+.map-coord b {
+  font-weight: 400;
+  color: var(--mustard);
+}
+
+/* ── Chrome: the invitation (top centre) ────────────────── */
+.map-hint {
+  position: absolute;
+  top: 4.88rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.69rem;
+  letter-spacing: 0.3em;
+  text-align: center;
+  color: var(--cream-3);
+  transition: opacity 0.25s;
+}
+/* Instruction text, so it goes once it has been followed — a reader who has
+   picked a structure does not need to be told to pick one. Faded rather than
+   removed: the band's layout must not shift under the click that did it. */
+.map-hint.is-followed {
+  opacity: 0;
+  pointer-events: none;
+}
+.map-hint .arr {
+  margin: 0 0.5rem;
+  font-size: 0.88rem;
+  color: var(--coral);
+}
+
+/* ── Chrome: the legend (bottom left) ───────────────────── */
+.map-legend {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 3.75rem;
+  z-index: 4;
+  display: flex;
+  gap: 1rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  letter-spacing: 0.22em;
+  color: var(--cream-3);
+}
+.map-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+.map-legend span::before {
+  content: '';
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+}
+/* The four state colours, from the shared tokens the structures' LEDs read
+   too — the legend is what explains those dots, so neither may define its own.
+   The halo is a spread in `px` on purpose: it is a hairline ring, not a
+   scaling dimension. */
+.map-legend .live::before {
+  background: var(--state-live);
+  box-shadow: 0 0 0 2px rgba(63, 204, 110, 0.3);
+}
+.map-legend .ship::before {
+  background: var(--state-shipping);
+  box-shadow: 0 0 0 2px rgba(217, 168, 71, 0.25);
+}
+.map-legend .exp::before {
+  background: var(--state-experiment);
+  box-shadow: 0 0 0 2px rgba(47, 111, 125, 0.25);
+}
+.map-legend .arc::before {
+  background: var(--state-archived);
+  box-shadow: 0 0 0 2px rgba(224, 114, 96, 0.25);
+}
+
+/* ── Chrome: sector readout (bottom right) ──────────────── */
+.map-sector {
+  position: absolute;
+  bottom: 1.25rem;
+  right: 3.75rem;
+  z-index: 4;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  letter-spacing: 0.26em;
+  text-align: right;
+  color: rgba(240, 230, 210, 0.5);
+}
+.map-sector b {
+  font-weight: 400;
   color: var(--sage);
 }

@@ -13,18 +13,16 @@ src/app/
   app.config.ts                    # composition root: providers
   app.routes.ts                    # composition root: mounts each domain
 
-  core/                            # app-wide. ONE instance each: injected, stateful
+  core/                            # everything app-wide, whoever uses it
+    components/<component>/        # the app chassis + reusable UI
+    directives/                    # reusable DOM behaviour
+    pipes/                         # formatting
+    styles/                        # stylesheets listed by many components
     config/                        # environment + runtime config
     http/                          # interceptors that apply to every request
     auth/                          # auth service, guards, current user
     access/                        # entitlements, feature flags
     observability/                 # logging, metrics, tracing
-
-  shared/                          # app-wide. MANY instances: stateless
-    components/<component>/        # the app chassis + reusable UI
-    directives/                    # reusable DOM behaviour
-    pipes/                         # formatting
-    styles/                        # stylesheets listed by many components
 
   domains/<domain>/                # one folder per backend
     core/                          # same meaning as above, scoped to this domain
@@ -32,7 +30,6 @@ src/app/
         <resource>-api.service.ts  #     the client + its exported URL constant
         model/                     #     response types
         mock/                      #     TEMPORARY — dies when the backend lands
-    shared/                        # same meaning as above, scoped to this domain
       components/<component>/
       styles/                      #   stylesheets listed by many components
     features/<feature>/            # one folder per routed page, flat
@@ -52,6 +49,10 @@ global scope only. Component styling stays in each component's own `.css`.
 Mental model: **features use their domain; a domain uses the app shell; neither
 looks the other way.**
 
+There is no `shared/` at either tier. `core/` *is* the shared folder — it holds
+everything reachable from every feature, whether that is a singleton you
+`inject()` or a component you put in `imports`.
+
 ## How to use this rule
 
 The tree is the vocabulary, not a checklist. Most of those folders don't exist
@@ -61,8 +62,8 @@ decided. Two rules for reading it:
 1. **Only create a folder when you have a file to put in it.** An empty
    `core/auth/` is noise, and git won't track it anyway.
 2. **When a listed folder is the right home, use that name exactly.** Don't
-   coin `core/api/` when the tree says `core/http/`, or `shared/ui/` when it
-   says `shared/components/`.
+   coin `core/api/` when the tree says `core/http/`, or `core/ui/` when it
+   says `core/components/`.
 
 Adding a folder that's already in the tree needs no change to this file.
 
@@ -73,18 +74,15 @@ Which backend is it for?
   └─ one of them        → domains/<that domain>/
   └─ none, or all of them → the app root
 Then, within that tier:
-Is it injected (@Service, interceptor, guard, config token)?
+Is it used by, or plausibly useful to, more than one feature?
   └─ yes → core/…      (pick the sub-folder from the map below)
-  └─ no  → Is it a component / directive / pipe?
-             └─ used by, or plausibly useful to, more than one feature?
-                  └─ yes → shared/…
-                  └─ no  → features/<that feature>/
+  └─ no  → features/<that feature>/
 ```
 
 ## `domains/` — one folder per backend
 
 A domain is everything the app holds for one backend: its REST clients, its
-pages, and its own `core/` and `shared/`. The station site is a domain; each
+pages, and its own `core/`. The station site is a domain; each
 project, having its own backend, is another.
 
 The rule is derived, not chosen: **a domain exists because a backend exists.**
@@ -99,42 +97,44 @@ inside a domain.
 > **Start in the domain. Promote to the root only when a second domain needs
 > it.**
 
-`app/core/` and `app/shared/` hold what belongs to every domain: the chassis,
+`app/core/` holds what belongs to every domain: the chassis,
 the router, interceptors that apply to every request. Everything else starts in
 the domain that uses it and moves up when a second one needs it — never
 sideways. The rule fails safe: something wrongly left in a domain is found the
 moment a second domain wants it, while something wrongly hoisted is never
 found.
 
-## `core/` vs `shared/`: decide by instance count
+## `core/` holds everything a feature may reach for
 
-Both are reachable from every feature in their tier, so "is it reused?" cannot
-tell them apart. The rule that can:
+`core/` is the only destination above a feature. A service you `inject()`, a
+component you put in `imports`, a pipe, a stylesheet two components list — all
+of it lands here, at whichever tier owns it.
 
-> **`core/` holds one instance. `shared/` holds many.**
+Two kinds of thing live here and they behave differently, which is worth knowing
+even though it no longer decides a folder:
 
-`core/` is what you `inject()` — alive from bootstrap to teardown, holding
-state. `shared/` is what you put in a component's `imports` — constructed per
-use, stateless, holding no identity.
+- **Injected singletons** — a service, an interceptor, a guard — are alive from
+  bootstrap to teardown. Two features injecting one **are coupled through it**:
+  same instance, same cache, same error state, between pages that never
+  reference each other. Adding state to something under `core/` is what creates
+  that coupling, so it is a real decision, not a filing one.
+- **Components, directives and pipes** are constructed per use and hold no
+  identity. Two features using one do not interact.
 
-The difference has an observable consequence, which is why it earns a boundary.
-Two features consuming the same `shared/` component do not interact; each gets
-its own instance. Two features injecting the same `core/` service **are coupled
-through it** — same resource, same cache, same error state, shared between
-pages that never reference each other. `core/` is a coupling surface, `shared/`
-is not.
-
-**Worked example.** `buildings-catalog.ts` looks like a `core/` candidate — it
-is domain knowledge — but it is a frozen constant: no instance, no state,
-nothing to couple through, so it sits beside its component in
-`domains/station/shared/components/building/`. If buildings ever came from the
-backend, the catalog would move to `core/data-access/buildings/` and the
-component would not.
+**Worked example.** `buildings-catalog.ts` is domain knowledge and a frozen
+constant — no instance, no state, nothing to couple through — so it sits beside
+its component in `domains/station/core/components/building/`. If buildings ever
+came from the backend it would move to `core/data-access/buildings/`, and the
+component would not follow it.
 
 ## `core/` — the full map
 
 | Folder           | Tier        | Holds                                                  |
 | ---------------- | ----------- | ------------------------------------------------------ |
+| `components/`    | both        | reusable UI: button, modal, badge, app chassis         |
+| `directives/`    | both        | reusable DOM behaviour: autofocus, infinite scroll     |
+| `pipes/`         | both        | formatting: money, dates, localisation                 |
+| `styles/`        | both        | stylesheets more than one component lists              |
 | `data-access/`   | domain      | REST clients, response models, temporary mocks         |
 | `config/`        | app         | environment and runtime configuration                  |
 | `http/`          | app         | interceptors that apply to *every* request             |
@@ -142,9 +142,13 @@ component would not.
 | `access/`        | app         | entitlements, feature flags, access-control service    |
 | `observability/` | app         | logging, metrics, tracing                              |
 
-Nothing else belongs directly in a `core/`. A singleton that fits none of these
-is a sign the map needs a new entry — add it here in the same change, don't
-drop the file at `core/` root.
+Nothing else belongs directly in a `core/`. Something that fits none of these is
+a sign the map needs a new entry — add it here in the same change, don't drop
+the file at `core/` root.
+
+The app chassis (`header/`, `footer/`, `shell/`) lives in `app/core/components/`
+— it is the frame every domain renders inside. Artwork and UI belonging to one
+domain live in that domain's `core/components/`.
 
 Note the split between `data-access/` and `http/`: a client for one endpoint
 belongs to one backend, so it is `domains/<domain>/core/data-access/<resource>/`;
@@ -223,19 +227,6 @@ Its correctness rests on types instead: the fixture is typed as the response
 model, so a drifting shape fails the build, and the interceptor imports the URL
 constant rather than retyping it.
 
-## `shared/` — the full map
-
-| Folder        | Holds                                              |
-| ------------- | -------------------------------------------------- |
-| `components/` | reusable UI: button, modal, badge, app chassis     |
-| `directives/` | reusable DOM behaviour: autofocus, infinite scroll |
-| `pipes/`      | formatting: money, dates, localisation             |
-| `styles/`     | stylesheets more than one component lists          |
-
-The app chassis (`header/`, `footer/`, `shell/`) lives in
-`app/shared/components/` — it is the frame every domain renders inside.
-Artwork and UI belonging to one domain live in that domain's `shared/`.
-
 ### `styles/` — a stylesheet two components list
 
 A `.css` file with no component of its own, named in the `styleUrls` of every
@@ -243,7 +234,7 @@ component built from it. It belongs here once a **second feature** lists it;
 until then it sits beside the one component that uses it.
 
 ```ts
-styleUrls: ['../../../shared/styles/panel.css', './station-control-panel.css'],
+styleUrls: ['../../../core/styles/panel.css', './station-control-panel.css'],
 ```
 
 `styleUrls` are resolved relative to the component file — the `@station/*`
@@ -254,8 +245,8 @@ separate copy to each component that lists it, so a sheet here can never leak
 into a component that didn't ask for it. Global scope is `src/styles.css`, and
 the two are not interchangeable.
 
-Reach for a shared component instead whenever the thing being shared has
-markup of its own. `styles/` is for the case where the markup differs per
+Reach for a component instead whenever the thing being shared has markup of its
+own. `styles/` is for the case where the markup differs per
 consumer and only the styling is common — a plate that holds instruments on one
 page and contact cards on another.
 
@@ -281,7 +272,7 @@ Two folders are **excluded** from a feature on purpose:
 ## Composition root
 
 `app.routes.ts` and `app.config.ts` are the only files that may name a domain.
-`app/core/` and `app/shared/` must never reach into one.
+`app/core/` must never reach into one.
 
 Each domain declares what it contributes and the root spreads it:
 
@@ -303,7 +294,7 @@ it.
 for the station domain. Every new domain adds its own entry.
 
 Use the alias for any import that crosses a tier — a feature reaching its
-domain's `core/` or `shared/`, anything reaching `@app/`. Keep relative paths
+domain's `core/`, anything reaching `@app/`. Keep relative paths
 within a folder and its subfolders, where they survive the folder moving as a
 unit. Aliases are also what make the boundary lintable: a relative path to a
 sibling domain carries no segment a glob can match.
@@ -311,11 +302,9 @@ sibling domain carries no segment a glob can match.
 ## Dependency direction
 
 ```
-features → domain core        features → domain shared
-domain   → app core           domain   → app shared
-app core ↛ domain             app shared ↛ domain
+features → domain core        domain   → app core
+app core ↛ domain             core     ↛ features
 domain   ↛ domain             feature   ↛ feature
-core     ↛ features           shared    ↛ features
 ```
 
 `core ↛ features` and `app ↛ domain` are enforced by `no-restricted-imports` in

@@ -1,7 +1,7 @@
 /* ============================================================
    CHANNEL PATCH — the console's return-channel list
    ------------------------------------------------------------
-   The card itself is `.frame` from `shared/styles/panel.css`,
+   The card itself is `.frame` from `core/styles/panel.css`,
    the same cream plate the home page's instruments sit in —
    the design mock asks for a `--bezel-in` that nothing defines,
    and the frame that already shipped is what it was asking for.

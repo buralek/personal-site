@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-46 -176 92 178"><defs><radialGradient id="rp-dome" cx=".4" cy=".25" r=".9">
+      <stop offset="0" stop-color="#2a3a5a"></stop>
+      <stop offset="1" stop-color="#080d20"></stop>
+    </radialGradient></defs><g transform="scale(1,0.82)">
+            <!-- broadcast rings -->
+            <g fill="none" stroke="#d9a847" stroke-linecap="round">
+              <path d="M 13 -178 Q 28 -189 13 -200" opacity=".6"></path>
+              <path d="M 21 -172 Q 44 -189 21 -206" opacity=".4"></path>
+              <path d="M 29 -166 Q 60 -189 29 -212" opacity=".24"></path>
+              <path d="M -13 -178 Q -28 -189 -13 -200" opacity=".6"></path>
+              <path d="M -21 -172 Q -44 -189 -21 -206" opacity=".4"></path>
+              <path d="M -29 -166 Q -60 -189 -29 -212" opacity=".24"></path>
+            </g>
+            <!-- truss body (recolored to the map's light cream palette; geometry unchanged) -->
+            <path d="M -34 0 L -9 -150 L 9 -150 L 34 0 Z" fill="#cdbfa3" opacity=".28"></path>
+            <!-- diagonal lattice (muted cream) -->
+            <g stroke="#9a8d70" stroke-width="1.3" fill="none">
+              <path d="M -34 0 L 29.8 -25 M 34 0 L -29.8 -25"></path>
+              <path d="M -29.8 -25 L 24.8 -55 M 29.8 -25 L -24.8 -55"></path>
+              <path d="M -24.8 -55 L 19.8 -85 M 24.8 -55 L -19.8 -85"></path>
+              <path d="M -19.8 -85 L 14.8 -115 M 19.8 -85 L -14.8 -115"></path>
+              <path d="M -14.8 -115 L 9.8 -145 M 14.8 -115 L -9.8 -145"></path>
+            </g>
+            <!-- legs + rungs (bright cream) -->
+            <g stroke="#dfd3ba" stroke-width="1.6" fill="none">
+              <line x1="-34" y1="0" x2="-9" y2="-150"></line>
+              <line x1="34" y1="0" x2="9" y2="-150"></line>
+              <line x1="-29.8" y1="-25" x2="29.8" y2="-25"></line>
+              <line x1="-24.8" y1="-55" x2="24.8" y2="-55"></line>
+              <line x1="-19.8" y1="-85" x2="19.8" y2="-85"></line>
+              <line x1="-14.8" y1="-115" x2="14.8" y2="-115"></line>
+              <line x1="-9.8" y1="-145" x2="9.8" y2="-145"></line>
+            </g>
+            <!-- relay shed at base -->
+            <rect x="-22" y="-34" width="44" height="34" fill="url(#rp-dome)"></rect>
+            <g fill="#ffd58a"><rect x="-16" y="-28" width="9" height="10"></rect><rect x="-3" y="-28" width="9" height="10" opacity=".7"></rect></g>
+            <rect x="9" y="-22" width="10" height="22" fill="#3a4a6a"></rect>
+            <!-- spire + beacon -->
+            <line x1="0" y1="-150" x2="0" y2="-184" stroke="#88aea1" stroke-width="2.5"></line>
+            <circle cx="0" cy="-189" r="4" fill="#e07260"></circle>
+            <circle cx="0" cy="-189" r="10" fill="none" stroke="#e07260" stroke-width="1" opacity=".5"></circle>
+          </g></svg>

@@ -39,6 +39,16 @@
   --mustard: #d9a847;
   --mustard-dark: #a67b2c;
 
+  /* facility state (the map legend's four keys, and every LED that answers to
+     one of them). Here rather than in a component because the legend explains
+     the dots: a page defining its own copy of either colour is how the two
+     drift apart. Green and teal exist only for this — nothing else in the
+     station is either colour. */
+  --state-live: #3fcc6e;
+  --state-shipping: var(--mustard);
+  --state-experiment: #2f6f7d;
+  --state-archived: var(--coral);
+
   /* ink (dark text on light backgrounds) */
   --ink: #201a12;
   --ink-2: #4a4038;

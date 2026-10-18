@@ -19,8 +19,8 @@ import { ControlPanelsApiService } from '@station/core/data-access/control-panel
   selector: 'app-stack-levels-eq',
   templateUrl: './stack-levels-eq.html',
   styleUrls: [
-    '../../../../shared/styles/screen.css',
-    '../../../../shared/styles/controls.css',
+    '../../../../core/styles/screen.css',
+    '../../../../core/styles/controls.css',
     './stack-levels-eq.css',
   ],
 })

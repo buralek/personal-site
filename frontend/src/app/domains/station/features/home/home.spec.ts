@@ -2,8 +2,8 @@ import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import backgroundSprite from '@station/shared/components/building/assets/scene-background.svg';
-import { BUILDINGS } from '@station/shared/components/building/buildings-catalog';
+import backgroundSprite from '@station/core/components/building/assets/scene-background.svg';
+import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
 import { Home } from './home';
 import { HOME_BUILDINGS, HOME_SCENE } from './home-buildings';
 
@@ -85,7 +85,9 @@ describe('Home', () => {
       img.getAttribute('src'),
     );
 
-    expect(sprites).toEqual(HOME_BUILDINGS.map((placement) => BUILDINGS[placement.id].sprite));
+    expect(sprites).toEqual(
+      HOME_BUILDINGS.map((placement) => BUILDINGS[placement.id].sideView.sprite),
+    );
   });
 
   it('places the nearby-stations card alongside the scene', () => {

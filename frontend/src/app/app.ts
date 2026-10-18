@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 
-import { Shell } from './shared/components/shell/shell';
+import { Shell } from './core/components/shell/shell';
 
 @Component({
   selector: 'app-root',

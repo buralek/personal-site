@@ -1,0 +1,29 @@
+<!--
+  `aria-expanded` reports whether this structure's dossier card is open. The
+  card is the page's, rendered beside the map rather than inside this button,
+  so the pad is told whether it is the selected one and says so.
+
+  The sprite carries an empty alt because the button is already named — the
+  drawing is how the facility looks, not information a reader is missing.
+-->
+<button
+  #button
+  type="button"
+  [class.is-active]="selected()"
+  [attr.aria-label]="accessibleName()"
+  [attr.aria-expanded]="selected()"
+  (click)="picked.emit(project().url)"
+>
+  <img class="sprite" [src]="art().sprite" alt="" />
+
+  <span [class]="'tag ' + stateClass()">
+    <span class="dot"></span>
+    {{ tagLabel() }}
+  </span>
+
+  <span class="pad-hint">{{ project().name }}</span>
+
+  <!-- Decorative: the targeting frame says "selected", which the button's own
+       state already carries. -->
+  <span class="reticle" aria-hidden="true"></span>
+</button>

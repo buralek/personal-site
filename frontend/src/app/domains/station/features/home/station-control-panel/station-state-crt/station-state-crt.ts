@@ -19,8 +19,8 @@ import { ControlPanelsApiService } from '@station/core/data-access/control-panel
   selector: 'app-station-state-crt',
   templateUrl: './station-state-crt.html',
   styleUrls: [
-    '../../../../shared/styles/screen.css',
-    '../../../../shared/styles/controls.css',
+    '../../../../core/styles/screen.css',
+    '../../../../core/styles/controls.css',
     './station-state-crt.css',
   ],
 })

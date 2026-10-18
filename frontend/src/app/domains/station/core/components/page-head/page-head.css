@@ -113,10 +113,56 @@
     radial-gradient(ellipse at 22% 20%, rgba(47, 111, 125, 0.22), transparent 55%),
     radial-gradient(ellipse at 78% 85%, rgba(217, 168, 71, 0.12), transparent 55%);
 }
-/* Above both decorative layers. */
+/* Above both decorative layers. The text takes the room that is left and the
+   stats hug their own content, so the figures sit hard against the right edge
+   of the band however long the heading is. */
 .row {
   position: relative;
   z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3.5rem;
+}
+.text {
+  flex: 1;
+  /* Without this a long unbroken lede would push the stats off the band
+     instead of wrapping: a flex item's floor is its content width. */
+  min-width: 0;
+}
+/* ── The stats row ──────────────────────────────────────────
+   Four figures under their captions, ruled off from the text.
+   Each pair is its own column, which is what lets a stat be
+   added or reordered in one place in the template. */
+.stats {
+  display: flex;
+  flex-shrink: 0;
+  gap: 1.75rem;
+  margin: 0;
+  padding-left: 1.5rem;
+  border-left: 1px solid rgba(240, 230, 210, 0.2);
+}
+/* Figures align along their own baseline rather than the row's centre, so
+   captions of one line and figures of one line read as two straight rows. */
+.stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.stats dt {
+  margin-bottom: 0.13rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  letter-spacing: 0.24em;
+  color: var(--sage);
+}
+.stats dd {
+  margin: 0;
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 800;
+  font-size: 1.38rem;
+  letter-spacing: 0.08em;
+  color: var(--cream);
 }
 .kicker {
   margin-bottom: 0.75rem;

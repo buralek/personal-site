@@ -142,7 +142,7 @@ describe('TransmissionComposer', () => {
     expect(field('.tc-crt').textContent).toContain('A contracting question');
   });
 
-  it('names the station on the screen, never an address', async () => {
+  it('names the station on the screen, never an address', () => {
     // The composer spells no destination: the server holds the one address it
     // delivers to, and this repo is public.
     expect(field('.tc-crt').textContent).not.toContain('@');
@@ -192,12 +192,13 @@ describe('TransmissionComposer', () => {
     await fillIn();
     sendButton().click();
     await fixture.whenStable();
-    httpMock
-      .expectOne(TRANSMISSIONS_URL)
-      .flush({ detail: 'Too many transmissions. Try again in an hour.' }, {
+    httpMock.expectOne(TRANSMISSIONS_URL).flush(
+      { detail: 'Too many transmissions. Try again in an hour.' },
+      {
         status: 429,
         statusText: 'Too Many Requests',
-      });
+      },
+    );
     await fixture.whenStable();
 
     const failed = field('.tc-failed');

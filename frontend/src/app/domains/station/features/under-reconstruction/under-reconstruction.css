@@ -1,0 +1,66 @@
+/* ============================================================
+   UNDER RECONSTRUCTION — the fallback facility page
+   ------------------------------------------------------------
+   No design mock exists for this page. It is built from the
+   chassis the other pages already wear — the station's page
+   head over a console plate — so a reader who lands here sees
+   the same station rather than something that looks like a
+   browser error.
+   ============================================================ */
+:host {
+  display: block;
+}
+/* One frame on an otherwise empty plate: there is a single thing to say here,
+   so it is given the width a paragraph wants and nothing more. */
+.frame {
+  max-width: 44rem;
+  margin-inline: auto;
+  align-items: flex-start;
+}
+.notice {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+/* The facility's own short label, in the monospace the map tags it with, so a
+   reader recognises the name they just clicked. */
+.notice .subject {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.81rem;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+}
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.69rem 1.25rem;
+  background: var(--coral);
+  color: var(--cream-2);
+  border: 1px solid var(--coral-dark);
+  border-radius: 0.19rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.69rem;
+  letter-spacing: 0.22em;
+  text-decoration: none;
+  transition:
+    background 0.15s,
+    transform 0.15s;
+}
+/* The arrow points the way the link goes. Decorative, and drawn in CSS so it
+   is never read out as part of the link's name. */
+.back::before {
+  content: '◂';
+  font-size: 0.88rem;
+  line-height: 1;
+}
+.back:hover {
+  background: var(--coral-dark);
+  transform: translateX(-0.13rem);
+}
+.back:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}

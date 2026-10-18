@@ -3,8 +3,8 @@ import { Component, computed, input } from '@angular/core';
 import { BUILDINGS, BuildingId } from './buildings-catalog';
 
 /**
- * Looks a building's artwork up in the shared catalog and draws it as a
- * referenced image, so the artwork behind every building can change medium
+ * Looks a building's artwork up in the shared catalog and draws its side view
+ * as a referenced image, so the artwork behind every building can change medium
  * without touching this component.
  *
  * Placement is supplied by the scene doing the drawing — the catalog knows
@@ -44,7 +44,13 @@ export class Building {
   readonly sceneWidth = input.required<number>();
   readonly sceneHeight = input.required<number>();
 
-  protected readonly art = computed(() => BUILDINGS[this.buildingId()]);
+  /**
+   * The side-on drawing, not the angled one: this component draws buildings
+   * standing on a horizon. The surface map consumes the catalog's `isometric`
+   * view directly, so there is no view to choose between here.
+   */
+  protected readonly art = computed(() => BUILDINGS[this.buildingId()].sideView);
+  protected readonly name = computed(() => BUILDINGS[this.buildingId()].name);
 
   private readonly drawnWidth = computed(() => this.width() ?? this.art().width);
   private readonly drawnHeight = computed(() => this.height() ?? this.art().height);

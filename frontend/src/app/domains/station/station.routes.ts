@@ -18,6 +18,27 @@ export const stationRoutes: Routes = [
     loadComponent: () => import('./features/projects/projects').then((m) => m.Projects),
     title: 'Projects',
   },
+  /**
+   * The fallback for any facility without a page of its own.
+   *
+   * **A real project's own route goes ABOVE this line, never below.** Angular
+   * matches in sequence and the first match wins, so a project domain mounted
+   * at `projects/<its-slug>` with `loadChildren` overtakes this entry for that
+   * one slug and leaves every other facility landing here. Put below it and
+   * the project would never be reached — this pattern matches every slug.
+   *
+   * That ordering is the whole mechanism: nothing anywhere records which
+   * facilities have pages, so there is no list to keep in step with the
+   * routes.
+   */
+  {
+    path: 'projects/:slug',
+    loadComponent: () =>
+      import('./features/under-reconstruction/under-reconstruction').then(
+        (m) => m.UnderReconstruction,
+      ),
+    title: 'Under reconstruction',
+  },
   {
     path: 'hobbies',
     loadComponent: () => import('./features/hobbies/hobbies').then((m) => m.Hobbies),

@@ -55,12 +55,12 @@ module.exports = defineConfig([
   },
   {
     // The dependency direction the folder layout exists to express: the app
-    // shell may not reach down into a domain, and neither tier's core/ or
-    // shared/ may reach into features/. Enforced rather than documented
-    // because an unenforced arrow is just a naming convention — and because
-    // the first violation is the cheapest one to catch, when a shared
-    // component quietly injects something that ties it to one page.
-    files: ['src/app/core/**/*.ts', 'src/app/shared/**/*.ts'],
+    // shell may not reach down into a domain, and neither tier's core/ may
+    // reach into features/. Enforced rather than documented because an
+    // unenforced arrow is just a naming convention — and because the first
+    // violation is the cheapest one to catch, when a reusable component
+    // quietly injects something that ties it to one page.
+    files: ['src/app/core/**/*.ts'],
     rules: {
       'no-restricted-imports': [
         'error',
@@ -69,12 +69,12 @@ module.exports = defineConfig([
             {
               group: ['**/features/**'],
               message:
-                'core/ and shared/ must not depend on features/. Features use the engine; the engine does not know the features exist.',
+                'core/ must not depend on features/. Features use the engine; the engine does not know the features exist.',
             },
             {
               group: ['**/domains/**', '@station/**'],
               message:
-                'The app-wide core/ and shared/ must not depend on a domain. Only app.routes.ts and app.config.ts compose domains.',
+                'The app-wide core/ must not depend on a domain. Only app.routes.ts and app.config.ts compose domains.',
             },
           ],
         },
@@ -91,7 +91,7 @@ module.exports = defineConfig([
     //   files: ['src/app/domains/station/**/*.ts'],
     //   rules: { 'no-restricted-imports': ['error', { patterns: [{
     //     group: ['@amazing-project/**'],
-    //     message: 'Domains must not import each other. Shared code moves up to app/core or app/shared.',
+    //     message: 'Domains must not import each other. Common code moves up to app/core.',
     //   }] }] },
     //
     // Aliases are what make that expressible: a relative path to a sibling
@@ -100,7 +100,7 @@ module.exports = defineConfig([
     // alias to fix it — sibling features are reached as `../projects/projects`
     // — so it stays a review item until eslint-plugin-boundaries is worth
     // adding.
-    files: ['src/app/domains/*/core/**/*.ts', 'src/app/domains/*/shared/**/*.ts'],
+    files: ['src/app/domains/*/core/**/*.ts'],
     rules: {
       'no-restricted-imports': [
         'error',
@@ -109,7 +109,7 @@ module.exports = defineConfig([
             {
               group: ['**/features/**', '@station/features/**'],
               message:
-                "A domain's core/ and shared/ must not depend on its features/. Features use the domain; the domain does not know the features exist.",
+                "A domain's core/ must not depend on its features/. Features use the domain; the domain does not know the features exist.",
             },
           ],
         },

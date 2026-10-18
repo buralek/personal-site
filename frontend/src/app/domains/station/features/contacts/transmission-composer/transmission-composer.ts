@@ -39,8 +39,8 @@ const LIST = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' });
   selector: 'app-transmission-composer',
   imports: [MatTooltipModule],
   styleUrls: [
-    '../../../shared/styles/panel.css',
-    '../../../shared/styles/screen.css',
+    '../../../core/styles/panel.css',
+    '../../../core/styles/screen.css',
     './transmission-composer.css',
   ],
   templateUrl: './transmission-composer.html',

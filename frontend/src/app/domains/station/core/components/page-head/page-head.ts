@@ -1,6 +1,15 @@
 import { Component, input } from '@angular/core';
 
 /**
+ * One label/value pair in the head's stats row: a caption over a figure, in
+ * the order a reader reads them.
+ */
+export interface HeadStat {
+  label: string;
+  value: string;
+}
+
+/**
  * The slim dark band every page below Home opens with: a kicker, a display
  * title, and a lede, over the station's night sky.
  *
@@ -15,9 +24,14 @@ import { Component, input } from '@angular/core';
  * Artwork is the exception and is projected: where a comet sits in the band is
  * a decision belonging to the page that supplies it, not to the band.
  *
- * No stats and no sky graphic. The design mock styles a four-column `dl.stats`
- * and a `.head-sky` but draws neither; they are leftover CSS, and this grows a
- * slot for them when a page actually has stats to show.
+ * Stats are optional and rendered as a `<dl>` beside the text. A page with
+ * nothing to count passes none and gets no list at all, rather than an empty
+ * one with a border hanging off the side of the heading.
+ *
+ * No sky graphic. The design mock styles a `.head-sky` of its own — a
+ * three-stop gradient over five stars — and draws it nowhere. This band keeps
+ * the station's 70-star sky instead, because being the same sky on every page
+ * below Home is the whole point of the component.
  */
 @Component({
   selector: 'app-page-head',
@@ -38,4 +52,10 @@ export class PageHead {
 
   /** Closing phrase of the lede, set in coral. Omitted, the lede is plain. */
   readonly ledeEmphasis = input<string>();
+
+  /**
+   * The figures beside the heading. Empty by default, which is what keeps a
+   * page that has none from having to say so.
+   */
+  readonly stats = input<readonly HeadStat[]>([]);
 }

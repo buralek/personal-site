@@ -41,12 +41,12 @@ describe('Building', () => {
     const image = host.querySelector('img');
 
     expect(image).toBeTruthy();
-    expect(image?.getAttribute('src')).toBe(BUILDINGS['warehouse'].sprite);
+    expect(image?.getAttribute('src')).toBe(BUILDINGS['warehouse'].sideView.sprite);
     expect(image?.getAttribute('alt')).toBe(BUILDINGS['warehouse'].name);
   });
 
   it("falls back to the artwork's natural size at the origin", () => {
-    const warehouse = BUILDINGS['warehouse'];
+    const warehouse = BUILDINGS['warehouse'].sideView;
     const { left, top, width, height } = placement();
 
     expect(left).toBeCloseTo(0, 4);
@@ -82,7 +82,7 @@ describe('Building', () => {
     fixture.componentRef.setInput('height', 171.6);
     fixture.detectChanges();
 
-    const natural = BUILDINGS['order-entry-needle'];
+    const natural = BUILDINGS['order-entry-needle'].sideView;
     const { width, height } = placement();
 
     expect(height).toBeCloseTo((171.6 / SCENE.height) * 100, 4);
@@ -106,6 +106,15 @@ describe('Building', () => {
     fixture.detectChanges();
 
     const image = host.querySelector('img');
-    expect(image?.getAttribute('src')).toBe(BUILDINGS['main-glass-dome'].sprite);
+    expect(image?.getAttribute('src')).toBe(BUILDINGS['main-glass-dome'].sideView.sprite);
+  });
+
+  it('draws the side view, never the isometric one', () => {
+    // The map draws the angled view straight from the catalog; this component
+    // is the horizon's, and swapping the two would go unnoticed in a spec that
+    // only asserted "some sprite was drawn".
+    const image = host.querySelector('img');
+
+    expect(image?.getAttribute('src')).not.toBe(BUILDINGS['warehouse'].isometric.sprite);
   });
 });
