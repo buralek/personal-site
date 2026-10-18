@@ -1,3 +1,4 @@
+import { BACKDROPS } from './backdrops-catalog';
 import { BUILDINGS, BuildingArt, BuildingId, BuildingView } from './buildings-catalog';
 
 describe('BUILDINGS catalog', () => {
@@ -47,6 +48,27 @@ describe('BUILDINGS catalog', () => {
       .map(([id]) => id);
 
     expect(shared).toEqual([]);
+  });
+
+  it('stands every building on a scene the backdrop catalog holds', () => {
+    // A building naming a scene that does not exist would draw its elevation
+    // against nothing at all.
+    const unknown = entries
+      .filter(([, art]) => !Object.hasOwn(BACKDROPS, art.backdrop))
+      .map(([id]) => id);
+
+    expect(unknown).toEqual([]);
+  });
+
+  it('gives every elevation a baseline inside its own drawing', () => {
+    // The fraction of the drawing's height at which it touches the ground. At
+    // or below 0 there is no building above the line; above 1 the contact line
+    // would sit outside the drawing entirely.
+    const broken = entries
+      .filter(([, art]) => !(art.sideView.baseline > 0 && art.sideView.baseline <= 1))
+      .map(([id, art]) => `${id}: ${art.sideView.baseline}`);
+
+    expect(broken).toEqual([]);
   });
 
   it('carries no scene coordinates', () => {

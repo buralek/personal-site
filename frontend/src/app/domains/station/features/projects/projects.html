@@ -68,4 +68,13 @@
     THARSIS · <b>{{ projects().length }} STRUCTURES STAKED</b><br />
     ATM 0.6kPa · GRAV 0.38g
   </div>
+
+  <!--
+    One card at a time, and absent rather than hidden when nothing is selected:
+    a card kept in the DOM with `aria-hidden` would leave its link and its
+    close button reachable by keyboard while invisible.
+  -->
+  @if (selectedProject(); as facility) {
+    <app-facility-inspector [project]="facility" (closed)="close()" />
+  }
 </section>

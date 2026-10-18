@@ -172,9 +172,22 @@ describe('FacilityPad', () => {
     expect(host.classList.contains('tag-inside')).toBe(true);
   });
 
-  it('reports nothing expanded while there is nothing to expand', () => {
-    // The card arrives in a later step; until then the button would be
-    // promising a disclosure it cannot make.
+  it('reports whether its dossier card is open', async () => {
+    // The card is the page's, not this button's, so the pad is told whether it
+    // is the selected one and says so.
     expect(button().getAttribute('aria-expanded')).toBe('false');
+
+    fixture.componentRef.setInput('selected', true);
+    await fixture.whenStable();
+
+    expect(button().getAttribute('aria-expanded')).toBe('true');
+  });
+
+  it('takes focus back when the page asks it to', () => {
+    // What the page calls after closing a card, so a keyboard reader lands
+    // back on the structure they opened it from rather than on the body.
+    fixture.componentInstance.focus();
+
+    expect(document.activeElement).toBe(button());
   });
 });

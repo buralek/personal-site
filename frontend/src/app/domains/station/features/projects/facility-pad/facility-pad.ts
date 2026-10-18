@@ -1,4 +1,4 @@
-import { Component, computed, input, output } from '@angular/core';
+import { Component, computed, ElementRef, input, output, viewChild } from '@angular/core';
 
 import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
 import { Project, ProjectState } from '@station/core/data-access/projects/model/project.model';
@@ -83,6 +83,19 @@ export class FacilityPad {
 
     return `${this.tagLabel()}, ${project.name}, ${project.state}`;
   });
+
+  private readonly button = viewChild.required<ElementRef<HTMLButtonElement>>('button');
+
+  /**
+   * Put focus back on this structure.
+   *
+   * Called by the page when the dossier card closes: the reader's focus was
+   * inside a card that no longer exists, and the structure they opened it from
+   * is where they left off.
+   */
+  focus(): void {
+    this.button().nativeElement.focus();
+  }
 
   protected readonly leftPercent = computed(() => (this.placement().x / this.sceneWidth()) * 100);
   protected readonly topPercent = computed(() => (this.placement().y / this.sceneHeight()) * 100);

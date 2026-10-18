@@ -1,6 +1,7 @@
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import {
   ProjectDto,
@@ -55,7 +56,8 @@ describe('Projects', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [Projects],
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      // The dossier card's way-in is a routerLink, which needs a router.
+      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],
     }).compileComponents();
 
     httpMock = TestBed.inject(HttpTestingController);
@@ -208,6 +210,73 @@ describe('Projects', () => {
     await fixture.whenStable();
 
     expect(activePads()).toEqual([2]);
+  });
+
+  it('opens one dossier card for the structure that was picked', async () => {
+    await respondWith(PAYLOAD);
+
+    expect(el.querySelector('app-facility-inspector')).toBeNull();
+
+    pads()[1].querySelector('button')!.click();
+    await fixture.whenStable();
+
+    const cards = el.querySelectorAll('app-facility-inspector');
+    expect(cards.length).toBe(1);
+    expect(cards[0].querySelector('.fname')?.textContent?.trim()).toBe('Tide Gauge Array');
+  });
+
+  it('reports the open card on the structure that opened it', async () => {
+    await respondWith(PAYLOAD);
+
+    pads()[1].querySelector('button')!.click();
+    await fixture.whenStable();
+
+    const expanded = pads().map((pad) =>
+      pad.querySelector('button')?.getAttribute('aria-expanded'),
+    );
+    expect(expanded).toEqual(['false', 'true', 'false']);
+  });
+
+  it('swaps the card rather than stacking a second one', async () => {
+    await respondWith(PAYLOAD);
+
+    pads()[0].querySelector('button')!.click();
+    await fixture.whenStable();
+    pads()[2].querySelector('button')!.click();
+    await fixture.whenStable();
+
+    expect(el.querySelectorAll('app-facility-inspector').length).toBe(1);
+    expect(activePads()).toEqual([2]);
+  });
+
+  it('closes the card on Escape and hands focus back to the structure', async () => {
+    // The card is removed from the DOM, so without this the reader's focus
+    // would fall to the document body and their place on the map would be lost.
+    await respondWith(PAYLOAD);
+    const opener = pads()[1].querySelector('button')!;
+
+    opener.click();
+    await fixture.whenStable();
+
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+    await fixture.whenStable();
+
+    expect(el.querySelector('app-facility-inspector')).toBeNull();
+    expect(document.activeElement).toBe(opener);
+  });
+
+  it('closes the card on its × and hands focus back the same way', async () => {
+    await respondWith(PAYLOAD);
+    const opener = pads()[1].querySelector('button')!;
+
+    opener.click();
+    await fixture.whenStable();
+
+    el.querySelector<HTMLButtonElement>('app-facility-inspector .close')!.click();
+    await fixture.whenStable();
+
+    expect(el.querySelector('app-facility-inspector')).toBeNull();
+    expect(document.activeElement).toBe(opener);
   });
 
   it('retires the hint once a structure has been picked', async () => {

@@ -1,9 +1,10 @@
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, inject, signal, viewChildren } from '@angular/core';
 
 import { HeadStat, PageHead } from '@station/core/components/page-head/page-head';
 import { Project } from '@station/core/data-access/projects/model/project.model';
 import { ProjectsApiService } from '@station/core/data-access/projects/projects-api.service';
 import surfaceSprite from './assets/surface.svg';
+import { FacilityInspector } from './facility-inspector/facility-inspector';
 import { FacilityPad } from './facility-pad/facility-pad';
 import { PROJECT_STRUCTURES, PROJECTS_SCENE, StructurePlacement } from './projects-buildings';
 
@@ -30,7 +31,7 @@ interface StakedFacility {
  */
 @Component({
   selector: 'app-projects',
-  imports: [FacilityPad, PageHead],
+  imports: [FacilityInspector, FacilityPad, PageHead],
   templateUrl: './projects.html',
   styleUrl: './projects.css',
 })
@@ -102,7 +103,38 @@ export class Projects {
     { label: 'SPAN', value: this.span() },
   ]);
 
+  /**
+   * The facility whose dossier is open, if one is.
+   *
+   * Derived from the selection rather than stored beside it: two signals
+   * holding "which url" and "which project" would be one chance to disagree,
+   * and the card is rendered from this one.
+   */
+  protected readonly selectedProject = computed(
+    () => this.staked().find((facility) => facility.project.url === this.selected())?.project,
+  );
+
+  private readonly pads = viewChildren(FacilityPad);
+
   protected pick(url: string): void {
     this.selected.set(url);
+  }
+
+  /**
+   * Closes the dossier and puts focus back on the structure that opened it.
+   *
+   * The card is removed from the DOM when the selection clears, so focus would
+   * otherwise fall to the document body — a reader navigating by keyboard
+   * would lose their place on the map entirely.
+   */
+  protected close(): void {
+    const closing = this.selected();
+    this.selected.set(null);
+
+    if (closing !== null) {
+      this.pads()
+        .find((pad) => pad.project().url === closing)
+        ?.focus();
+    }
   }
 }
