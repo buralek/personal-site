@@ -1,9 +1,20 @@
-import { Component, computed, inject, signal, viewChildren } from '@angular/core';
+import {
+  afterNextRender,
+  Component,
+  computed,
+  DestroyRef,
+  ElementRef,
+  inject,
+  signal,
+  viewChild,
+  viewChildren,
+} from '@angular/core';
 
 import { HeadStat, PageHead } from '@station/core/components/page-head/page-head';
 import { Project } from '@station/core/data-access/projects/model/project.model';
 import { ProjectsApiService } from '@station/core/data-access/projects/projects-api.service';
 import surfaceSprite from './assets/surface.svg';
+import { Box } from './facility-inspector/card-placement';
 import { FacilityInspector } from './facility-inspector/facility-inspector';
 import { FacilityPad } from './facility-pad/facility-pad';
 import { PROJECT_STRUCTURES, PROJECTS_SCENE, StructurePlacement } from './projects-buildings';
@@ -115,6 +126,50 @@ export class Projects {
   );
 
   private readonly pads = viewChildren(FacilityPad);
+  private readonly band = viewChild.required<ElementRef<HTMLElement>>('band');
+
+  /**
+   * The map band's size in pixels, which is the box the card has to stay
+   * inside.
+   *
+   * Observed rather than read once: the band is `aspect-ratio`-sized, so it
+   * changes with the window, and an open card has to follow its structure when
+   * it does.
+   */
+  protected readonly bandSize = signal({ width: 0, height: 0 });
+
+  /**
+   * The selected structure's box in the band's pixels, or `null` when nothing
+   * is selected.
+   *
+   * Measured from the pad itself. It depends on `bandSize` so that a resize
+   * re-reads it — the structures move with the band, and the card follows.
+   */
+  protected readonly structureBox = computed<Box | null>(() => {
+    const url = this.selected();
+    this.bandSize();
+
+    if (url === null) {
+      return null;
+    }
+
+    const pad = this.pads().find((candidate) => candidate.project().url === url);
+
+    return pad?.boxWithin(this.band().nativeElement) ?? null;
+  });
+
+  constructor() {
+    const observer = new ResizeObserver(([entry]) =>
+      this.bandSize.set({
+        width: entry.contentRect.width,
+        height: entry.contentRect.height,
+      }),
+    );
+
+    // After the first render, because a view child does not exist before it.
+    afterNextRender(() => observer.observe(this.band().nativeElement));
+    inject(DestroyRef).onDestroy(() => observer.disconnect());
+  }
 
   protected pick(url: string): void {
     this.selected.set(url);

@@ -6,7 +6,7 @@
   [stats]="stats()"
 />
 
-<section class="city-map">
+<section class="city-map" #band>
   <!--
     The canvas is the scene's coordinate space. The terrain fills it exactly,
     which is what lets a structure be placed as a percentage of the same box
@@ -75,6 +75,13 @@
     close button reachable by keyboard while invisible.
   -->
   @if (selectedProject(); as facility) {
-    <app-facility-inspector [project]="facility" (closed)="close()" />
+    @if (structureBox(); as structure) {
+      <app-facility-inspector
+        [project]="facility"
+        [structure]="structure"
+        [band]="bandSize()"
+        (closed)="close()"
+      />
+    }
   }
 </section>

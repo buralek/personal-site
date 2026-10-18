@@ -6,10 +6,8 @@
    ============================================================ */
 :host {
   position: absolute;
-  /* Provisional: the card opens at one spot on the map and is placed beside
-     the selected structure in a later step. Only the offsets below change. */
-  top: 7.5rem;
-  right: 3.75rem;
+  /* `left`/`top` are set in pixels by the component, which is the one thing on
+     this page computed from measured layout rather than from data. */
   z-index: 6;
   display: block;
   width: 25rem;
@@ -19,6 +17,44 @@
     0 2px 0 rgba(0, 0, 0, 0.1),
     0 24px 40px -10px rgba(0, 0, 0, 0.5),
     0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+/* Gliding to the next structure rather than jumping reads as one card moving,
+   which is what it is. Only under `no-preference`: a card crossing the map is
+   exactly the motion that setting exists to stop, and with it on the card
+   simply appears at its new place. */
+@media (prefers-reduced-motion: no-preference) {
+  :host {
+    transition:
+      left 0.2s ease-out,
+      top 0.2s ease-out;
+  }
+}
+
+/* ── The nub ────────────────────────────────────────────── */
+/* A triangle made of borders, on whichever side the card opened. It takes the
+   colour of the band it meets — navy against the head, cream against the body
+   — so it reads as part of the card rather than stuck to it. */
+.nub {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border: 9px solid transparent;
+  pointer-events: none;
+}
+:host(.side-right) .nub {
+  left: -18px;
+  border-right-color: var(--cream-2);
+}
+:host(.side-left) .nub {
+  right: -18px;
+  border-left-color: var(--cream-2);
+}
+:host(.side-right) .nub.on-head {
+  border-right-color: var(--sky-1);
+}
+:host(.side-left) .nub.on-head {
+  border-left-color: var(--sky-1);
 }
 
 /* ── The head ───────────────────────────────────────────── */

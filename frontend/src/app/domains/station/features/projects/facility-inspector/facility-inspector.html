@@ -1,4 +1,17 @@
-<div class="head">
+<!--
+  The pointer aimed at the structure this card describes. Decorative: the card
+  is already named, and the thing it points at is already marked selected.
+-->
+@if (placement(); as placed) {
+  <span
+    class="nub"
+    [class.on-head]="placed.nubOnHead"
+    [style.top.px]="placed.nubTop"
+    aria-hidden="true"
+  ></span>
+}
+
+<div class="head" #head>
   <div class="num">{{ project().number }}</div>
 
   <div class="head-text">

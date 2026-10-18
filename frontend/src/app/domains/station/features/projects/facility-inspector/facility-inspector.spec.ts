@@ -4,6 +4,7 @@ import { provideRouter } from '@angular/router';
 import { BACKDROPS } from '@station/core/components/building/backdrops-catalog';
 import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
 import { Project } from '@station/core/data-access/projects/model/project.model';
+import { Box } from './card-placement';
 import { FacilityInspector } from './facility-inspector';
 
 function project(overrides: Partial<Project> = {}): Project {
@@ -29,8 +30,14 @@ describe('FacilityInspector', () => {
   let fixture: ComponentFixture<FacilityInspector>;
   let host: HTMLElement;
 
+  /** A structure somewhere on the map, and the band it stands in. */
+  const STRUCTURE: Box = { x: 300, y: 200, width: 130, height: 150 };
+  const BAND = { width: 1440, height: 760 };
+
   async function render(overrides: Partial<Project> = {}): Promise<void> {
     fixture.componentRef.setInput('project', project(overrides));
+    fixture.componentRef.setInput('structure', STRUCTURE);
+    fixture.componentRef.setInput('band', BAND);
     await fixture.whenStable();
   }
 
@@ -205,6 +212,29 @@ describe('FacilityInspector', () => {
     host.querySelector<HTMLButtonElement>('.close')!.click();
 
     expect(closes).toBe(1);
+  });
+
+  it('places itself beside the structure it describes', async () => {
+    // The arithmetic is proved in card-placement.spec.ts; what matters here is
+    // that the card is fed its own measurements and applies the result.
+    await render();
+    const style = host.style;
+
+    expect(style.left).toBeTruthy();
+    expect(style.top).toBeTruthy();
+    expect(host.classList.contains('side-right') || host.classList.contains('side-left')).toBe(
+      true,
+    );
+  });
+
+  it('aims a nub at the structure once it knows where it is', async () => {
+    await render();
+    const nub = host.querySelector<HTMLElement>('.nub');
+
+    expect(nub).toBeTruthy();
+    expect(nub?.style.top).toBeTruthy();
+    // Decorative: the card is named already, and the structure is marked.
+    expect(nub?.getAttribute('aria-hidden')).toBe('true');
   });
 
   it('asks to be closed on Escape from anywhere on the page', () => {

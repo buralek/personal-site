@@ -1,7 +1,8 @@
-import { Component, computed, ElementRef, input, output, viewChild } from '@angular/core';
+import { Component, computed, ElementRef, inject, input, output, viewChild } from '@angular/core';
 
 import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
 import { Project, ProjectState } from '@station/core/data-access/projects/model/project.model';
+import { Box } from '../facility-inspector/card-placement';
 import { StructurePlacement } from '../projects-buildings';
 
 /** The legend's own key names, so a dot and its legend entry cannot diverge. */
@@ -84,7 +85,28 @@ export class FacilityPad {
     return `${this.tagLabel()}, ${project.name}, ${project.state}`;
   });
 
+  private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly button = viewChild.required<ElementRef<HTMLButtonElement>>('button');
+
+  /**
+   * Where this structure sits inside `container`, in pixels.
+   *
+   * Measured rather than converted from its placement: the structure's box on
+   * screen depends on the canvas's `max(100%, 1440px)` crop, and a second copy
+   * of that rule in TypeScript is the kind of thing that survives a change to
+   * the first one.
+   */
+  boxWithin(container: HTMLElement): Box {
+    const pad = this.host.nativeElement.getBoundingClientRect();
+    const within = container.getBoundingClientRect();
+
+    return {
+      x: pad.left - within.left,
+      y: pad.top - within.top,
+      width: pad.width,
+      height: pad.height,
+    };
+  }
 
   /**
    * Put focus back on this structure.
