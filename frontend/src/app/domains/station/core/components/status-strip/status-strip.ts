@@ -17,8 +17,8 @@ export interface StripReading {
 }
 
 /**
- * Where the station is and what time it is there — the readings every page
- * carries on the right of its strip.
+ * Where the station is and what time it is there — the readings a page passes
+ * when its strip reports the station's own time and place.
  *
  * One definition rather than a copy per page: these are facts about the
  * station, not about a page, so two pages disagreeing about the station's

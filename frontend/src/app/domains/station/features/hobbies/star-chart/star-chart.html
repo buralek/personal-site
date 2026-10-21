@@ -1,0 +1,25 @@
+<figure class="chart">
+  <div class="sky">
+    <app-hobbies-sky [skyId]="hobby().id" />
+    <!-- Repeats the caption's number, so a screen reader hears it once. -->
+    <span class="sky-number" aria-hidden="true">№ {{ hobby().number }}</span>
+  </div>
+
+  <figcaption>
+    <div>
+      <div class="cname">{{ hobby().name }}<span class="cdot">.</span></div>
+      <div class="cfull">{{ hobby().full_name }}</div>
+      <div class="cmyth">{{ hobby().myth }}</div>
+    </div>
+    <div class="cmeta">
+      № {{ hobby().number }}<br />
+      {{ hobby().right_ascension }}<br />
+      <b>m {{ hobby().magnitude }}</b>
+    </div>
+  </figcaption>
+
+  <span class="bracket bracket--tl" aria-hidden="true"></span>
+  <span class="bracket bracket--tr" aria-hidden="true"></span>
+  <span class="bracket bracket--bl" aria-hidden="true"></span>
+  <span class="bracket bracket--br" aria-hidden="true"></span>
+</figure>

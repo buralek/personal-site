@@ -1,0 +1,13 @@
+/* The fallback is the gradient's middle stop, so the moment before the image
+   loads reads as night sky rather than a white hole. */
+:host {
+  display: block;
+  overflow: hidden;
+  background: #0c1228;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
