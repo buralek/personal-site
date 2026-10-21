@@ -4,6 +4,7 @@ import { HeadStat, PageHead } from '@station/core/components/page-head/page-head
 import { StatusStrip } from '@station/core/components/status-strip/status-strip';
 import { HobbiesApiService } from '@station/core/data-access/hobbies/hobbies-api.service';
 import { Hobby } from '@station/core/data-access/hobbies/model/hobby.model';
+import { StarChart } from './star-chart/star-chart';
 
 /**
  * The star atlas: the page behind nav item 03, where each hobby is drawn as a
@@ -20,7 +21,7 @@ import { Hobby } from '@station/core/data-access/hobbies/model/hobby.model';
  */
 @Component({
   selector: 'app-hobbies',
-  imports: [PageHead, StatusStrip],
+  imports: [PageHead, StarChart, StatusStrip],
   templateUrl: './hobbies.html',
   styleUrl: './hobbies.css',
 })

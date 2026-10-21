@@ -1,0 +1,144 @@
+/* ============================================================
+   STAR CHART — one card in the atlas
+   ------------------------------------------------------------
+   A night-sky panel over a cream caption, framed by four
+   mustard corner brackets.
+   ============================================================ */
+
+:host {
+  display: block;
+  height: 100%;
+}
+
+/* As tall as its grid row, so every card in a row matches the tallest. */
+.chart {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: 0;
+  border: 1px solid #c4b58a;
+  border-radius: 0.25rem;
+  background: var(--cream-2);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 0.13rem 8px -0.19rem rgba(60, 40, 10, 0.25);
+}
+
+/* The sky's shape comes from its artwork through `app-hobbies-sky`, and its
+   gradient is inside the image, so this box only rounds the top corners and
+   gives the number a coordinate space to sit in. */
+.sky {
+  position: relative;
+  overflow: hidden;
+  border-top-left-radius: 0.19rem;
+  border-top-right-radius: 0.19rem;
+  container-type: inline-size;
+}
+
+/* Where the design's artwork printed it: the text's end at x=380 of 400, its
+   top just under y=30 of 280. Sized in `cqi` — 10 units of a 400-unit sky —
+   so it scales with the sky at every grid width, as it did when it was part
+   of the drawing. */
+.sky-number {
+  position: absolute;
+  top: 7%;
+  right: 5%;
+  font-family: 'Space Mono', monospace;
+  font-size: 2.5cqi;
+  letter-spacing: 0.18em;
+  line-height: 1;
+  color: var(--mustard);
+}
+
+/* Takes the row's extra height, so the sky never stretches. */
+figcaption {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.81rem 1rem 0.88rem;
+  border-top: 1px solid #d2c19a;
+  border-bottom-left-radius: 0.19rem;
+  border-bottom-right-radius: 0.19rem;
+  background: var(--cream);
+}
+
+.cname {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  color: var(--ink);
+}
+.cdot {
+  color: var(--coral-dark);
+}
+.cfull {
+  margin-top: 0.31rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.56rem;
+  letter-spacing: 0.2em;
+  color: var(--sage-deep);
+}
+.cmyth {
+  margin-top: 0.38rem;
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+
+/* Never wraps: the column squeezes the myth line instead. */
+.cmeta {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.56rem;
+  letter-spacing: 0.12em;
+  line-height: 1.7;
+  text-align: right;
+  white-space: nowrap;
+  color: var(--ink-mute);
+}
+.cmeta b {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-size: 0.88rem;
+  letter-spacing: 0.08em;
+  color: var(--mustard-dark);
+}
+
+/* Drawn after the sky in the markup, so the top two paint over it without a
+   z-index. Each modifier sets its two edges and its two offsets. */
+.bracket {
+  position: absolute;
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 0 solid var(--mustard-dark);
+  opacity: 0.55;
+}
+.bracket--tl {
+  top: 0.38rem;
+  left: 0.38rem;
+  border-top-width: 1px;
+  border-left-width: 1px;
+}
+.bracket--tr {
+  top: 0.38rem;
+  right: 0.38rem;
+  border-top-width: 1px;
+  border-right-width: 1px;
+}
+.bracket--bl {
+  bottom: 0.38rem;
+  left: 0.38rem;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+}
+.bracket--br {
+  bottom: 0.38rem;
+  right: 0.38rem;
+  border-bottom-width: 1px;
+  border-right-width: 1px;
+}

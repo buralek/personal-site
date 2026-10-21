@@ -137,12 +137,24 @@ describe('Hobbies', () => {
     expect(el.querySelector('.strip .right')).toBeNull();
   });
 
-  it('lays out an atlas list, empty until charts are drawn', async () => {
+  it('draws one chart per served hobby, in payload order', async () => {
     await respondWith(PAYLOAD);
 
     const atlas = el.querySelector('.atlas-wrap ul.atlas');
+    const charts = [...el.querySelectorAll('ul.atlas > li > app-star-chart')];
 
     expect(atlas?.getAttribute('role')).toBe('list');
-    expect(atlas?.children.length).toBe(0);
+    expect(atlas?.children.length).toBe(PAYLOAD.length);
+    expect(charts.map((chart) => chart.querySelector('.cfull')?.textContent?.trim())).toEqual([
+      'THE BOOK',
+      'D20',
+      'THE FERN',
+    ]);
+  });
+
+  it('draws no chart for a hobby it cannot chart', async () => {
+    await respondWith([hobby({ id: 'reading' }), hobby({ id: 'no-such-sky' })]);
+
+    expect(el.querySelectorAll('ul.atlas > li').length).toBe(1);
   });
 });

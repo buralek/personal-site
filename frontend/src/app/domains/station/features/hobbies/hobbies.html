@@ -14,5 +14,13 @@
     restates what `<ul>` already means, because Safari drops list semantics
     from a list styled with `list-style: none`.
   -->
-  <ul class="atlas" role="list"></ul>
+  <!--
+    Payload order, which is the order the hobbies are numbered in. The page
+    owns the list and its grid; each chart owns everything inside its card.
+  -->
+  <ul class="atlas" role="list">
+    @for (hobby of hobbies(); track hobby.id) {
+      <li><app-star-chart [hobby]="hobby" /></li>
+    }
+  </ul>
 </section>
