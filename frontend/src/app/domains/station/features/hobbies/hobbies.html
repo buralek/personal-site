@@ -3,10 +3,10 @@
   heading="HOBBIES"
   lede="The off-hours, drawn as a star chart. Nine small constellations I keep an eye on — each visible from the sky on most clear nights of the year."
   ledeEmphasis="Bring binoculars."
-  [stats]="stats"
+  [stats]="stats()"
 />
 
-<app-status-strip pip="OBSERVATORY OPEN" [center]="constellations" />
+<app-status-strip pip="OBSERVATORY OPEN" [center]="constellations()" />
 
 <section class="atlas-wrap">
   <!--

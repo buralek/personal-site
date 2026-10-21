@@ -1,20 +1,63 @@
+import { provideHttpClient } from '@angular/common/http';
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
+import { HOBBIES_URL } from '@station/core/data-access/hobbies/hobbies-api.service';
+import { HobbiesResponseDto, HobbyDto } from '@station/core/data-access/hobbies/model/hobby.dto';
 import { Hobbies } from './hobbies';
+
+/**
+ * One hobby's worth of filler, so each case states only what it varies.
+ *
+ * Typed as the wire DTO, since a spec here stands in for the backend and has
+ * to be able to serve a row the backend should never send.
+ */
+function hobby(overrides: Partial<HobbyDto> = {}): HobbyDto {
+  return {
+    id: 'reading',
+    number: '01',
+    name: 'READING',
+    full_name: 'THE BOOK',
+    myth: 'The Reader — a book left open, glasses resting.',
+    right_ascension: '13h 41m',
+    magnitude: 3.4,
+    ...overrides,
+  };
+}
 
 describe('Hobbies', () => {
   let fixture: ComponentFixture<Hobbies>;
   let el: HTMLElement;
+  let httpMock: HttpTestingController;
+
+  /** The brightest is deliberately not the first entry. */
+  const PAYLOAD: HobbyDto[] = [
+    hobby({ id: 'reading', full_name: 'THE BOOK', magnitude: 3.4 }),
+    hobby({ id: 'dungeons-and-dragons', full_name: 'D20', magnitude: 1.5 }),
+    hobby({ id: 'plants', full_name: 'THE FERN', magnitude: 2.2 }),
+  ];
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [Hobbies],
+      providers: [provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
 
+    httpMock = TestBed.inject(HttpTestingController);
     fixture = TestBed.createComponent(Hobbies);
     el = fixture.nativeElement as HTMLElement;
     await fixture.whenStable();
   });
+
+  afterEach(() => {
+    httpMock.verify();
+  });
+
+  /** Answers the page's one request, then waits for the render it triggers. */
+  async function respondWith(hobbies: HobbyDto[]): Promise<void> {
+    httpMock.expectOne(HOBBIES_URL).flush({ hobbies } satisfies HobbiesResponseDto);
+    await fixture.whenStable();
+  }
 
   /** Collapses the whitespace a template adds, so copy can be compared whole. */
   function text(selector: string): string {
@@ -30,25 +73,73 @@ describe('Hobbies', () => {
   }
 
   it('opens with the star atlas head', () => {
+    httpMock.expectOne(HOBBIES_URL);
+
     expect(text('.kicker')).toBe('SECTION 03 · EXHIBIT C · THE STAR ATLAS');
     expect(text('h1')).toContain('HOBBIES');
     expect(text('.lede em')).toBe('Bring binoculars.');
   });
 
-  it('shows the four stats beside the heading', () => {
-    expect(stat('CHARTED')).toBe('09');
+  it('counts the hobbies it was served, zero-padded like the design', async () => {
+    await respondWith(PAYLOAD);
+
+    expect(stat('CHARTED')).toBe('03');
+    expect(text('.strip .center')).toBe('3 CONSTELLATIONS · ALL ABOVE THE HORIZON');
+  });
+
+  it('names the lowest magnitude as the brightest, not the first entry', async () => {
+    await respondWith(PAYLOAD);
+
     expect(stat('BRIGHTEST')).toBe('D20 m1.5');
+  });
+
+  it('breaks a tie on magnitude in favour of the first served', async () => {
+    await respondWith([
+      hobby({ id: 'reading', full_name: 'THE BOOK', magnitude: 1.5 }),
+      hobby({ id: 'plants', full_name: 'THE FERN', magnitude: 1.5 }),
+    ]);
+
+    expect(stat('BRIGHTEST')).toBe('THE BOOK m1.5');
+  });
+
+  it('keeps the observatory figures as its own copy', async () => {
+    await respondWith(PAYLOAD);
+
     expect(stat('ZENITH')).toBe('22:14');
     expect(stat('SKY')).toBe('CLEAR');
   });
 
+  it('counts only the hobbies it can chart', async () => {
+    // The drop happens before anything is derived: the unchartable row is the
+    // brightest, and it must not be named.
+    await respondWith([
+      hobby({ id: 'reading', full_name: 'THE BOOK', magnitude: 3.4 }),
+      hobby({ id: 'no-such-sky', full_name: 'GHOST', magnitude: 0.1 }),
+    ]);
+
+    expect(stat('CHARTED')).toBe('01');
+    expect(stat('BRIGHTEST')).toBe('THE BOOK m3.4');
+    expect(text('.strip .center')).toBe('1 CONSTELLATIONS · ALL ABOVE THE HORIZON');
+  });
+
+  it('admits it knows nothing when the endpoint serves nothing', async () => {
+    await respondWith([]);
+
+    expect(stat('CHARTED')).toBe('00');
+    expect(stat('BRIGHTEST')).toBe('—');
+    expect(text('.strip .center')).toBe('0 CONSTELLATIONS · ALL ABOVE THE HORIZON');
+  });
+
   it('carries the observatory strip with nothing on its right', () => {
+    httpMock.expectOne(HOBBIES_URL);
+
     expect(text('.strip .pip')).toBe('OBSERVATORY OPEN');
-    expect(text('.strip .center')).toBe('9 CONSTELLATIONS · ALL ABOVE THE HORIZON');
     expect(el.querySelector('.strip .right')).toBeNull();
   });
 
-  it('lays out an atlas list, empty until charts are drawn', () => {
+  it('lays out an atlas list, empty until charts are drawn', async () => {
+    await respondWith(PAYLOAD);
+
     const atlas = el.querySelector('.atlas-wrap ul.atlas');
 
     expect(atlas?.getAttribute('role')).toBe('list');
