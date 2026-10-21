@@ -1,4 +1,18 @@
-<section class="stub-page">
-  <h1 class="stub-title">HOBBIES</h1>
-  <p class="stub-log"><span class="prompt">&gt;</span> Station log &mdash; work in progress</p>
+<app-page-head
+  kicker="SECTION 03 · EXHIBIT C · THE STAR ATLAS"
+  heading="HOBBIES"
+  lede="The off-hours, drawn as a star chart. Nine small constellations I keep an eye on — each visible from the sky on most clear nights of the year."
+  ledeEmphasis="Bring binoculars."
+  [stats]="stats"
+/>
+
+<app-status-strip pip="OBSERVATORY OPEN" [center]="constellations" />
+
+<section class="atlas-wrap">
+  <!--
+    A list of like items, so a reader hears how many there are. `role="list"`
+    restates what `<ul>` already means, because Safari drops list semantics
+    from a list styled with `list-style: none`.
+  -->
+  <ul class="atlas" role="list"></ul>
 </section>

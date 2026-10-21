@@ -1,28 +1,28 @@
 /* ============================================================
-   HOBBIES — stub page
+   HOBBIES — the star atlas
    ------------------------------------------------------------
-   No design mock exists for this page yet; reuses the chassis's
-   monospace terminal-log styling rather than a full CRT component.
+   A light plate holding a 3×3 grid of star charts. The band's
+   look is its spacing: the plate's padding around the grid and
+   the grid's gap between charts, with no backdrop artwork.
    ============================================================ */
-.stub-page {
-  padding: 4rem 2.25rem;
-  min-height: 20rem;
+
+/* Three soft glows over the station's console plate. */
+.atlas-wrap {
+  background:
+    radial-gradient(ellipse at 50% -8%, rgba(255, 250, 240, 0.55) 0%, transparent 50%),
+    radial-gradient(ellipse at 30% 30%, rgba(47, 111, 125, 0.08), transparent 60%),
+    radial-gradient(ellipse at 80% 80%, rgba(217, 168, 71, 0.1), transparent 55%), var(--cream-3);
 }
-.stub-title {
-  margin: 0 0 1rem;
-  font-family: 'Big Shoulders Display', sans-serif;
-  font-weight: 800;
-  font-size: 2rem;
-  letter-spacing: 0.08em;
-  color: var(--coral);
-}
-.stub-log {
+
+/* Equal columns that squeeze rather than crop as the window narrows, and
+   equal rows however a caption wraps, so every chart in the atlas is the same
+   size. The cards carry no margins: `gap` is what spaces them. */
+.atlas {
   margin: 0;
-  font-family: 'Space Mono', monospace;
-  font-size: 0.94rem;
-  letter-spacing: 0.05em;
-  color: var(--cream-3);
-}
-.stub-log .prompt {
-  color: var(--sage);
+  padding: 2.5rem 3.75rem 3.5rem;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 1.5rem;
 }
