@@ -71,13 +71,13 @@ covered by 129. Write them kebab-case anyway — `{project-id}`, not
 
 ## The shape this repo serves
 
-Two origins. The API gets its own host because the SPA owns client-side routes
+Two origins. The API gets its own host because the FE owns client-side routes
 named after the same things the API serves — `/projects`, `/hobbies` — and one
 origin cannot answer a single path with both `index.html` and JSON.
 
 | Origin                     | Serves                    |
 | -------------------------- | ------------------------- |
-| `https://buralek.site`     | the Angular SPA           |
+| `https://buralek.site`     | the Angular FE            |
 | `https://api.buralek.site` | every resource, at root   |
 
 ```

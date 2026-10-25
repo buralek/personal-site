@@ -3,7 +3,7 @@ import { isDevMode } from '@angular/core';
 /**
  * The single place the API host is spelled.
  *
- * The API gets its own origin because the SPA owns client-side routes named
+ * The API gets its own origin because the FE owns client-side routes named
  * after the same things the API serves — `/projects`, `/hobbies` — and one
  * origin cannot answer a single path with both `index.html` and JSON. Every
  * resource URL in every domain is built from this constant, so the host is

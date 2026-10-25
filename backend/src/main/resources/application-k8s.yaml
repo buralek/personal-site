@@ -2,3 +2,9 @@ logging:
   structured:
     format:
       console: ecs
+
+# No default in the cluster: a missing env var fails startup instead of falling
+# back to the IDE-run origin from application.yaml.
+site:
+  cors:
+    allowed-origins: ${SITE_CORS_ALLOWED_ORIGINS}

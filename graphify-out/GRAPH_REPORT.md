@@ -1,16 +1,16 @@
-# Graph Report - personal-site  (2026-10-21)
+# Graph Report - personal-site  (2026-10-25)
 
 ## Corpus Check
-- 182 files · ~96,697 words
+- 185 files · ~97,309 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1097 nodes · 1409 edges · 77 communities (62 shown, 15 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 40 edges (avg confidence: 0.8)
+- 1114 nodes · 1439 edges · 78 communities (63 shown, 15 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 42 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5d07d928`
+- Built from commit: `a0836565`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -130,11 +130,11 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (77 total, 15 thin omitted)
+## Communities (78 total, 15 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.13
-Nodes (15): Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, Projects, SignalRouting, stages() (+7 more)
+Cohesion: 0.09
+Nodes (21): ChannelPatch, ContactsApiService, Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, Contact (+13 more)
 
 ### Community 1 - "Angular Build Configuration"
 Cohesion: 0.04
@@ -193,8 +193,8 @@ Cohesion: 0.08
 Nodes (23): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Honesty Rules, Interpreter guard for subcommands, Part A - Structural extraction for code files (+15 more)
 
 ### Community 15 - "Component Styling & Host"
-Cohesion: 0.22
-Nodes (7): appConfig, routes (Angular Router), Angular Workspace Config, Frontend Package (Angular 22), tsconfig.json (root TypeScript config), bootstrapApplication (main entry), Angular CLI MCP Server
+Cohesion: 0.53
+Nodes (4): Bean, CorsConfig, CorsFilter, FilterRegistrationBean
 
 ### Community 16 - "Angular Testing Fundamentals"
 Cohesion: 0.08
@@ -294,7 +294,7 @@ Nodes (5): angular, { defineConfig }, eslint, prettierConfig, tseslint
 
 ### Community 55 - "Community 55"
 Cohesion: 0.08
-Nodes (20): App, appConfig, routes, App Component Tests, ChannelPatch, Angular Standalone Component with Signals, ContactsApiService, Footer (+12 more)
+Nodes (21): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, Angular Standalone Component with Signals, Footer (+13 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.33
@@ -313,7 +313,7 @@ Cohesion: 0.12
 Nodes (18): Component Styling, Defining Styles, External Styles, `:host`, `:host-context()`, :host CSS Selector, `::ng-deep`, Special Selectors (+10 more)
 
 ### Community 63 - "Community 63"
-Cohesion: 0.16
+Cohesion: 0.15
 Nodes (9): TransmissionRequest, ComposerState, LIST, field(), refuses(), sendButton(), type(), TransmissionComposer (+1 more)
 
 ### Community 64 - "Community 64"
@@ -349,8 +349,8 @@ Cohesion: 0.50
 Nodes (4): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task
 
 ### Community 72 - "Community 72"
-Cohesion: 0.29
-Nodes (4): BackendApplication, BackendApplicationTests, String, Test
+Cohesion: 0.20
+Nodes (8): BackendApplication, BackendApplicationTests, Test, Test, CorsConfigTest, DisplayName, String, Test
 
 ### Community 73 - "Community 73"
 Cohesion: 0.25
@@ -365,7 +365,7 @@ Cohesion: 0.33
 Nodes (6): Applying Guards, Creating a Guard, Return Values, Route Guards, Security Note, Types of Guards
 
 ## Knowledge Gaps
-- **531 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+526 more)
+- **530 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+525 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -375,13 +375,13 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `ng generate Command` connect `Angular Components & Services` to `Community 36`, `Angular CLI Commands`?**
   _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **Why does `@Service Decorator` connect `Community 36` to `Angular Components & Services`?**
-  _High betweenness centrality (0.015) - this node is a cross-community bridge._
-- **Why does `inject() Function (DI)` connect `Community 36` to `Angular Routing & Resolvers`?**
   _High betweenness centrality (0.014) - this node is a cross-community bridge._
+- **Why does `inject() Function (DI)` connect `Community 36` to `Angular Routing & Resolvers`?**
+  _High betweenness centrality (0.013) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _536 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _535 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08687943262411348 - nodes in this community are weakly interconnected._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
   _Cohesion score 0.04343971631205674 - nodes in this community are weakly interconnected._
 - **Should `Angular Routing & Resolvers` be split into smaller, more focused modules?**

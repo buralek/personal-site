@@ -337,6 +337,69 @@
       "norm_label": "string"
     },
     {
+      "label": "CorsConfig.java",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L1",
+      "id": "config_corsconfig",
+      "community": 15,
+      "norm_label": "corsconfig.java"
+    },
+    {
+      "label": "CorsConfig",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L29",
+      "id": "config_corsconfig_corsconfig",
+      "community": 15,
+      "norm_label": "corsconfig"
+    },
+    {
+      "label": ".corsFilter()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "id": "config_corsconfig_corsconfig_corsfilter",
+      "community": 15,
+      "norm_label": ".corsfilter()"
+    },
+    {
+      "label": "FilterRegistrationBean",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "id": "filterregistrationbean",
+      "community": 15,
+      "norm_label": "filterregistrationbean"
+    },
+    {
+      "label": "CorsFilter",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "id": "corsfilter",
+      "community": 15,
+      "norm_label": "corsfilter"
+    },
+    {
+      "label": "Bean",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "id": "bean",
+      "community": 15,
+      "norm_label": "bean"
+    },
+    {
+      "label": "CorsProperties.java",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsProperties.java",
+      "source_location": "L1",
+      "id": "config_corsproperties",
+      "community": 76,
+      "norm_label": "corsproperties.java"
+    },
+    {
       "label": "BackendApplicationTests.java",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
@@ -368,9 +431,90 @@
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L9",
-      "id": "test",
+      "id": "backend_src_test_java_buralek_site_backend_backendapplicationtests_java_test",
       "community": 72,
       "norm_label": "test"
+    },
+    {
+      "label": "CorsConfigTest.java",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L1",
+      "id": "config_corsconfigtest",
+      "community": 72,
+      "norm_label": "corsconfigtest.java"
+    },
+    {
+      "label": "CorsConfigTest",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L20",
+      "id": "config_corsconfigtest_corsconfigtest",
+      "community": 72,
+      "norm_label": "corsconfigtest"
+    },
+    {
+      "label": ".corsFilter1()",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L37",
+      "id": "config_corsconfigtest_corsconfigtest_corsfilter1",
+      "community": 72,
+      "norm_label": ".corsfilter1()"
+    },
+    {
+      "label": "Test",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L37",
+      "id": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
+      "community": 72,
+      "norm_label": "test"
+    },
+    {
+      "label": "DisplayName",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L37",
+      "id": "displayname",
+      "community": 72,
+      "norm_label": "displayname"
+    },
+    {
+      "label": ".corsFilter2()",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L48",
+      "id": "config_corsconfigtest_corsconfigtest_corsfilter2",
+      "community": 72,
+      "norm_label": ".corsfilter2()"
+    },
+    {
+      "label": ".corsFilter3()",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L58",
+      "id": "config_corsconfigtest_corsconfigtest_corsfilter3",
+      "community": 72,
+      "norm_label": ".corsfilter3()"
+    },
+    {
+      "label": ".corsProperties1()",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L67",
+      "id": "config_corsconfigtest_corsconfigtest_corsproperties1",
+      "community": 72,
+      "norm_label": ".corsproperties1()"
+    },
+    {
+      "label": ".corsProperties2()",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L80",
+      "id": "config_corsconfigtest_corsconfigtest_corsproperties2",
+      "community": 72,
+      "norm_label": ".corsproperties2()"
     },
     {
       "label": "extensions.json",
@@ -1458,7 +1602,7 @@
       "source_file": "frontend/src/app/core/config/api.ts",
       "source_location": "L1",
       "id": "config_api",
-      "community": 74,
+      "community": 63,
       "norm_label": "api.ts"
     },
     {
@@ -1809,7 +1953,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.spec.ts",
       "source_location": "L1",
       "id": "contacts_contacts_api_service_spec",
-      "community": 55,
+      "community": 0,
       "norm_label": "contacts-api.service.spec.ts"
     },
     {
@@ -1818,7 +1962,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L1",
       "id": "contacts_contacts_api_service",
-      "community": 55,
+      "community": 0,
       "norm_label": "contacts-api.service.ts"
     },
     {
@@ -1827,7 +1971,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L22",
       "id": "contacts_contacts_api_service_contactsapiservice",
-      "community": 55,
+      "community": 0,
       "norm_label": "contactsapiservice"
     },
     {
@@ -1854,7 +1998,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L1",
       "id": "mock_mock_contacts",
-      "community": 55,
+      "community": 0,
       "norm_label": "mock-contacts.ts"
     },
     {
@@ -1872,7 +2016,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L1",
       "id": "model_contact_model",
-      "community": 55,
+      "community": 0,
       "norm_label": "contact.model.ts"
     },
     {
@@ -1881,7 +2025,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L2",
       "id": "model_contact_model_contactstate",
-      "community": 55,
+      "community": 0,
       "norm_label": "contactstate"
     },
     {
@@ -1890,7 +2034,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L21",
       "id": "model_contact_model_contact",
-      "community": 55,
+      "community": 0,
       "norm_label": "contact"
     },
     {
@@ -1899,7 +2043,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L57",
       "id": "model_contact_model_contactsresponse",
-      "community": 55,
+      "community": 0,
       "norm_label": "contactsresponse"
     },
     {
@@ -2394,7 +2538,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L1",
       "id": "channel_patch_channel_patch_spec",
-      "community": 55,
+      "community": 0,
       "norm_label": "channel-patch.spec.ts"
     },
     {
@@ -2403,7 +2547,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L74",
       "id": "channel_patch_channel_patch_spec_respondwith",
-      "community": 55,
+      "community": 0,
       "norm_label": "respondwith()"
     },
     {
@@ -2412,7 +2556,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L79",
       "id": "channel_patch_channel_patch_spec_rows",
-      "community": 55,
+      "community": 0,
       "norm_label": "rows()"
     },
     {
@@ -2421,7 +2565,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.ts",
       "source_location": "L1",
       "id": "channel_patch_channel_patch",
-      "community": 55,
+      "community": 0,
       "norm_label": "channel-patch.ts"
     },
     {
@@ -2430,7 +2574,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.ts",
       "source_location": "L21",
       "id": "channel_patch_channel_patch_channelpatch",
-      "community": 55,
+      "community": 0,
       "norm_label": "channelpatch"
     },
     {
@@ -2826,7 +2970,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L1",
       "id": "nearby_stations_nearby_stations_spec",
-      "community": 55,
+      "community": 0,
       "norm_label": "nearby-stations.spec.ts"
     },
     {
@@ -2835,7 +2979,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L86",
       "id": "nearby_stations_nearby_stations_spec_respondwith",
-      "community": 55,
+      "community": 0,
       "norm_label": "respondwith()"
     },
     {
@@ -2844,7 +2988,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L91",
       "id": "nearby_stations_nearby_stations_spec_links",
-      "community": 55,
+      "community": 0,
       "norm_label": "links()"
     },
     {
@@ -2853,7 +2997,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L1",
       "id": "nearby_stations_nearby_stations",
-      "community": 55,
+      "community": 0,
       "norm_label": "nearby-stations.ts"
     },
     {
@@ -2862,7 +3006,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L26",
       "id": "nearby_stations_nearby_stations_nearbystations",
-      "community": 55,
+      "community": 0,
       "norm_label": "nearbystations"
     },
     {
@@ -3744,7 +3888,7 @@
       "source_file": "frontend/tsconfig.app.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_app",
-      "community": 15,
+      "community": 55,
       "norm_label": "tsconfig.app.json"
     },
     {
@@ -3762,7 +3906,7 @@
       "source_file": "frontend/tsconfig.spec.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_spec",
-      "community": 15,
+      "community": 55,
       "norm_label": "tsconfig.spec.json"
     },
     {
@@ -8644,6 +8788,15 @@
       "norm_label": "additional resources"
     },
     {
+      "label": "Test",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
+      "source_location": "L9",
+      "community": 72,
+      "norm_label": "test",
+      "id": "test"
+    },
+    {
       "label": "ProjectState",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
@@ -8790,7 +8943,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 55,
       "norm_label": "angular cli mcp server",
       "id": "vscode_mcp_angularcliserver"
     },
@@ -8816,7 +8969,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 55,
       "norm_label": "angular workspace config",
       "id": "frontend_angularjson_angularworkspace"
     },
@@ -8829,7 +8982,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 55,
       "norm_label": "frontend package (angular 22)",
       "id": "frontend_packagejson_frontendpackage"
     },
@@ -8842,7 +8995,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 55,
       "norm_label": "appconfig",
       "id": "app_appconfig_appconfig"
     },
@@ -8855,7 +9008,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 55,
       "norm_label": "routes (angular router)",
       "id": "app_approutes_routes"
     },
@@ -8881,7 +9034,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 55,
       "norm_label": "bootstrapapplication (main entry)",
       "id": "src_main_bootstrapapplication"
     },
@@ -8894,7 +9047,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 15,
+      "community": 55,
       "norm_label": "tsconfig.json (root typescript config)",
       "id": "frontend_tsconfigjson_tsconfig"
     },
@@ -10814,6 +10967,114 @@
       "target": "string"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter1",
+      "target": "string"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter3",
+      "target": "string"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "config_corsconfig",
+      "target": "bean",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "config_corsconfig",
+      "target": "config_corsconfig_corsconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "config_corsconfig",
+      "target": "corsfilter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "config_corsconfig",
+      "target": "filterregistrationbean",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "config_corsconfig_corsconfig",
+      "target": "config_corsconfig_corsconfig_corsfilter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfig_corsconfig_corsfilter",
+      "target": "bean",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "source": "config_corsconfig_corsconfig_corsfilter",
+      "target": "corsfilter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "config_corsconfig_corsconfig_corsfilter",
+      "target": "filterregistrationbean",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
@@ -10822,6 +11083,17 @@
       "confidence_score": 1.0,
       "source": "backend_backendapplicationtests",
       "target": "backend_backendapplicationtests_backendapplicationtests"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "backend_backendapplicationtests",
+      "target": "backend_src_test_java_buralek_site_backend_backendapplicationtests_java_test",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -10851,9 +11123,212 @@
       "source_location": "L9",
       "weight": 1.0,
       "context": "attribute",
+      "source": "backend_backendapplicationtests_backendapplicationtests_contextloads",
+      "target": "backend_src_test_java_buralek_site_backend_backendapplicationtests_java_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
+      "source_location": "L9",
+      "weight": 1.0,
+      "context": "attribute",
       "confidence_score": 1.0,
       "source": "backend_backendapplicationtests_backendapplicationtests_contextloads",
       "target": "test"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "config_corsconfigtest",
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "config_corsconfigtest",
+      "target": "config_corsconfigtest_corsconfigtest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "config_corsconfigtest",
+      "target": "displayname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "config_corsconfigtest_corsconfigtest",
+      "target": "config_corsconfigtest_corsconfigtest_corsfilter1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "config_corsconfigtest_corsconfigtest",
+      "target": "config_corsconfigtest_corsconfigtest_corsfilter2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "config_corsconfigtest_corsconfigtest",
+      "target": "config_corsconfigtest_corsconfigtest_corsfilter3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "config_corsconfigtest_corsconfigtest",
+      "target": "config_corsconfigtest_corsconfigtest_corsproperties1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "config_corsconfigtest_corsconfigtest",
+      "target": "config_corsconfigtest_corsconfigtest_corsproperties2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L37",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter1",
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L37",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter1",
+      "target": "displayname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L48",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter2",
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L58",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter3",
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L67",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsproperties1",
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L80",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsproperties2",
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L48",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter2",
+      "target": "displayname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L58",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter3",
+      "target": "displayname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L67",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsproperties1",
+      "target": "displayname",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L80",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "config_corsconfigtest_corsconfigtest_corsproperties2",
+      "target": "displayname",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -13104,9 +13579,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart_spec",
-      "target": "hobbies_sky_hobbies_sky_catalog",
-      "confidence_score": 1.0
+      "target": "hobbies_sky_hobbies_sky_catalog"
     },
     {
       "relation": "imports",
@@ -13170,9 +13645,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.spec.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart_spec",
-      "target": "hobbies_sky_hobbies_sky_catalog_hobby_skies",
-      "confidence_score": 1.0
+      "target": "hobbies_sky_hobbies_sky_catalog_hobby_skies"
     },
     {
       "relation": "imports_from",
@@ -13213,9 +13688,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart",
-      "target": "hobbies_sky_hobbies_sky",
-      "confidence_score": 1.0
+      "target": "hobbies_sky_hobbies_sky"
     },
     {
       "relation": "imports",
@@ -13224,9 +13699,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart",
-      "target": "hobbies_sky_hobbies_sky_hobbiessky",
-      "confidence_score": 1.0
+      "target": "hobbies_sky_hobbies_sky_hobbiessky"
     },
     {
       "relation": "imports_from",
@@ -15006,9 +15481,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart",
-      "target": "model_hobby_model",
-      "confidence_score": 1.0
+      "target": "model_hobby_model"
     },
     {
       "relation": "imports_from",
@@ -15017,9 +15492,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.spec.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart_spec",
-      "target": "model_hobby_model",
-      "confidence_score": 1.0
+      "target": "model_hobby_model"
     },
     {
       "relation": "imports",
@@ -15039,9 +15514,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart",
-      "target": "model_hobby_model_hobby",
-      "confidence_score": 1.0
+      "target": "model_hobby_model_hobby"
     },
     {
       "relation": "imports",
@@ -15050,9 +15525,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.spec.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart_spec",
-      "target": "model_hobby_model_hobby",
-      "confidence_score": 1.0
+      "target": "model_hobby_model_hobby"
     },
     {
       "relation": "imports_from",
@@ -16417,9 +16892,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies",
-      "target": "star_chart_star_chart",
-      "confidence_score": 1.0
+      "target": "star_chart_star_chart"
     },
     {
       "relation": "imports",
@@ -16428,9 +16903,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies",
-      "target": "star_chart_star_chart_starchart",
-      "confidence_score": 1.0
+      "target": "star_chart_star_chart_starchart"
     },
     {
       "relation": "imports_from",
@@ -16461,9 +16936,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart_spec",
-      "target": "star_chart_star_chart",
-      "confidence_score": 1.0
+      "target": "star_chart_star_chart"
     },
     {
       "relation": "contains",
@@ -16471,9 +16946,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.spec.ts",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart_spec",
-      "target": "star_chart_star_chart_spec_hobby",
-      "confidence_score": 1.0
+      "target": "star_chart_star_chart_spec_hobby"
     },
     {
       "relation": "contains",
@@ -16481,9 +16956,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.spec.ts",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart_spec",
-      "target": "star_chart_star_chart_spec_text",
-      "confidence_score": 1.0
+      "target": "star_chart_star_chart_spec_text"
     },
     {
       "relation": "imports",
@@ -16492,9 +16967,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart_spec",
-      "target": "star_chart_star_chart_starchart",
-      "confidence_score": 1.0
+      "target": "star_chart_star_chart_starchart"
     },
     {
       "relation": "contains",
@@ -16502,9 +16977,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/star-chart/star-chart.ts",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "star_chart_star_chart",
-      "target": "star_chart_star_chart_starchart",
-      "confidence_score": 1.0
+      "target": "star_chart_star_chart_starchart"
     },
     {
       "relation": "imports_from",
@@ -25313,5 +25788,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "5d07d9280ec1fe6eebc0ba7222ebd2553855e69c"
+  "built_at_commit": "a083656566f85f5df80a6eecc0ec99c907d61212"
 }

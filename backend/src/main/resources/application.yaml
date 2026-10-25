@@ -2,6 +2,10 @@ spring:
   application:
     name: backend
 
+site:
+  cors:
+    allowed-origins: http://localhost:4200
+
 management:
   server:
     port: 8081
