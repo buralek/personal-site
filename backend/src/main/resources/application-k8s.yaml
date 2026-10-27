@@ -3,8 +3,14 @@ logging:
     format:
       console: ecs
 
-# No default in the cluster: a missing env var fails startup instead of falling
-# back to the IDE-run origin from application.yaml.
+# No defaults in the cluster: a missing env var fails startup instead of
+# falling back to the IDE-run values from application.yaml.
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
 site:
   cors:
     allowed-origins: ${SITE_CORS_ALLOWED_ORIGINS}

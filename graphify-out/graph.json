@@ -386,7 +386,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
       "source_location": "L38",
-      "id": "bean",
+      "id": "backend_src_main_java_buralek_site_backend_application_config_corsconfig_java_bean",
       "community": 15,
       "norm_label": "bean"
     },
@@ -412,7 +412,7 @@
       "label": "BackendApplicationTests",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
-      "source_location": "L6",
+      "source_location": "L7",
       "id": "backend_backendapplicationtests_backendapplicationtests",
       "community": 72,
       "norm_label": "backendapplicationtests"
@@ -421,7 +421,7 @@
       "label": ".contextLoads()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
-      "source_location": "L9",
+      "source_location": "L11",
       "id": "backend_backendapplicationtests_backendapplicationtests_contextloads",
       "community": 72,
       "norm_label": ".contextloads()"
@@ -430,10 +430,64 @@
       "label": "Test",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
-      "source_location": "L9",
+      "source_location": "L11",
       "id": "backend_src_test_java_buralek_site_backend_backendapplicationtests_java_test",
       "community": 72,
       "norm_label": "test"
+    },
+    {
+      "label": "TestcontainersConfiguration.java",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L1",
+      "id": "backend_testcontainersconfiguration",
+      "community": 36,
+      "norm_label": "testcontainersconfiguration.java"
+    },
+    {
+      "label": "TestcontainersConfiguration",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L9",
+      "id": "backend_testcontainersconfiguration_testcontainersconfiguration",
+      "community": 36,
+      "norm_label": "testcontainersconfiguration"
+    },
+    {
+      "label": ".postgres()",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L13",
+      "id": "backend_testcontainersconfiguration_testcontainersconfiguration_postgres",
+      "community": 36,
+      "norm_label": ".postgres()"
+    },
+    {
+      "label": "PostgreSQLContainer",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L13",
+      "id": "postgresqlcontainer",
+      "community": 36,
+      "norm_label": "postgresqlcontainer"
+    },
+    {
+      "label": "Bean",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L13",
+      "id": "backend_src_test_java_buralek_site_backend_testcontainersconfiguration_java_bean",
+      "community": 36,
+      "norm_label": "bean"
+    },
+    {
+      "label": "ServiceConnection",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L13",
+      "id": "serviceconnection",
+      "community": 36,
+      "norm_label": "serviceconnection"
     },
     {
       "label": "CorsConfigTest.java",
@@ -1845,7 +1899,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L1",
       "id": "page_head_page_head_spec",
-      "community": 74,
+      "community": 4,
       "norm_label": "page-head.spec.ts"
     },
     {
@@ -1854,7 +1908,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L6",
       "id": "page_head_page_head_spec_hostwithoutemphasis",
-      "community": 74,
+      "community": 4,
       "norm_label": "hostwithoutemphasis"
     },
     {
@@ -1863,7 +1917,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L78",
       "id": "page_head_page_head_spec_hostwithemphasis",
-      "community": 74,
+      "community": 4,
       "norm_label": "hostwithemphasis"
     },
     {
@@ -1872,7 +1926,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L102",
       "id": "page_head_page_head_spec_hostwithstats",
-      "community": 74,
+      "community": 4,
       "norm_label": "hostwithstats"
     },
     {
@@ -1881,7 +1935,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L1",
       "id": "page_head_page_head",
-      "community": 74,
+      "community": 4,
       "norm_label": "page-head.ts"
     },
     {
@@ -1899,7 +1953,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L41",
       "id": "page_head_page_head_pagehead",
-      "community": 74,
+      "community": 4,
       "norm_label": "pagehead"
     },
     {
@@ -1953,7 +2007,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.spec.ts",
       "source_location": "L1",
       "id": "contacts_contacts_api_service_spec",
-      "community": 0,
+      "community": 55,
       "norm_label": "contacts-api.service.spec.ts"
     },
     {
@@ -1962,7 +2016,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L1",
       "id": "contacts_contacts_api_service",
-      "community": 0,
+      "community": 55,
       "norm_label": "contacts-api.service.ts"
     },
     {
@@ -1971,7 +2025,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L22",
       "id": "contacts_contacts_api_service_contactsapiservice",
-      "community": 0,
+      "community": 55,
       "norm_label": "contactsapiservice"
     },
     {
@@ -1998,7 +2052,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L1",
       "id": "mock_mock_contacts",
-      "community": 0,
+      "community": 55,
       "norm_label": "mock-contacts.ts"
     },
     {
@@ -2016,7 +2070,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L1",
       "id": "model_contact_model",
-      "community": 0,
+      "community": 55,
       "norm_label": "contact.model.ts"
     },
     {
@@ -2025,7 +2079,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L2",
       "id": "model_contact_model_contactstate",
-      "community": 0,
+      "community": 55,
       "norm_label": "contactstate"
     },
     {
@@ -2034,7 +2088,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L21",
       "id": "model_contact_model_contact",
-      "community": 0,
+      "community": 55,
       "norm_label": "contact"
     },
     {
@@ -2043,7 +2097,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L57",
       "id": "model_contact_model_contactsresponse",
-      "community": 0,
+      "community": 55,
       "norm_label": "contactsresponse"
     },
     {
@@ -2538,7 +2592,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L1",
       "id": "channel_patch_channel_patch_spec",
-      "community": 0,
+      "community": 55,
       "norm_label": "channel-patch.spec.ts"
     },
     {
@@ -2547,7 +2601,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L74",
       "id": "channel_patch_channel_patch_spec_respondwith",
-      "community": 0,
+      "community": 55,
       "norm_label": "respondwith()"
     },
     {
@@ -2556,7 +2610,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L79",
       "id": "channel_patch_channel_patch_spec_rows",
-      "community": 0,
+      "community": 55,
       "norm_label": "rows()"
     },
     {
@@ -2565,7 +2619,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.ts",
       "source_location": "L1",
       "id": "channel_patch_channel_patch",
-      "community": 0,
+      "community": 55,
       "norm_label": "channel-patch.ts"
     },
     {
@@ -2574,7 +2628,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.ts",
       "source_location": "L21",
       "id": "channel_patch_channel_patch_channelpatch",
-      "community": 0,
+      "community": 55,
       "norm_label": "channelpatch"
     },
     {
@@ -2970,7 +3024,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L1",
       "id": "nearby_stations_nearby_stations_spec",
-      "community": 0,
+      "community": 55,
       "norm_label": "nearby-stations.spec.ts"
     },
     {
@@ -2979,7 +3033,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L86",
       "id": "nearby_stations_nearby_stations_spec_respondwith",
-      "community": 0,
+      "community": 55,
       "norm_label": "respondwith()"
     },
     {
@@ -2988,7 +3042,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L91",
       "id": "nearby_stations_nearby_stations_spec_links",
-      "community": 0,
+      "community": 55,
       "norm_label": "links()"
     },
     {
@@ -2997,7 +3051,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L1",
       "id": "nearby_stations_nearby_stations",
-      "community": 0,
+      "community": 55,
       "norm_label": "nearby-stations.ts"
     },
     {
@@ -3006,7 +3060,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L26",
       "id": "nearby_stations_nearby_stations_nearbystations",
-      "community": 0,
+      "community": 55,
       "norm_label": "nearbystations"
     },
     {
@@ -6291,7 +6345,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L1",
       "id": "references_creating_services",
-      "community": 36,
+      "community": 2,
       "norm_label": "creating-services.md"
     },
     {
@@ -6300,7 +6354,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L1",
       "id": "references_creating_services_creating_and_using_services",
-      "community": 36,
+      "community": 2,
       "norm_label": "creating and using services"
     },
     {
@@ -6309,7 +6363,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L5",
       "id": "references_creating_services_creating_a_service",
-      "community": 36,
+      "community": 2,
       "norm_label": "creating a service"
     },
     {
@@ -6318,7 +6372,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L32",
       "id": "references_creating_services_the_service_decorator",
-      "community": 36,
+      "community": 2,
       "norm_label": "the `@service` decorator"
     },
     {
@@ -6327,7 +6381,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L40",
       "id": "references_creating_services_the_autoprovided_option",
-      "community": 36,
+      "community": 2,
       "norm_label": "the `autoprovided` option"
     },
     {
@@ -6336,7 +6390,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L44",
       "id": "references_creating_services_injecting_a_service",
-      "community": 36,
+      "community": 2,
       "norm_label": "injecting a service"
     },
     {
@@ -6345,7 +6399,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L48",
       "id": "references_creating_services_injecting_into_a_component",
-      "community": 36,
+      "community": 2,
       "norm_label": "injecting into a component"
     },
     {
@@ -6354,7 +6408,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L69",
       "id": "references_creating_services_injecting_into_another_service",
-      "community": 36,
+      "community": 2,
       "norm_label": "injecting into another service"
     },
     {
@@ -6363,7 +6417,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/creating-services.md",
       "source_location": "L91",
       "id": "references_creating_services_advanced_service_patterns",
-      "community": 36,
+      "community": 2,
       "norm_label": "advanced service patterns"
     },
     {
@@ -6597,7 +6651,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L1",
       "id": "references_di_fundamentals",
-      "community": 36,
+      "community": 2,
       "norm_label": "di-fundamentals.md"
     },
     {
@@ -6606,7 +6660,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L1",
       "id": "references_di_fundamentals_dependency_injection_di_fundamentals",
-      "community": 36,
+      "community": 2,
       "norm_label": "dependency injection (di) fundamentals"
     },
     {
@@ -6615,7 +6669,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L5",
       "id": "references_di_fundamentals_how_di_works_in_angular",
-      "community": 36,
+      "community": 2,
       "norm_label": "how di works in angular"
     },
     {
@@ -6624,7 +6678,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L14",
       "id": "references_di_fundamentals_services",
-      "community": 36,
+      "community": 2,
       "norm_label": "services"
     },
     {
@@ -6633,7 +6687,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L18",
       "id": "references_di_fundamentals_creating_a_service",
-      "community": 36,
+      "community": 2,
       "norm_label": "creating a service"
     },
     {
@@ -6642,7 +6696,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L41",
       "id": "references_di_fundamentals_injecting_dependencies",
-      "community": 36,
+      "community": 2,
       "norm_label": "injecting dependencies"
     },
     {
@@ -6651,7 +6705,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L45",
       "id": "references_di_fundamentals_the_inject_function",
-      "community": 36,
+      "community": 2,
       "norm_label": "the `inject()` function"
     },
     {
@@ -6660,7 +6714,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/di-fundamentals.md",
       "source_location": "L71",
       "id": "references_di_fundamentals_where_can_inject_be_used_injection_context",
-      "community": 36,
+      "community": 2,
       "norm_label": "where can `inject()` be used? (injection context)"
     },
     {
@@ -7101,7 +7155,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L1",
       "id": "references_loading_strategies",
-      "community": 2,
+      "community": 35,
       "norm_label": "loading-strategies.md"
     },
     {
@@ -7110,7 +7164,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L1",
       "id": "references_loading_strategies_route_loading_strategies",
-      "community": 2,
+      "community": 35,
       "norm_label": "route loading strategies"
     },
     {
@@ -7119,7 +7173,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L5",
       "id": "references_loading_strategies_eager_loading",
-      "community": 2,
+      "community": 35,
       "norm_label": "eager loading"
     },
     {
@@ -7128,7 +7182,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L16",
       "id": "references_loading_strategies_lazy_loading",
-      "community": 2,
+      "community": 35,
       "norm_label": "lazy loading"
     },
     {
@@ -7137,7 +7191,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L20",
       "id": "references_loading_strategies_lazy_loading_components",
-      "community": 2,
+      "community": 35,
       "norm_label": "lazy loading components"
     },
     {
@@ -7146,7 +7200,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L31",
       "id": "references_loading_strategies_lazy_loading_child_routes",
-      "community": 2,
+      "community": 35,
       "norm_label": "lazy loading child routes"
     },
     {
@@ -7155,7 +7209,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L42",
       "id": "references_loading_strategies_injection_context_and_lazy_loading",
-      "community": 2,
+      "community": 35,
       "norm_label": "injection context and lazy loading"
     },
     {
@@ -7164,7 +7218,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/loading-strategies.md",
       "source_location": "L58",
       "id": "references_loading_strategies_recommendation",
-      "community": 2,
+      "community": 35,
       "norm_label": "recommendation"
     },
     {
@@ -8788,6 +8842,15 @@
       "norm_label": "additional resources"
     },
     {
+      "label": "Bean",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "community": 15,
+      "norm_label": "bean",
+      "id": "bean"
+    },
+    {
       "label": "Test",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
@@ -9934,7 +9997,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 2,
       "norm_label": "@service decorator",
       "id": "references_creating_services_service_decorator"
     },
@@ -9947,7 +10010,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 2,
       "norm_label": "inject() function (services)",
       "id": "references_creating_services_inject_fn"
     },
@@ -10064,7 +10127,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 2,
       "norm_label": "inject() function (di)",
       "id": "references_di_fundamentals_inject_fn"
     },
@@ -10077,7 +10140,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 36,
+      "community": 2,
       "norm_label": "service class pattern",
       "id": "references_di_fundamentals_service_class"
     },
@@ -10298,7 +10361,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 2,
+      "community": 35,
       "norm_label": "eager loading strategy",
       "id": "references_loading_strategies_eager"
     },
@@ -10311,7 +10374,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 2,
+      "community": 35,
       "norm_label": "lazy loading strategy (loadcomponent/loadchildren)",
       "id": "references_loading_strategies_lazy"
     },
@@ -10996,8 +11059,19 @@
       "source_location": "L6",
       "weight": 1.0,
       "source": "config_corsconfig",
-      "target": "bean",
+      "target": "backend_src_main_java_buralek_site_backend_application_config_corsconfig_java_bean",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "config_corsconfig",
+      "target": "bean"
     },
     {
       "relation": "contains",
@@ -11005,9 +11079,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfig",
-      "target": "config_corsconfig_corsconfig",
-      "confidence_score": 1.0
+      "target": "config_corsconfig_corsconfig"
     },
     {
       "relation": "imports",
@@ -11016,9 +11090,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfig",
-      "target": "corsfilter",
-      "confidence_score": 1.0
+      "target": "corsfilter"
     },
     {
       "relation": "imports",
@@ -11027,9 +11101,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfig",
-      "target": "filterregistrationbean",
-      "confidence_score": 1.0
+      "target": "filterregistrationbean"
     },
     {
       "relation": "method",
@@ -11037,9 +11111,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
       "source_location": "L38",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfig_corsconfig",
-      "target": "config_corsconfig_corsconfig_corsfilter",
-      "confidence_score": 1.0
+      "target": "config_corsconfig_corsconfig_corsfilter"
     },
     {
       "relation": "references",
@@ -11049,8 +11123,19 @@
       "weight": 1.0,
       "context": "attribute",
       "source": "config_corsconfig_corsconfig_corsfilter",
-      "target": "bean",
+      "target": "backend_src_main_java_buralek_site_backend_application_config_corsconfig_java_bean",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/application/config/CorsConfig.java",
+      "source_location": "L38",
+      "weight": 1.0,
+      "context": "attribute",
+      "confidence_score": 1.0,
+      "source": "config_corsconfig_corsconfig_corsfilter",
+      "target": "bean"
     },
     {
       "relation": "references",
@@ -11059,9 +11144,9 @@
       "source_location": "L38",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "config_corsconfig_corsconfig_corsfilter",
-      "target": "corsfilter",
-      "confidence_score": 1.0
+      "target": "corsfilter"
     },
     {
       "relation": "references",
@@ -11070,9 +11155,9 @@
       "source_location": "L38",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "config_corsconfig_corsconfig_corsfilter",
-      "target": "filterregistrationbean",
-      "confidence_score": 1.0
+      "target": "filterregistrationbean"
     },
     {
       "relation": "contains",
@@ -11091,9 +11176,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "backend_backendapplicationtests",
-      "target": "backend_src_test_java_buralek_site_backend_backendapplicationtests_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_backendapplicationtests_java_test"
     },
     {
       "relation": "imports",
@@ -11123,9 +11208,9 @@
       "source_location": "L9",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "backend_backendapplicationtests_backendapplicationtests_contextloads",
-      "target": "backend_src_test_java_buralek_site_backend_backendapplicationtests_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_backendapplicationtests_java_test"
     },
     {
       "relation": "references",
@@ -11142,12 +11227,98 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "backend_testcontainersconfiguration",
+      "target": "backend_src_test_java_buralek_site_backend_testcontainersconfiguration_java_bean",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "backend_testcontainersconfiguration",
+      "target": "backend_testcontainersconfiguration_testcontainersconfiguration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "backend_testcontainersconfiguration",
+      "target": "postgresqlcontainer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_testcontainersconfiguration",
+      "target": "serviceconnection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "backend_testcontainersconfiguration_testcontainersconfiguration",
+      "target": "backend_testcontainersconfiguration_testcontainersconfiguration_postgres",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "backend_testcontainersconfiguration_testcontainersconfiguration_postgres",
+      "target": "backend_src_test_java_buralek_site_backend_testcontainersconfiguration_java_bean",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "backend_testcontainersconfiguration_testcontainersconfiguration_postgres",
+      "target": "postgresqlcontainer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/TestcontainersConfiguration.java",
+      "source_location": "L13",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "backend_testcontainersconfiguration_testcontainersconfiguration_postgres",
+      "target": "serviceconnection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest",
-      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "contains",
@@ -11155,9 +11326,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest",
-      "target": "config_corsconfigtest_corsconfigtest",
-      "confidence_score": 1.0
+      "target": "config_corsconfigtest_corsconfigtest"
     },
     {
       "relation": "imports",
@@ -11166,9 +11337,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest",
-      "target": "displayname",
-      "confidence_score": 1.0
+      "target": "displayname"
     },
     {
       "relation": "method",
@@ -11176,9 +11347,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L37",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest",
-      "target": "config_corsconfigtest_corsconfigtest_corsfilter1",
-      "confidence_score": 1.0
+      "target": "config_corsconfigtest_corsconfigtest_corsfilter1"
     },
     {
       "relation": "method",
@@ -11186,9 +11357,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest",
-      "target": "config_corsconfigtest_corsconfigtest_corsfilter2",
-      "confidence_score": 1.0
+      "target": "config_corsconfigtest_corsconfigtest_corsfilter2"
     },
     {
       "relation": "method",
@@ -11196,9 +11367,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest",
-      "target": "config_corsconfigtest_corsconfigtest_corsfilter3",
-      "confidence_score": 1.0
+      "target": "config_corsconfigtest_corsconfigtest_corsfilter3"
     },
     {
       "relation": "method",
@@ -11206,9 +11377,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest",
-      "target": "config_corsconfigtest_corsconfigtest_corsproperties1",
-      "confidence_score": 1.0
+      "target": "config_corsconfigtest_corsconfigtest_corsproperties1"
     },
     {
       "relation": "method",
@@ -11216,9 +11387,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest",
-      "target": "config_corsconfigtest_corsconfigtest_corsproperties2",
-      "confidence_score": 1.0
+      "target": "config_corsconfigtest_corsconfigtest_corsproperties2"
     },
     {
       "relation": "references",
@@ -11227,9 +11398,9 @@
       "source_location": "L37",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsfilter1",
-      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -11238,9 +11409,9 @@
       "source_location": "L37",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsfilter1",
-      "target": "displayname",
-      "confidence_score": 1.0
+      "target": "displayname"
     },
     {
       "relation": "references",
@@ -11249,9 +11420,9 @@
       "source_location": "L48",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsfilter2",
-      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -11260,9 +11431,9 @@
       "source_location": "L58",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsfilter3",
-      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -11271,9 +11442,9 @@
       "source_location": "L67",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsproperties1",
-      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -11282,9 +11453,9 @@
       "source_location": "L80",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsproperties2",
-      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -11293,9 +11464,9 @@
       "source_location": "L48",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsfilter2",
-      "target": "displayname",
-      "confidence_score": 1.0
+      "target": "displayname"
     },
     {
       "relation": "references",
@@ -11304,9 +11475,9 @@
       "source_location": "L58",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsfilter3",
-      "target": "displayname",
-      "confidence_score": 1.0
+      "target": "displayname"
     },
     {
       "relation": "references",
@@ -11315,9 +11486,9 @@
       "source_location": "L67",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsproperties1",
-      "target": "displayname",
-      "confidence_score": 1.0
+      "target": "displayname"
     },
     {
       "relation": "references",
@@ -11326,9 +11497,9 @@
       "source_location": "L80",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsproperties2",
-      "target": "displayname",
-      "confidence_score": 1.0
+      "target": "displayname"
     },
     {
       "relation": "contains",
@@ -25788,5 +25959,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "a083656566f85f5df80a6eecc0ec99c907d61212"
+  "built_at_commit": "f9e26816c87c0a6de0eb8a2e6a76458234dca6b1"
 }
