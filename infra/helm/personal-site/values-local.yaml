@@ -10,8 +10,14 @@ ingress:
 
 # Resources: memory request = limit, so a pod is never OOM-killed for memory
 # the scheduler promised it; CPU is a request only, so nothing is throttled on
-# an otherwise idle laptop. Totals about 4 Gi, which leaves the k3s system pods
-# room in an 8 GB Rancher Desktop VM.
+# an otherwise idle laptop. Totals about 4.5 Gi, which leaves the k3s system
+# pods room in an 8 GB Rancher Desktop VM.
+#
+# The Go components (Prometheus, Loki, Alloy, Grafana) also get GOMEMLIMIT at
+# about 90% of their memory limit. Near it, Go's garbage collector works harder
+# — the process slows down instead of being OOM-killed, as long as its live
+# data fits. The remaining 10% is for what the Go heap doesn't count (stacks,
+# memory-mapped files). Change a limit and its GOMEMLIMIT together.
 
 # Built by `docker build` into dockerd, which is also the kubelet's image
 # store — no registry involved. The `localhost/` prefix keeps a missing image
@@ -45,6 +51,9 @@ prometheus:
     resources:
       requests: { memory: 1Gi, cpu: 100m }
       limits: { memory: 1Gi }
+    env:
+      - name: GOMEMLIMIT
+        value: 920MiB
   configmapReload:
     prometheus:
       resources:
@@ -56,30 +65,43 @@ loki:
     resources:
       requests: { memory: 768Mi, cpu: 100m }
       limits: { memory: 768Mi }
+    extraEnv:
+      - name: GOMEMLIMIT
+        value: 690MiB
 
-# 384Mi for the pod, split between Alloy and its config reloader.
+# 576Mi for the pod, split between Alloy and its config reloader. Alloy holds
+# a log tail per container and a scrape cache per target; the first install
+# used 331Mi for the pod, already over the 320Mi first given to Alloy alone.
 alloy:
   alloy:
     resources:
-      requests: { memory: 320Mi, cpu: 40m }
-      limits: { memory: 320Mi }
+      requests: { memory: 512Mi, cpu: 40m }
+      limits: { memory: 512Mi }
+    extraEnv:
+      - name: GOMEMLIMIT
+        value: 460MiB
   configReloader:
     resources:
       requests: { memory: 64Mi, cpu: 10m }
       limits: { memory: 64Mi }
 
-# 384Mi for the pod, split between Grafana and its dashboard sidecar.
+# 640Mi for the pod, split between Grafana and its dashboard sidecar. Both
+# were OOMKilled at smaller limits: Grafana needs 512 MB (its documented
+# minimum, and its first start runs the database migrations), and the sidecar,
+# a Python process watching ConfigMaps, needs more than 64Mi.
 grafana:
   grafana.ini:
     server:
       root_url: http://grafana.localhost
   resources:
-    requests: { memory: 320Mi, cpu: 40m }
-    limits: { memory: 320Mi }
+    requests: { memory: 512Mi, cpu: 40m }
+    limits: { memory: 512Mi }
+  env:
+    GOMEMLIMIT: 460MiB
   sidecar:
     resources:
-      requests: { memory: 64Mi, cpu: 10m }
-      limits: { memory: 64Mi }
+      requests: { memory: 128Mi, cpu: 10m }
+      limits: { memory: 128Mi }
 
 kube-state-metrics:
   resources:

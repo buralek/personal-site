@@ -7,9 +7,10 @@ WORKDIR /app
 
 # The image bundles an older npm, and Node no longer ships Corepack to enforce
 # `packageManager` — so install the npm it names, read from package.json rather
-# than spelled a second time here.
+# than spelled a second time here. The field is already an install spec
+# (`npm@12.0.2`), so it's passed whole.
 COPY package.json package-lock.json ./
-RUN npm install -g "$(node -p "require('./package.json').packageManager.split('@')[1]")"
+RUN npm install -g "$(node -p "require('./package.json').packageManager")"
 
 # Dependencies first, so a source-only change reuses this layer.
 RUN --mount=type=cache,target=/root/.npm npm ci

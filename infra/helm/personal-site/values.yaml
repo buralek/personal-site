@@ -249,6 +249,16 @@ grafana:
   persistence:
     enabled: true
     size: 1Gi
+  # Grafana's first start runs its database migrations, which took minutes on
+  # a 2-CPU VM — long enough for the liveness probe to restart it mid-way.
+  # Liveness doesn't begin until this succeeds, so a slow start means waiting
+  # (up to 5 minutes) instead of a restart.
+  startupProbe:
+    httpGet:
+      path: /api/health
+      port: grafana
+    periodSeconds: 10
+    failureThreshold: 30
   # The sidecar only reads ConfigMaps in this namespace, so a Role is enough;
   # KSM's ClusterRole stays the release's one cluster-wide permission.
   rbac:

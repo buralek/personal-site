@@ -51,18 +51,44 @@ loki.source.kubernetes "pods" {
 loki.process "pods" {
   forward_to = [loki.write.loki.receiver]
 
-  // The backend logs ECS JSON. Only the level becomes a label. Both the
-  // nested ({"log":{"level":…}}) and the flat ({"log.level":…}) shapes of the
-  // field are accepted.
+  // The backend logs ECS JSON — exact fields, and a stack trace kept in one
+  // record — but stored as-is it reads as a JSON tree in every Grafana view.
+  // So the JSON is taken apart here: the stored line becomes the message (plus
+  // the stack trace, when there is one), the level becomes a label, and
+  // logger and thread become structured metadata — shown under the entry's
+  // fields and still filterable. The rest (ecs.version, process.pid,
+  // service.*) is dropped; `app` already says which service it is.
+  //
+  // Only lines starting with `{`: anything else the JVM prints (a crash before
+  // logging starts) is kept untouched rather than rewritten to an empty line.
   stage.match {
-    selector = "{app=\"backend\"}"
+    selector = "{app=\"backend\"} |~ \"^[{]\""
 
     stage.json {
-      expressions = { level = "log.level || \"log.level\"" }
+      expressions = {
+        level       = "log.level",
+        logger      = "log.logger",
+        thread      = "process.thread.name",
+        message     = "message",
+        stack_trace = "error.stack_trace",
+      }
     }
 
     stage.labels {
       values = { level = "" }
+    }
+
+    stage.structured_metadata {
+      values = { logger = "", thread = "" }
+    }
+
+    stage.template {
+      source   = "line"
+      template = "{{ .message }}{{ if .stack_trace }}\n{{ .stack_trace }}{{ end }}"
+    }
+
+    stage.output {
+      source = "line"
     }
   }
 }
