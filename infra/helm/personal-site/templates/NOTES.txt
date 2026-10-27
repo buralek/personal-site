@@ -1,0 +1,30 @@
+personal-site is installed in namespace {{ .Release.Namespace }} (revision {{ .Release.Revision }}).
+
+Open:
+  Site     {{ .Values.origins.site }}
+  API      {{ .Values.origins.api }}
+{{- if .Values.grafana.enabled }}
+  Grafana  http://{{ .Values.ingress.grafanaHost }}  (Dashboards → Personal site → Lifecheck)
+{{- end }}
+
+Safari doesn't resolve *.localhost on its own; it needs the /etc/hosts lines
+from infra/README.md. Chrome, Firefox and curl need nothing.
+
+Check the running release:
+  helm test {{ .Release.Name }} -n {{ .Release.Namespace }}
+  kubectl -n {{ .Release.Namespace }} get pods
+
+No ingress for these — reach them with a port-forward when debugging:
+{{- if .Values.prometheus.enabled }}
+  Prometheus  kubectl -n {{ .Release.Namespace }} port-forward svc/prometheus 9090           → http://localhost:9090
+{{- end }}
+{{- if .Values.loki.enabled }}
+  Loki        kubectl -n {{ .Release.Namespace }} port-forward svc/loki 3100                 → http://localhost:3100/ready
+{{- end }}
+{{- if .Values.alloy.enabled }}
+  Alloy       kubectl -n {{ .Release.Namespace }} port-forward svc/alloy 12345               → http://localhost:12345
+{{- end }}
+  Actuator    kubectl -n {{ .Release.Namespace }} port-forward svc/backend 8081              → http://localhost:8081/actuator/health
+{{- if .Values.postgres.enabled }}
+  Postgres    kubectl -n {{ .Release.Namespace }} port-forward svc/postgres 5432             → psql -h localhost -U {{ .Values.postgres.appUser }} {{ .Values.postgres.database }}
+{{- end }}

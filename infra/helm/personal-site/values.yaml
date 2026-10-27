@@ -9,6 +9,13 @@ origins:
   # The API's origin, written into the FE's config.json. Set by the env file.
   api: null
 
+ingress:
+  # k3s's bundled controller. A prod values file names its own.
+  className: traefik
+  # The site and API hosts come from `origins`; Grafana has no origin of its
+  # own, so its host is set here. Set by the env file.
+  grafanaHost: null
+
 backend:
   image:
     # Set by the env file.

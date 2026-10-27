@@ -5,6 +5,14 @@ origins:
   site: http://buralek.localhost
   api: http://api.buralek.localhost
 
+ingress:
+  grafanaHost: grafana.localhost
+
+# Resources: memory request = limit, so a pod is never OOM-killed for memory
+# the scheduler promised it; CPU is a request only, so nothing is throttled on
+# an otherwise idle laptop. Totals about 4 Gi, which leaves the k3s system pods
+# room in an 8 GB Rancher Desktop VM.
+
 # Built by `docker build` into dockerd, which is also the kubelet's image
 # store — no registry involved. The `localhost/` prefix keeps a missing image
 # from ever resolving to Docker Hub.
@@ -12,8 +20,68 @@ backend:
   image:
     repository: localhost/personal-site/backend
     tag: local
+  # The JVM sizes its heap from this limit (-XX:MaxRAMPercentage=75).
+  resources:
+    requests: { memory: 768Mi, cpu: 250m }
+    limits: { memory: 768Mi }
 
 frontend:
   image:
     repository: localhost/personal-site/frontend
     tag: local
+  resources:
+    requests: { memory: 64Mi, cpu: 10m }
+    limits: { memory: 64Mi }
+
+postgres:
+  resources:
+    requests: { memory: 512Mi, cpu: 100m }
+    limits: { memory: 512Mi }
+
+# Dependency charts take resources under their own keys.
+
+prometheus:
+  server:
+    resources:
+      requests: { memory: 1Gi, cpu: 100m }
+      limits: { memory: 1Gi }
+  configmapReload:
+    prometheus:
+      resources:
+        requests: { memory: 32Mi, cpu: 5m }
+        limits: { memory: 32Mi }
+
+loki:
+  singleBinary:
+    resources:
+      requests: { memory: 768Mi, cpu: 100m }
+      limits: { memory: 768Mi }
+
+# 384Mi for the pod, split between Alloy and its config reloader.
+alloy:
+  alloy:
+    resources:
+      requests: { memory: 320Mi, cpu: 40m }
+      limits: { memory: 320Mi }
+  configReloader:
+    resources:
+      requests: { memory: 64Mi, cpu: 10m }
+      limits: { memory: 64Mi }
+
+# 384Mi for the pod, split between Grafana and its dashboard sidecar.
+grafana:
+  grafana.ini:
+    server:
+      root_url: http://grafana.localhost
+  resources:
+    requests: { memory: 320Mi, cpu: 40m }
+    limits: { memory: 320Mi }
+  sidecar:
+    resources:
+      requests: { memory: 64Mi, cpu: 10m }
+      limits: { memory: 64Mi }
+
+kube-state-metrics:
+  resources:
+    requests: { memory: 128Mi, cpu: 10m }
+    limits: { memory: 128Mi }
