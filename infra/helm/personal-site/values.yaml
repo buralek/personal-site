@@ -1,0 +1,50 @@
+# Shared defaults: what every environment has in common. Keys set to `null`
+# here can only be known by an environment — values-<env>.yaml must set them,
+# and the templates read them with `required`, so rendering without one fails
+# naming the missing key instead of producing empty strings.
+
+origins:
+  # The FE's origin, allowed by the backend's CORS. Set by the env file.
+  site: null
+  # The API's origin, written into the FE's config.json. Set by the env file.
+  api: null
+
+backend:
+  image:
+    # Set by the env file.
+    repository: null
+    tag: null
+    # The local image ID, passed with --set on every upgrade. A rebuilt image
+    # keeps its tag, so this annotation is what makes Helm roll the pod.
+    id: ""
+  ports:
+    http: 8080
+    management: 8081
+  resources: {}
+
+frontend:
+  image:
+    # Set by the env file.
+    repository: null
+    tag: null
+    # See backend.image.id.
+    id: ""
+  port: 80
+  resources: {}
+
+postgres:
+  # Off where the database is managed outside the cluster.
+  enabled: true
+  # Same tag as the backend's Testcontainers tests, so both run one engine.
+  image: postgres:18.6-alpine
+  database: personal_site
+  # Owns the database; the backend and Flyway connect as this role.
+  appUser: personal_site
+  # Read-only, for Grafana's datasource.
+  readerUser: grafana_reader
+  storage: 2Gi
+  resources: {}
+
+# Passwords. Only the gitignored values-<env>.secrets.yaml provides this block;
+# see values-local.secrets.yaml.example for its shape.
+secrets: {}

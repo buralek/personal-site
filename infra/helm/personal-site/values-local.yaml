@@ -1,0 +1,19 @@
+# The local k3s cluster in Rancher Desktop. Layered over values.yaml; passwords
+# come from the gitignored values-local.secrets.yaml, passed as a second -f.
+
+origins:
+  site: http://buralek.localhost
+  api: http://api.buralek.localhost
+
+# Built by `docker build` into dockerd, which is also the kubelet's image
+# store — no registry involved. The `localhost/` prefix keeps a missing image
+# from ever resolving to Docker Hub.
+backend:
+  image:
+    repository: localhost/personal-site/backend
+    tag: local
+
+frontend:
+  image:
+    repository: localhost/personal-site/frontend
+    tag: local

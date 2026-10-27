@@ -1,16 +1,16 @@
 # Graph Report - personal-site  (2026-10-27)
 
 ## Corpus Check
-- 190 files · ~98,303 words
+- 191 files · ~99,808 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1133 nodes · 1536 edges · 82 communities (66 shown, 16 thin omitted)
+- 1135 nodes · 1537 edges · 80 communities (63 shown, 17 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 42 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `021f4679`
+- Built from commit: `ff40723d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -83,13 +83,11 @@
 - [[_COMMUNITY_Community 69|Community 69]]
 - [[_COMMUNITY_Community 70|Community 70]]
 - [[_COMMUNITY_Community 71|Community 71]]
-- [[_COMMUNITY_Community 72|Community 72]]
 - [[_COMMUNITY_Community 73|Community 73]]
 - [[_COMMUNITY_Community 74|Community 74]]
 - [[_COMMUNITY_Community 75|Community 75]]
 - [[_COMMUNITY_Community 77|Community 77]]
 - [[_COMMUNITY_Community 78|Community 78]]
-- [[_COMMUNITY_Community 79|Community 79]]
 - [[_COMMUNITY_Community 80|Community 80]]
 - [[_COMMUNITY_Community 81|Community 81]]
 
@@ -114,8 +112,8 @@
   .claude/skills/graphify/references/hooks.md → CLAUDE.md
 - `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
   frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
-- `BuildingPlacement` --references--> `BuildingId`  [EXTRACTED]
-  frontend/src/app/domains/station/features/home/home-buildings.ts → frontend/src/app/domains/station/core/components/building/buildings-catalog.ts
+- `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
+  frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
 
 ## Import Cycles
 - None detected.
@@ -134,11 +132,11 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (82 total, 16 thin omitted)
+## Communities (80 total, 17 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.12
-Nodes (19): Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, PageHead, HostWithEmphasis, HostWithoutEmphasis (+11 more)
+Cohesion: 0.06
+Nodes (37): ChannelPatch, respondWith(), ContactsApiService, Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home (+29 more)
 
 ### Community 1 - "Angular Build Configuration"
 Cohesion: 0.04
@@ -154,7 +152,7 @@ Nodes (38): dependencies, @angular/cdk, @angular/common, @angular/compiler, @ang
 
 ### Community 4 - "Angular App Bootstrap"
 Cohesion: 0.06
-Nodes (42): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BuildingId (+34 more)
+Nodes (43): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BuildingId (+35 more)
 
 ### Community 5 - "Angular Components & Services"
 Cohesion: 0.06
@@ -297,8 +295,8 @@ Cohesion: 0.33
 Nodes (5): angular, { defineConfig }, eslint, prettierConfig, tseslint
 
 ### Community 55 - "Community 55"
-Cohesion: 0.11
-Nodes (14): App, routes, appConfig, routes (Angular Router), App Component Tests, Angular Standalone Component with Signals, Footer, Angular Workspace Config (+6 more)
+Cohesion: 0.07
+Nodes (22): App, routes, appConfig, routes (Angular Router), App Component Tests, BackendApplication, BackendApplicationTests, Test (+14 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.33
@@ -315,10 +313,6 @@ Nodes (18): Composition root, `core/data-access/` mirrors the backend's URLs, `c
 ### Community 62 - "Community 62"
 Cohesion: 0.12
 Nodes (18): Component Styling, Defining Styles, External Styles, `:host`, `:host-context()`, :host CSS Selector, `::ng-deep`, Special Selectors (+10 more)
-
-### Community 63 - "Community 63"
-Cohesion: 0.16
-Nodes (9): TransmissionRequest, ComposerState, LIST, field(), refuses(), sendButton(), type(), TransmissionComposer (+1 more)
 
 ### Community 64 - "Community 64"
 Cohesion: 0.22
@@ -352,17 +346,13 @@ Nodes (7): Angular Signals Overview, Async Operations in Reactive Contexts, Comp
 Cohesion: 0.50
 Nodes (4): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task
 
-### Community 72 - "Community 72"
-Cohesion: 0.20
-Nodes (8): BackendApplication, BackendApplicationTests, Test, Test, CorsConfigTest, DisplayName, String, Test
-
 ### Community 73 - "Community 73"
 Cohesion: 0.25
 Nodes (6): Angular Router Navigation Events, Common Router Events (Chronological), Common Use Cases, Debugging, Router Lifecycle and Events, Subscribing to Events
 
 ### Community 74 - "Community 74"
-Cohesion: 0.15
-Nodes (14): HobbiesApiService, Hobbies, respondWith(), HOBBY_SKIES, HobbySkyArt, HobbySkyId, HobbiesSky, HobbiesResponseDto (+6 more)
+Cohesion: 0.11
+Nodes (19): HobbiesApiService, Hobbies, respondWith(), HOBBY_SKIES, HobbySkyArt, HobbySkyId, HobbiesSky, HobbiesResponseDto (+11 more)
 
 ### Community 75 - "Community 75"
 Cohesion: 0.33
@@ -370,34 +360,30 @@ Nodes (6): Applying Guards, Creating a Guard, Return Values, Route Guards, Secur
 
 ### Community 77 - "Community 77"
 Cohesion: 0.13
-Nodes (16): appConfig, APP_CONFIG, AppConfig, injectApiUrl(), loadAppConfig(), mockContactsInterceptor(), MOCK_CONTACTS, mockControlPanelsInterceptor() (+8 more)
-
-### Community 79 - "Community 79"
-Cohesion: 0.15
-Nodes (14): ChannelPatch, respondWith(), ContactsApiService, Contact, ContactsResponse, ContactState, NearbyStations, respondWith() (+6 more)
+Nodes (15): appConfig, APP_CONFIG, AppConfig, injectApiUrl(), loadAppConfig(), mockContactsInterceptor(), MOCK_CONTACTS, mockControlPanelsInterceptor() (+7 more)
 
 ### Community 80 - "Community 80"
 Cohesion: 0.10
 Nodes (19): Advanced Service Patterns, Creating a Service, Creating and Using Services, inject() Function (Services), Injecting a Service, Injecting into a Component, Injecting into Another Service, @Service Decorator (+11 more)
 
 ## Knowledge Gaps
-- **531 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+526 more)
+- **532 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+527 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **16 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **17 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `ng generate Command` connect `Angular Components & Services` to `Community 80`, `Angular CLI Commands`?**
-  _High betweenness centrality (0.022) - this node is a cross-community bridge._
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **Why does `@Service Decorator` connect `Community 80` to `Angular Components & Services`?**
-  _High betweenness centrality (0.016) - this node is a cross-community bridge._
+  _High betweenness centrality (0.014) - this node is a cross-community bridge._
 - **Why does `inject() Function (DI)` connect `Community 80` to `Angular Routing & Resolvers`?**
-  _High betweenness centrality (0.013) - this node is a cross-community bridge._
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _536 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _537 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.11942959001782531 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06164383561643835 - nodes in this community are weakly interconnected._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
   _Cohesion score 0.04343971631205674 - nodes in this community are weakly interconnected._
 - **Should `Angular Routing & Resolvers` be split into smaller, more focused modules?**

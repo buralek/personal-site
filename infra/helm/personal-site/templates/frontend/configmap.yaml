@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+data:
+  # Mounted over the image's dev copy. Built with toJson rather than spliced
+  # into a JSON string, so the value is always escaped correctly.
+  config.json: {{ dict "apiBaseUrl" (required "origins.api is required" .Values.origins.api) | toJson | quote }}

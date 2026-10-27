@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend
+  labels:
+    {{- include "personal-site.componentLabels" (dict "root" $ "component" "backend") | nindent 4 }}
+spec:
+  selector:
+    {{- include "personal-site.selectorLabels" (dict "root" $ "component" "backend") | nindent 4 }}
+  ports:
+    - name: http
+      port: {{ .Values.backend.ports.http }}
+      targetPort: http
+    # Actuator only; never routed by the ingress.
+    - name: management
+      port: {{ .Values.backend.ports.management }}
+      targetPort: management

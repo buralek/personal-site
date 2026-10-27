@@ -1,0 +1,78 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+  labels:
+    {{- include "personal-site.componentLabels" (dict "root" $ "component" "backend") | nindent 4 }}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      {{- include "personal-site.selectorLabels" (dict "root" $ "component" "backend") | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "personal-site.componentLabels" (dict "root" $ "component" "backend") | nindent 8 }}
+      annotations:
+        # A rebuilt image keeps its tag; a changed ID is what rolls the pod.
+        personal-site/image-id: {{ .Values.backend.image.id | quote }}
+        checksum/site-origins: {{ include (print $.Template.BasePath "/site-origins.yaml") . | sha256sum }}
+        prometheus.io/scrape: "true"
+        prometheus.io/port: {{ .Values.backend.ports.management | quote }}
+        prometheus.io/path: /actuator/prometheus
+    spec:
+      {{- if .Values.postgres.enabled }}
+      # Without this, a fresh install crash-loops the backend until Postgres
+      # is up, and those restarts would read as failures on the dashboard.
+      initContainers:
+        - name: wait-for-postgres
+          image: {{ .Values.postgres.image }}
+          command: ["sh", "-c", "until pg_isready -h postgres -p 5432; do sleep 2; done"]
+      {{- end }}
+      containers:
+        - name: backend
+          # No imagePullPolicy: with a non-`latest` tag the default is
+          # IfNotPresent, which uses the locally built image.
+          image: {{ include "personal-site.imageRef" (dict "image" .Values.backend.image "component" "backend") }}
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 10001
+          ports:
+            - name: http
+              containerPort: {{ .Values.backend.ports.http }}
+            - name: management
+              containerPort: {{ .Values.backend.ports.management }}
+          env:
+            - name: SPRING_PROFILES_ACTIVE
+              value: k8s
+            - name: DB_URL
+              value: {{ printf "jdbc:postgresql://postgres:5432/%s" .Values.postgres.database | quote }}
+            - name: DB_USERNAME
+              value: {{ .Values.postgres.appUser | quote }}
+            - name: DB_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: postgres-credentials
+                  key: app-password
+            - name: SITE_CORS_ALLOWED_ORIGINS
+              valueFrom:
+                configMapKeyRef:
+                  name: site-origins
+                  key: SITE_ORIGIN
+          # Covers JVM start, so liveness never kills a backend still booting.
+          startupProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: management
+            periodSeconds: 2
+            failureThreshold: 30
+          livenessProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: management
+          readinessProbe:
+            httpGet:
+              path: /actuator/health/readiness
+              port: management
+          resources:
+            {{- toYaml .Values.backend.resources | nindent 12 }}

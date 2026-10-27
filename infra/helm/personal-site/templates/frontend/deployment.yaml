@@ -1,0 +1,49 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+  labels:
+    {{- include "personal-site.componentLabels" (dict "root" $ "component" "frontend") | nindent 4 }}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      {{- include "personal-site.selectorLabels" (dict "root" $ "component" "frontend") | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "personal-site.componentLabels" (dict "root" $ "component" "frontend") | nindent 8 }}
+      annotations:
+        # A rebuilt image keeps its tag; a changed ID is what rolls the pod.
+        personal-site/image-id: {{ .Values.frontend.image.id | quote }}
+        # Required, not just tidy: a subPath mount never sees ConfigMap
+        # changes in a running pod, so only a roll applies a new API host.
+        checksum/frontend-config: {{ include (print $.Template.BasePath "/frontend/configmap.yaml") . | sha256sum }}
+    spec:
+      containers:
+        - name: frontend
+          # No imagePullPolicy — see the backend Deployment.
+          image: {{ include "personal-site.imageRef" (dict "image" .Values.frontend.image "component" "frontend") }}
+          ports:
+            - name: http
+              containerPort: {{ .Values.frontend.port }}
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+          resources:
+            {{- toYaml .Values.frontend.resources | nindent 12 }}
+          volumeMounts:
+            # The one file, over the image's dev copy from public/.
+            - name: config
+              mountPath: /usr/share/nginx/html/config.json
+              subPath: config.json
+              readOnly: true
+      volumes:
+        - name: config
+          configMap:
+            name: frontend-config

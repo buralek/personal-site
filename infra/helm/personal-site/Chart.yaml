@@ -1,0 +1,6 @@
+apiVersion: v2
+name: personal-site
+description: The personal site — FE, backend, PostgreSQL — as one release.
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
