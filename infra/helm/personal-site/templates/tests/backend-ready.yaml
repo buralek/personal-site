@@ -1,0 +1,27 @@
+{{- /*
+Every test pod: `helm test` runs it, `before-hook-creation` keeps the last
+run's pod for `kubectl logs` until the next run replaces it, and `sh -e` fails
+the pod on the first failing check. Each check echoes itself first, so the log
+reads as a checklist.
+*/ -}}
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-backend-ready
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+  annotations:
+    helm.sh/hook: test
+    helm.sh/hook-delete-policy: before-hook-creation
+spec:
+  restartPolicy: Never
+  containers:
+    - name: test
+      image: {{ .Values.tests.image }}
+      command:
+        - sh
+        - -ec
+        - |
+          echo "backend readiness is UP (includes the database)"
+          curl -fsS http://backend:{{ .Values.backend.ports.management }}/actuator/health/readiness | grep -q '"status":"UP"'
+          echo "ok"

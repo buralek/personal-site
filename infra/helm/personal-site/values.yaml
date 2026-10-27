@@ -52,6 +52,11 @@ postgres:
   storage: 2Gi
   resources: {}
 
+# `helm test` pods (templates/tests/): curl against the Services from inside
+# the cluster, so they check the wiring without ingress or host DNS.
+tests:
+  image: curlimages/curl:8.23.0
+
 # Passwords. Only the gitignored values-<env>.secrets.yaml provides this block;
 # see values-local.secrets.yaml.example for its shape.
 secrets: {}

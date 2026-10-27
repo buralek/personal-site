@@ -1,0 +1,30 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-frontend-config
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+  annotations:
+    helm.sh/hook: test
+    helm.sh/hook-delete-policy: before-hook-creation
+spec:
+  restartPolicy: Never
+  containers:
+    - name: test
+      image: {{ .Values.tests.image }}
+      env:
+        # Built the same way as the frontend-config ConfigMap, so the two can
+        # only differ if the mount is broken.
+        - name: EXPECTED
+          value: {{ dict "apiBaseUrl" (required "origins.api is required" .Values.origins.api) | toJson | quote }}
+      command:
+        - sh
+        - -ec
+        - |
+          echo "frontend serves the mounted config.json: $EXPECTED"
+          actual=$(curl -fsS http://frontend:{{ .Values.frontend.port }}/config.json)
+          if [ "$actual" != "$EXPECTED" ]; then
+            echo "got: $actual"
+            exit 1
+          fi
+          echo "ok"
