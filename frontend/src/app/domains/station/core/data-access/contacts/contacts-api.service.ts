@@ -1,11 +1,11 @@
 import { httpResource } from '@angular/common/http';
 import { computed, Service } from '@angular/core';
 
-import { API_BASE } from '@app/core/config/api';
+import { injectApiUrl } from '@app/core/config/app-config';
 import { Contact, ContactsResponse } from './model/contact.model';
 
-/** Single place the route is spelled, so the mock responder can't drift from it. */
-export const CONTACTS_URL = `${API_BASE}/contacts`;
+/** Single place the path is spelled, so the mock responder can't drift from it. */
+export const CONTACTS_PATH = '/contacts';
 
 /**
  * The station's contact channels, fetched rather than hardcoded: an address is
@@ -20,6 +20,8 @@ export const CONTACTS_URL = `${API_BASE}/contacts`;
  */
 @Service()
 export class ContactsApiService {
+  private readonly url = injectApiUrl(CONTACTS_PATH);
+
   /**
    * `defaultValue` so consumers can iterate in every state — while loading and
    * after a failure the list is simply empty, and the card's frame never has
@@ -28,7 +30,7 @@ export class ContactsApiService {
    * Public because the error state belongs to the consumer: the card decides
    * what a failed fetch looks like, and reads `error()` here to know.
    */
-  readonly resource = httpResource<ContactsResponse>(() => CONTACTS_URL, {
+  readonly resource = httpResource<ContactsResponse>(() => this.url, {
     defaultValue: { contacts: [] },
   });
 

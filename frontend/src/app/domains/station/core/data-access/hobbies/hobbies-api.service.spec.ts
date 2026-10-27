@@ -3,7 +3,8 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { ApplicationRef } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 
-import { HOBBIES_URL, HobbiesApiService } from './hobbies-api.service';
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
+import { HOBBIES_PATH, HobbiesApiService } from './hobbies-api.service';
 import { HobbiesResponseDto, HobbyDto } from './model/hobby.dto';
 
 /**
@@ -37,7 +38,7 @@ describe('HobbiesApiService', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     });
 
     service = TestBed.inject(HobbiesApiService);
@@ -54,19 +55,19 @@ describe('HobbiesApiService', () => {
   });
 
   it('requests the hobbies resource at its absolute URL', () => {
-    const request = httpMock.expectOne(HOBBIES_URL);
+    const request = httpMock.expectOne(testApiUrl(HOBBIES_PATH));
 
     expect(request.request.method).toBe('GET');
   });
 
   it('exposes an empty list before the response lands', () => {
-    httpMock.expectOne(HOBBIES_URL);
+    httpMock.expectOne(testApiUrl(HOBBIES_PATH));
 
     expect(service.hobbies()).toEqual([]);
   });
 
   it('unwraps the envelope so consumers see a plain array', async () => {
-    httpMock.expectOne(HOBBIES_URL).flush(PAYLOAD);
+    httpMock.expectOne(testApiUrl(HOBBIES_PATH)).flush(PAYLOAD);
     await appRef.whenStable();
 
     expect(service.hobbies()).toEqual(PAYLOAD.hobbies);
@@ -75,7 +76,7 @@ describe('HobbiesApiService', () => {
   it('drops a hobby naming a sky the catalog cannot draw, keeping the rest', async () => {
     // Dropping the row, not the response: one unknown sky costs that one
     // chart, never the whole atlas.
-    httpMock.expectOne(HOBBIES_URL).flush({
+    httpMock.expectOne(testApiUrl(HOBBIES_PATH)).flush({
       hobbies: [dto({ id: 'no-such-sky' }), ...PAYLOAD.hobbies],
     } satisfies HobbiesResponseDto);
     await appRef.whenStable();
@@ -86,7 +87,7 @@ describe('HobbiesApiService', () => {
 
   it('reports the failure and keeps the list empty when the endpoint is down', async () => {
     httpMock
-      .expectOne(HOBBIES_URL)
+      .expectOne(testApiUrl(HOBBIES_PATH))
       .flush('down', { status: 500, statusText: 'Internal Server Error' });
     await appRef.whenStable();
 

@@ -3,8 +3,9 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { ApplicationRef } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
 import { ProjectDto, ProjectsResponseDto } from './model/project.dto';
-import { PROJECTS_URL, ProjectsApiService } from './projects-api.service';
+import { PROJECTS_PATH, ProjectsApiService } from './projects-api.service';
 
 /**
  * One dossier's worth of wire filler, so each case states only what it varies.
@@ -59,7 +60,7 @@ describe('ProjectsApiService', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     });
 
     service = TestBed.inject(ProjectsApiService);
@@ -77,19 +78,19 @@ describe('ProjectsApiService', () => {
 
   it('requests the projects resource at its absolute URL', () => {
     // The constant, never a retyped literal — the assertion follows the host.
-    const request = httpMock.expectOne(PROJECTS_URL);
+    const request = httpMock.expectOne(testApiUrl(PROJECTS_PATH));
 
     expect(request.request.method).toBe('GET');
   });
 
   it('exposes an empty list before the response lands', () => {
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
 
     expect(service.projects()).toEqual([]);
   });
 
   it('unwraps the envelope so consumers see a plain array', async () => {
-    httpMock.expectOne(PROJECTS_URL).flush(PAYLOAD);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH)).flush(PAYLOAD);
     await appRef.whenStable();
 
     expect(service.projects()).toEqual(PAYLOAD.projects);
@@ -99,7 +100,7 @@ describe('ProjectsApiService', () => {
     // The reason the wire type and the app's type are not the same type. A
     // response is an unchecked cast, so this row satisfies `ProjectDto`
     // perfectly and would have drawn nothing at all downstream.
-    httpMock.expectOne(PROJECTS_URL).flush({
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH)).flush({
       projects: [
         dto({ url: 'tide-gauge', building_id: 'signal-relay-tower' }),
         dto({ url: 'ghost', building_id: 'no-such-building' }),
@@ -113,7 +114,7 @@ describe('ProjectsApiService', () => {
   it('keeps the rest of the payload when one facility is dropped', async () => {
     // Dropping the row, not the response: one unknown building costs that one
     // facility, never the whole colony.
-    httpMock.expectOne(PROJECTS_URL).flush({
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH)).flush({
       projects: [dto({ building_id: 'no-such-building' }), ...PAYLOAD.projects],
     } satisfies ProjectsResponseDto);
     await appRef.whenStable();
@@ -123,7 +124,7 @@ describe('ProjectsApiService', () => {
   });
 
   it('exposes an empty list when every facility is undrawable', async () => {
-    httpMock.expectOne(PROJECTS_URL).flush({
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH)).flush({
       projects: [dto({ building_id: 'no-such-building' })],
     } satisfies ProjectsResponseDto);
     await appRef.whenStable();
@@ -133,7 +134,7 @@ describe('ProjectsApiService', () => {
 
   it('reports the failure and keeps the list empty when the endpoint is down', async () => {
     httpMock
-      .expectOne(PROJECTS_URL)
+      .expectOne(testApiUrl(PROJECTS_PATH))
       .flush('down', { status: 500, statusText: 'Internal Server Error' });
     await appRef.whenStable();
 

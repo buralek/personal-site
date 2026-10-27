@@ -17,8 +17,9 @@ structure from them:
 
 - **Backend** — controller mappings and path segments, query parameters,
   request/response DTO property names, status codes, error payloads.
-- **Frontend** — the URL constant exported from each
-  `core/data-access/<resource>/<resource>-api.service.ts`, the response model
+- **Frontend** — the path constant exported from each
+  `core/data-access/<resource>/<resource>-api.service.ts` (joined to the host
+  from `APP_CONFIG`), the response model
   interfaces that mirror the payload field-for-field, and the data-access
   folder names, which *are* the URL segment per
   [project-structure.md](../../frontend/.claude/rules/project-structure.md).
@@ -97,8 +98,9 @@ need when the first project backend ships on its own.
 
 Because the API host is absolute, the frontend cannot reach it through a dev
 proxy: proxying `/hobbies` from `ng serve` would recreate the collision the
-separate host exists to prevent. Dev calls the same absolute URLs and the
-backend allows the `ng serve` origin via CORS.
+separate host exists to prevent. Dev calls the same absolute URLs, with the
+host read from `frontend/public/config.json`, and the backend allows the
+`ng serve` origin via CORS.
 
 ## No project-level adaptations have been adopted
 

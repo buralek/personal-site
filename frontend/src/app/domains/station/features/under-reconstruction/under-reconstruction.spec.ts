@@ -4,11 +4,12 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter, withComponentInputBinding } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
 import {
   ProjectDto,
   ProjectsResponseDto,
 } from '@station/core/data-access/projects/model/project.dto';
-import { PROJECTS_URL } from '@station/core/data-access/projects/projects-api.service';
+import { PROJECTS_PATH } from '@station/core/data-access/projects/projects-api.service';
 import { UnderReconstruction } from './under-reconstruction';
 
 /** One served facility, so each case states only what it varies. */
@@ -48,7 +49,7 @@ describe('UnderReconstruction', () => {
 
   /** Answers the page's one request, then waits for the render it triggers. */
   async function respondWith(projects: ProjectDto[]): Promise<void> {
-    httpMock.expectOne(PROJECTS_URL).flush({ projects } satisfies ProjectsResponseDto);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH)).flush({ projects } satisfies ProjectsResponseDto);
     await harness.fixture.whenStable();
   }
 
@@ -63,6 +64,7 @@ describe('UnderReconstruction', () => {
           [{ path: 'projects/:slug', component: UnderReconstruction }],
           withComponentInputBinding(),
         ),
+        provideTestAppConfig(),
         provideHttpClient(),
         provideHttpClientTesting(),
       ],
@@ -109,7 +111,7 @@ describe('UnderReconstruction', () => {
     // is indistinguishable from an unmatched one until the answer lands — and
     // the page must not print a heading it is about to take back.
     await visit('personal-site');
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
 
     expect(text('.kicker')).toContain('THE FACILITIES · MARS SURFACE');
     expect(text('.notice')).toContain('THIS FACILITY');

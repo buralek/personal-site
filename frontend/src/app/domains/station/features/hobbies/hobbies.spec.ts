@@ -2,7 +2,8 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { HOBBIES_URL } from '@station/core/data-access/hobbies/hobbies-api.service';
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
+import { HOBBIES_PATH } from '@station/core/data-access/hobbies/hobbies-api.service';
 import { HobbiesResponseDto, HobbyDto } from '@station/core/data-access/hobbies/model/hobby.dto';
 import { Hobbies } from './hobbies';
 
@@ -40,7 +41,7 @@ describe('Hobbies', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [Hobbies],
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
 
     httpMock = TestBed.inject(HttpTestingController);
@@ -55,7 +56,7 @@ describe('Hobbies', () => {
 
   /** Answers the page's one request, then waits for the render it triggers. */
   async function respondWith(hobbies: HobbyDto[]): Promise<void> {
-    httpMock.expectOne(HOBBIES_URL).flush({ hobbies } satisfies HobbiesResponseDto);
+    httpMock.expectOne(testApiUrl(HOBBIES_PATH)).flush({ hobbies } satisfies HobbiesResponseDto);
     await fixture.whenStable();
   }
 
@@ -73,7 +74,7 @@ describe('Hobbies', () => {
   }
 
   it('opens with the star atlas head', () => {
-    httpMock.expectOne(HOBBIES_URL);
+    httpMock.expectOne(testApiUrl(HOBBIES_PATH));
 
     expect(text('.kicker')).toBe('SECTION 03 · EXHIBIT C · THE STAR ATLAS');
     expect(text('h1')).toContain('HOBBIES');
@@ -131,7 +132,7 @@ describe('Hobbies', () => {
   });
 
   it('carries the observatory strip with nothing on its right', () => {
-    httpMock.expectOne(HOBBIES_URL);
+    httpMock.expectOne(testApiUrl(HOBBIES_PATH));
 
     expect(text('.strip .pip')).toBe('OBSERVATORY OPEN');
     expect(el.querySelector('.strip .right')).toBeNull();

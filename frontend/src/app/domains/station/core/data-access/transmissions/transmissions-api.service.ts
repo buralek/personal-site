@@ -2,11 +2,11 @@ import { HttpClient } from '@angular/common/http';
 import { Service, inject } from '@angular/core';
 import { Observable } from 'rxjs';
 
-import { API_BASE } from '@app/core/config/api';
+import { injectApiUrl } from '@app/core/config/app-config';
 import { TransmissionRequest } from './model/transmission.model';
 
-/** Single place the route is spelled, so the mock responder can't drift from it. */
-export const TRANSMISSIONS_URL = `${API_BASE}/transmissions`;
+/** Single place the path is spelled, so the mock responder can't drift from it. */
+export const TRANSMISSIONS_PATH = '/transmissions';
 
 /**
  * Sends a message from the contacts console to the station.
@@ -21,6 +21,7 @@ export const TRANSMISSIONS_URL = `${API_BASE}/transmissions`;
 @Service()
 export class TransmissionsApiService {
   private readonly http = inject(HttpClient);
+  private readonly url = injectApiUrl(TRANSMISSIONS_PATH);
 
   /**
    * Resolves when the station has accepted the message for delivery — `202`,
@@ -28,6 +29,6 @@ export class TransmissionsApiService {
    * nothing here returns an id.
    */
   send(request: TransmissionRequest): Observable<void> {
-    return this.http.post<void>(TRANSMISSIONS_URL, request);
+    return this.http.post<void>(this.url, request);
   }
 }

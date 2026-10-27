@@ -1,7 +1,8 @@
 import { HttpInterceptorFn, HttpResponse } from '@angular/common/http';
 import { of } from 'rxjs';
 
-import { HOBBIES_URL } from '../hobbies-api.service';
+import { injectApiUrl } from '@app/core/config/app-config';
+import { HOBBIES_PATH } from '../hobbies-api.service';
 import { MOCK_HOBBIES } from './mock-hobbies';
 
 /**
@@ -15,6 +16,6 @@ import { MOCK_HOBBIES } from './mock-hobbies';
  * head, strip and atlas band with nothing charted.
  */
 export const mockHobbiesInterceptor: HttpInterceptorFn = (req, next) =>
-  req.method === 'GET' && req.url === HOBBIES_URL
+  req.method === 'GET' && req.url === injectApiUrl(HOBBIES_PATH)
     ? of(new HttpResponse({ status: 200, body: MOCK_HOBBIES }))
     : next(req);

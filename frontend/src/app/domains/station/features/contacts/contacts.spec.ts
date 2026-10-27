@@ -2,6 +2,7 @@ import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
+import { provideTestAppConfig } from '@app/core/config/testing/provide-test-app-config';
 import { Contacts } from './contacts';
 
 describe('Contacts', () => {
@@ -14,7 +15,7 @@ describe('Contacts', () => {
       imports: [Contacts],
       // The channel patch fetches its contacts; this spec never answers that
       // request, since what the patch renders is its own spec's business.
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
 
     fixture = TestBed.createComponent(Contacts);

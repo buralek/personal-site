@@ -2,6 +2,7 @@ import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
+import { provideTestAppConfig } from '@app/core/config/testing/provide-test-app-config';
 import backgroundSprite from '@station/core/components/building/assets/scene-background.svg';
 import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
 import { Home } from './home';
@@ -17,7 +18,7 @@ describe('Home', () => {
       imports: [Home],
       // The nearby-stations card fetches its contacts; this spec never answers
       // that request, since what the card renders is its own spec's business.
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
 
     fixture = TestBed.createComponent(Home);

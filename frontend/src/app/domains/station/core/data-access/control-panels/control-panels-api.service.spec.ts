@@ -3,7 +3,8 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { ApplicationRef } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 
-import { CONTROL_PANELS_URL, ControlPanelsApiService } from './control-panels-api.service';
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
+import { CONTROL_PANELS_PATH, ControlPanelsApiService } from './control-panels-api.service';
 import { ControlPanelsResponse } from './model/control-panel.model';
 
 describe('ControlPanelsApiService', () => {
@@ -31,7 +32,7 @@ describe('ControlPanelsApiService', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     });
 
     service = TestBed.inject(ControlPanelsApiService);
@@ -49,13 +50,13 @@ describe('ControlPanelsApiService', () => {
 
   it('requests the control panels resource at its absolute URL', () => {
     // The constant, never a retyped literal — the assertion follows the host.
-    const request = httpMock.expectOne(CONTROL_PANELS_URL);
+    const request = httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH));
 
     expect(request.request.method).toBe('GET');
   });
 
   it('has no panel before the response lands', () => {
-    httpMock.expectOne(CONTROL_PANELS_URL);
+    httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH));
 
     // Undefined rather than a stand-in object: invented numbers would render
     // as though they were measurements.
@@ -63,7 +64,7 @@ describe('ControlPanelsApiService', () => {
   });
 
   it('exposes the panel the endpoint answered with', async () => {
-    httpMock.expectOne(CONTROL_PANELS_URL).flush(PAYLOAD);
+    httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH)).flush(PAYLOAD);
     await appRef.whenStable();
 
     expect(service.panel()).toEqual(PAYLOAD);
@@ -71,7 +72,7 @@ describe('ControlPanelsApiService', () => {
 
   it('reports the failure and keeps the panel undefined when the endpoint is down', async () => {
     httpMock
-      .expectOne(CONTROL_PANELS_URL)
+      .expectOne(testApiUrl(CONTROL_PANELS_PATH))
       .flush('down', { status: 500, statusText: 'Internal Server Error' });
     await appRef.whenStable();
 

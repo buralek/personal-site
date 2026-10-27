@@ -1,12 +1,12 @@
 import { httpResource } from '@angular/common/http';
 import { computed, Service } from '@angular/core';
 
-import { API_BASE } from '@app/core/config/api';
+import { injectApiUrl } from '@app/core/config/app-config';
 import { ProjectsResponseDto } from './model/project.dto';
 import { isDrawableProject, Project, ProjectsResponse } from './model/project.model';
 
-/** Single place the route is spelled, so the mock responder can't drift from it. */
-export const PROJECTS_URL = `${API_BASE}/projects`;
+/** Single place the path is spelled, so the mock responder can't drift from it. */
+export const PROJECTS_PATH = '/projects';
 
 /**
  * The station's facilities, fetched rather than hardcoded.
@@ -25,6 +25,8 @@ export const PROJECTS_URL = `${API_BASE}/projects`;
  */
 @Service()
 export class ProjectsApiService {
+  private readonly url = injectApiUrl(PROJECTS_PATH);
+
   /**
    * `defaultValue` so consumers can iterate in every state — while loading and
    * after a failure the list is simply empty, and the map's chrome never has
@@ -40,7 +42,7 @@ export class ProjectsApiService {
    * Public because the error state belongs to the consumer: the page decides
    * what a failed fetch looks like, and reads `error()` here to know.
    */
-  readonly resource = httpResource<ProjectsResponse>(() => PROJECTS_URL, {
+  readonly resource = httpResource<ProjectsResponse>(() => this.url, {
     parse: (raw) => {
       const served = (raw as ProjectsResponseDto | null)?.projects ?? [];
 
