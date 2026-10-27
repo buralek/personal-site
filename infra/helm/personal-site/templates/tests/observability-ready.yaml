@@ -1,0 +1,48 @@
+{{- /* One container per enabled store; with all three off, no pod at all. */ -}}
+{{- if or .Values.loki.enabled .Values.prometheus.enabled .Values.grafana.enabled }}
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-observability-ready
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+  annotations:
+    helm.sh/hook: test
+    helm.sh/hook-delete-policy: before-hook-creation
+spec:
+  restartPolicy: Never
+  containers:
+    {{- if .Values.loki.enabled }}
+    - name: loki
+      image: {{ .Values.tests.image }}
+      command:
+        - sh
+        - -ec
+        - |
+          echo "loki is ready"
+          curl -fsS http://loki:3100/ready
+          echo "ok"
+    {{- end }}
+    {{- if .Values.prometheus.enabled }}
+    - name: prometheus
+      image: {{ .Values.tests.image }}
+      command:
+        - sh
+        - -ec
+        - |
+          echo "prometheus is ready"
+          curl -fsS http://prometheus:9090/-/ready
+          echo "ok"
+    {{- end }}
+    {{- if .Values.grafana.enabled }}
+    - name: grafana
+      image: {{ .Values.tests.image }}
+      command:
+        - sh
+        - -ec
+        - |
+          echo "grafana is healthy"
+          curl -fsS http://grafana/api/health
+          echo "ok"
+    {{- end }}
+{{- end }}

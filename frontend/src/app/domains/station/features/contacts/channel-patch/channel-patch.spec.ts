@@ -2,7 +2,8 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { CONTACTS_URL } from '@station/core/data-access/contacts/contacts-api.service';
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
+import { CONTACTS_PATH } from '@station/core/data-access/contacts/contacts-api.service';
 import { Contact, ContactsResponse } from '@station/core/data-access/contacts/model/contact.model';
 import { ChannelPatch } from './channel-patch';
 
@@ -58,7 +59,7 @@ describe('ChannelPatch', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [ChannelPatch],
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
 
     httpMock = TestBed.inject(HttpTestingController);
@@ -72,7 +73,7 @@ describe('ChannelPatch', () => {
   });
 
   async function respondWith(contacts: Contact[]): Promise<void> {
-    httpMock.expectOne(CONTACTS_URL).flush({ contacts } satisfies ContactsResponse);
+    httpMock.expectOne(testApiUrl(CONTACTS_PATH)).flush({ contacts } satisfies ContactsResponse);
     await fixture.whenStable();
   }
 
@@ -81,12 +82,12 @@ describe('ChannelPatch', () => {
   }
 
   it('should create', () => {
-    httpMock.expectOne(CONTACTS_URL);
+    httpMock.expectOne(testApiUrl(CONTACTS_PATH));
     expect(el.querySelector('.tc-patch')).toBeTruthy();
   });
 
   it('draws the card and its header before any channel lands', () => {
-    httpMock.expectOne(CONTACTS_URL);
+    httpMock.expectOne(testApiUrl(CONTACTS_PATH));
 
     // Fixed furniture: the frame must not pop in when the payload arrives.
     expect(el.querySelector('.frame')).toBeTruthy();
@@ -159,7 +160,7 @@ describe('ChannelPatch', () => {
 
   it('reports a lost signal, keeping the card, when the endpoint fails', async () => {
     httpMock
-      .expectOne(CONTACTS_URL)
+      .expectOne(testApiUrl(CONTACTS_PATH))
       .flush('down', { status: 500, statusText: 'Internal Server Error' });
     await fixture.whenStable();
 

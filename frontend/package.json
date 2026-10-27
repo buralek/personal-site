@@ -13,7 +13,7 @@
     "verify": "npm run lint && npm run format:check"
   },
   "private": true,
-  "packageManager": "npm@11.12.1",
+  "packageManager": "npm@12.0.2",
   "dependencies": {
     "@angular/cdk": "^22.0.0",
     "@angular/common": "^22.0.0",

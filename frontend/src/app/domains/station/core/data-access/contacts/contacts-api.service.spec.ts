@@ -3,7 +3,8 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { ApplicationRef } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 
-import { CONTACTS_URL, ContactsApiService } from './contacts-api.service';
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
+import { CONTACTS_PATH, ContactsApiService } from './contacts-api.service';
 import { ContactsResponse } from './model/contact.model';
 
 describe('ContactsApiService', () => {
@@ -45,7 +46,7 @@ describe('ContactsApiService', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     });
 
     service = TestBed.inject(ContactsApiService);
@@ -63,19 +64,19 @@ describe('ContactsApiService', () => {
 
   it('requests the contacts resource at its absolute URL', () => {
     // The constant, never a retyped literal — the assertion follows the host.
-    const request = httpMock.expectOne(CONTACTS_URL);
+    const request = httpMock.expectOne(testApiUrl(CONTACTS_PATH));
 
     expect(request.request.method).toBe('GET');
   });
 
   it('exposes an empty list before the response lands', () => {
-    httpMock.expectOne(CONTACTS_URL);
+    httpMock.expectOne(testApiUrl(CONTACTS_PATH));
 
     expect(service.contacts()).toEqual([]);
   });
 
   it('unwraps the envelope so consumers see a plain array', async () => {
-    httpMock.expectOne(CONTACTS_URL).flush(PAYLOAD);
+    httpMock.expectOne(testApiUrl(CONTACTS_PATH)).flush(PAYLOAD);
     await appRef.whenStable();
 
     expect(service.contacts()).toEqual(PAYLOAD.contacts);
@@ -83,7 +84,7 @@ describe('ContactsApiService', () => {
 
   it('reports the failure and keeps the list empty when the endpoint is down', async () => {
     httpMock
-      .expectOne(CONTACTS_URL)
+      .expectOne(testApiUrl(CONTACTS_PATH))
       .flush('down', { status: 500, statusText: 'Internal Server Error' });
     await appRef.whenStable();
 

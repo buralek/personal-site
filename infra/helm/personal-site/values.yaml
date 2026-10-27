@@ -1,0 +1,314 @@
+# Shared defaults: what every environment has in common. Keys set to `null`
+# here can only be known by an environment — values-<env>.yaml must set them,
+# and the templates read them with `required`, so rendering without one fails
+# naming the missing key instead of producing empty strings.
+
+origins:
+  # The FE's origin, allowed by the backend's CORS. Set by the env file.
+  site: null
+  # The API's origin, written into the FE's config.json. Set by the env file.
+  api: null
+
+ingress:
+  # k3s's bundled controller. A prod values file names its own.
+  className: traefik
+  # The site and API hosts come from `origins`; Grafana has no origin of its
+  # own, so its host is set here. Set by the env file.
+  grafanaHost: null
+
+backend:
+  image:
+    # Set by the env file.
+    repository: null
+    tag: null
+    # The local image ID, passed with --set on every upgrade. A rebuilt image
+    # keeps its tag, so this annotation is what makes Helm roll the pod.
+    id: ""
+  ports:
+    http: 8080
+    management: 8081
+  resources: {}
+
+frontend:
+  image:
+    # Set by the env file.
+    repository: null
+    tag: null
+    # See backend.image.id.
+    id: ""
+  port: 80
+  resources: {}
+
+postgres:
+  # Off where the database is managed outside the cluster.
+  enabled: true
+  # Same tag as the backend's Testcontainers tests, so both run one engine.
+  image: postgres:18.6-alpine
+  database: personal_site
+  # Owns the database; the backend and Flyway connect as this role.
+  appUser: personal_site
+  # Read-only, for Grafana's datasource.
+  readerUser: grafana_reader
+  storage: 2Gi
+  resources: {}
+
+# `helm test` pods (templates/tests/): curl against the Services from inside
+# the cluster, so they check the wiring without ingress or host DNS.
+tests:
+  image: curlimages/curl:8.23.0
+
+# Passwords. Only the gitignored values-<env>.secrets.yaml provides this block;
+# see values-local.secrets.yaml.example for its shape.
+secrets: {}
+
+# --- Observability -----------------------------------------------------------
+# Dependency charts, configured through their own values. Each `fullnameOverride`
+# fixes a Service name the Alloy pipeline and Grafana's datasources address:
+#   loki:3100, prometheus:9090, alloy:12345, kube-state-metrics:8080,
+#   grafana:80.
+# Image tags are pinned here rather than inherited, so a chart bump never
+# silently moves an application version.
+
+# Log store. One process on a filesystem PVC; everything the chart enables for
+# scale is switched off.
+loki:
+  enabled: true
+  fullnameOverride: loki
+  # The chart's name for single-binary mode.
+  deploymentMode: Monolithic
+  loki:
+    image:
+      tag: 3.7.9
+    auth_enabled: false
+    commonConfig:
+      replication_factor: 1
+    storage:
+      type: filesystem
+    schemaConfig:
+      configs:
+        - from: "2026-01-01"
+          store: tsdb
+          object_store: filesystem
+          schema: v13
+          index:
+            prefix: index_
+            period: 24h
+    limits_config:
+      retention_period: 168h
+    compactor:
+      retention_enabled: true
+      delete_request_store: filesystem
+  singleBinary:
+    replicas: 1
+    persistence:
+      size: 5Gi
+    podAnnotations:
+      prometheus.io/scrape: "true"
+      prometheus.io/port: "3100"
+      prometheus.io/path: /metrics
+  # The chart defaults these to 3 each; Monolithic runs none of them.
+  read:
+    replicas: 0
+  write:
+    replicas: 0
+  backend:
+    replicas: 0
+  gateway:
+    enabled: false
+  chunksCache:
+    enabled: false
+  resultsCache:
+    enabled: false
+  lokiCanary:
+    enabled: false
+  # Helm test pod; needs the canary.
+  test:
+    enabled: false
+
+# Metrics store. Server only: Alloy pushes everything in through remote write,
+# so Prometheus discovers nothing itself and needs no cluster-wide RBAC.
+prometheus:
+  enabled: true
+  rbac:
+    create: false
+  alertmanager:
+    enabled: false
+  # Ours is a separate dependency below, scoped to this namespace.
+  kube-state-metrics:
+    enabled: false
+  prometheus-node-exporter:
+    enabled: false
+  prometheus-pushgateway:
+    enabled: false
+  server:
+    fullnameOverride: prometheus
+    image:
+      tag: v3.15.1
+    extraFlags:
+      # Lets the config-reload sidecar trigger /-/reload.
+      - web.enable-lifecycle
+      - web.enable-remote-write-receiver
+    retention: 7d
+    persistentVolume:
+      size: 5Gi
+    service:
+      # The chart defaults to 80.
+      servicePort: 9090
+  # One job per key, and a parent chart can't delete keys — so the chart's
+  # Kubernetes discovery jobs, which would duplicate Alloy's work, are turned
+  # off one by one. What's left is Prometheus scraping itself.
+  scrapeConfigs:
+    prometheus:
+      static_configs:
+        - targets:
+            - localhost:9090
+          labels:
+            app: prometheus
+    kubernetes-api-servers:
+      enabled: false
+    kubernetes-nodes:
+      enabled: false
+    kubernetes-nodes-cadvisor:
+      enabled: false
+    kubernetes-service-endpoints:
+      enabled: false
+    kubernetes-service-endpoints-slow:
+      enabled: false
+    prometheus-pushgateway:
+      enabled: false
+    kubernetes-services:
+      enabled: false
+    kubernetes-pods:
+      enabled: false
+    kubernetes-pods-slow:
+      enabled: false
+
+# The one collector: pod logs → Loki, annotated pods' metrics → Prometheus.
+# Its pipeline is files/config.alloy, rendered by templates/alloy/configmap.yaml,
+# and its namespaced RBAC is ours too (templates/alloy/).
+alloy:
+  enabled: true
+  fullnameOverride: alloy
+  image:
+    tag: v1.21.2
+  crds:
+    create: false
+  alloy:
+    configMap:
+      create: false
+      name: alloy-config
+      key: config.alloy
+  rbac:
+    create: false
+  serviceAccount:
+    create: true
+    name: alloy
+  controller:
+    type: deployment
+    replicas: 1
+    podAnnotations:
+      prometheus.io/scrape: "true"
+      prometheus.io/port: "12345"
+      prometheus.io/path: /metrics
+
+# Pod and node state as metrics, for the Lifecheck dashboard. Its ClusterRole
+# is the release's one cluster-wide permission: nodes aren't namespaced.
+kube-state-metrics:
+  enabled: true
+  fullnameOverride: kube-state-metrics
+  image:
+    tag: v2.20.0
+  namespaces: personal-site
+  # Only what the Lifecheck panels read.
+  collectors:
+    - nodes
+    - pods
+    - deployments
+    - statefulsets
+  # Annotates the Service; Alloy scrapes pods, so the pod annotations below
+  # are what it reads.
+  prometheusScrape: false
+  podAnnotations:
+    prometheus.io/scrape: "true"
+    prometheus.io/port: "8080"
+    prometheus.io/path: /metrics
+
+# Dashboards, provisioned entirely from this chart: admin from our Secret,
+# datasources with fixed UIDs (the dashboard JSON references them by UID), and
+# dashboards loaded by the sidecar from ConfigMaps labelled grafana_dashboard.
+# UI edits are lost on restart on purpose — the committed JSON is the source.
+grafana:
+  enabled: true
+  fullnameOverride: grafana
+  image:
+    tag: 13.2.4-distroless
+  admin:
+    existingSecret: grafana-admin
+    userKey: admin-user
+    passwordKey: admin-password
+  persistence:
+    enabled: true
+    size: 1Gi
+  # Grafana's first start runs its database migrations, which took minutes on
+  # a 2-CPU VM — long enough for the liveness probe to restart it mid-way.
+  # Liveness doesn't begin until this succeeds, so a slow start means waiting
+  # (up to 5 minutes) instead of a restart.
+  startupProbe:
+    httpGet:
+      path: /api/health
+      port: grafana
+    periodSeconds: 10
+    failureThreshold: 30
+  # The sidecar only reads ConfigMaps in this namespace, so a Role is enough;
+  # KSM's ClusterRole stays the release's one cluster-wide permission.
+  rbac:
+    namespaced: true
+  # The chart's own `helm test` pod; ours are in templates/tests/.
+  testFramework:
+    enabled: false
+  # Read by the PostgreSQL datasource below as $GRAFANA_READER_PASSWORD.
+  envValueFrom:
+    GRAFANA_READER_PASSWORD:
+      secretKeyRef:
+        name: postgres-credentials
+        key: reader-password
+  datasources:
+    datasources.yaml:
+      apiVersion: 1
+      datasources:
+        - name: Prometheus
+          uid: prometheus
+          type: prometheus
+          url: http://prometheus:9090
+          access: proxy
+          isDefault: true
+        - name: Loki
+          uid: loki
+          type: loki
+          url: http://loki:3100
+          access: proxy
+        # As the read-only role, so a dashboard query can never write.
+        - name: PostgreSQL
+          uid: postgres
+          type: grafana-postgresql-datasource
+          url: postgres:5432
+          user: grafana_reader
+          jsonData:
+            database: personal_site
+            sslmode: disable
+            postgresVersion: 1800
+          secureJsonData:
+            password: $GRAFANA_READER_PASSWORD
+  sidecar:
+    dashboards:
+      enabled: true
+      label: grafana_dashboard
+      labelValue: "1"
+      # Each ConfigMap names its folder in this annotation.
+      folderAnnotation: grafana_folder
+      provider:
+        foldersFromFilesStructure: true
+  podAnnotations:
+    prometheus.io/scrape: "true"
+    prometheus.io/port: "3000"
+    prometheus.io/path: /metrics

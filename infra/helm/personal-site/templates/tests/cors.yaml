@@ -1,0 +1,38 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-cors
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+  annotations:
+    helm.sh/hook: test
+    helm.sh/hook-delete-policy: before-hook-creation
+spec:
+  restartPolicy: Never
+  containers:
+    - name: test
+      image: {{ .Values.tests.image }}
+      env:
+        - name: API
+          value: {{ printf "http://backend:%v/contacts" .Values.backend.ports.http | quote }}
+        - name: SITE_ORIGIN
+          value: {{ required "origins.site is required" .Values.origins.site | quote }}
+      command:
+        - sh
+        - -ec
+        - |
+          # Prints the response headers of a GET preflight from origin $1.
+          preflight() {
+            curl -sS -o /dev/null -D - -X OPTIONS \
+              -H "Origin: $1" -H "Access-Control-Request-Method: GET" "$API"
+          }
+
+          echo "preflight from $SITE_ORIGIN is allowed"
+          headers=$(preflight "$SITE_ORIGIN")
+          echo "$headers" | head -n 1 | grep -q ' 200'
+          echo "$headers" | grep -qi "^access-control-allow-origin: $SITE_ORIGIN"
+          echo "ok"
+
+          echo "preflight from http://not-allowed.invalid is rejected"
+          preflight "http://not-allowed.invalid" | head -n 1 | grep -q ' 403'
+          echo "ok"

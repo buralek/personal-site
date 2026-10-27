@@ -3,11 +3,12 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
 import {
   ProjectDto,
   ProjectsResponseDto,
 } from '@station/core/data-access/projects/model/project.dto';
-import { PROJECTS_URL } from '@station/core/data-access/projects/projects-api.service';
+import { PROJECTS_PATH } from '@station/core/data-access/projects/projects-api.service';
 import { Projects } from './projects';
 
 /**
@@ -57,7 +58,12 @@ describe('Projects', () => {
     await TestBed.configureTestingModule({
       imports: [Projects],
       // The dossier card's way-in is a routerLink, which needs a router.
-      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],
+      providers: [
+        provideTestAppConfig(),
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        provideRouter([]),
+      ],
     }).compileComponents();
 
     httpMock = TestBed.inject(HttpTestingController);
@@ -78,7 +84,7 @@ describe('Projects', () => {
    * `Project[]` the service hands it.
    */
   async function respondWith(projects: ProjectDto[]): Promise<void> {
-    httpMock.expectOne(PROJECTS_URL).flush({ projects } satisfies ProjectsResponseDto);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH)).flush({ projects } satisfies ProjectsResponseDto);
     await fixture.whenStable();
   }
 
@@ -113,13 +119,13 @@ describe('Projects', () => {
   }
 
   it('should create', () => {
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
 
     expect(component).toBeTruthy();
   });
 
   it('opens with the page head, carrying the section copy', () => {
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
 
     expect(text('.kicker')).toContain('SECTION 02 · THE FACILITIES · MARS SURFACE');
     expect(text('h1')).toContain('PROJECTS');
@@ -308,14 +314,14 @@ describe('Projects', () => {
   it('shows the chrome with a dash and zeroes while the request is in flight', () => {
     // No flush: the resource's `defaultValue` is what lets the band draw at all
     // before an answer lands.
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
 
     expect(stat('FACILITIES')).toBe('00');
     expect(stat('SPAN')).toBe('—');
   });
 
   it('draws the terrain inside the canvas, as decoration', () => {
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
     const terrain = el.querySelector<HTMLImageElement>('.city-map .canvas .terrain');
 
     expect(terrain).toBeTruthy();
@@ -325,7 +331,7 @@ describe('Projects', () => {
   });
 
   it('prints the legend as the four states and nothing else', () => {
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
     const keys = [...el.querySelectorAll('.map-legend span')].map((n) => n.textContent?.trim());
 
     // EXPERIMENT is here with no facility on it; the design's fifth key, a
@@ -334,7 +340,7 @@ describe('Projects', () => {
   });
 
   it('pins the instrument chrome to all four corners', () => {
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
 
     expect(text('.map-meta .compass')).toBe('N');
     expect(text('.map-meta .scale')).toContain('0 ── 2km');
@@ -348,7 +354,7 @@ describe('Projects', () => {
   it('announces none of the chrome', () => {
     // It is instrument dressing around one interactive surface. The structures
     // that land on that surface are what get announced.
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
     const chrome = el.querySelectorAll(
       '.map-meta, .map-coord, .map-hint, .map-legend, .map-sector',
     );
@@ -363,7 +369,7 @@ describe('Projects', () => {
   it('puts nothing between the head and the map', () => {
     // The other pages below Home open with a status strip; this one does not,
     // because the map's own chrome already reads as instrumentation.
-    httpMock.expectOne(PROJECTS_URL);
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
 
     expect(el.querySelector('app-status-strip')).toBeNull();
     expect([...el.children].map((n) => n.tagName.toLowerCase())).toEqual([

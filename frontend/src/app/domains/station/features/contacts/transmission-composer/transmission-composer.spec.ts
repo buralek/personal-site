@@ -4,7 +4,8 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { MatTooltip } from '@angular/material/tooltip';
 import { By } from '@angular/platform-browser';
 
-import { TRANSMISSIONS_URL } from '@station/core/data-access/transmissions/transmissions-api.service';
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
+import { TRANSMISSIONS_PATH } from '@station/core/data-access/transmissions/transmissions-api.service';
 import { TransmissionComposer } from './transmission-composer';
 
 describe('TransmissionComposer', () => {
@@ -15,7 +16,7 @@ describe('TransmissionComposer', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [TransmissionComposer],
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
 
     httpMock = TestBed.inject(HttpTestingController);
@@ -105,7 +106,7 @@ describe('TransmissionComposer', () => {
     sendButton().click();
     await fixture.whenStable();
 
-    httpMock.expectNone(TRANSMISSIONS_URL);
+    httpMock.expectNone(testApiUrl(TRANSMISSIONS_PATH));
   });
 
   it('says which fields it is still waiting for', async () => {
@@ -157,7 +158,8 @@ describe('TransmissionComposer', () => {
     sendButton().click();
     await fixture.whenStable();
 
-    const body = httpMock.expectOne(TRANSMISSIONS_URL).request.body as Record<string, unknown>;
+    const { request } = httpMock.expectOne(testApiUrl(TRANSMISSIONS_PATH));
+    const body = request.body as Record<string, unknown>;
     expect(body['reply_to']).toBe('someone@example.test');
     expect(body['body']).toBe('Could we set up a call next week?');
     // Ticked by default, so one click turns it off.
@@ -173,14 +175,18 @@ describe('TransmissionComposer', () => {
     expect(refuses()).toBe(true);
     expect(tip()?.message).toContain('wait for the station');
 
-    httpMock.expectOne(TRANSMISSIONS_URL).flush(null, { status: 202, statusText: 'Accepted' });
+    httpMock
+      .expectOne(testApiUrl(TRANSMISSIONS_PATH))
+      .flush(null, { status: 202, statusText: 'Accepted' });
   });
 
   it('replaces the form with a confirmation once the station accepts', async () => {
     await fillIn();
     sendButton().click();
     await fixture.whenStable();
-    httpMock.expectOne(TRANSMISSIONS_URL).flush(null, { status: 202, statusText: 'Accepted' });
+    httpMock
+      .expectOne(testApiUrl(TRANSMISSIONS_PATH))
+      .flush(null, { status: 202, statusText: 'Accepted' });
     await fixture.whenStable();
 
     expect(el.querySelector('.tc-done')?.textContent).toContain('ACCEPTED');
@@ -192,7 +198,7 @@ describe('TransmissionComposer', () => {
     await fillIn();
     sendButton().click();
     await fixture.whenStable();
-    httpMock.expectOne(TRANSMISSIONS_URL).flush(
+    httpMock.expectOne(testApiUrl(TRANSMISSIONS_PATH)).flush(
       { detail: 'Too many transmissions. Try again in an hour.' },
       {
         status: 429,
@@ -216,7 +222,7 @@ describe('TransmissionComposer', () => {
     sendButton().click();
     await fixture.whenStable();
     httpMock
-      .expectOne(TRANSMISSIONS_URL)
+      .expectOne(testApiUrl(TRANSMISSIONS_PATH))
       .flush(null, { status: 500, statusText: 'Internal Server Error' });
     await fixture.whenStable();
 

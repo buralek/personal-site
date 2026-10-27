@@ -1,0 +1,33 @@
+apiVersion: v2
+name: personal-site
+description: The personal site — FE, backend, PostgreSQL — as one release.
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+
+# The observability stack, from each chart's official repository. Versions are
+# exact; `helm dependency update` writes Chart.lock (committed) and charts/*.tgz
+# (gitignored). Each can be switched off from a values file.
+dependencies:
+  # The open-source Loki chart. grafana/loki is now the Grafana Enterprise Logs chart.
+  - name: loki
+    version: 20.0.2
+    repository: https://grafana-community.github.io/helm-charts
+    condition: loki.enabled
+  - name: prometheus
+    version: 29.39.0
+    repository: https://prometheus-community.github.io/helm-charts
+    condition: prometheus.enabled
+  - name: alloy
+    version: 1.14.3
+    repository: https://grafana.github.io/helm-charts
+    condition: alloy.enabled
+  - name: kube-state-metrics
+    version: 8.7.1
+    repository: https://prometheus-community.github.io/helm-charts
+    condition: kube-state-metrics.enabled
+  # From grafana-community: the copy in Grafana's own repo is deprecated.
+  - name: grafana
+    version: 14.1.0
+    repository: https://grafana-community.github.io/helm-charts
+    condition: grafana.enabled

@@ -1,12 +1,12 @@
 import { httpResource } from '@angular/common/http';
 import { computed, Service } from '@angular/core';
 
-import { API_BASE } from '@app/core/config/api';
+import { injectApiUrl } from '@app/core/config/app-config';
 import { HobbiesResponseDto } from './model/hobby.dto';
 import { HobbiesResponse, Hobby, isChartableHobby } from './model/hobby.model';
 
-/** Single place the route is spelled, so the mock responder can't drift from it. */
-export const HOBBIES_URL = `${API_BASE}/hobbies`;
+/** Single place the path is spelled, so the mock responder can't drift from it. */
+export const HOBBIES_PATH = '/hobbies';
 
 /**
  * The hobbies the star atlas charts, fetched rather than hardcoded.
@@ -20,6 +20,8 @@ export const HOBBIES_URL = `${API_BASE}/hobbies`;
  */
 @Service()
 export class HobbiesApiService {
+  private readonly url = injectApiUrl(HOBBIES_PATH);
+
   /**
    * `defaultValue` so consumers can iterate in every state — while loading and
    * after a failure the list is simply empty.
@@ -30,7 +32,7 @@ export class HobbiesApiService {
    *
    * Public because the error state belongs to the consumer.
    */
-  readonly resource = httpResource<HobbiesResponse>(() => HOBBIES_URL, {
+  readonly resource = httpResource<HobbiesResponse>(() => this.url, {
     parse: (raw) => {
       const served = (raw as HobbiesResponseDto | null)?.hobbies ?? [];
 

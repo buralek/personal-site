@@ -2,7 +2,8 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { CONTROL_PANELS_URL } from '@station/core/data-access/control-panels/control-panels-api.service';
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
+import { CONTROL_PANELS_PATH } from '@station/core/data-access/control-panels/control-panels-api.service';
 import { ControlPanelsResponse } from '@station/core/data-access/control-panels/model/control-panel.model';
 import { StationControlPanel } from './station-control-panel';
 
@@ -33,7 +34,7 @@ describe('StationControlPanel', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [StationControlPanel],
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
 
     httpMock = TestBed.inject(HttpTestingController);
@@ -49,13 +50,13 @@ describe('StationControlPanel', () => {
 
   /** Answers the panel's one request, then waits for the render it triggers. */
   async function respond(): Promise<void> {
-    httpMock.expectOne(CONTROL_PANELS_URL).flush(PAYLOAD);
+    httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH)).flush(PAYLOAD);
     await fixture.whenStable();
   }
 
   async function fail(): Promise<void> {
     httpMock
-      .expectOne(CONTROL_PANELS_URL)
+      .expectOne(testApiUrl(CONTROL_PANELS_PATH))
       .flush('down', { status: 500, statusText: 'Internal Server Error' });
     await fixture.whenStable();
   }
@@ -66,12 +67,12 @@ describe('StationControlPanel', () => {
   }
 
   it('should create', () => {
-    httpMock.expectOne(CONTROL_PANELS_URL);
+    httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH));
     expect(component).toBeTruthy();
   });
 
   it('renders the plate head whatever the request is doing', () => {
-    httpMock.expectOne(CONTROL_PANELS_URL);
+    httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH));
 
     expect(el.querySelector('.panel-wrap')?.getAttribute('aria-label')).toBe(
       'Station control panel',
@@ -83,7 +84,7 @@ describe('StationControlPanel', () => {
   it('draws the four instrument frames while the request is still in flight', () => {
     // The frames are furniture: they must be there before the readings are, or
     // the plate changes shape under the reader when the response lands.
-    httpMock.expectOne(CONTROL_PANELS_URL);
+    httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH));
 
     expect(labels()).toEqual(LABELS);
   });
@@ -109,7 +110,7 @@ describe('StationControlPanel', () => {
   });
 
   it('mounts its instruments before the readings land', () => {
-    httpMock.expectOne(CONTROL_PANELS_URL);
+    httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH));
 
     // An instrument is furniture like the frame around it: it is mounted with
     // nothing to report and decides for itself how to sit empty, so the plate

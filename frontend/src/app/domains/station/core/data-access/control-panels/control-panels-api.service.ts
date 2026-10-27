@@ -1,11 +1,11 @@
 import { httpResource } from '@angular/common/http';
 import { computed, Service } from '@angular/core';
 
-import { API_BASE } from '@app/core/config/api';
+import { injectApiUrl } from '@app/core/config/app-config';
 import { ControlPanelsResponse } from './model/control-panel.model';
 
-/** Single place the route is spelled, so the mock responder can't drift from it. */
-export const CONTROL_PANELS_URL = `${API_BASE}/control-panels`;
+/** Single place the path is spelled, so the mock responder can't drift from it. */
+export const CONTROL_PANELS_PATH = '/control-panels';
 
 /**
  * The station's four instrument readings, fetched once for the whole panel.
@@ -21,6 +21,8 @@ export const CONTROL_PANELS_URL = `${API_BASE}/control-panels`;
  */
 @Service()
 export class ControlPanelsApiService {
+  private readonly url = injectApiUrl(CONTROL_PANELS_PATH);
+
   /**
    * No `defaultValue`, unlike `ContactsApiService`. A list has an honest empty
    * value to iterate in every state; a panel does not, and any stand-in object
@@ -29,7 +31,7 @@ export class ControlPanelsApiService {
    * Public because the error state belongs to the consumer: the panel decides
    * what a failed fetch looks like, and reads `error()` here to know.
    */
-  readonly resource = httpResource<ControlPanelsResponse>(() => CONTROL_PANELS_URL);
+  readonly resource = httpResource<ControlPanelsResponse>(() => this.url);
 
   /**
    * The panel itself, `undefined` until the response lands.

@@ -27,7 +27,7 @@ src/app/
   domains/<domain>/                # one folder per backend
     core/                          # same meaning as above, scoped to this domain
       data-access/<resource>/      #   one folder per endpoint; name = URL segment
-        <resource>-api.service.ts  #     the client + its exported URL constant
+        <resource>-api.service.ts  #     the client + its exported path constant
         model/                     #     response types
         mock/                      #     TEMPORARY — dies when the backend lands
       components/<component>/
@@ -171,14 +171,16 @@ frontend task is making a backend decision.
 
 ```
 domains/<domain>/core/data-access/<resource>/
-  <resource>-api.service.ts   # the client + its exported URL constant
+  <resource>-api.service.ts   # the client + its exported path constant
   model/                      # response types
   mock/                       # TEMPORARY — see below
 ```
 
-Export the URL as a constant from the service (`CONTACTS_URL`) so a mock
-responder — and the spec — import the same string the client uses, and the
-three cannot drift.
+Export the path as a constant from the service (`CONTACTS_PATH`) and build the
+URL with `injectApiUrl` from `@app/core/config/app-config`, which joins it to
+the host from `APP_CONFIG`. The mock responder does the same, and the spec uses
+`testApiUrl` beside `provideTestAppConfig()`, so all three share one path
+string and cannot drift.
 
 ### `mock/` is scaffolding, not a fixture
 
@@ -205,7 +207,7 @@ in production. Its own directory is what makes the deletion obvious — mock
 files sitting beside the service read as permanent, and nobody deletes what
 looks load-bearing.
 
-**Scope each interceptor to exactly one URL**, importing that resource's URL
+**Scope each interceptor to exactly one URL**, importing that resource's path
 constant from its service — one interceptor per resource, never a catch-all.
 Two consequences make that worth the words:
 
@@ -224,7 +226,7 @@ it, delete the spec. This is the one exception to **one spec per source file**
 in the Naming section below.
 
 Its correctness rests on types instead: the fixture is typed as the response
-model, so a drifting shape fails the build, and the interceptor imports the URL
+model, so a drifting shape fails the build, and the interceptor imports the path
 constant rather than retyping it.
 
 ### `styles/` — a stylesheet two components list
@@ -234,7 +236,7 @@ component built from it. It belongs here once a **second feature** lists it;
 until then it sits beside the one component that uses it.
 
 ```ts
-styleUrls: ['../../../core/styles/panel.css', './station-control-panel.css'],
+styleUrls: ['../../../core/styles/panel.css', './station-control-panel.css']
 ```
 
 `styleUrls` are resolved relative to the component file — the `@station/*`

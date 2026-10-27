@@ -2,8 +2,9 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
+import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
 import { Contact, ContactsResponse } from '@station/core/data-access/contacts/model/contact.model';
-import { CONTACTS_URL } from '@station/core/data-access/contacts/contacts-api.service';
+import { CONTACTS_PATH } from '@station/core/data-access/contacts/contacts-api.service';
 import { NearbyStations } from './nearby-stations';
 
 describe('NearbyStations', () => {
@@ -63,7 +64,7 @@ describe('NearbyStations', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [NearbyStations],
-      providers: [provideHttpClient(), provideHttpClientTesting()],
+      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
 
     httpMock = TestBed.inject(HttpTestingController);
@@ -84,7 +85,7 @@ describe('NearbyStations', () => {
    * unwrapped `Contact[]` the service hands it.
    */
   async function respondWith(contacts: Contact[]): Promise<void> {
-    httpMock.expectOne(CONTACTS_URL).flush({ contacts } satisfies ContactsResponse);
+    httpMock.expectOne(testApiUrl(CONTACTS_PATH)).flush({ contacts } satisfies ContactsResponse);
     await fixture.whenStable();
   }
 
@@ -93,19 +94,19 @@ describe('NearbyStations', () => {
   }
 
   it('should create', () => {
-    httpMock.expectOne(CONTACTS_URL);
+    httpMock.expectOne(testApiUrl(CONTACTS_PATH));
     expect(component).toBeTruthy();
   });
 
   it('renders the frame with its four corner brackets', () => {
-    httpMock.expectOne(CONTACTS_URL);
+    httpMock.expectOne(testApiUrl(CONTACTS_PATH));
     expect(el.querySelector('.slot-frame')).toBeTruthy();
     expect(el.querySelectorAll('.slot-corner').length).toBe(4);
     expect(el.querySelector('.slot-tag')?.textContent).toContain('NEARBY STATIONS');
   });
 
   it('shows the frame with no entries while the request is in flight', () => {
-    httpMock.expectOne(CONTACTS_URL);
+    httpMock.expectOne(testApiUrl(CONTACTS_PATH));
     expect(el.querySelector('.slot-frame')).toBeTruthy();
     expect(links().length).toBe(0);
     expect(el.querySelector('.slot-lost')).toBeNull();
@@ -156,7 +157,7 @@ describe('NearbyStations', () => {
 
   it('reports a lost signal when the endpoint fails', async () => {
     httpMock
-      .expectOne(CONTACTS_URL)
+      .expectOne(testApiUrl(CONTACTS_PATH))
       .flush('down', { status: 500, statusText: 'Internal Server Error' });
     await fixture.whenStable();
 

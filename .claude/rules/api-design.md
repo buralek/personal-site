@@ -17,8 +17,9 @@ structure from them:
 
 - **Backend** — controller mappings and path segments, query parameters,
   request/response DTO property names, status codes, error payloads.
-- **Frontend** — the URL constant exported from each
-  `core/data-access/<resource>/<resource>-api.service.ts`, the response model
+- **Frontend** — the path constant exported from each
+  `core/data-access/<resource>/<resource>-api.service.ts` (joined to the host
+  from `APP_CONFIG`), the response model
   interfaces that mirror the payload field-for-field, and the data-access
   folder names, which *are* the URL segment per
   [project-structure.md](../../frontend/.claude/rules/project-structure.md).
@@ -71,13 +72,13 @@ covered by 129. Write them kebab-case anyway — `{project-id}`, not
 
 ## The shape this repo serves
 
-Two origins. The API gets its own host because the SPA owns client-side routes
+Two origins. The API gets its own host because the FE owns client-side routes
 named after the same things the API serves — `/projects`, `/hobbies` — and one
 origin cannot answer a single path with both `index.html` and JSON.
 
 | Origin                     | Serves                    |
 | -------------------------- | ------------------------- |
-| `https://buralek.site`     | the Angular SPA           |
+| `https://buralek.site`     | the Angular FE            |
 | `https://api.buralek.site` | every resource, at root   |
 
 ```
@@ -97,8 +98,9 @@ need when the first project backend ships on its own.
 
 Because the API host is absolute, the frontend cannot reach it through a dev
 proxy: proxying `/hobbies` from `ng serve` would recreate the collision the
-separate host exists to prevent. Dev calls the same absolute URLs and the
-backend allows the `ng serve` origin via CORS.
+separate host exists to prevent. Dev calls the same absolute URLs, with the
+host read from `frontend/public/config.json`, and the backend allows the
+`ng serve` origin via CORS.
 
 ## No project-level adaptations have been adopted
 

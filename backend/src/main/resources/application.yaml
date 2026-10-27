@@ -1,3 +1,42 @@
 spring:
   application:
     name: backend
+  # Defaults target a local or port-forwarded Postgres for the IDE run. The
+  # password has none: it's a secret, so the run configuration supplies it.
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/personal_site}
+    username: ${DB_USERNAME:personal_site}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      # Flyway owns the schema; Hibernate only checks entities against it.
+      ddl-auto: validate
+    open-in-view: false
+
+site:
+  cors:
+    allowed-origins: http://localhost:4200
+
+management:
+  server:
+    port: 8081
+  endpoints:
+    web:
+      exposure:
+        include: health, prometheus, flyway
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      # Readiness drops when the database does; liveness doesn't, so a lost
+      # database takes the pod out of the Service instead of restarting it.
+      group:
+        readiness:
+          include:
+            - readinessState
+            - db
+      # Safe because port 8081 is never routed publicly.
+      show-details: always
+  metrics:
+    tags:
+      application: ${spring.application.name}

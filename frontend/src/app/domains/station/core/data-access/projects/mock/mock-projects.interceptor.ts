@@ -1,7 +1,8 @@
 import { HttpInterceptorFn, HttpResponse } from '@angular/common/http';
 import { of } from 'rxjs';
 
-import { PROJECTS_URL } from '../projects-api.service';
+import { injectApiUrl } from '@app/core/config/app-config';
+import { PROJECTS_PATH } from '../projects-api.service';
 import { MOCK_PROJECTS } from './mock-projects';
 
 /**
@@ -16,12 +17,12 @@ import { MOCK_PROJECTS } from './mock-projects';
  * only one of them is ever exercised in production.
  *
  * Scoped to this one URL on purpose: one interceptor per resource, each
- * importing its own URL constant. That is what makes the endpoints fail
+ * importing its own path constant. That is what makes the endpoints fail
  * independently, and what lets either one be toggled off on its own — comment
  * this interceptor out of `station.providers.ts` and reload to check that the
  * map still draws its head, terrain and chrome with nothing staked on it.
  */
 export const mockProjectsInterceptor: HttpInterceptorFn = (req, next) =>
-  req.method === 'GET' && req.url === PROJECTS_URL
+  req.method === 'GET' && req.url === injectApiUrl(PROJECTS_PATH)
     ? of(new HttpResponse({ status: 200, body: MOCK_PROJECTS }))
     : next(req);

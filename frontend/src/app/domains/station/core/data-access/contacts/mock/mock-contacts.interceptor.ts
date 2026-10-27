@@ -1,7 +1,8 @@
 import { HttpInterceptorFn, HttpResponse } from '@angular/common/http';
 import { of } from 'rxjs';
 
-import { CONTACTS_URL } from '../contacts-api.service';
+import { injectApiUrl } from '@app/core/config/app-config';
+import { CONTACTS_PATH } from '../contacts-api.service';
 import { MOCK_CONTACTS } from './mock-contacts';
 
 /**
@@ -16,12 +17,12 @@ import { MOCK_CONTACTS } from './mock-contacts';
  * only one of them is ever exercised in production.
  *
  * Scoped to this one URL on purpose: one interceptor per resource, each
- * importing its own URL constant. That is what makes the endpoints fail
+ * importing its own path constant. That is what makes the endpoints fail
  * independently, and what lets either one be toggled off on its own — comment
  * this interceptor out of `station.providers.ts` and reload to check the
  * contact card's SIGNAL LOST rendering without touching any other resource.
  */
 export const mockContactsInterceptor: HttpInterceptorFn = (req, next) =>
-  req.method === 'GET' && req.url === CONTACTS_URL
+  req.method === 'GET' && req.url === injectApiUrl(CONTACTS_PATH)
     ? of(new HttpResponse({ status: 200, body: MOCK_CONTACTS }))
     : next(req);

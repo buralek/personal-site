@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: site-origins
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+data:
+  # The backend's CORS allow-list. The API origin reaches the FE as a file
+  # instead — see frontend/configmap.yaml.
+  SITE_ORIGIN: {{ required "origins.site is required" .Values.origins.site | quote }}

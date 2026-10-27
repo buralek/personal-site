@@ -1,0 +1,47 @@
+{{- /*
+One host per origin, as in production. The site and API hosts are derived from
+the two origins, so each origin is still spelled once per environment: the
+ingress, the CORS list and config.json all read the same two values.
+*/ -}}
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: personal-site
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+spec:
+  ingressClassName: {{ .Values.ingress.className }}
+  rules:
+    - host: {{ (urlParse (required "origins.site is required" .Values.origins.site)).host | quote }}
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: frontend
+                port:
+                  name: http
+    # The API port only. The management port (actuator) never gets a rule.
+    - host: {{ (urlParse (required "origins.api is required" .Values.origins.api)).host | quote }}
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: backend
+                port:
+                  name: http
+    {{- if .Values.grafana.enabled }}
+    - host: {{ required "ingress.grafanaHost is required" .Values.ingress.grafanaHost | quote }}
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: grafana
+                port:
+                  number: 80
+    {{- end }}
