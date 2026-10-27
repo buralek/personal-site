@@ -105,6 +105,9 @@ Chrome, Firefox and curl resolve `*.localhost` to your machine on their own.
 | `make local-template` | prints the manifests `local-up` would apply |
 | `make local-lint` | lints the chart with the local values |
 | `make local-test` | runs the test pods and prints their logs |
+| `make local-why` | which pods aren't Ready, and why — `local-up` prints it on failure |
+| `make local-stop` | stops every pod, **keeping the data** — frees the VM's CPU and memory |
+| `make local-start` | starts them again and waits until every one is Ready |
 | `make local-down` | uninstalls and deletes the namespace — see Teardown |
 
 Every target pins the `rancher-desktop` context, whatever `kubectl` currently

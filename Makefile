@@ -28,7 +28,8 @@ IMAGE_IDS = --set backend.image.id=$$(docker image inspect -f '{{.Id}}' $(BACKEN
 
 .DEFAULT_GOAL := help
 .PHONY: help local-check local-images local-deps local-up local-template \
-        local-lint local-test local-status local-why local-down
+        local-lint local-test local-status local-why local-stop local-start \
+        local-down
 
 help: ## List the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F ':.*## ' '{ printf "  %-16s %s\n", $$1, $$2 }'
@@ -94,6 +95,20 @@ local-why: ## Show which pods aren't Ready, and why
 	@echo "Recent warnings:"
 	@$(KUBECTL) get events -n $(NAMESPACE) --field-selector type=Warning --sort-by=.lastTimestamp \
 	  -o custom-columns='OBJECT:.involvedObject.name,REASON:.reason,MESSAGE:.message' | tail -n 10
+
+# Pauses the stack without uninstalling it: every workload goes to zero pods,
+# the volumes stay, so the database, Grafana state and metrics/logs survive.
+# Frees the VM's CPU and memory while Rancher Desktop keeps running.
+local-stop: ## Stop every pod, keeping the data (local-start resumes)
+	$(KUBECTL) scale deployment,statefulset --all --replicas=0 -n $(NAMESPACE)
+
+# Every workload in the chart runs one replica, so "back to 1" is "as
+# installed". `make local-up` would restore it too.
+local-start: ## Start the pods local-stop stopped, and wait until they're Ready
+	$(KUBECTL) scale deployment,statefulset --all --replicas=1 -n $(NAMESPACE)
+	@for r in $$($(KUBECTL) get deployment,statefulset -n $(NAMESPACE) -o name); do \
+	  $(KUBECTL) rollout status $$r -n $(NAMESPACE) --timeout $(UP_TIMEOUT) || { $(MAKE) --no-print-directory local-why; exit 1; }; \
+	done
 
 local-down: ## Uninstall and delete the namespace — deletes all data
 	@echo "Deleting release $(RELEASE) and namespace $(NAMESPACE): the database, Grafana state and all metrics and logs go with it."
