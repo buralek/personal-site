@@ -48,3 +48,174 @@ postgres:
 # Passwords. Only the gitignored values-<env>.secrets.yaml provides this block;
 # see values-local.secrets.yaml.example for its shape.
 secrets: {}
+
+# --- Observability -----------------------------------------------------------
+# Dependency charts, configured through their own values. Each `fullnameOverride`
+# fixes a Service name the Alloy pipeline and Grafana's datasources address:
+#   loki:3100, prometheus:9090, alloy:12345, kube-state-metrics:8080.
+# Image tags are pinned here rather than inherited, so a chart bump never
+# silently moves an application version.
+
+# Log store. One process on a filesystem PVC; everything the chart enables for
+# scale is switched off.
+loki:
+  enabled: true
+  fullnameOverride: loki
+  # The chart's name for single-binary mode.
+  deploymentMode: Monolithic
+  loki:
+    image:
+      tag: 3.7.9
+    auth_enabled: false
+    commonConfig:
+      replication_factor: 1
+    storage:
+      type: filesystem
+    schemaConfig:
+      configs:
+        - from: "2026-01-01"
+          store: tsdb
+          object_store: filesystem
+          schema: v13
+          index:
+            prefix: index_
+            period: 24h
+    limits_config:
+      retention_period: 168h
+    compactor:
+      retention_enabled: true
+      delete_request_store: filesystem
+  singleBinary:
+    replicas: 1
+    persistence:
+      size: 5Gi
+    podAnnotations:
+      prometheus.io/scrape: "true"
+      prometheus.io/port: "3100"
+      prometheus.io/path: /metrics
+  # The chart defaults these to 3 each; Monolithic runs none of them.
+  read:
+    replicas: 0
+  write:
+    replicas: 0
+  backend:
+    replicas: 0
+  gateway:
+    enabled: false
+  chunksCache:
+    enabled: false
+  resultsCache:
+    enabled: false
+  lokiCanary:
+    enabled: false
+  # Helm test pod; needs the canary.
+  test:
+    enabled: false
+
+# Metrics store. Server only: Alloy pushes everything in through remote write,
+# so Prometheus discovers nothing itself and needs no cluster-wide RBAC.
+prometheus:
+  enabled: true
+  rbac:
+    create: false
+  alertmanager:
+    enabled: false
+  # Ours is a separate dependency below, scoped to this namespace.
+  kube-state-metrics:
+    enabled: false
+  prometheus-node-exporter:
+    enabled: false
+  prometheus-pushgateway:
+    enabled: false
+  server:
+    fullnameOverride: prometheus
+    image:
+      tag: v3.15.1
+    extraFlags:
+      # Lets the config-reload sidecar trigger /-/reload.
+      - web.enable-lifecycle
+      - web.enable-remote-write-receiver
+    retention: 7d
+    persistentVolume:
+      size: 5Gi
+    service:
+      # The chart defaults to 80.
+      servicePort: 9090
+  # One job per key, and a parent chart can't delete keys — so the chart's
+  # Kubernetes discovery jobs, which would duplicate Alloy's work, are turned
+  # off one by one. What's left is Prometheus scraping itself.
+  scrapeConfigs:
+    prometheus:
+      static_configs:
+        - targets:
+            - localhost:9090
+          labels:
+            app: prometheus
+    kubernetes-api-servers:
+      enabled: false
+    kubernetes-nodes:
+      enabled: false
+    kubernetes-nodes-cadvisor:
+      enabled: false
+    kubernetes-service-endpoints:
+      enabled: false
+    kubernetes-service-endpoints-slow:
+      enabled: false
+    prometheus-pushgateway:
+      enabled: false
+    kubernetes-services:
+      enabled: false
+    kubernetes-pods:
+      enabled: false
+    kubernetes-pods-slow:
+      enabled: false
+
+# The one collector: pod logs → Loki, annotated pods' metrics → Prometheus.
+# Its pipeline is files/config.alloy, rendered by templates/alloy/configmap.yaml,
+# and its namespaced RBAC is ours too (templates/alloy/).
+alloy:
+  enabled: true
+  fullnameOverride: alloy
+  image:
+    tag: v1.21.2
+  crds:
+    create: false
+  alloy:
+    configMap:
+      create: false
+      name: alloy-config
+      key: config.alloy
+  rbac:
+    create: false
+  serviceAccount:
+    create: true
+    name: alloy
+  controller:
+    type: deployment
+    replicas: 1
+    podAnnotations:
+      prometheus.io/scrape: "true"
+      prometheus.io/port: "12345"
+      prometheus.io/path: /metrics
+
+# Pod and node state as metrics, for the Lifecheck dashboard. Its ClusterRole
+# is the release's one cluster-wide permission: nodes aren't namespaced.
+kube-state-metrics:
+  enabled: true
+  fullnameOverride: kube-state-metrics
+  image:
+    tag: v2.20.0
+  namespaces: personal-site
+  # Only what the Lifecheck panels read.
+  collectors:
+    - nodes
+    - pods
+    - deployments
+    - statefulsets
+  # Annotates the Service; Alloy scrapes pods, so the pod annotations below
+  # are what it reads.
+  prometheusScrape: false
+  podAnnotations:
+    prometheus.io/scrape: "true"
+    prometheus.io/port: "8080"
+    prometheus.io/path: /metrics

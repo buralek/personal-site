@@ -1,0 +1,14 @@
+{{- if .Values.alloy.enabled }}
+# The Alloy chart can't read this chart's files, so the pipeline is rendered
+# here and the chart is pointed at it (alloy.alloy.configMap). No checksum
+# annotation: Alloy's config-reloader sidecar picks changes up live.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: alloy-config
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+data:
+  config.alloy: |-
+    {{- .Files.Get "files/config.alloy" | nindent 4 }}
+{{- end }}

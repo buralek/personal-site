@@ -1,0 +1,17 @@
+{{- if .Values.alloy.enabled }}
+# Namespaced, not a ClusterRole: Alloy collects nothing outside this namespace,
+# so the Alloy chart's own RBAC is off and this replaces it.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: alloy
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+rules:
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["get", "list", "watch"]
+  - apiGroups: [""]
+    resources: ["pods/log"]
+    verbs: ["get"]
+{{- end }}
