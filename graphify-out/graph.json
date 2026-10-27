@@ -12605,9 +12605,9 @@
       "source_file": "frontend/public/config.json",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "public_config",
-      "target": "public_config_apibaseurl",
-      "confidence_score": 1.0
+      "target": "public_config_apibaseurl"
     },
     {
       "relation": "contains",
@@ -13035,9 +13035,9 @@
       "source_file": "frontend/src/app/core/config/app-config.ts",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_app_config",
-      "target": "config_app_config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config_app_config"
     },
     {
       "relation": "contains",
@@ -13045,9 +13045,9 @@
       "source_file": "frontend/src/app/core/config/app-config.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_app_config",
-      "target": "config_app_config_appconfig",
-      "confidence_score": 1.0
+      "target": "config_app_config_appconfig"
     },
     {
       "relation": "contains",
@@ -13055,9 +13055,9 @@
       "source_file": "frontend/src/app/core/config/app-config.ts",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_app_config",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "imports_from",
@@ -13066,9 +13066,9 @@
       "source_file": "frontend/src/app/core/config/load-app-config.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_load_app_config",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13077,9 +13077,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_api_service",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13088,9 +13088,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/control-panels-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "control_panels_control_panels_api_service",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13099,9 +13099,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/hobbies-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies_api_service",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13110,9 +13110,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_contacts_interceptor",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13121,9 +13121,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/mock/mock-control-panels.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_control_panels_interceptor",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13132,9 +13132,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_hobbies_interceptor",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13143,9 +13143,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_projects_interceptor",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13154,9 +13154,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/mock/mock-transmissions.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_transmissions_interceptor",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13165,9 +13165,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects_api_service",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13176,9 +13176,9 @@
       "source_file": "frontend/src/main.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_main",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13187,9 +13187,9 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "testing_provide_test_app_config",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports_from",
@@ -13198,9 +13198,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "transmissions_transmissions_api_service",
-      "target": "config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config"
     },
     {
       "relation": "imports",
@@ -13209,9 +13209,9 @@
       "source_file": "frontend/src/app/core/config/load-app-config.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_load_app_config",
-      "target": "config_app_config_appconfig",
-      "confidence_score": 1.0
+      "target": "config_app_config_appconfig"
     },
     {
       "relation": "imports",
@@ -13220,9 +13220,9 @@
       "source_file": "frontend/src/main.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_main",
-      "target": "config_app_config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config_app_config"
     },
     {
       "relation": "imports",
@@ -13231,9 +13231,9 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "testing_provide_test_app_config",
-      "target": "config_app_config_app_config",
-      "confidence_score": 1.0
+      "target": "config_app_config_app_config"
     },
     {
       "relation": "imports",
@@ -13242,9 +13242,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_api_service",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "imports",
@@ -13253,9 +13253,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/control-panels-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "control_panels_control_panels_api_service",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "imports",
@@ -13264,9 +13264,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/hobbies-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies_api_service",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "imports",
@@ -13275,9 +13275,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_contacts_interceptor",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "calls",
@@ -13297,9 +13297,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/mock/mock-control-panels.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_control_panels_interceptor",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "calls",
@@ -13319,9 +13319,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_hobbies_interceptor",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "calls",
@@ -13341,9 +13341,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_projects_interceptor",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "calls",
@@ -13363,9 +13363,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/mock/mock-transmissions.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mock_mock_transmissions_interceptor",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "calls",
@@ -13385,9 +13385,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects_api_service",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "imports",
@@ -13396,9 +13396,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "transmissions_transmissions_api_service",
-      "target": "config_app_config_injectapiurl",
-      "confidence_score": 1.0
+      "target": "config_app_config_injectapiurl"
     },
     {
       "relation": "imports_from",
@@ -13407,9 +13407,9 @@
       "source_file": "frontend/src/app/core/config/load-app-config.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_load_app_config_spec",
-      "target": "config_load_app_config",
-      "confidence_score": 1.0
+      "target": "config_load_app_config"
     },
     {
       "relation": "imports",
@@ -13418,9 +13418,9 @@
       "source_file": "frontend/src/app/core/config/load-app-config.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_load_app_config_spec",
-      "target": "config_load_app_config_loadappconfig",
-      "confidence_score": 1.0
+      "target": "config_load_app_config_loadappconfig"
     },
     {
       "relation": "contains",
@@ -13428,9 +13428,9 @@
       "source_file": "frontend/src/app/core/config/load-app-config.spec.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_load_app_config_spec",
-      "target": "config_load_app_config_spec_serve",
-      "confidence_score": 1.0
+      "target": "config_load_app_config_spec_serve"
     },
     {
       "relation": "contains",
@@ -13438,9 +13438,9 @@
       "source_file": "frontend/src/app/core/config/load-app-config.ts",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_load_app_config",
-      "target": "config_load_app_config_loadappconfig",
-      "confidence_score": 1.0
+      "target": "config_load_app_config_loadappconfig"
     },
     {
       "relation": "imports_from",
@@ -13449,9 +13449,9 @@
       "source_file": "frontend/src/main.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_main",
-      "target": "config_load_app_config",
-      "confidence_score": 1.0
+      "target": "config_load_app_config"
     },
     {
       "relation": "imports",
@@ -13460,9 +13460,9 @@
       "source_file": "frontend/src/main.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_main",
-      "target": "config_load_app_config_loadappconfig",
-      "confidence_score": 1.0
+      "target": "config_load_app_config_loadappconfig"
     },
     {
       "relation": "imports_from",
@@ -13471,9 +13471,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "channel_patch_channel_patch_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13482,9 +13482,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_api_service_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13493,9 +13493,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13504,9 +13504,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/control-panels-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "control_panels_control_panels_api_service_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13515,9 +13515,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/hobbies-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies_api_service_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13526,9 +13526,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13537,9 +13537,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/home.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13548,9 +13548,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13559,9 +13559,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects_api_service_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13570,9 +13570,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13581,9 +13581,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "station_control_panel_station_control_panel_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13592,9 +13592,9 @@
       "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "station_station_routes_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "contains",
@@ -13602,9 +13602,9 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "testing_provide_test_app_config",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "contains",
@@ -13612,9 +13612,9 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "testing_provide_test_app_config",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "imports_from",
@@ -13623,9 +13623,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "transmission_composer_transmission_composer_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13634,9 +13634,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "transmissions_transmissions_api_service_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports_from",
@@ -13645,9 +13645,9 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "under_reconstruction_under_reconstruction_spec",
-      "target": "testing_provide_test_app_config",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config"
     },
     {
       "relation": "imports",
@@ -13656,9 +13656,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "channel_patch_channel_patch_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13667,9 +13667,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_api_service_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13678,9 +13678,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13689,9 +13689,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/control-panels-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "control_panels_control_panels_api_service_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13700,9 +13700,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/hobbies-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies_api_service_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13711,9 +13711,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13722,9 +13722,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/home.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13733,9 +13733,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13744,9 +13744,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects_api_service_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13755,9 +13755,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13766,9 +13766,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "station_control_panel_station_control_panel_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13777,9 +13777,9 @@
       "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "station_station_routes_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13788,9 +13788,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "transmission_composer_transmission_composer_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13799,9 +13799,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "transmissions_transmissions_api_service_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13810,9 +13810,9 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "under_reconstruction_under_reconstruction_spec",
-      "target": "testing_provide_test_app_config_providetestappconfig",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_providetestappconfig"
     },
     {
       "relation": "imports",
@@ -13821,9 +13821,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "channel_patch_channel_patch_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "calls",
@@ -13843,9 +13843,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "contacts_contacts_api_service_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "imports",
@@ -13854,9 +13854,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/control-panels-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "control_panels_control_panels_api_service_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "imports",
@@ -13865,9 +13865,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/hobbies-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies_api_service_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "imports",
@@ -13876,9 +13876,9 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "hobbies_hobbies_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "calls",
@@ -13898,9 +13898,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "calls",
@@ -13920,9 +13920,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects_api_service_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "imports",
@@ -13931,9 +13931,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "calls",
@@ -13953,9 +13953,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "station_control_panel_station_control_panel_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "calls",
@@ -13986,9 +13986,9 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "transmission_composer_transmission_composer_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "imports",
@@ -13997,9 +13997,9 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "transmissions_transmissions_api_service_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "imports",
@@ -14008,9 +14008,9 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "under_reconstruction_under_reconstruction_spec",
-      "target": "testing_provide_test_app_config_testapiurl",
-      "confidence_score": 1.0
+      "target": "testing_provide_test_app_config_testapiurl"
     },
     {
       "relation": "calls",
@@ -27016,5 +27016,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "cac689bf6b142c507f22429a2a4e197baf148acf"
+  "built_at_commit": "021f467980110dc87e01471027bca63a498656db"
 }
