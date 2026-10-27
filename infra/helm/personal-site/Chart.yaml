@@ -26,3 +26,8 @@ dependencies:
     version: 8.7.1
     repository: https://prometheus-community.github.io/helm-charts
     condition: kube-state-metrics.enabled
+  # From grafana-community: the copy in Grafana's own repo is deprecated.
+  - name: grafana
+    version: 14.1.0
+    repository: https://grafana-community.github.io/helm-charts
+    condition: grafana.enabled

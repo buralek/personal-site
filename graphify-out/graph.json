@@ -306,7 +306,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
       "source_location": "L1",
       "id": "backend_backendapplication",
-      "community": 55,
+      "community": 79,
       "norm_label": "backendapplication.java"
     },
     {
@@ -315,7 +315,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
       "source_location": "L6",
       "id": "backend_backendapplication_backendapplication",
-      "community": 55,
+      "community": 79,
       "norm_label": "backendapplication"
     },
     {
@@ -324,7 +324,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
       "source_location": "L9",
       "id": "backend_backendapplication_backendapplication_main",
-      "community": 55,
+      "community": 79,
       "norm_label": ".main()"
     },
     {
@@ -333,7 +333,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
       "source_location": "L9",
       "id": "string",
-      "community": 55,
+      "community": 79,
       "norm_label": "string"
     },
     {
@@ -405,7 +405,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L1",
       "id": "backend_backendapplicationtests",
-      "community": 55,
+      "community": 79,
       "norm_label": "backendapplicationtests.java"
     },
     {
@@ -414,7 +414,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L7",
       "id": "backend_backendapplicationtests_backendapplicationtests",
-      "community": 55,
+      "community": 79,
       "norm_label": "backendapplicationtests"
     },
     {
@@ -423,7 +423,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L11",
       "id": "backend_backendapplicationtests_backendapplicationtests_contextloads",
-      "community": 55,
+      "community": 79,
       "norm_label": ".contextloads()"
     },
     {
@@ -432,7 +432,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L11",
       "id": "backend_src_test_java_buralek_site_backend_backendapplicationtests_java_test",
-      "community": 55,
+      "community": 79,
       "norm_label": "test"
     },
     {
@@ -495,7 +495,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L1",
       "id": "config_corsconfigtest",
-      "community": 55,
+      "community": 79,
       "norm_label": "corsconfigtest.java"
     },
     {
@@ -504,7 +504,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L20",
       "id": "config_corsconfigtest_corsconfigtest",
-      "community": 55,
+      "community": 79,
       "norm_label": "corsconfigtest"
     },
     {
@@ -513,7 +513,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L37",
       "id": "config_corsconfigtest_corsconfigtest_corsfilter1",
-      "community": 55,
+      "community": 79,
       "norm_label": ".corsfilter1()"
     },
     {
@@ -522,7 +522,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L37",
       "id": "backend_src_test_java_buralek_site_backend_application_config_corsconfigtest_java_test",
-      "community": 55,
+      "community": 79,
       "norm_label": "test"
     },
     {
@@ -531,7 +531,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L37",
       "id": "displayname",
-      "community": 55,
+      "community": 79,
       "norm_label": "displayname"
     },
     {
@@ -540,7 +540,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L48",
       "id": "config_corsconfigtest_corsconfigtest_corsfilter2",
-      "community": 55,
+      "community": 79,
       "norm_label": ".corsfilter2()"
     },
     {
@@ -549,7 +549,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L58",
       "id": "config_corsconfigtest_corsconfigtest_corsfilter3",
-      "community": 55,
+      "community": 79,
       "norm_label": ".corsfilter3()"
     },
     {
@@ -558,7 +558,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L67",
       "id": "config_corsconfigtest_corsconfigtest_corsproperties1",
-      "community": 55,
+      "community": 79,
       "norm_label": ".corsproperties1()"
     },
     {
@@ -567,7 +567,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
       "source_location": "L80",
       "id": "config_corsconfigtest_corsconfigtest_corsproperties2",
-      "community": 55,
+      "community": 79,
       "norm_label": ".corsproperties2()"
     },
     {
@@ -2007,7 +2007,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L1",
       "id": "page_head_page_head_spec",
-      "community": 74,
+      "community": 0,
       "norm_label": "page-head.spec.ts"
     },
     {
@@ -2016,7 +2016,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L6",
       "id": "page_head_page_head_spec_hostwithoutemphasis",
-      "community": 74,
+      "community": 0,
       "norm_label": "hostwithoutemphasis"
     },
     {
@@ -2025,7 +2025,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L78",
       "id": "page_head_page_head_spec_hostwithemphasis",
-      "community": 74,
+      "community": 0,
       "norm_label": "hostwithemphasis"
     },
     {
@@ -2034,7 +2034,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L102",
       "id": "page_head_page_head_spec_hostwithstats",
-      "community": 74,
+      "community": 0,
       "norm_label": "hostwithstats"
     },
     {
@@ -2043,7 +2043,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L1",
       "id": "page_head_page_head",
-      "community": 74,
+      "community": 0,
       "norm_label": "page-head.ts"
     },
     {
@@ -2061,7 +2061,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L41",
       "id": "page_head_page_head_pagehead",
-      "community": 74,
+      "community": 0,
       "norm_label": "pagehead"
     },
     {
@@ -2466,7 +2466,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/model/hobby.model.ts",
       "source_location": "L17",
       "id": "model_hobby_model_hobbiesresponse",
-      "community": 74,
+      "community": 77,
       "norm_label": "hobbiesresponse"
     },
     {
@@ -2772,7 +2772,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing_spec",
-      "community": 0,
+      "community": 82,
       "norm_label": "signal-routing.spec.ts"
     },
     {
@@ -2781,7 +2781,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L17",
       "id": "signal_routing_signal_routing_spec_stages",
-      "community": 0,
+      "community": 82,
       "norm_label": "stages()"
     },
     {
@@ -2790,7 +2790,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L21",
       "id": "signal_routing_signal_routing_spec_textof",
-      "community": 0,
+      "community": 82,
       "norm_label": "textof()"
     },
     {
@@ -2799,7 +2799,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing",
-      "community": 0,
+      "community": 82,
       "norm_label": "signal-routing.ts"
     },
     {
@@ -2808,7 +2808,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L4",
       "id": "signal_routing_signal_routing_stage",
-      "community": 0,
+      "community": 82,
       "norm_label": "stage"
     },
     {
@@ -2817,7 +2817,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L18",
       "id": "signal_routing_signal_routing_stages",
-      "community": 0,
+      "community": 82,
       "norm_label": "stages"
     },
     {
@@ -2826,7 +2826,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L45",
       "id": "signal_routing_signal_routing_signalrouting",
-      "community": 0,
+      "community": 82,
       "norm_label": "signalrouting"
     },
     {
@@ -3357,7 +3357,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L1",
       "id": "station_control_panel_station_control_panel_spec",
-      "community": 0,
+      "community": 40,
       "norm_label": "station-control-panel.spec.ts"
     },
     {
@@ -3366,7 +3366,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L52",
       "id": "station_control_panel_station_control_panel_spec_respond",
-      "community": 0,
+      "community": 40,
       "norm_label": "respond()"
     },
     {
@@ -3375,7 +3375,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L57",
       "id": "station_control_panel_station_control_panel_spec_fail",
-      "community": 0,
+      "community": 40,
       "norm_label": "fail()"
     },
     {
@@ -3384,7 +3384,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L64",
       "id": "station_control_panel_station_control_panel_spec_labels",
-      "community": 0,
+      "community": 40,
       "norm_label": "labels()"
     },
     {
@@ -3402,7 +3402,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
       "source_location": "L29",
       "id": "station_control_panel_station_control_panel_stationcontrolpanel",
-      "community": 0,
+      "community": 40,
       "norm_label": "stationcontrolpanel"
     },
     {
@@ -3771,7 +3771,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L86",
       "id": "projects_projects_spec_respondwith",
-      "community": 0,
+      "community": 4,
       "norm_label": "respondwith()"
     },
     {
@@ -3870,7 +3870,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "under-reconstruction.spec.ts"
     },
     {
@@ -3879,7 +3879,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L16",
       "id": "under_reconstruction_under_reconstruction_spec_dto",
-      "community": 4,
+      "community": 0,
       "norm_label": "dto()"
     },
     {
@@ -3888,7 +3888,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L45",
       "id": "under_reconstruction_under_reconstruction_spec_visit",
-      "community": 4,
+      "community": 0,
       "norm_label": "visit()"
     },
     {
@@ -3897,7 +3897,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L51",
       "id": "under_reconstruction_under_reconstruction_spec_respondwith",
-      "community": 4,
+      "community": 0,
       "norm_label": "respondwith()"
     },
     {
@@ -3906,7 +3906,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L56",
       "id": "under_reconstruction_under_reconstruction_spec_text",
-      "community": 4,
+      "community": 0,
       "norm_label": "text()"
     },
     {
@@ -3915,7 +3915,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction",
-      "community": 4,
+      "community": 0,
       "norm_label": "under-reconstruction.ts"
     },
     {
@@ -3924,7 +3924,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L31",
       "id": "under_reconstruction_under_reconstruction_underreconstruction",
-      "community": 4,
+      "community": 0,
       "norm_label": "underreconstruction"
     },
     {
@@ -4070,6 +4070,195 @@
       "id": "frontend_tsconfig_spec",
       "community": 55,
       "norm_label": "tsconfig.spec.json"
+    },
+    {
+      "label": "lifecheck.json",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L1",
+      "id": "dashboards_lifecheck",
+      "community": 72,
+      "norm_label": "lifecheck.json"
+    },
+    {
+      "label": "uid",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L2",
+      "id": "dashboards_lifecheck_uid",
+      "community": 72,
+      "norm_label": "uid"
+    },
+    {
+      "label": "title",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L3",
+      "id": "dashboards_lifecheck_title",
+      "community": 72,
+      "norm_label": "title"
+    },
+    {
+      "label": "description",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L4",
+      "id": "dashboards_lifecheck_description",
+      "community": 72,
+      "norm_label": "description"
+    },
+    {
+      "label": "tags",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L5",
+      "id": "dashboards_lifecheck_tags",
+      "community": 72,
+      "norm_label": "tags"
+    },
+    {
+      "label": "editable",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L8",
+      "id": "dashboards_lifecheck_editable",
+      "community": 72,
+      "norm_label": "editable"
+    },
+    {
+      "label": "graphTooltip",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L9",
+      "id": "dashboards_lifecheck_graphtooltip",
+      "community": 72,
+      "norm_label": "graphtooltip"
+    },
+    {
+      "label": "refresh",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L10",
+      "id": "dashboards_lifecheck_refresh",
+      "community": 72,
+      "norm_label": "refresh"
+    },
+    {
+      "label": "time",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L11",
+      "id": "dashboards_lifecheck_time",
+      "community": 72,
+      "norm_label": "time"
+    },
+    {
+      "label": "from",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L12",
+      "id": "dashboards_lifecheck_time_from",
+      "community": 72,
+      "norm_label": "from"
+    },
+    {
+      "label": "to",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L13",
+      "id": "dashboards_lifecheck_time_to",
+      "community": 72,
+      "norm_label": "to"
+    },
+    {
+      "label": "timepicker",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L15",
+      "id": "dashboards_lifecheck_timepicker",
+      "community": 72,
+      "norm_label": "timepicker"
+    },
+    {
+      "label": "timezone",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L16",
+      "id": "dashboards_lifecheck_timezone",
+      "community": 72,
+      "norm_label": "timezone"
+    },
+    {
+      "label": "schemaVersion",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L17",
+      "id": "dashboards_lifecheck_schemaversion",
+      "community": 72,
+      "norm_label": "schemaversion"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L18",
+      "id": "dashboards_lifecheck_version",
+      "community": 72,
+      "norm_label": "version"
+    },
+    {
+      "label": "links",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L19",
+      "id": "dashboards_lifecheck_links",
+      "community": 72,
+      "norm_label": "links"
+    },
+    {
+      "label": "annotations",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L20",
+      "id": "dashboards_lifecheck_annotations",
+      "community": 72,
+      "norm_label": "annotations"
+    },
+    {
+      "label": "list",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L21",
+      "id": "dashboards_lifecheck_annotations_list",
+      "community": 72,
+      "norm_label": "list"
+    },
+    {
+      "label": "templating",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L23",
+      "id": "dashboards_lifecheck_templating",
+      "community": 72,
+      "norm_label": "templating"
+    },
+    {
+      "label": "list",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L24",
+      "id": "dashboards_lifecheck_templating_list",
+      "community": 72,
+      "norm_label": "list"
+    },
+    {
+      "label": "panels",
+      "file_type": "code",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L26",
+      "id": "dashboards_lifecheck_panels",
+      "community": 72,
+      "norm_label": "panels"
     },
     {
       "label": "init-roles.sh",
@@ -8989,7 +9178,7 @@
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/BackendApplicationTests.java",
       "source_location": "L9",
-      "community": 55,
+      "community": 79,
       "norm_label": "test",
       "id": "test"
     },
@@ -19974,12 +20163,212 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_annotations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_description",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_editable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_graphtooltip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_links",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_panels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_refresh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_schemaversion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_tags",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_templating",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_time",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_timepicker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_timezone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_title",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_uid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck",
+      "target": "dashboards_lifecheck_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck_time",
+      "target": "dashboards_lifecheck_time_from",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck_time",
+      "target": "dashboards_lifecheck_time_to",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck_annotations",
+      "target": "dashboards_lifecheck_annotations_list",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/helm/personal-site/files/dashboards/lifecheck.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "dashboards_lifecheck_templating",
+      "target": "dashboards_lifecheck_templating_list",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "infra/helm/personal-site/files/postgres-init/init-roles.sh",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "postgres_init_init_roles",
-      "target": "users_aleksandrburashnikov_projects_personal_site_infra_helm_personal_site_files_postgres_init_init_roles_sh__entry",
-      "confidence_score": 1.0
+      "target": "users_aleksandrburashnikov_projects_personal_site_infra_helm_personal_site_files_postgres_init_init_roles_sh__entry"
     },
     {
       "relation": "contains",
@@ -27052,5 +27441,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "ff40723dbb6bffe7a223876377084655b35906f3"
+  "built_at_commit": "044c02fce4b938bb5b5f24a89f5df45a44631bfb"
 }

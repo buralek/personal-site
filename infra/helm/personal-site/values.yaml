@@ -52,7 +52,8 @@ secrets: {}
 # --- Observability -----------------------------------------------------------
 # Dependency charts, configured through their own values. Each `fullnameOverride`
 # fixes a Service name the Alloy pipeline and Grafana's datasources address:
-#   loki:3100, prometheus:9090, alloy:12345, kube-state-metrics:8080.
+#   loki:3100, prometheus:9090, alloy:12345, kube-state-metrics:8080,
+#   grafana:80.
 # Image tags are pinned here rather than inherited, so a chart bump never
 # silently moves an application version.
 
@@ -218,4 +219,74 @@ kube-state-metrics:
   podAnnotations:
     prometheus.io/scrape: "true"
     prometheus.io/port: "8080"
+    prometheus.io/path: /metrics
+
+# Dashboards, provisioned entirely from this chart: admin from our Secret,
+# datasources with fixed UIDs (the dashboard JSON references them by UID), and
+# dashboards loaded by the sidecar from ConfigMaps labelled grafana_dashboard.
+# UI edits are lost on restart on purpose — the committed JSON is the source.
+grafana:
+  enabled: true
+  fullnameOverride: grafana
+  image:
+    tag: 13.2.4-distroless
+  admin:
+    existingSecret: grafana-admin
+    userKey: admin-user
+    passwordKey: admin-password
+  persistence:
+    enabled: true
+    size: 1Gi
+  # The sidecar only reads ConfigMaps in this namespace, so a Role is enough;
+  # KSM's ClusterRole stays the release's one cluster-wide permission.
+  rbac:
+    namespaced: true
+  # The chart's own `helm test` pod; ours are in templates/tests/.
+  testFramework:
+    enabled: false
+  # Read by the PostgreSQL datasource below as $GRAFANA_READER_PASSWORD.
+  envValueFrom:
+    GRAFANA_READER_PASSWORD:
+      secretKeyRef:
+        name: postgres-credentials
+        key: reader-password
+  datasources:
+    datasources.yaml:
+      apiVersion: 1
+      datasources:
+        - name: Prometheus
+          uid: prometheus
+          type: prometheus
+          url: http://prometheus:9090
+          access: proxy
+          isDefault: true
+        - name: Loki
+          uid: loki
+          type: loki
+          url: http://loki:3100
+          access: proxy
+        # As the read-only role, so a dashboard query can never write.
+        - name: PostgreSQL
+          uid: postgres
+          type: grafana-postgresql-datasource
+          url: postgres:5432
+          user: grafana_reader
+          jsonData:
+            database: personal_site
+            sslmode: disable
+            postgresVersion: 1800
+          secureJsonData:
+            password: $GRAFANA_READER_PASSWORD
+  sidecar:
+    dashboards:
+      enabled: true
+      label: grafana_dashboard
+      labelValue: "1"
+      # Each ConfigMap names its folder in this annotation.
+      folderAnnotation: grafana_folder
+      provider:
+        foldersFromFilesStructure: true
+  podAnnotations:
+    prometheus.io/scrape: "true"
+    prometheus.io/port: "3000"
     prometheus.io/path: /metrics
