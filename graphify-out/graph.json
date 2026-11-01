@@ -9231,7 +9231,7 @@
       "label": "Reaching what has no ingress",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L113",
+      "source_location": "L116",
       "id": "infra_readme_reaching_what_has_no_ingress",
       "community": 84,
       "norm_label": "reaching what has no ingress"
@@ -9240,7 +9240,7 @@
       "label": "The backend from the IDE, against the cluster's Postgres",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L126",
+      "source_location": "L129",
       "id": "infra_readme_the_backend_from_the_ide_against_the_cluster_s_postgres",
       "community": 84,
       "norm_label": "the backend from the ide, against the cluster's postgres"
@@ -9249,7 +9249,7 @@
       "label": "Backend tests and Docker",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L133",
+      "source_location": "L136",
       "id": "infra_readme_backend_tests_and_docker",
       "community": 84,
       "norm_label": "backend tests and docker"
@@ -9258,7 +9258,7 @@
       "label": "IntelliJ's Docker connection",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L151",
+      "source_location": "L154",
       "id": "infra_readme_intellij_s_docker_connection",
       "community": 84,
       "norm_label": "intellij's docker connection"
@@ -9267,7 +9267,7 @@
       "label": "Teardown",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L158",
+      "source_location": "L161",
       "id": "infra_readme_teardown",
       "community": 84,
       "norm_label": "teardown"
@@ -9276,7 +9276,7 @@
       "label": "Troubleshooting",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L172",
+      "source_location": "L175",
       "id": "infra_readme_troubleshooting",
       "community": 84,
       "norm_label": "troubleshooting"
@@ -26773,9 +26773,9 @@
       "source_file": "infra/README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme",
-      "target": "infra_readme_local_infrastructure",
-      "confidence_score": 1.0
+      "target": "infra_readme_local_infrastructure"
     },
     {
       "relation": "contains",
@@ -26783,9 +26783,9 @@
       "source_file": "infra/README.md",
       "source_location": "L133",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_backend_tests_and_docker",
-      "confidence_score": 1.0
+      "target": "infra_readme_backend_tests_and_docker"
     },
     {
       "relation": "contains",
@@ -26793,9 +26793,9 @@
       "source_file": "infra/README.md",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_day_to_day",
-      "confidence_score": 1.0
+      "target": "infra_readme_day_to_day"
     },
     {
       "relation": "contains",
@@ -26803,9 +26803,9 @@
       "source_file": "infra/README.md",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_first_run",
-      "confidence_score": 1.0
+      "target": "infra_readme_first_run"
     },
     {
       "relation": "contains",
@@ -26813,9 +26813,9 @@
       "source_file": "infra/README.md",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_prerequisites_installed_by_you",
-      "confidence_score": 1.0
+      "target": "infra_readme_prerequisites_installed_by_you"
     },
     {
       "relation": "contains",
@@ -26823,9 +26823,9 @@
       "source_file": "infra/README.md",
       "source_location": "L158",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_teardown",
-      "confidence_score": 1.0
+      "target": "infra_readme_teardown"
     },
     {
       "relation": "contains",
@@ -26833,9 +26833,9 @@
       "source_file": "infra/README.md",
       "source_location": "L172",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_troubleshooting",
-      "confidence_score": 1.0
+      "target": "infra_readme_troubleshooting"
     },
     {
       "relation": "contains",
@@ -26843,9 +26843,9 @@
       "source_file": "infra/README.md",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_urls",
-      "confidence_score": 1.0
+      "target": "infra_readme_urls"
     },
     {
       "relation": "contains",
@@ -26853,9 +26853,9 @@
       "source_file": "infra/README.md",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_prerequisites_installed_by_you",
-      "target": "infra_readme_coming_from_docker_desktop",
-      "confidence_score": 1.0
+      "target": "infra_readme_coming_from_docker_desktop"
     },
     {
       "relation": "contains",
@@ -26863,9 +26863,9 @@
       "source_file": "infra/README.md",
       "source_location": "L113",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_day_to_day",
-      "target": "infra_readme_reaching_what_has_no_ingress",
-      "confidence_score": 1.0
+      "target": "infra_readme_reaching_what_has_no_ingress"
     },
     {
       "relation": "contains",
@@ -26873,9 +26873,9 @@
       "source_file": "infra/README.md",
       "source_location": "L126",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_day_to_day",
-      "target": "infra_readme_the_backend_from_the_ide_against_the_cluster_s_postgres",
-      "confidence_score": 1.0
+      "target": "infra_readme_the_backend_from_the_ide_against_the_cluster_s_postgres"
     },
     {
       "relation": "contains",
@@ -26883,9 +26883,9 @@
       "source_file": "infra/README.md",
       "source_location": "L151",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_backend_tests_and_docker",
-      "target": "infra_readme_intellij_s_docker_connection",
-      "confidence_score": 1.0
+      "target": "infra_readme_intellij_s_docker_connection"
     },
     {
       "relation": "contains",
@@ -27678,5 +27678,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "abfab6f352f62bde5a425c1bda8531bee4495cf2"
+  "built_at_commit": "8f3e53ab64797d48b5f5092cbe3339746569ca2e"
 }

@@ -1,47 +1,53 @@
 {{- /*
 One host per origin, as in production. The site and API hosts are derived from
 the two origins, so each origin is still spelled once per environment: the
-ingress, the CORS list and config.json all read the same two values.
+ingress, the CORS list and config.json all read the same two values. The host
+list is built once and read twice — by the rules and by the TLS block — so the
+certificate can never miss a host the Ingress serves.
 */ -}}
+{{- $siteHost := (urlParse (required "origins.site is required" .Values.origins.site)).host -}}
+{{- $apiHost := (urlParse (required "origins.api is required" .Values.origins.api)).host -}}
+{{- $rules := list (dict "host" $siteHost "service" "frontend" "port" (dict "name" "http")) -}}
+{{- if .Values.ingress.wwwRedirect -}}
+{{- /* Answered by the FE's nginx with a redirect to the site host. */ -}}
+{{- $rules = append $rules (dict "host" (printf "www.%s" $siteHost) "service" "frontend" "port" (dict "name" "http")) -}}
+{{- end -}}
+{{- /* The API port only. The management port (actuator) never gets a rule. */ -}}
+{{- $rules = append $rules (dict "host" $apiHost "service" "backend" "port" (dict "name" "http")) -}}
+{{- if .Values.grafana.enabled -}}
+{{- $grafanaHost := required "ingress.grafanaHost is required" .Values.ingress.grafanaHost -}}
+{{- $rules = append $rules (dict "host" $grafanaHost "service" "grafana" "port" (dict "number" 80)) -}}
+{{- end -}}
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: personal-site
   labels:
     {{- include "personal-site.labels" . | nindent 4 }}
+  {{- with .Values.ingress.annotations }}
+  annotations:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
 spec:
   ingressClassName: {{ .Values.ingress.className }}
+  {{- if .Values.ingress.tls.enabled }}
+  tls:
+    - secretName: {{ .Values.ingress.tls.secretName }}
+      hosts:
+        {{- range $rules }}
+        - {{ .host | quote }}
+        {{- end }}
+  {{- end }}
   rules:
-    - host: {{ (urlParse (required "origins.site is required" .Values.origins.site)).host | quote }}
+    {{- range $rules }}
+    - host: {{ .host | quote }}
       http:
         paths:
           - path: /
             pathType: Prefix
             backend:
               service:
-                name: frontend
+                name: {{ .service }}
                 port:
-                  name: http
-    # The API port only. The management port (actuator) never gets a rule.
-    - host: {{ (urlParse (required "origins.api is required" .Values.origins.api)).host | quote }}
-      http:
-        paths:
-          - path: /
-            pathType: Prefix
-            backend:
-              service:
-                name: backend
-                port:
-                  name: http
-    {{- if .Values.grafana.enabled }}
-    - host: {{ required "ingress.grafanaHost is required" .Values.ingress.grafanaHost | quote }}
-      http:
-        paths:
-          - path: /
-            pathType: Prefix
-            backend:
-              service:
-                name: grafana
-                port:
-                  number: 80
+                  {{- toYaml .port | nindent 18 }}
     {{- end }}

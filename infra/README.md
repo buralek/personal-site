@@ -67,7 +67,7 @@ cp infra/helm/personal-site/values-local.secrets.yaml.example \
 make local-deps     # download the dependency charts
 make local-images   # build the backend and frontend images
 make local-up       # install the release, wait until every pod is Ready
-make local-test     # helm test: backend, CORS, config.json, observability
+make local-test     # helm test: backend, CORS, config.json, www redirect, observability
 ```
 
 `values-local.secrets.yaml` is gitignored. `make local-up` refuses to run
@@ -77,7 +77,7 @@ without it.
 
 | What | URL |
 | --- | --- |
-| Site | <http://buralek.localhost> |
+| Site | <http://buralek.localhost> — `www.` redirects here |
 | API | <http://api.buralek.localhost> |
 | Grafana | <http://grafana.localhost> — *Dashboards → Personal site → Lifecheck* |
 
@@ -88,7 +88,7 @@ Chrome, Firefox and curl resolve `*.localhost` to your machine on their own.
 **Safari doesn't** — add this line to `/etc/hosts`:
 
 ```
-127.0.0.1 buralek.localhost api.buralek.localhost grafana.localhost
+127.0.0.1 buralek.localhost www.buralek.localhost api.buralek.localhost grafana.localhost
 ```
 
 ## Day to day

@@ -78,8 +78,8 @@ origin cannot answer a single path with both `index.html` and JSON.
 
 | Origin                     | Serves                    |
 | -------------------------- | ------------------------- |
-| `https://buralek.site`     | the Angular FE            |
-| `https://api.buralek.site` | every resource, at root   |
+| `https://buralek.com`      | the Angular FE            |
+| `https://api.buralek.com`  | every resource, at root   |
 
 ```
 GET /control-panels            { "availability": { … }, … }   singleton
@@ -154,6 +154,6 @@ that is the only thing a generic name was buying.
 **One host for every service.**
 [224](https://opensource.zalando.com/restful-api-guidelines/#224) names each
 API's host for its function (`shipment-orders.zalandoapis.com`).
-`api.buralek.site` fronts every service here, so no functional name would be
+`api.buralek.com` fronts every service here, so no functional name would be
 true of it — there is one deployment, and splitting the hostname would mean
 splitting that first.
