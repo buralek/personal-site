@@ -85,16 +85,10 @@ local-status: ## Show the release and its pods
 	$(HELM) status $(RELEASE) -n $(NAMESPACE)
 	$(KUBECTL) get pods -n $(NAMESPACE)
 
-# helm --wait only says it timed out. This says which pods aren't Ready and
-# why: a container's waiting reason (CrashLoopBackOff, ErrImagePull, …), the
-# reason its last run ended (OOMKilled, Error, …), and the recent warnings.
+# helm --wait only says it timed out; the script says which pods aren't Ready
+# and why. It takes the context as an argument and knows nothing of this file.
 local-why: ## Show which pods aren't Ready, and why
-	@echo "Pods not Ready (pod phase; container: current state / how its last run ended):"
-	@$(KUBECTL) get pods -n $(NAMESPACE) -o jsonpath='{range .items[?(@.status.phase!="Succeeded")]}{.metadata.name} {.status.phase}{range .status.containerStatuses[?(@.ready==false)]}{"\n    "}{.name}: {.state.waiting.reason}{.state.terminated.reason} / {.lastState.terminated.reason} (restarts: {.restartCount}){end}{"\n"}{end}' \
-	  | awk '/^[^ ]/ { pod = $$0; if ($$2 != "Running") { print "  " pod; pod = "" } next } { if (pod) { print "  " pod; pod = "" } print }'
-	@echo "Recent warnings:"
-	@$(KUBECTL) get events -n $(NAMESPACE) --field-selector type=Warning --sort-by=.lastTimestamp \
-	  -o custom-columns='OBJECT:.involvedObject.name,REASON:.reason,MESSAGE:.message' | tail -n 10
+	infra/scripts/why.sh $(KUBE_CONTEXT) $(NAMESPACE)
 
 # Pauses the stack without uninstalling it: every workload goes to zero pods,
 # the volumes stay, so the database, Grafana state and metrics/logs survive.

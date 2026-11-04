@@ -1,0 +1,54 @@
+# The k3s cluster on the Hostinger VPS, deployed by .github/workflows/deploy.yml.
+# Layered over values.yaml; passwords come from the PROD_VALUES_SECRETS
+# repository secret, written to a file and passed as a second -f, and the image
+# tags from --set (the commit SHA).
+
+origins:
+  site: https://buralek.com
+  api: https://api.buralek.com
+
+ingress:
+  grafanaHost: grafana.buralek.com
+  # cert-manager watches for this annotation and keeps the TLS Secret below
+  # issued and renewed. The issuer is cluster config, created at bootstrap.
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+  tls:
+    enabled: true
+  wwwRedirect: true
+
+# GHCR packages are private, like the repo. Created once at bootstrap from a
+# read-only token; the deployer can't create it, and doesn't need to.
+imagePullSecrets:
+  - name: ghcr-pull
+
+# No `tag`: values.yaml leaves it null and the templates require it, so a
+# deploy that forgot to pass the SHA fails naming the key instead of running
+# whatever image was there before.
+backend:
+  image:
+    repository: ghcr.io/buralek/personal-site-backend
+
+frontend:
+  image:
+    repository: ghcr.io/buralek/personal-site-frontend
+
+# Its ClusterRole and binding are created once at bootstrap, from
+# infra/vps/kube-state-metrics-rbac.yaml, so the deployer needs no
+# cluster-scoped rights at all.
+kube-state-metrics:
+  rbac:
+    create: false
+
+grafana:
+  grafana.ini:
+    server:
+      root_url: https://grafana.buralek.com
+    # The login page is on the internet: say what's off rather than trusting
+    # chart and Grafana defaults to stay as they are.
+    users:
+      allow_sign_up: false
+    auth.anonymous:
+      enabled: false
+    security:
+      cookie_secure: true
