@@ -291,9 +291,7 @@ kube-state-metrics:
   image:
     tag: v2.20.0
   namespaces: personal-site
-  # Only what the Lifecheck panels read. A collector added here may need a rule
-  # added to infra/vps/kube-state-metrics-rbac.yaml too: prod creates KSM's
-  # ClusterRole from that file, not from this chart.
+  # Only what the Lifecheck panels read.
   collectors:
     - nodes
     - pods

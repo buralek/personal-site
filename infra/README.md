@@ -9,6 +9,10 @@ The chart is [helm/personal-site/](helm/personal-site/). The [Makefile](../Makef
 at the repo root wraps every command and prints each before running it, so any
 step can be run by hand.
 
+Production — the same chart on the k3s cluster of the Hostinger VPS — is
+deployed by GitHub Actions, never from this Makefile. Its one-time setup and
+how to reach it are in [instructions/](instructions/).
+
 ## Prerequisites — installed by you
 
 Nothing in this repo installs software on your machine.

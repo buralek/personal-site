@@ -1,0 +1,39 @@
+# How cert-manager gets certificates from Let's Encrypt: HTTP-01, answered
+# through Traefik on port 80. Applied by the deploy workflow on every run, after
+# cert-manager is installed. The Ingress picks one with its
+# cert-manager.io/cluster-issuer annotation (values-prod.yaml).
+#
+# No `email`: it's optional, and Let's Encrypt no longer sends expiry warnings,
+# so an address would only bring rare account notices. cert-manager renews
+# about 30 days before expiry on its own.
+
+# Untrusted certificates, generous rate limits. Switch the Ingress annotation to
+# this one while debugging issuance, so failed attempts don't count against
+# the production limits.
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: letsencrypt-staging
+spec:
+  acme:
+    server: https://acme-staging-v02.api.letsencrypt.org/directory
+    privateKeySecretRef:
+      name: letsencrypt-staging-account-key
+    solvers:
+      - http01:
+          ingress:
+            ingressClassName: traefik
+---
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: letsencrypt-prod
+spec:
+  acme:
+    server: https://acme-v02.api.letsencrypt.org/directory
+    privateKeySecretRef:
+      name: letsencrypt-prod-account-key
+    solvers:
+      - http01:
+          ingress:
+            ingressClassName: traefik

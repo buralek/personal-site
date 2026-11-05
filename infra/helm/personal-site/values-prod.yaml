@@ -10,15 +10,16 @@ origins:
 ingress:
   grafanaHost: grafana.buralek.com
   # cert-manager watches for this annotation and keeps the TLS Secret below
-  # issued and renewed. The issuer is cluster config, created at bootstrap.
+  # issued and renewed. cert-manager and the issuer are installed by the deploy
+  # workflow before this chart.
   annotations:
     cert-manager.io/cluster-issuer: letsencrypt-prod
   tls:
     enabled: true
   wwwRedirect: true
 
-# GHCR packages are private, like the repo. Created once at bootstrap from a
-# read-only token; the deployer can't create it, and doesn't need to.
+# GHCR packages are private, like the repo. The deploy workflow creates this
+# Secret from a read-only token before each upgrade.
 imagePullSecrets:
   - name: ghcr-pull
 
@@ -32,13 +33,6 @@ backend:
 frontend:
   image:
     repository: ghcr.io/buralek/personal-site-frontend
-
-# Its ClusterRole and binding are created once at bootstrap, from
-# infra/vps/kube-state-metrics-rbac.yaml, so the deployer needs no
-# cluster-scoped rights at all.
-kube-state-metrics:
-  rbac:
-    create: false
 
 grafana:
   grafana.ini:
