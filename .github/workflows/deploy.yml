@@ -150,11 +150,19 @@ jobs:
           kubectl --context "$KUBE_CONTEXT" -n kube-system rollout status deploy/traefik --timeout 3m
           kubectl --context "$KUBE_CONTEXT" create namespace personal-site --dry-run=client -o yaml \
             | kubectl --context "$KUBE_CONTEXT" apply -f -
-          # This step applies the secret on every deploy. A rotated token
-          # then lands on the next deploy.
-          kubectl --context "$KUBE_CONTEXT" -n personal-site create secret docker-registry ghcr-pull \
-            --docker-server=ghcr.io --docker-username=buralek --docker-password="$GHCR_PULL_TOKEN" \
+          # This step applies the pull secret on every deploy. A rotated token
+          # then lands on the next deploy. jq writes the Docker config from
+          # env into a 0600 file. The token then never appears on a command
+          # line, where the process list would show it.
+          dockerconfig="$RUNNER_TEMP/ghcr-dockerconfig.json"
+          (umask 077; jq -n '{auths: {"ghcr.io": {
+              username: "buralek",
+              password: env.GHCR_PULL_TOKEN,
+              auth: ("buralek:" + env.GHCR_PULL_TOKEN | @base64)}}}' > "$dockerconfig")
+          kubectl --context "$KUBE_CONTEXT" -n personal-site create secret generic ghcr-pull \
+            --type=kubernetes.io/dockerconfigjson --from-file=.dockerconfigjson="$dockerconfig" \
             --dry-run=client -o yaml | kubectl --context "$KUBE_CONTEXT" apply -f -
+          rm -f "$dockerconfig"
 
       # site-management.yml may have stopped the site. A deploy then fails
       # helm test, because no pod answers. So this step refuses instead. A
@@ -224,4 +232,4 @@ jobs:
         run: |
           pkill -f -- '-L 6443:127.0.0.1:6443' || true
           rm -f ~/.ssh/deploy_key ~/.ssh/known_hosts "$KUBECONFIG" \
-                "$RUNNER_TEMP/values-prod.secrets.yaml"
+                "$RUNNER_TEMP/values-prod.secrets.yaml" "$RUNNER_TEMP/ghcr-dockerconfig.json"

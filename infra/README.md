@@ -11,7 +11,9 @@ step can be run by hand.
 
 Production — the same chart on the k3s cluster of the Hostinger VPS — is
 deployed by GitHub Actions, never from this Makefile. Its one-time setup and
-how to reach it are in [instructions/](instructions/).
+how to reach it are in [instructions/](instructions/). Deploying, stopping and
+rolling back are in
+[instructions/deploy-and-rollback.md](instructions/deploy-and-rollback.md).
 
 ## Prerequisites — installed by you
 
