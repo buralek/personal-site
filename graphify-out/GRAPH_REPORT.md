@@ -1,16 +1,16 @@
 # Graph Report - personal-site  (2026-11-06)
 
 ## Corpus Check
-- 197 files · ~110,664 words
+- 198 files · ~113,931 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1210 nodes · 1606 edges · 92 communities (74 shown, 18 thin omitted)
+- 1223 nodes · 1618 edges · 87 communities (69 shown, 18 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 42 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4f6fcadb`
+- Built from commit: `6d382256`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -96,12 +96,7 @@
 - [[_COMMUNITY_Community 83|Community 83]]
 - [[_COMMUNITY_Community 84|Community 84]]
 - [[_COMMUNITY_Community 85|Community 85]]
-- [[_COMMUNITY_Community 86|Community 86]]
 - [[_COMMUNITY_Community 87|Community 87]]
-- [[_COMMUNITY_Community 88|Community 88]]
-- [[_COMMUNITY_Community 89|Community 89]]
-- [[_COMMUNITY_Community 90|Community 90]]
-- [[_COMMUNITY_Community 91|Community 91]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `testApiUrl()` - 20 edges
@@ -122,10 +117,10 @@
   .claude/skills/graphify/SKILL.md → .claude/settings.json
 - `graphify native CLAUDE.md integration` --conceptually_related_to--> `Personal Site CLAUDE.md - graphify usage rules`  [INFERRED]
   .claude/skills/graphify/references/hooks.md → CLAUDE.md
+- `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
+  frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
 - `BuildingPlacement` --references--> `BuildingId`  [EXTRACTED]
   frontend/src/app/domains/station/features/home/home-buildings.ts → frontend/src/app/domains/station/core/components/building/buildings-catalog.ts
-- `@Component Decorator` --conceptually_related_to--> `View Encapsulation`  [INFERRED]
-  frontend/.claude/skills/angular-skills/angular-developer/references/components.md → frontend/.claude/skills/angular-skills/angular-developer/references/component-styling.md
 
 ## Import Cycles
 - None detected.
@@ -144,11 +139,11 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (92 total, 18 thin omitted)
+## Communities (87 total, 18 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.27
-Nodes (9): Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, stationRoutes, STATION_READINGS, StatusStrip (+1 more)
+Cohesion: 0.06
+Nodes (39): ChannelPatch, respondWith(), ContactsApiService, Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home (+31 more)
 
 ### Community 1 - "Angular Build Configuration"
 Cohesion: 0.04
@@ -307,8 +302,8 @@ Cohesion: 0.33
 Nodes (5): angular, { defineConfig }, eslint, prettierConfig, tseslint
 
 ### Community 55 - "Community 55"
-Cohesion: 0.16
-Nodes (10): respondWith(), respondWith(), respondWith(), respondWith(), fail(), respond(), StationControlPanel, provideTestAppConfig() (+2 more)
+Cohesion: 0.15
+Nodes (12): A failed deploy rolls back on its own, Deploying, Deploying, stopping and rolling back, Going back from a deploy that worked, Previewing the production render, Reaching the cluster from the Mac, Rolling back, Running a deploy (+4 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.33
@@ -367,16 +362,16 @@ Cohesion: 0.11
 Nodes (17): Daily routine, Keep these files private, Reaching the VPS cluster from the Mac, Step 1: Check the cluster (on the VPS), Step 2: Make sure port 6443 isn't open to the internet (on the VPS), Step 3: Create SSH shortcuts (on the Mac), Step 4: Copy the admin kubeconfig from the VPS (on the Mac), Step 4: Copy the kubeconfig from the VPS (on the Mac) (+9 more)
 
 ### Community 74 - "Community 74"
-Cohesion: 0.14
-Nodes (15): HobbiesApiService, Hobbies, HOBBY_SKIES, HobbySkyArt, HobbySkyId, HobbiesSky, MOCK_HOBBIES, HobbiesResponseDto (+7 more)
+Cohesion: 0.11
+Nodes (18): HobbiesApiService, Hobbies, respondWith(), HOBBY_SKIES, HobbySkyArt, HobbySkyId, HobbiesSky, HobbiesResponseDto (+10 more)
 
 ### Community 75 - "Community 75"
 Cohesion: 0.13
 Nodes (14): A. Node checks (on the VPS), B. DNS (Hostinger DNS zone editor for `buralek.com`), C. Deploy user with a tunnel-only key, Certificates, D. The deployer and its kubeconfig, Firewall, Rebuilding the VPS, Rotating the deployer token (+6 more)
 
 ### Community 77 - "Community 77"
-Cohesion: 0.07
-Nodes (28): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, Angular Standalone Component with Signals, APP_CONFIG (+20 more)
+Cohesion: 0.06
+Nodes (30): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, Angular Standalone Component with Signals, APP_CONFIG (+22 more)
 
 ### Community 79 - "Community 79"
 Cohesion: 0.20
@@ -402,28 +397,8 @@ Nodes (12): Backend tests and Docker, Coming from Docker Desktop, Day to day, Fi
 Cohesion: 0.33
 Nodes (5): Step 1: Install the updates, Step 2: Check whether a reboot is needed, Step 2: Check whether the VPS needs a reboot, Things to know, Updating Ubuntu on the VPS
 
-### Community 86 - "Community 86"
-Cohesion: 0.28
-Nodes (6): ChannelPatch, ContactsApiService, Contact, ContactsResponse, ContactState, NearbyStations
-
-### Community 88 - "Community 88"
-Cohesion: 0.24
-Nodes (5): field(), refuses(), sendButton(), type(), TransmissionComposer
-
-### Community 89 - "Community 89"
-Cohesion: 0.39
-Nodes (4): TransmissionRequest, ComposerState, LIST, TransmissionsApiService
-
-### Community 90 - "Community 90"
-Cohesion: 0.32
-Nodes (5): PageHead, HostWithEmphasis, HostWithoutEmphasis, HostWithStats, UnderReconstruction
-
-### Community 91 - "Community 91"
-Cohesion: 0.38
-Nodes (5): SignalRouting, stages(), textOf(), Stage, STAGES
-
 ## Knowledge Gaps
-- **590 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+585 more)
+- **599 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+594 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **18 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -435,12 +410,12 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `@Service Decorator` connect `Community 80` to `Angular Components & Services`?**
   _High betweenness centrality (0.013) - this node is a cross-community bridge._
 - **Why does `inject() Function (DI)` connect `Community 80` to `Angular Routing & Resolvers`?**
-  _High betweenness centrality (0.012) - this node is a cross-community bridge._
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _595 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _604 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `Community 0` be split into smaller, more focused modules?**
+  _Cohesion score 0.05582603050957481 - nodes in this community are weakly interconnected._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
   _Cohesion score 0.04343971631205674 - nodes in this community are weakly interconnected._
 - **Should `Angular Routing & Resolvers` be split into smaller, more focused modules?**
   _Cohesion score 0.06050420168067227 - nodes in this community are weakly interconnected._
-- **Should `Frontend Package Dependencies` be split into smaller, more focused modules?**
-  _Cohesion score 0.05128205128205128 - nodes in this community are weakly interconnected._
