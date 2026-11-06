@@ -41,5 +41,9 @@ export class ControlPanelsApiService {
    * escape the service, and if an envelope ever appears this is the one place
    * that learns about it.
    */
-  readonly panel = computed(() => this.resource.value());
+  readonly panel = computed(() =>
+    // `value()` throws once the resource has failed, so the guard keeps the
+    // panel undefined instead.
+    this.resource.hasValue() ? this.resource.value() : undefined,
+  );
 }

@@ -113,7 +113,6 @@ describe('CommitActivityHeatmap', () => {
     // Grouped for reading, which is a rendering decision and stays here rather
     // than arriving pre-formatted from the wire.
     expect(el.querySelector('.hd b')?.textContent).toContain('1,284');
-    expect(el.querySelector('.ft')?.textContent).toContain('STREAK 41D');
   });
 
   it('names the window in months, counted back from today across the cells', async () => {

@@ -42,5 +42,9 @@ export class HobbiesApiService {
   });
 
   /** The hobbies themselves, with the envelope stripped. */
-  readonly hobbies = computed<Hobby[]>(() => this.resource.value().hobbies);
+  readonly hobbies = computed<Hobby[]>(() =>
+    // `value()` throws once the resource has failed, so the guard keeps the
+    // list empty instead.
+    this.resource.hasValue() ? this.resource.value().hobbies : [],
+  );
 }

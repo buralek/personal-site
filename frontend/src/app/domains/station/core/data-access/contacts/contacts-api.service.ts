@@ -39,5 +39,9 @@ export class ContactsApiService {
    * than in each consumer, so the wire's envelope never reaches a
    * template.
    */
-  readonly contacts = computed<Contact[]>(() => this.resource.value().contacts);
+  readonly contacts = computed<Contact[]>(() =>
+    // `value()` throws once the resource has failed, so the guard keeps the
+    // list empty instead.
+    this.resource.hasValue() ? this.resource.value().contacts : [],
+  );
 }

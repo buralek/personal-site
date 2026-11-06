@@ -56,5 +56,9 @@ export class ProjectsApiService {
    * rather than in each consumer, so the wire's envelope never reaches a
    * template.
    */
-  readonly projects = computed<Project[]>(() => this.resource.value().projects);
+  readonly projects = computed<Project[]>(() =>
+    // `value()` throws once the resource has failed, so the guard keeps the
+    // list empty instead.
+    this.resource.hasValue() ? this.resource.value().projects : [],
+  );
 }

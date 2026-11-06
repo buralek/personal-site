@@ -20,7 +20,9 @@ describe('Contacts', () => {
 
     fixture = TestBed.createComponent(Contacts);
     component = fixture.componentInstance;
-    await fixture.whenStable();
+    // `whenStable()` would wait on the open request, which no test has
+    // answered yet. `tick()` renders and starts the fetch without waiting.
+    TestBed.tick();
     el = fixture.nativeElement as HTMLElement;
   });
 

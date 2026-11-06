@@ -24,7 +24,9 @@ describe('Home', () => {
     fixture = TestBed.createComponent(Home);
     component = fixture.componentInstance;
     el = fixture.nativeElement as HTMLElement;
-    await fixture.whenStable();
+    // `whenStable()` would wait on the open request, which no test has
+    // answered yet. `tick()` renders and starts the fetch without waiting.
+    TestBed.tick();
   });
 
   it('should create', () => {
