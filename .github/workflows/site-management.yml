@@ -1,6 +1,6 @@
 # Stops or starts the site on the VPS. Only the user starts it:
-# Actions → site-power → Run workflow, on main. The GitHub mobile app can run
-# it too.
+# Actions → site-management → Run workflow, on main. The GitHub mobile app can
+# run it too.
 #
 # stop scales every Deployment and StatefulSet in personal-site to 0. The
 # volumes stay, so the data stays. The observability stack stops too, so
@@ -12,7 +12,7 @@
 # for a stop or a start. deploy.yml refuses to run while the site is stopped.
 #
 # Every action is pinned to a full commit SHA, with its version in a comment.
-name: site-power
+name: site-management
 
 on:
   workflow_dispatch:
@@ -33,7 +33,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  site-power:
+  site-management:
     # Run workflow offers every branch's copy of this file. Only main's copy
     # may change production.
     if: github.ref == 'refs/heads/main'
