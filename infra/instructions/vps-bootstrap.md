@@ -66,7 +66,7 @@ VPS by name, over port 80. It does this before it issues the certificate.
 
 ### Why the deploy workflow needs its own way in
 
-On every push, a GitHub Actions runner runs `helm upgrade` against the cluster.
+On every deploy, a GitHub Actions runner runs `helm upgrade` against the cluster.
 The runner sits somewhere on the internet. The Kubernetes API listens on port
 6443, and `ufw` blocks that port from the internet on purpose. So the deploy
 workflow gets in the way you do in [ssh-connection.md](ssh-connection.md):
