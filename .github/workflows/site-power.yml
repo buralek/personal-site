@@ -1,0 +1,121 @@
+# Stops or starts the site on the VPS. Only the user starts it:
+# Actions → site-power → Run workflow, on main. The GitHub mobile app can run
+# it too.
+#
+# stop scales every Deployment and StatefulSet in personal-site to 0. The
+# volumes stay, so the data stays. The observability stack stops too, so
+# nothing records metrics or logs while the site is down.
+# start scales everything back to 1 and waits until each pod is Ready.
+#
+# This is the production twin of make local-stop and make local-start. It
+# copies their commands rather than calling make. Helm records no revision
+# for a stop or a start. deploy.yml refuses to run while the site is stopped.
+#
+# Every action is pinned to a full commit SHA, with its version in a comment.
+name: site-power
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: stop scales the site to 0 (data kept); start brings it back.
+        type: choice
+        options: [stop, start]
+        required: true
+
+permissions:
+  contents: read
+
+# deploy.yml uses the same group. A stop then never lands in the middle of a
+# deploy.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  site-power:
+    # Run workflow offers every branch's copy of this file. Only main's copy
+    # may change production.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      KUBECONFIG: ${{ runner.temp }}/kubeconfig
+      KUBE_CONTEXT: personal-site-prod
+    steps:
+      # For infra/scripts/why.sh only.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # The same as deploy.yml's step, without the application secrets.
+      - name: Credentials to files
+        env:
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+          KUBECONFIG_DEPLOYER: ${{ secrets.KUBECONFIG_DEPLOYER }}
+        run: |
+          umask 077
+          for v in VPS_SSH_KEY VPS_KNOWN_HOSTS KUBECONFIG_DEPLOYER; do
+            [ -n "${!v}" ] || { echo "::error::repository secret for $v is empty or missing"; exit 1; }
+          done
+          mkdir -p -m 700 ~/.ssh
+          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
+          printf '%s\n' "$VPS_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          printf '%s\n' "$KUBECONFIG_DEPLOYER" > "$KUBECONFIG"
+
+      # The same as deploy.yml's step.
+      - name: Tunnel
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+        run: |
+          [ -n "$VPS_HOST" ] || { echo "::error::repository secret VPS_HOST is empty or missing"; exit 1; }
+          ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes \
+              -o StrictHostKeyChecking=yes -o ExitOnForwardFailure=yes \
+              -o ServerAliveInterval=30 -f -N -L 6443:127.0.0.1:6443 deploy@"$VPS_HOST"
+          kubectl --context "$KUBE_CONTEXT" get nodes
+
+      # Every workload in the chart runs one replica. So "back to 1" means
+      # "as deployed", as make local-start assumes.
+      - name: Stop or start
+        env:
+          ACTION: ${{ inputs.action }}
+        run: |
+          k=(kubectl --context "$KUBE_CONTEXT" -n personal-site)
+          workloads=$("${k[@]}" get deployment,statefulset -o name)
+          [ -n "$workloads" ] || { echo "::error::No workloads in personal-site. Nothing is deployed."; exit 1; }
+          case "$ACTION" in
+            stop)
+              "${k[@]}" scale deployment,statefulset --all --replicas=0
+              ;;
+            start)
+              "${k[@]}" scale deployment,statefulset --all --replicas=1
+              for w in $workloads; do
+                "${k[@]}" rollout status "$w" --timeout 10m \
+                  || { infra/scripts/why.sh "$KUBE_CONTEXT" || true; exit 1; }
+              done
+              ;;
+            *)
+              echo "::error::action must be stop or start"; exit 1
+              ;;
+          esac
+          "${k[@]}" get deployment,statefulset
+
+      - name: Job summary
+        if: always()
+        env:
+          ACTION: ${{ inputs.action }}
+        run: |
+          {
+            echo "### Site power: $ACTION"
+            echo '```'
+            kubectl --context "$KUBE_CONTEXT" -n personal-site get deployment,statefulset 2>&1 || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # The same as deploy.yml's step.
+      - name: Cleanup
+        if: always()
+        run: |
+          pkill -f -- '-L 6443:127.0.0.1:6443' || true
+          rm -f ~/.ssh/deploy_key ~/.ssh/known_hosts "$KUBECONFIG"

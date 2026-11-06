@@ -1,0 +1,223 @@
+# Deploys one commit to the k3s cluster on the VPS. Only the user starts it:
+# Actions → deploy → Run workflow, on main.
+#
+# The commit must have a successful build.yml run on main. Its images then
+# passed the tests and exist in GHCR. This workflow never builds or tests.
+#
+# Every action is pinned to a full commit SHA, with its version in a comment.
+# The owner of an action can move a tag. Nobody can move a SHA.
+name: deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: Commit to deploy (7–40 hex chars). Empty = newest successful build on main.
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  # gh run list reads build.yml's runs.
+  actions: read
+
+# One deploy at a time. GitHub never cancels a running deploy for a newer one.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+env:
+  # The same Helm release as build.yml and the Mac. Change all three together.
+  HELM_VERSION: v4.2.3
+  # Upgrading cert-manager means changing this line.
+  CERT_MANAGER_VERSION: v1.21.3
+
+jobs:
+  deploy:
+    # Run workflow offers every branch's copy of this file. Only main's copy
+    # may deploy.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      KUBECONFIG: ${{ runner.temp }}/kubeconfig
+      KUBE_CONTEXT: personal-site-prod
+    steps:
+      # Picks the commit. gh lists runs newest first. So an empty input picks
+      # the newest successful build, and a short SHA finds its full one.
+      - id: resolve
+        env:
+          INPUT_SHA: ${{ inputs.sha }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          [ -z "$INPUT_SHA" ] || [[ "$INPUT_SHA" =~ ^[0-9a-f]{7,40}$ ]] \
+            || { echo "::error::sha must be 7–40 lowercase hex characters"; exit 1; }
+          sha=$(gh run list --workflow build.yml --branch main --status success \
+                  --limit 200 --json headSha --jq '.[].headSha' \
+                | grep -m1 "^${INPUT_SHA}" || true)
+          [ -n "$sha" ] || { echo "::error::no successful build.yml run on main for '${INPUT_SHA:-<newest>}'"; exit 1; }
+          echo "Deploying $sha"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "DEPLOY_SHA=$sha" >> "$GITHUB_ENV"
+
+      # The chart and values come from the same commit as the images.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ steps.resolve.outputs.sha }}
+          persist-credentials: false
+
+      - uses: azure/setup-helm@9bc31f4ebc9c6b171d7bfbaa5d006ae7abdb4310 # v5.0.1
+        with:
+          version: ${{ env.HELM_VERSION }}
+
+      # Secrets reach the script through env only. A quote in a value then
+      # can't break the shell.
+      - name: Credentials to files
+        env:
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+          KUBECONFIG_DEPLOYER: ${{ secrets.KUBECONFIG_DEPLOYER }}
+          POSTGRES_SUPERUSER_PASSWORD: ${{ secrets.PROD_POSTGRES_SUPERUSER_PASSWORD }}
+          POSTGRES_APP_PASSWORD: ${{ secrets.PROD_POSTGRES_APP_PASSWORD }}
+          POSTGRES_READER_PASSWORD: ${{ secrets.PROD_POSTGRES_READER_PASSWORD }}
+          GRAFANA_ADMIN_USER: ${{ secrets.PROD_GRAFANA_ADMIN_USER }}
+          GRAFANA_ADMIN_PASSWORD: ${{ secrets.PROD_GRAFANA_ADMIN_PASSWORD }}
+        run: |
+          umask 077
+          # GitHub turns a missing or misspelled secret into an empty string.
+          # Postgres would accept an empty password on its first start.
+          for v in VPS_SSH_KEY VPS_KNOWN_HOSTS KUBECONFIG_DEPLOYER \
+                   POSTGRES_SUPERUSER_PASSWORD POSTGRES_APP_PASSWORD \
+                   POSTGRES_READER_PASSWORD GRAFANA_ADMIN_USER GRAFANA_ADMIN_PASSWORD; do
+            [ -n "${!v}" ] || { echo "::error::repository secret for $v is empty or missing"; exit 1; }
+          done
+          mkdir -p -m 700 ~/.ssh
+          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
+          printf '%s\n' "$VPS_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          printf '%s\n' "$KUBECONFIG_DEPLOYER" > "$KUBECONFIG"
+          # jq writes JSON, which Helm reads as YAML. jq escapes every
+          # character. The keys mirror values-prod.secrets.yaml.example.
+          jq -n '{secrets: {
+            postgres: {superuserPassword: env.POSTGRES_SUPERUSER_PASSWORD,
+                       appPassword:       env.POSTGRES_APP_PASSWORD,
+                       readerPassword:    env.POSTGRES_READER_PASSWORD},
+            grafana:  {adminUser:         env.GRAFANA_ADMIN_USER,
+                       adminPassword:     env.GRAFANA_ADMIN_PASSWORD}}}' \
+            > "$RUNNER_TEMP/values-prod.secrets.yaml"
+
+      # The Kubernetes API is closed to the internet. SSH carries the traffic
+      # to it. -f backgrounds ssh only after the forward is up.
+      - name: Tunnel
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+        run: |
+          [ -n "$VPS_HOST" ] || { echo "::error::repository secret VPS_HOST is empty or missing"; exit 1; }
+          ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes \
+              -o StrictHostKeyChecking=yes -o ExitOnForwardFailure=yes \
+              -o ServerAliveInterval=30 -f -N -L 6443:127.0.0.1:6443 deploy@"$VPS_HOST"
+          kubectl --context "$KUBE_CONTEXT" get nodes
+
+      # Chart.lock decides the versions. The .tgz files aren't in git.
+      - name: Dependency charts
+        run: |
+          helm repo add grafana https://grafana.github.io/helm-charts
+          helm repo add grafana-community https://grafana-community.github.io/helm-charts
+          helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+          helm repo add jetstack https://charts.jetstack.io
+          helm dependency build infra/helm/personal-site
+
+      # Everything the release needs on the cluster. Every command is
+      # idempotent. A failed deploy never rolls these back.
+      - id: addons
+        name: Cluster add-ons
+        env:
+          GHCR_PULL_TOKEN: ${{ secrets.GHCR_PULL_TOKEN }}
+        run: |
+          [ -n "$GHCR_PULL_TOKEN" ] || { echo "::error::repository secret GHCR_PULL_TOKEN is empty or missing"; exit 1; }
+          # cert-manager waits until its webhook serves. The issuers below
+          # need that webhook.
+          helm upgrade --install cert-manager jetstack/cert-manager \
+            --kube-context "$KUBE_CONTEXT" -n cert-manager --create-namespace \
+            --version "$CERT_MANAGER_VERSION" --set crds.enabled=true \
+            --wait --timeout 5m
+          kubectl --context "$KUBE_CONTEXT" apply -f infra/cluster/addons/
+          # A changed traefik-config.yaml makes k3s roll Traefik again.
+          kubectl --context "$KUBE_CONTEXT" -n kube-system rollout status deploy/traefik --timeout 3m
+          kubectl --context "$KUBE_CONTEXT" create namespace personal-site --dry-run=client -o yaml \
+            | kubectl --context "$KUBE_CONTEXT" apply -f -
+          # This step applies the secret on every deploy. A rotated token
+          # then lands on the next deploy.
+          kubectl --context "$KUBE_CONTEXT" -n personal-site create secret docker-registry ghcr-pull \
+            --docker-server=ghcr.io --docker-username=buralek --docker-password="$GHCR_PULL_TOKEN" \
+            --dry-run=client -o yaml | kubectl --context "$KUBE_CONTEXT" apply -f -
+
+      # site-power.yml may have stopped the site. A deploy then fails helm
+      # test, because no pod answers. So this step refuses instead. A first
+      # install has no workloads yet and passes.
+      - id: running
+        name: Site is running
+        run: |
+          stopped=$(kubectl --context "$KUBE_CONTEXT" -n personal-site get deployment,statefulset \
+                      -o jsonpath='{range .items[?(@.spec.replicas==0)]}{.metadata.name}{" "}{end}')
+          [ -z "$stopped" ] || { echo "::error::The site is stopped ($stopped). Run site-power with start first."; exit 1; }
+
+      # No --rollback-on-failure. It would replace the broken pods before the
+      # diagnose step can look at them.
+      - id: upgrade
+        name: Upgrade
+        run: |
+          helm upgrade --install personal-site infra/helm/personal-site \
+            --kube-context "$KUBE_CONTEXT" -n personal-site \
+            -f infra/helm/personal-site/values-prod.yaml \
+            -f "$RUNNER_TEMP/values-prod.secrets.yaml" \
+            --set backend.image.tag="$DEPLOY_SHA" --set frontend.image.tag="$DEPLOY_SHA" \
+            --wait --timeout 10m
+
+      - id: test
+        name: Helm test
+        run: helm test personal-site --kube-context "$KUBE_CONTEXT" -n personal-site --logs
+
+      # Runs only when the upgrade or the tests failed. The broken pods still
+      # exist here, so why.sh can name the failing pod. The job stays red.
+      - id: rollback
+        name: Diagnose, then roll back
+        if: failure() && (steps.upgrade.outcome == 'failure' || steps.test.outcome == 'failure')
+        run: |
+          infra/scripts/why.sh "$KUBE_CONTEXT" || true
+          revisions=$(helm history personal-site --kube-context "$KUBE_CONTEXT" -n personal-site \
+                        --max 2 -o json 2>/dev/null | jq length || echo 0)
+          if [ "$revisions" -lt 2 ]; then
+            echo "::warning::First install: no earlier revision. The failed release stays for inspection."
+            exit 0
+          fi
+          helm rollback personal-site --kube-context "$KUBE_CONTEXT" -n personal-site \
+            --wait --timeout 10m
+          helm history personal-site --kube-context "$KUBE_CONTEXT" -n personal-site --max 3
+          echo "rolled_back=true" >> "$GITHUB_OUTPUT"
+
+      - name: Job summary
+        if: always() && steps.resolve.outcome == 'success'
+        env:
+          INPUT_SHA: ${{ inputs.sha }}
+          ROLLED_BACK: ${{ steps.rollback.outputs.rolled_back }}
+        run: |
+          {
+            echo "### Deploy"
+            echo "- Commit: \`$DEPLOY_SHA\` ($([ -n "$INPUT_SHA" ] && echo "from the sha input" || echo "newest successful build on main"))"
+            if rev=$(helm history personal-site --kube-context "$KUBE_CONTEXT" -n personal-site \
+                       --max 1 -o json 2>/dev/null | jq -r '.[0] | "\(.revision) (\(.status))"'); then
+              echo "- Helm revision: $rev"
+            fi
+            [ "$ROLLED_BACK" = true ] && echo "- **Rolled back.** Production runs the revision above."
+            echo "- <https://buralek.com> · <https://api.buralek.com> · <https://grafana.buralek.com>"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # The runner is discarded anyway. This keeps the guarantee from
+      # depending on that.
+      - name: Cleanup
+        if: always()
+        run: |
+          pkill -f -- '-L 6443:127.0.0.1:6443' || true
+          rm -f ~/.ssh/deploy_key ~/.ssh/known_hosts "$KUBECONFIG" \
+                "$RUNNER_TEMP/values-prod.secrets.yaml"
