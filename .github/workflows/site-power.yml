@@ -39,8 +39,9 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    # The Credentials to files step sets KUBECONFIG. A job's env can't
+    # read the runner context, so it can't name RUNNER_TEMP here.
     env:
-      KUBECONFIG: ${{ runner.temp }}/kubeconfig
       KUBE_CONTEXT: personal-site-prod
     steps:
       # For infra/scripts/why.sh only.
@@ -56,6 +57,9 @@ jobs:
           KUBECONFIG_DEPLOYER: ${{ secrets.KUBECONFIG_DEPLOYER }}
         run: |
           umask 077
+          # Every later step reads the kubeconfig path from GITHUB_ENV.
+          export KUBECONFIG="$RUNNER_TEMP/kubeconfig"
+          echo "KUBECONFIG=$KUBECONFIG" >> "$GITHUB_ENV"
           for v in VPS_SSH_KEY VPS_KNOWN_HOSTS KUBECONFIG_DEPLOYER; do
             [ -n "${!v}" ] || { echo "::error::repository secret for $v is empty or missing"; exit 1; }
           done
