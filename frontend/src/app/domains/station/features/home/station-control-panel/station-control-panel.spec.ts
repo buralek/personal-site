@@ -41,7 +41,9 @@ describe('StationControlPanel', () => {
     fixture = TestBed.createComponent(StationControlPanel);
     component = fixture.componentInstance;
     el = fixture.nativeElement as HTMLElement;
-    await fixture.whenStable();
+    // `whenStable()` would wait on the open request, which no test has
+    // answered yet. `tick()` renders and starts the fetch without waiting.
+    TestBed.tick();
   });
 
   afterEach(() => {

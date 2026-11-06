@@ -39,7 +39,14 @@ describe('StarChart', () => {
     expect(text('figcaption .cname')).toBe('KITE FLYING.');
     expect(text('figcaption .cfull')).toBe('THE STRING');
     expect(text('figcaption .cmyth')).toBe('The Kite — tethered, and pulling anyway.');
-    expect(text('figcaption .cmeta')).toBe('№ 42 01h 02m m 4.2');
+    // The meta lines are split by `<br />` alone, which `textContent` drops,
+    // so each line is checked on its own.
+    const meta = el.querySelector('figcaption .cmeta');
+    const lines = [...(meta?.childNodes ?? [])]
+      .map((node) => node.textContent?.replace(/\s+/g, ' ').trim() ?? '')
+      .filter((line) => line !== '');
+
+    expect(lines).toEqual(['№ 42', '01h 02m', 'm 4.2']);
   });
 
   it("draws the hobby's own sky", () => {

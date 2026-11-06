@@ -47,7 +47,9 @@ describe('Hobbies', () => {
     httpMock = TestBed.inject(HttpTestingController);
     fixture = TestBed.createComponent(Hobbies);
     el = fixture.nativeElement as HTMLElement;
-    await fixture.whenStable();
+    // `whenStable()` would wait on the open request, which no test has
+    // answered yet. `tick()` renders and starts the fetch without waiting.
+    TestBed.tick();
   });
 
   afterEach(() => {

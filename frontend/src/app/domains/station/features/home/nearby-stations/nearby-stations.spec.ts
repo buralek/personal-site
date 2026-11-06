@@ -71,7 +71,9 @@ describe('NearbyStations', () => {
     fixture = TestBed.createComponent(NearbyStations);
     component = fixture.componentInstance;
     el = fixture.nativeElement as HTMLElement;
-    await fixture.whenStable();
+    // `whenStable()` would wait on the open request, which no test has
+    // answered yet. `tick()` renders and starts the fetch without waiting.
+    TestBed.tick();
   });
 
   afterEach(() => {

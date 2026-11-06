@@ -2707,7 +2707,7 @@
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
-      "source_location": "L75",
+      "source_location": "L77",
       "id": "channel_patch_channel_patch_spec_respondwith",
       "community": 55,
       "norm_label": "respondwith()"
@@ -2716,7 +2716,7 @@
       "label": "rows()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
-      "source_location": "L80",
+      "source_location": "L82",
       "id": "channel_patch_channel_patch_spec_rows",
       "community": 86,
       "norm_label": "rows()"
@@ -2977,7 +2977,7 @@
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts",
-      "source_location": "L58",
+      "source_location": "L60",
       "id": "hobbies_hobbies_spec_respondwith",
       "community": 55,
       "norm_label": "respondwith()"
@@ -2986,7 +2986,7 @@
       "label": "text()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts",
-      "source_location": "L64",
+      "source_location": "L66",
       "id": "hobbies_hobbies_spec_text",
       "community": 74,
       "norm_label": "text()"
@@ -2995,7 +2995,7 @@
       "label": "stat()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts",
-      "source_location": "L69",
+      "source_location": "L71",
       "id": "hobbies_hobbies_spec_stat",
       "community": 74,
       "norm_label": "stat()"
@@ -3139,7 +3139,7 @@
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
-      "source_location": "L87",
+      "source_location": "L89",
       "id": "nearby_stations_nearby_stations_spec_respondwith",
       "community": 55,
       "norm_label": "respondwith()"
@@ -3148,7 +3148,7 @@
       "label": "links()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
-      "source_location": "L92",
+      "source_location": "L94",
       "id": "nearby_stations_nearby_stations_spec_links",
       "community": 86,
       "norm_label": "links()"
@@ -3364,7 +3364,7 @@
       "label": "respond()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
-      "source_location": "L52",
+      "source_location": "L54",
       "id": "station_control_panel_station_control_panel_spec_respond",
       "community": 55,
       "norm_label": "respond()"
@@ -3373,7 +3373,7 @@
       "label": "fail()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
-      "source_location": "L57",
+      "source_location": "L59",
       "id": "station_control_panel_station_control_panel_spec_fail",
       "community": 55,
       "norm_label": "fail()"
@@ -3382,7 +3382,7 @@
       "label": "labels()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
-      "source_location": "L64",
+      "source_location": "L66",
       "id": "station_control_panel_station_control_panel_spec_labels",
       "community": 55,
       "norm_label": "labels()"
@@ -3769,7 +3769,7 @@
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L86",
+      "source_location": "L88",
       "id": "projects_projects_spec_respondwith",
       "community": 55,
       "norm_label": "respondwith()"
@@ -3778,7 +3778,7 @@
       "label": "text()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L92",
+      "source_location": "L94",
       "id": "projects_projects_spec_text",
       "community": 4,
       "norm_label": "text()"
@@ -3787,7 +3787,7 @@
       "label": "pads()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L96",
+      "source_location": "L98",
       "id": "projects_projects_spec_pads",
       "community": 4,
       "norm_label": "pads()"
@@ -3796,7 +3796,7 @@
       "label": "activePads()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L107",
+      "source_location": "L109",
       "id": "projects_projects_spec_activepads",
       "community": 4,
       "norm_label": "activepads()"
@@ -3805,7 +3805,7 @@
       "label": "stat()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L114",
+      "source_location": "L116",
       "id": "projects_projects_spec_stat",
       "community": 4,
       "norm_label": "stat()"
@@ -27340,9 +27340,9 @@
       "source_file": "infra/instructions/ssh-connection.md",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
-      "target": "instructions_ssh_connection_step_4_copy_the_admin_kubeconfig_from_the_vps_on_the_mac",
-      "confidence_score": 1.0
+      "target": "instructions_ssh_connection_step_4_copy_the_admin_kubeconfig_from_the_vps_on_the_mac"
     },
     {
       "relation": "contains",
@@ -27370,9 +27370,9 @@
       "source_file": "infra/instructions/ssh-connection.md",
       "source_location": "L96",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
-      "target": "instructions_ssh_connection_step_5_point_the_admin_kubeconfig_at_the_tunnel_on_the_mac",
-      "confidence_score": 1.0
+      "target": "instructions_ssh_connection_step_5_point_the_admin_kubeconfig_at_the_tunnel_on_the_mac"
     },
     {
       "relation": "contains",
@@ -27390,9 +27390,9 @@
       "source_file": "infra/instructions/ssh-connection.md",
       "source_location": "L118",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
-      "target": "instructions_ssh_connection_step_6_merge_the_admin_kubeconfig_into_your_main_kubeconfig_on_the_mac",
-      "confidence_score": 1.0
+      "target": "instructions_ssh_connection_step_6_merge_the_admin_kubeconfig_into_your_main_kubeconfig_on_the_mac"
     },
     {
       "relation": "contains",
@@ -27420,9 +27420,9 @@
       "source_file": "infra/instructions/ssh-connection.md",
       "source_location": "L200",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
-      "target": "instructions_ssh_connection_step_8_test_the_tunnel_in_your_normal_terminal_on_the_mac",
-      "confidence_score": 1.0
+      "target": "instructions_ssh_connection_step_8_test_the_tunnel_in_your_normal_terminal_on_the_mac"
     },
     {
       "relation": "contains",
@@ -27480,9 +27480,9 @@
       "source_file": "infra/instructions/ubuntu-update.md",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_ubuntu_update_updating_ubuntu_on_the_vps",
-      "target": "instructions_ubuntu_update_step_2_check_whether_the_vps_needs_a_reboot",
-      "confidence_score": 1.0
+      "target": "instructions_ubuntu_update_step_2_check_whether_the_vps_needs_a_reboot"
     },
     {
       "relation": "contains",
@@ -27600,9 +27600,9 @@
       "source_file": "infra/instructions/vps-bootstrap.md",
       "source_location": "L289",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_vps_bootstrap_vps_one_time_setup",
-      "target": "instructions_vps_bootstrap_what_the_deploy_workflow_applies",
-      "confidence_score": 1.0
+      "target": "instructions_vps_bootstrap_what_the_deploy_workflow_applies"
     },
     {
       "relation": "contains",
@@ -27630,9 +27630,9 @@
       "source_file": "infra/instructions/vps-bootstrap.md",
       "source_location": "L67",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_vps_bootstrap_c_deploy_user_with_a_tunnel_only_key",
-      "target": "instructions_vps_bootstrap_why_the_deploy_workflow_needs_its_own_way_in",
-      "confidence_score": 1.0
+      "target": "instructions_vps_bootstrap_why_the_deploy_workflow_needs_its_own_way_in"
     },
     {
       "relation": "contains",
@@ -28425,5 +28425,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "fa385a972af916b0f445e48c4a6d1c62317be93c"
+  "built_at_commit": "4f6fcadbc4d4aabba8b880cfbef74a74fe8f1568"
 }
