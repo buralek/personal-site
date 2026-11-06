@@ -1,0 +1,25 @@
+# Redirects every plain-HTTP request to HTTPS, at Traefik's `web` entrypoint.
+# k3s installs Traefik from its own Helm chart; a HelmChartConfig layers values
+# over it, and k3s re-rolls Traefik when they change. Applied by the deploy
+# workflow on every run.
+#
+# Written for Traefik 3.7 (k3s's bundled chart v34 or newer). Older charts spell
+# this `ports.web.redirectTo.port: websecure` and silently ignore the keys
+# below — after a k3s upgrade, check that http:// still redirects.
+#
+# Let's Encrypt follows the redirect during its HTTP-01 check, so certificate
+# issuance keeps working through it.
+apiVersion: helm.cattle.io/v1
+kind: HelmChartConfig
+metadata:
+  name: traefik
+  namespace: kube-system
+spec:
+  valuesContent: |-
+    ports:
+      web:
+        redirections:
+          entryPoint:
+            to: websecure
+            scheme: https
+            permanent: true

@@ -12,5 +12,5 @@ graphify-out/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
 # Claude
 /.claude/plans/
 # Helm
-infra/helm/personal-site/values-local.secrets.yaml
+infra/helm/personal-site/values-*.secrets.yaml
 infra/helm/personal-site/charts/*.tgz

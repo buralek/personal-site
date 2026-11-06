@@ -1548,7 +1548,7 @@
       "source_file": "frontend/src/app/app.routes.ts",
       "source_location": "L1",
       "id": "app_app_routes",
-      "community": 4,
+      "community": 0,
       "norm_label": "app.routes.ts"
     },
     {
@@ -1557,7 +1557,7 @@
       "source_file": "frontend/src/app/app.routes.ts",
       "source_location": "L13",
       "id": "app_app_routes_routes",
-      "community": 55,
+      "community": 77,
       "norm_label": "routes"
     },
     {
@@ -1566,7 +1566,7 @@
       "source_file": "frontend/src/app/app.spec.ts",
       "source_location": "L1",
       "id": "app_app_spec",
-      "community": 55,
+      "community": 77,
       "norm_label": "app.spec.ts"
     },
     {
@@ -1575,7 +1575,7 @@
       "source_file": "frontend/src/app/app.ts",
       "source_location": "L1",
       "id": "app_app",
-      "community": 55,
+      "community": 77,
       "norm_label": "app.ts"
     },
     {
@@ -1584,7 +1584,7 @@
       "source_file": "frontend/src/app/app.ts",
       "source_location": "L11",
       "id": "app_app_app",
-      "community": 55,
+      "community": 77,
       "norm_label": "app"
     },
     {
@@ -1593,7 +1593,7 @@
       "source_file": "frontend/src/app/core/components/footer/footer.spec.ts",
       "source_location": "L1",
       "id": "footer_footer_spec",
-      "community": 55,
+      "community": 77,
       "norm_label": "footer.spec.ts"
     },
     {
@@ -1602,7 +1602,7 @@
       "source_file": "frontend/src/app/core/components/footer/footer.ts",
       "source_location": "L1",
       "id": "footer_footer",
-      "community": 55,
+      "community": 77,
       "norm_label": "footer.ts"
     },
     {
@@ -1611,7 +1611,7 @@
       "source_file": "frontend/src/app/core/components/footer/footer.ts",
       "source_location": "L9",
       "id": "footer_footer_footer",
-      "community": 55,
+      "community": 77,
       "norm_label": "footer"
     },
     {
@@ -1620,7 +1620,7 @@
       "source_file": "frontend/src/app/core/components/header/header.spec.ts",
       "source_location": "L1",
       "id": "header_header_spec",
-      "community": 55,
+      "community": 77,
       "norm_label": "header.spec.ts"
     },
     {
@@ -1629,7 +1629,7 @@
       "source_file": "frontend/src/app/core/components/header/header.ts",
       "source_location": "L1",
       "id": "header_header",
-      "community": 55,
+      "community": 77,
       "norm_label": "header.ts"
     },
     {
@@ -1638,7 +1638,7 @@
       "source_file": "frontend/src/app/core/components/header/header.ts",
       "source_location": "L10",
       "id": "header_header_header",
-      "community": 55,
+      "community": 77,
       "norm_label": "header"
     },
     {
@@ -1647,7 +1647,7 @@
       "source_file": "frontend/src/app/core/components/shell/shell.spec.ts",
       "source_location": "L1",
       "id": "shell_shell_spec",
-      "community": 55,
+      "community": 77,
       "norm_label": "shell.spec.ts"
     },
     {
@@ -1656,7 +1656,7 @@
       "source_file": "frontend/src/app/core/components/shell/shell.ts",
       "source_location": "L1",
       "id": "shell_shell",
-      "community": 55,
+      "community": 77,
       "norm_label": "shell.ts"
     },
     {
@@ -1665,7 +1665,7 @@
       "source_file": "frontend/src/app/core/components/shell/shell.ts",
       "source_location": "L13",
       "id": "shell_shell_shell",
-      "community": 55,
+      "community": 77,
       "norm_label": "shell"
     },
     {
@@ -1746,7 +1746,7 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L1",
       "id": "testing_provide_test_app_config",
-      "community": 0,
+      "community": 55,
       "norm_label": "provide-test-app-config.ts"
     },
     {
@@ -1755,7 +1755,7 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L9",
       "id": "testing_provide_test_app_config_providetestappconfig",
-      "community": 0,
+      "community": 55,
       "norm_label": "providetestappconfig()"
     },
     {
@@ -1764,7 +1764,7 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L17",
       "id": "testing_provide_test_app_config_testapiurl",
-      "community": 0,
+      "community": 55,
       "norm_label": "testapiurl()"
     },
     {
@@ -2007,7 +2007,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L1",
       "id": "page_head_page_head_spec",
-      "community": 74,
+      "community": 90,
       "norm_label": "page-head.spec.ts"
     },
     {
@@ -2016,7 +2016,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L6",
       "id": "page_head_page_head_spec_hostwithoutemphasis",
-      "community": 74,
+      "community": 90,
       "norm_label": "hostwithoutemphasis"
     },
     {
@@ -2025,7 +2025,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L78",
       "id": "page_head_page_head_spec_hostwithemphasis",
-      "community": 74,
+      "community": 90,
       "norm_label": "hostwithemphasis"
     },
     {
@@ -2034,7 +2034,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L102",
       "id": "page_head_page_head_spec_hostwithstats",
-      "community": 74,
+      "community": 90,
       "norm_label": "hostwithstats"
     },
     {
@@ -2043,7 +2043,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L1",
       "id": "page_head_page_head",
-      "community": 74,
+      "community": 90,
       "norm_label": "page-head.ts"
     },
     {
@@ -2061,7 +2061,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L41",
       "id": "page_head_page_head_pagehead",
-      "community": 74,
+      "community": 90,
       "norm_label": "pagehead"
     },
     {
@@ -2070,7 +2070,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.spec.ts",
       "source_location": "L1",
       "id": "status_strip_status_strip_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "status-strip.spec.ts"
     },
     {
@@ -2079,7 +2079,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L1",
       "id": "status_strip_status_strip",
-      "community": 4,
+      "community": 0,
       "norm_label": "status-strip.ts"
     },
     {
@@ -2088,7 +2088,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L10",
       "id": "status_strip_status_strip_stripreading",
-      "community": 4,
+      "community": 0,
       "norm_label": "stripreading"
     },
     {
@@ -2097,7 +2097,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L31",
       "id": "status_strip_status_strip_station_readings",
-      "community": 4,
+      "community": 0,
       "norm_label": "station_readings"
     },
     {
@@ -2106,7 +2106,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L50",
       "id": "status_strip_status_strip_statusstrip",
-      "community": 4,
+      "community": 0,
       "norm_label": "statusstrip"
     },
     {
@@ -2115,7 +2115,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.spec.ts",
       "source_location": "L1",
       "id": "contacts_contacts_api_service_spec",
-      "community": 0,
+      "community": 86,
       "norm_label": "contacts-api.service.spec.ts"
     },
     {
@@ -2124,7 +2124,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L1",
       "id": "contacts_contacts_api_service",
-      "community": 0,
+      "community": 86,
       "norm_label": "contacts-api.service.ts"
     },
     {
@@ -2133,7 +2133,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/contacts-api.service.ts",
       "source_location": "L22",
       "id": "contacts_contacts_api_service_contactsapiservice",
-      "community": 0,
+      "community": 86,
       "norm_label": "contactsapiservice"
     },
     {
@@ -2160,7 +2160,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L1",
       "id": "mock_mock_contacts",
-      "community": 0,
+      "community": 86,
       "norm_label": "mock-contacts.ts"
     },
     {
@@ -2178,7 +2178,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L1",
       "id": "model_contact_model",
-      "community": 0,
+      "community": 86,
       "norm_label": "contact.model.ts"
     },
     {
@@ -2187,7 +2187,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L2",
       "id": "model_contact_model_contactstate",
-      "community": 0,
+      "community": 86,
       "norm_label": "contactstate"
     },
     {
@@ -2196,7 +2196,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L21",
       "id": "model_contact_model_contact",
-      "community": 0,
+      "community": 86,
       "norm_label": "contact"
     },
     {
@@ -2205,7 +2205,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
       "source_location": "L57",
       "id": "model_contact_model_contactsresponse",
-      "community": 0,
+      "community": 86,
       "norm_label": "contactsresponse"
     },
     {
@@ -2403,7 +2403,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.ts",
       "source_location": "L1",
       "id": "mock_mock_hobbies",
-      "community": 77,
+      "community": 74,
       "norm_label": "mock-hobbies.ts"
     },
     {
@@ -2412,7 +2412,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.ts",
       "source_location": "L12",
       "id": "mock_mock_hobbies_mock_hobbies",
-      "community": 77,
+      "community": 74,
       "norm_label": "mock_hobbies"
     },
     {
@@ -2466,7 +2466,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/model/hobby.model.ts",
       "source_location": "L17",
       "id": "model_hobby_model_hobbiesresponse",
-      "community": 77,
+      "community": 74,
       "norm_label": "hobbiesresponse"
     },
     {
@@ -2520,7 +2520,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L1",
       "id": "model_project_dto",
-      "community": 0,
+      "community": 4,
       "norm_label": "project.dto.ts"
     },
     {
@@ -2529,7 +2529,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L16",
       "id": "model_project_dto_projectstate",
-      "community": 0,
+      "community": 4,
       "norm_label": "projectstate"
     },
     {
@@ -2538,7 +2538,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L36",
       "id": "model_project_dto_projectdto",
-      "community": 0,
+      "community": 4,
       "norm_label": "projectdto"
     },
     {
@@ -2547,7 +2547,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L87",
       "id": "model_project_dto_projectsresponsedto",
-      "community": 0,
+      "community": 4,
       "norm_label": "projectsresponsedto"
     },
     {
@@ -2556,7 +2556,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
       "source_location": "L1",
       "id": "model_project_model",
-      "community": 0,
+      "community": 4,
       "norm_label": "project.model.ts"
     },
     {
@@ -2574,7 +2574,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
       "source_location": "L25",
       "id": "model_project_model_projectsresponse",
-      "community": 0,
+      "community": 4,
       "norm_label": "projectsresponse"
     },
     {
@@ -2583,7 +2583,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
       "source_location": "L40",
       "id": "model_project_model_isdrawableproject",
-      "community": 0,
+      "community": 4,
       "norm_label": "isdrawableproject()"
     },
     {
@@ -2592,7 +2592,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L1",
       "id": "projects_projects_api_service_spec",
-      "community": 0,
+      "community": 4,
       "norm_label": "projects-api.service.spec.ts"
     },
     {
@@ -2601,7 +2601,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L16",
       "id": "projects_projects_api_service_spec_dto",
-      "community": 0,
+      "community": 4,
       "norm_label": "dto()"
     },
     {
@@ -2610,7 +2610,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L1",
       "id": "projects_projects_api_service",
-      "community": 0,
+      "community": 4,
       "norm_label": "projects-api.service.ts"
     },
     {
@@ -2619,7 +2619,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L27",
       "id": "projects_projects_api_service_projectsapiservice",
-      "community": 0,
+      "community": 4,
       "norm_label": "projectsapiservice"
     },
     {
@@ -2646,7 +2646,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/model/transmission.model.ts",
       "source_location": "L1",
       "id": "model_transmission_model",
-      "community": 83,
+      "community": 89,
       "norm_label": "transmission.model.ts"
     },
     {
@@ -2655,7 +2655,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/model/transmission.model.ts",
       "source_location": "L13",
       "id": "model_transmission_model_transmissionrequest",
-      "community": 83,
+      "community": 89,
       "norm_label": "transmissionrequest"
     },
     {
@@ -2664,7 +2664,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.spec.ts",
       "source_location": "L1",
       "id": "transmissions_transmissions_api_service_spec",
-      "community": 83,
+      "community": 89,
       "norm_label": "transmissions-api.service.spec.ts"
     },
     {
@@ -2673,7 +2673,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L1",
       "id": "transmissions_transmissions_api_service",
-      "community": 83,
+      "community": 89,
       "norm_label": "transmissions-api.service.ts"
     },
     {
@@ -2682,7 +2682,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L22",
       "id": "transmissions_transmissions_api_service_transmissionsapiservice",
-      "community": 83,
+      "community": 89,
       "norm_label": "transmissionsapiservice"
     },
     {
@@ -2691,7 +2691,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L31",
       "id": "transmissions_transmissions_api_service_transmissionsapiservice_send",
-      "community": 83,
+      "community": 89,
       "norm_label": ".send()"
     },
     {
@@ -2700,7 +2700,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L1",
       "id": "channel_patch_channel_patch_spec",
-      "community": 0,
+      "community": 86,
       "norm_label": "channel-patch.spec.ts"
     },
     {
@@ -2709,7 +2709,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L75",
       "id": "channel_patch_channel_patch_spec_respondwith",
-      "community": 0,
+      "community": 55,
       "norm_label": "respondwith()"
     },
     {
@@ -2718,7 +2718,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L80",
       "id": "channel_patch_channel_patch_spec_rows",
-      "community": 0,
+      "community": 86,
       "norm_label": "rows()"
     },
     {
@@ -2727,7 +2727,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.ts",
       "source_location": "L1",
       "id": "channel_patch_channel_patch",
-      "community": 0,
+      "community": 86,
       "norm_label": "channel-patch.ts"
     },
     {
@@ -2736,7 +2736,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.ts",
       "source_location": "L21",
       "id": "channel_patch_channel_patch_channelpatch",
-      "community": 0,
+      "community": 86,
       "norm_label": "channelpatch"
     },
     {
@@ -2745,7 +2745,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.spec.ts",
       "source_location": "L1",
       "id": "contacts_contacts_spec",
-      "community": 4,
+      "community": 55,
       "norm_label": "contacts.spec.ts"
     },
     {
@@ -2754,7 +2754,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
       "source_location": "L1",
       "id": "contacts_contacts",
-      "community": 4,
+      "community": 0,
       "norm_label": "contacts.ts"
     },
     {
@@ -2763,7 +2763,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
       "source_location": "L25",
       "id": "contacts_contacts_contacts",
-      "community": 4,
+      "community": 0,
       "norm_label": "contacts"
     },
     {
@@ -2772,7 +2772,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing_spec",
-      "community": 82,
+      "community": 91,
       "norm_label": "signal-routing.spec.ts"
     },
     {
@@ -2781,7 +2781,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L17",
       "id": "signal_routing_signal_routing_spec_stages",
-      "community": 82,
+      "community": 91,
       "norm_label": "stages()"
     },
     {
@@ -2790,7 +2790,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L21",
       "id": "signal_routing_signal_routing_spec_textof",
-      "community": 82,
+      "community": 91,
       "norm_label": "textof()"
     },
     {
@@ -2799,7 +2799,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing",
-      "community": 82,
+      "community": 91,
       "norm_label": "signal-routing.ts"
     },
     {
@@ -2808,7 +2808,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L4",
       "id": "signal_routing_signal_routing_stage",
-      "community": 82,
+      "community": 91,
       "norm_label": "stage"
     },
     {
@@ -2817,7 +2817,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L18",
       "id": "signal_routing_signal_routing_stages",
-      "community": 82,
+      "community": 91,
       "norm_label": "stages"
     },
     {
@@ -2826,7 +2826,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L45",
       "id": "signal_routing_signal_routing_signalrouting",
-      "community": 82,
+      "community": 91,
       "norm_label": "signalrouting"
     },
     {
@@ -2835,7 +2835,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L1",
       "id": "transmission_composer_transmission_composer_spec",
-      "community": 83,
+      "community": 88,
       "norm_label": "transmission-composer.spec.ts"
     },
     {
@@ -2844,7 +2844,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L32",
       "id": "transmission_composer_transmission_composer_spec_field",
-      "community": 83,
+      "community": 88,
       "norm_label": "field()"
     },
     {
@@ -2853,7 +2853,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L36",
       "id": "transmission_composer_transmission_composer_spec_sendbutton",
-      "community": 83,
+      "community": 88,
       "norm_label": "sendbutton()"
     },
     {
@@ -2862,7 +2862,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L45",
       "id": "transmission_composer_transmission_composer_spec_refuses",
-      "community": 83,
+      "community": 88,
       "norm_label": "refuses()"
     },
     {
@@ -2871,7 +2871,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L54",
       "id": "transmission_composer_transmission_composer_spec_tip",
-      "community": 83,
+      "community": 88,
       "norm_label": "tip()"
     },
     {
@@ -2880,7 +2880,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L59",
       "id": "transmission_composer_transmission_composer_spec_type",
-      "community": 83,
+      "community": 88,
       "norm_label": "type()"
     },
     {
@@ -2889,7 +2889,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L66",
       "id": "transmission_composer_transmission_composer_spec_fillin",
-      "community": 83,
+      "community": 88,
       "norm_label": "fillin()"
     },
     {
@@ -2898,7 +2898,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L1",
       "id": "transmission_composer_transmission_composer",
-      "community": 83,
+      "community": 89,
       "norm_label": "transmission-composer.ts"
     },
     {
@@ -2907,7 +2907,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L8",
       "id": "transmission_composer_transmission_composer_composerstate",
-      "community": 83,
+      "community": 89,
       "norm_label": "composerstate"
     },
     {
@@ -2916,7 +2916,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L11",
       "id": "transmission_composer_transmission_composer_list",
-      "community": 83,
+      "community": 89,
       "norm_label": "list"
     },
     {
@@ -2925,7 +2925,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L48",
       "id": "transmission_composer_transmission_composer_transmissioncomposer",
-      "community": 83,
+      "community": 88,
       "norm_label": "transmissioncomposer"
     },
     {
@@ -2934,7 +2934,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L100",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_submit",
-      "community": 83,
+      "community": 88,
       "norm_label": ".submit()"
     },
     {
@@ -2943,7 +2943,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L136",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_describe",
-      "community": 83,
+      "community": 88,
       "norm_label": ".describe()"
     },
     {
@@ -2952,7 +2952,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L146",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_retry",
-      "community": 83,
+      "community": 88,
       "norm_label": ".retry()"
     },
     {
@@ -2979,7 +2979,7 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts",
       "source_location": "L58",
       "id": "hobbies_hobbies_spec_respondwith",
-      "community": 74,
+      "community": 55,
       "norm_label": "respondwith()"
     },
     {
@@ -3069,7 +3069,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L1",
       "id": "home_home_buildings",
-      "community": 4,
+      "community": 0,
       "norm_label": "home-buildings.ts"
     },
     {
@@ -3078,7 +3078,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L8",
       "id": "home_home_buildings_home_scene",
-      "community": 4,
+      "community": 0,
       "norm_label": "home_scene"
     },
     {
@@ -3087,7 +3087,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L11",
       "id": "home_home_buildings_buildingplacement",
-      "community": 4,
+      "community": 0,
       "norm_label": "buildingplacement"
     },
     {
@@ -3096,7 +3096,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L24",
       "id": "home_home_buildings_home_buildings",
-      "community": 4,
+      "community": 0,
       "norm_label": "home_buildings"
     },
     {
@@ -3105,7 +3105,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home.spec.ts",
       "source_location": "L1",
       "id": "home_home_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "home.spec.ts"
     },
     {
@@ -3114,7 +3114,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home.ts",
       "source_location": "L1",
       "id": "home_home",
-      "community": 4,
+      "community": 0,
       "norm_label": "home.ts"
     },
     {
@@ -3123,7 +3123,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home.ts",
       "source_location": "L16",
       "id": "home_home_home",
-      "community": 4,
+      "community": 0,
       "norm_label": "home"
     },
     {
@@ -3132,7 +3132,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L1",
       "id": "nearby_stations_nearby_stations_spec",
-      "community": 0,
+      "community": 86,
       "norm_label": "nearby-stations.spec.ts"
     },
     {
@@ -3141,7 +3141,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L87",
       "id": "nearby_stations_nearby_stations_spec_respondwith",
-      "community": 0,
+      "community": 55,
       "norm_label": "respondwith()"
     },
     {
@@ -3150,7 +3150,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L92",
       "id": "nearby_stations_nearby_stations_spec_links",
-      "community": 0,
+      "community": 86,
       "norm_label": "links()"
     },
     {
@@ -3159,7 +3159,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L1",
       "id": "nearby_stations_nearby_stations",
-      "community": 0,
+      "community": 86,
       "norm_label": "nearby-stations.ts"
     },
     {
@@ -3168,7 +3168,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L26",
       "id": "nearby_stations_nearby_stations_nearbystations",
-      "community": 0,
+      "community": 86,
       "norm_label": "nearbystations"
     },
     {
@@ -3357,7 +3357,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L1",
       "id": "station_control_panel_station_control_panel_spec",
-      "community": 0,
+      "community": 55,
       "norm_label": "station-control-panel.spec.ts"
     },
     {
@@ -3366,7 +3366,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L52",
       "id": "station_control_panel_station_control_panel_spec_respond",
-      "community": 0,
+      "community": 55,
       "norm_label": "respond()"
     },
     {
@@ -3375,7 +3375,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L57",
       "id": "station_control_panel_station_control_panel_spec_fail",
-      "community": 0,
+      "community": 55,
       "norm_label": "fail()"
     },
     {
@@ -3384,7 +3384,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L64",
       "id": "station_control_panel_station_control_panel_spec_labels",
-      "community": 0,
+      "community": 55,
       "norm_label": "labels()"
     },
     {
@@ -3402,7 +3402,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
       "source_location": "L29",
       "id": "station_control_panel_station_control_panel_stationcontrolpanel",
-      "community": 0,
+      "community": 55,
       "norm_label": "stationcontrolpanel"
     },
     {
@@ -3753,7 +3753,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L1",
       "id": "projects_projects_spec",
-      "community": 0,
+      "community": 4,
       "norm_label": "projects.spec.ts"
     },
     {
@@ -3762,7 +3762,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L21",
       "id": "projects_projects_spec_project",
-      "community": 0,
+      "community": 4,
       "norm_label": "project()"
     },
     {
@@ -3771,7 +3771,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L86",
       "id": "projects_projects_spec_respondwith",
-      "community": 0,
+      "community": 55,
       "norm_label": "respondwith()"
     },
     {
@@ -3780,7 +3780,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L92",
       "id": "projects_projects_spec_text",
-      "community": 0,
+      "community": 4,
       "norm_label": "text()"
     },
     {
@@ -3789,7 +3789,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L96",
       "id": "projects_projects_spec_pads",
-      "community": 0,
+      "community": 4,
       "norm_label": "pads()"
     },
     {
@@ -3798,7 +3798,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L107",
       "id": "projects_projects_spec_activepads",
-      "community": 0,
+      "community": 4,
       "norm_label": "activepads()"
     },
     {
@@ -3807,7 +3807,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L114",
       "id": "projects_projects_spec_stat",
-      "community": 0,
+      "community": 4,
       "norm_label": "stat()"
     },
     {
@@ -3834,7 +3834,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L49",
       "id": "projects_projects_projects",
-      "community": 74,
+      "community": 4,
       "norm_label": "projects"
     },
     {
@@ -3843,7 +3843,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L161",
       "id": "projects_projects_projects_constructor",
-      "community": 74,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -3852,7 +3852,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L174",
       "id": "projects_projects_projects_pick",
-      "community": 74,
+      "community": 4,
       "norm_label": ".pick()"
     },
     {
@@ -3861,7 +3861,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L185",
       "id": "projects_projects_projects_close",
-      "community": 74,
+      "community": 4,
       "norm_label": ".close()"
     },
     {
@@ -3870,7 +3870,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction_spec",
-      "community": 0,
+      "community": 55,
       "norm_label": "under-reconstruction.spec.ts"
     },
     {
@@ -3879,7 +3879,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L16",
       "id": "under_reconstruction_under_reconstruction_spec_dto",
-      "community": 0,
+      "community": 55,
       "norm_label": "dto()"
     },
     {
@@ -3888,7 +3888,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L45",
       "id": "under_reconstruction_under_reconstruction_spec_visit",
-      "community": 0,
+      "community": 55,
       "norm_label": "visit()"
     },
     {
@@ -3897,7 +3897,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L51",
       "id": "under_reconstruction_under_reconstruction_spec_respondwith",
-      "community": 0,
+      "community": 55,
       "norm_label": "respondwith()"
     },
     {
@@ -3906,7 +3906,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L56",
       "id": "under_reconstruction_under_reconstruction_spec_text",
-      "community": 0,
+      "community": 55,
       "norm_label": "text()"
     },
     {
@@ -3915,7 +3915,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction",
-      "community": 0,
+      "community": 90,
       "norm_label": "under-reconstruction.ts"
     },
     {
@@ -3924,7 +3924,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L31",
       "id": "under_reconstruction_under_reconstruction_underreconstruction",
-      "community": 0,
+      "community": 90,
       "norm_label": "underreconstruction"
     },
     {
@@ -3951,7 +3951,7 @@
       "source_file": "frontend/src/app/domains/station/station.routes.spec.ts",
       "source_location": "L1",
       "id": "station_station_routes_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "station.routes.spec.ts"
     },
     {
@@ -3960,7 +3960,7 @@
       "source_file": "frontend/src/app/domains/station/station.routes.ts",
       "source_location": "L1",
       "id": "station_station_routes",
-      "community": 4,
+      "community": 0,
       "norm_label": "station.routes.ts"
     },
     {
@@ -3969,7 +3969,7 @@
       "source_file": "frontend/src/app/domains/station/station.routes.ts",
       "source_location": "L14",
       "id": "station_station_routes_stationroutes",
-      "community": 4,
+      "community": 0,
       "norm_label": "stationroutes"
     },
     {
@@ -4050,7 +4050,7 @@
       "source_file": "frontend/tsconfig.app.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_app",
-      "community": 55,
+      "community": 77,
       "norm_label": "tsconfig.app.json"
     },
     {
@@ -4068,7 +4068,7 @@
       "source_file": "frontend/tsconfig.spec.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_spec",
-      "community": 55,
+      "community": 77,
       "norm_label": "tsconfig.spec.json"
     },
     {
@@ -4285,6 +4285,32 @@
       "id": "users_aleksandrburashnikov_projects_personal_site_infra_helm_personal_site_files_postgres_init_init_roles_sh__entry",
       "community": 63,
       "norm_label": "init-roles.sh script"
+    },
+    {
+      "label": "why.sh",
+      "file_type": "code",
+      "source_file": "infra/scripts/why.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "id": "scripts_why",
+      "community": 87,
+      "norm_label": "why.sh"
+    },
+    {
+      "label": "why.sh script",
+      "file_type": "code",
+      "source_file": "infra/scripts/why.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "id": "users_aleksandrburashnikov_projects_personal_site_infra_scripts_why_sh__entry",
+      "community": 87,
+      "norm_label": "why.sh script"
     },
     {
       "label": "api-design.md",
@@ -8171,7 +8197,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards",
-      "community": 73,
+      "community": 82,
       "norm_label": "route-guards.md"
     },
     {
@@ -8180,7 +8206,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards_route_guards",
-      "community": 75,
+      "community": 83,
       "norm_label": "route guards"
     },
     {
@@ -8189,7 +8215,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L5",
       "id": "references_route_guards_types_of_guards",
-      "community": 75,
+      "community": 83,
       "norm_label": "types of guards"
     },
     {
@@ -8198,7 +8224,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L12",
       "id": "references_route_guards_creating_a_guard",
-      "community": 75,
+      "community": 83,
       "norm_label": "creating a guard"
     },
     {
@@ -8207,7 +8233,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L30",
       "id": "references_route_guards_applying_guards",
-      "community": 75,
+      "community": 83,
       "norm_label": "applying guards"
     },
     {
@@ -8216,7 +8242,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L44",
       "id": "references_route_guards_return_values",
-      "community": 75,
+      "community": 83,
       "norm_label": "return values"
     },
     {
@@ -8225,7 +8251,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L50",
       "id": "references_route_guards_security_note",
-      "community": 75,
+      "community": 83,
       "norm_label": "security note"
     },
     {
@@ -8234,7 +8260,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle",
-      "community": 73,
+      "community": 82,
       "norm_label": "router-lifecycle.md"
     },
     {
@@ -8243,7 +8269,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle_router_lifecycle_and_events",
-      "community": 73,
+      "community": 82,
       "norm_label": "router lifecycle and events"
     },
     {
@@ -8252,7 +8278,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L5",
       "id": "references_router_lifecycle_common_router_events_chronological",
-      "community": 73,
+      "community": 82,
       "norm_label": "common router events (chronological)"
     },
     {
@@ -8261,7 +8287,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L15",
       "id": "references_router_lifecycle_subscribing_to_events",
-      "community": 73,
+      "community": 82,
       "norm_label": "subscribing to events"
     },
     {
@@ -8270,7 +8296,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L33",
       "id": "references_router_lifecycle_debugging",
-      "community": 73,
+      "community": 82,
       "norm_label": "debugging"
     },
     {
@@ -8279,7 +8305,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L41",
       "id": "references_router_lifecycle_common_use_cases",
-      "community": 73,
+      "community": 82,
       "norm_label": "common use cases"
     },
     {
@@ -9186,7 +9212,7 @@
       "label": "Prerequisites \u2014 installed by you",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L12",
+      "source_location": "L16",
       "id": "infra_readme_prerequisites_installed_by_you",
       "community": 84,
       "norm_label": "prerequisites \u2014 installed by you"
@@ -9195,7 +9221,7 @@
       "label": "Coming from Docker Desktop",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L47",
+      "source_location": "L51",
       "id": "infra_readme_coming_from_docker_desktop",
       "community": 84,
       "norm_label": "coming from docker desktop"
@@ -9204,7 +9230,7 @@
       "label": "First run",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L60",
+      "source_location": "L64",
       "id": "infra_readme_first_run",
       "community": 84,
       "norm_label": "first run"
@@ -9213,7 +9239,7 @@
       "label": "URLs",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L76",
+      "source_location": "L80",
       "id": "infra_readme_urls",
       "community": 84,
       "norm_label": "urls"
@@ -9222,7 +9248,7 @@
       "label": "Day to day",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L94",
+      "source_location": "L98",
       "id": "infra_readme_day_to_day",
       "community": 84,
       "norm_label": "day to day"
@@ -9231,7 +9257,7 @@
       "label": "Reaching what has no ingress",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L113",
+      "source_location": "L120",
       "id": "infra_readme_reaching_what_has_no_ingress",
       "community": 84,
       "norm_label": "reaching what has no ingress"
@@ -9240,7 +9266,7 @@
       "label": "The backend from the IDE, against the cluster's Postgres",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L126",
+      "source_location": "L133",
       "id": "infra_readme_the_backend_from_the_ide_against_the_cluster_s_postgres",
       "community": 84,
       "norm_label": "the backend from the ide, against the cluster's postgres"
@@ -9249,7 +9275,7 @@
       "label": "Backend tests and Docker",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L133",
+      "source_location": "L140",
       "id": "infra_readme_backend_tests_and_docker",
       "community": 84,
       "norm_label": "backend tests and docker"
@@ -9258,7 +9284,7 @@
       "label": "IntelliJ's Docker connection",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L151",
+      "source_location": "L158",
       "id": "infra_readme_intellij_s_docker_connection",
       "community": 84,
       "norm_label": "intellij's docker connection"
@@ -9267,7 +9293,7 @@
       "label": "Teardown",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L158",
+      "source_location": "L165",
       "id": "infra_readme_teardown",
       "community": 84,
       "norm_label": "teardown"
@@ -9276,10 +9302,361 @@
       "label": "Troubleshooting",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L172",
+      "source_location": "L179",
       "id": "infra_readme_troubleshooting",
       "community": 84,
       "norm_label": "troubleshooting"
+    },
+    {
+      "label": "ssh-connection.md",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L1",
+      "id": "instructions_ssh_connection",
+      "community": 73,
+      "norm_label": "ssh-connection.md"
+    },
+    {
+      "label": "Reaching the VPS cluster from the Mac",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L1",
+      "id": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "community": 73,
+      "norm_label": "reaching the vps cluster from the mac"
+    },
+    {
+      "label": "Step 1: Check the cluster (on the VPS)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L18",
+      "id": "instructions_ssh_connection_step_1_check_the_cluster_on_the_vps",
+      "community": 73,
+      "norm_label": "step 1: check the cluster (on the vps)"
+    },
+    {
+      "label": "Step 2: Make sure port 6443 isn't open to the internet (on the VPS)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L27",
+      "id": "instructions_ssh_connection_step_2_make_sure_port_6443_isn_t_open_to_the_internet_on_the_vps",
+      "community": 73,
+      "norm_label": "step 2: make sure port 6443 isn't open to the internet (on the vps)"
+    },
+    {
+      "label": "Step 3: Create SSH shortcuts (on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L54",
+      "id": "instructions_ssh_connection_step_3_create_ssh_shortcuts_on_the_mac",
+      "community": 73,
+      "norm_label": "step 3: create ssh shortcuts (on the mac)"
+    },
+    {
+      "label": "Step 4: Copy the admin kubeconfig from the VPS (on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L86",
+      "id": "instructions_ssh_connection_step_4_copy_the_admin_kubeconfig_from_the_vps_on_the_mac",
+      "community": 73,
+      "norm_label": "step 4: copy the admin kubeconfig from the vps (on the mac)"
+    },
+    {
+      "label": "Step 5: Point the admin kubeconfig at the tunnel (on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L96",
+      "id": "instructions_ssh_connection_step_5_point_the_admin_kubeconfig_at_the_tunnel_on_the_mac",
+      "community": 73,
+      "norm_label": "step 5: point the admin kubeconfig at the tunnel (on the mac)"
+    },
+    {
+      "label": "Step 6: Merge the admin kubeconfig into your main kubeconfig (on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L118",
+      "id": "instructions_ssh_connection_step_6_merge_the_admin_kubeconfig_into_your_main_kubeconfig_on_the_mac",
+      "community": 73,
+      "norm_label": "step 6: merge the admin kubeconfig into your main kubeconfig (on the mac)"
+    },
+    {
+      "label": "Step 7: Start the tunnel (on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L175",
+      "id": "instructions_ssh_connection_step_7_start_the_tunnel_on_the_mac",
+      "community": 73,
+      "norm_label": "step 7: start the tunnel (on the mac)"
+    },
+    {
+      "label": "Step 8: Test the tunnel (in your normal terminal, on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L200",
+      "id": "instructions_ssh_connection_step_8_test_the_tunnel_in_your_normal_terminal_on_the_mac",
+      "community": 73,
+      "norm_label": "step 8: test the tunnel (in your normal terminal, on the mac)"
+    },
+    {
+      "label": "Step 9: Switch clusters in Rancher Desktop",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L208",
+      "id": "instructions_ssh_connection_step_9_switch_clusters_in_rancher_desktop",
+      "community": 73,
+      "norm_label": "step 9: switch clusters in rancher desktop"
+    },
+    {
+      "label": "Daily routine",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L229",
+      "id": "instructions_ssh_connection_daily_routine",
+      "community": 73,
+      "norm_label": "daily routine"
+    },
+    {
+      "label": "Troubleshooting",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L243",
+      "id": "instructions_ssh_connection_troubleshooting",
+      "community": 73,
+      "norm_label": "troubleshooting"
+    },
+    {
+      "label": "Keep these files private",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L253",
+      "id": "instructions_ssh_connection_keep_these_files_private",
+      "community": 73,
+      "norm_label": "keep these files private"
+    },
+    {
+      "label": "ubuntu-update.md",
+      "file_type": "document",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L1",
+      "id": "instructions_ubuntu_update",
+      "community": 85,
+      "norm_label": "ubuntu-update.md"
+    },
+    {
+      "label": "Updating Ubuntu on the VPS",
+      "file_type": "document",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L1",
+      "id": "instructions_ubuntu_update_updating_ubuntu_on_the_vps",
+      "community": 85,
+      "norm_label": "updating ubuntu on the vps"
+    },
+    {
+      "label": "Step 1: Install the updates",
+      "file_type": "document",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L13",
+      "id": "instructions_ubuntu_update_step_1_install_the_updates",
+      "community": 85,
+      "norm_label": "step 1: install the updates"
+    },
+    {
+      "label": "Step 2: Check whether the VPS needs a reboot",
+      "file_type": "document",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L26",
+      "id": "instructions_ubuntu_update_step_2_check_whether_the_vps_needs_a_reboot",
+      "community": 85,
+      "norm_label": "step 2: check whether the vps needs a reboot"
+    },
+    {
+      "label": "Things to know",
+      "file_type": "document",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L50",
+      "id": "instructions_ubuntu_update_things_to_know",
+      "community": 85,
+      "norm_label": "things to know"
+    },
+    {
+      "label": "vps-bootstrap.md",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L1",
+      "id": "instructions_vps_bootstrap",
+      "community": 75,
+      "norm_label": "vps-bootstrap.md"
+    },
+    {
+      "label": "VPS one-time setup",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L1",
+      "id": "instructions_vps_bootstrap_vps_one_time_setup",
+      "community": 75,
+      "norm_label": "vps one-time setup"
+    },
+    {
+      "label": "A. Node checks (on the VPS)",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L12",
+      "id": "instructions_vps_bootstrap_a_node_checks_on_the_vps",
+      "community": 75,
+      "norm_label": "a. node checks (on the vps)"
+    },
+    {
+      "label": "B. DNS (Hostinger DNS zone editor for `buralek.com`)",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L32",
+      "id": "instructions_vps_bootstrap_b_dns_hostinger_dns_zone_editor_for_buralek_com",
+      "community": 75,
+      "norm_label": "b. dns (hostinger dns zone editor for `buralek.com`)"
+    },
+    {
+      "label": "C. Deploy user with a tunnel-only key",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L65",
+      "id": "instructions_vps_bootstrap_c_deploy_user_with_a_tunnel_only_key",
+      "community": 75,
+      "norm_label": "c. deploy user with a tunnel-only key"
+    },
+    {
+      "label": "Why the deploy workflow needs its own way in",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L67",
+      "id": "instructions_vps_bootstrap_why_the_deploy_workflow_needs_its_own_way_in",
+      "community": 75,
+      "norm_label": "why the deploy workflow needs its own way in"
+    },
+    {
+      "label": "What to do",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L115",
+      "id": "instructions_vps_bootstrap_what_to_do",
+      "community": 75,
+      "norm_label": "what to do"
+    },
+    {
+      "label": "D. The deployer and its kubeconfig",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L179",
+      "id": "instructions_vps_bootstrap_d_the_deployer_and_its_kubeconfig",
+      "community": 75,
+      "norm_label": "d. the deployer and its kubeconfig"
+    },
+    {
+      "label": "What the deploy workflow applies",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L289",
+      "id": "instructions_vps_bootstrap_what_the_deploy_workflow_applies",
+      "community": 75,
+      "norm_label": "what the deploy workflow applies"
+    },
+    {
+      "label": "Firewall",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L306",
+      "id": "instructions_vps_bootstrap_firewall",
+      "community": 75,
+      "norm_label": "firewall"
+    },
+    {
+      "label": "Certificates",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L337",
+      "id": "instructions_vps_bootstrap_certificates",
+      "community": 75,
+      "norm_label": "certificates"
+    },
+    {
+      "label": "Rotating the deployer token",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L353",
+      "id": "instructions_vps_bootstrap_rotating_the_deployer_token",
+      "community": 75,
+      "norm_label": "rotating the deployer token"
+    },
+    {
+      "label": "Rebuilding the VPS",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L362",
+      "id": "instructions_vps_bootstrap_rebuilding_the_vps",
+      "community": 75,
+      "norm_label": "rebuilding the vps"
+    },
+    {
+      "label": "Step 4: Copy the kubeconfig from the VPS (on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L84",
+      "community": 73,
+      "norm_label": "step 4: copy the kubeconfig from the vps (on the mac)",
+      "id": "instructions_ssh_connection_step_4_copy_the_kubeconfig_from_the_vps_on_the_mac"
+    },
+    {
+      "label": "Step 5: Point it at the tunnel (on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L92",
+      "community": 73,
+      "norm_label": "step 5: point it at the tunnel (on the mac)",
+      "id": "instructions_ssh_connection_step_5_point_it_at_the_tunnel_on_the_mac"
+    },
+    {
+      "label": "Step 6: Merge it into your main kubeconfig (on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L113",
+      "community": 73,
+      "norm_label": "step 6: merge it into your main kubeconfig (on the mac)",
+      "id": "instructions_ssh_connection_step_6_merge_it_into_your_main_kubeconfig_on_the_mac"
+    },
+    {
+      "label": "Step 8: Test it (in your normal terminal, on the Mac)",
+      "file_type": "document",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L194",
+      "community": 73,
+      "norm_label": "step 8: test it (in your normal terminal, on the mac)",
+      "id": "instructions_ssh_connection_step_8_test_it_in_your_normal_terminal_on_the_mac"
+    },
+    {
+      "label": "Step 2: Check whether a reboot is needed",
+      "file_type": "document",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L26",
+      "community": 85,
+      "norm_label": "step 2: check whether a reboot is needed",
+      "id": "instructions_ubuntu_update_step_2_check_whether_a_reboot_is_needed"
+    },
+    {
+      "label": "Why CI needs its own way in",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L64",
+      "community": 75,
+      "norm_label": "why ci needs its own way in",
+      "id": "instructions_vps_bootstrap_why_ci_needs_its_own_way_in"
+    },
+    {
+      "label": "What CI applies",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L263",
+      "community": 75,
+      "norm_label": "what ci applies",
+      "id": "instructions_vps_bootstrap_what_ci_applies"
     },
     {
       "label": "Bean",
@@ -9446,7 +9823,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 55,
+      "community": 77,
       "norm_label": "angular cli mcp server",
       "id": "vscode_mcp_angularcliserver"
     },
@@ -9472,7 +9849,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 55,
+      "community": 77,
       "norm_label": "angular workspace config",
       "id": "frontend_angularjson_angularworkspace"
     },
@@ -9485,7 +9862,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 55,
+      "community": 77,
       "norm_label": "frontend package (angular 22)",
       "id": "frontend_packagejson_frontendpackage"
     },
@@ -9498,7 +9875,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 55,
+      "community": 77,
       "norm_label": "appconfig",
       "id": "app_appconfig_appconfig"
     },
@@ -9511,7 +9888,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 55,
+      "community": 77,
       "norm_label": "routes (angular router)",
       "id": "app_approutes_routes"
     },
@@ -9524,7 +9901,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 55,
+      "community": 77,
       "norm_label": "app component tests",
       "id": "app_appspec_appspec"
     },
@@ -9537,7 +9914,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 55,
+      "community": 77,
       "norm_label": "bootstrapapplication (main entry)",
       "id": "src_main_bootstrapapplication"
     },
@@ -9550,7 +9927,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 55,
+      "community": 77,
       "norm_label": "tsconfig.json (root typescript config)",
       "id": "frontend_tsconfigjson_tsconfig"
     },
@@ -9617,7 +9994,7 @@
       "author": null,
       "contributor": null,
       "rationale": "The root App component uses Angular signals (signal()) instead of plain class properties, following Angular 22's reactivity model. It is standalone with RouterOutlet imported directly.",
-      "community": 55,
+      "community": 77,
       "norm_label": "angular standalone component with signals",
       "id": "concept_angular_standalone_signals"
     },
@@ -11061,7 +11438,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 73,
+      "community": 82,
       "norm_label": "angular router navigation events",
       "id": "references_navigation_events"
     },
@@ -20490,6 +20867,16 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "infra/scripts/why.sh",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_why",
+      "target": "users_aleksandrburashnikov_projects_personal_site_infra_scripts_why_sh__entry"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": ".claude/rules/api-design.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -26773,9 +27160,9 @@
       "source_file": "infra/README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme",
-      "target": "infra_readme_local_infrastructure",
-      "confidence_score": 1.0
+      "target": "infra_readme_local_infrastructure"
     },
     {
       "relation": "contains",
@@ -26783,9 +27170,9 @@
       "source_file": "infra/README.md",
       "source_location": "L133",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_backend_tests_and_docker",
-      "confidence_score": 1.0
+      "target": "infra_readme_backend_tests_and_docker"
     },
     {
       "relation": "contains",
@@ -26793,9 +27180,9 @@
       "source_file": "infra/README.md",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_day_to_day",
-      "confidence_score": 1.0
+      "target": "infra_readme_day_to_day"
     },
     {
       "relation": "contains",
@@ -26803,9 +27190,9 @@
       "source_file": "infra/README.md",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_first_run",
-      "confidence_score": 1.0
+      "target": "infra_readme_first_run"
     },
     {
       "relation": "contains",
@@ -26813,9 +27200,9 @@
       "source_file": "infra/README.md",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_prerequisites_installed_by_you",
-      "confidence_score": 1.0
+      "target": "infra_readme_prerequisites_installed_by_you"
     },
     {
       "relation": "contains",
@@ -26823,9 +27210,9 @@
       "source_file": "infra/README.md",
       "source_location": "L158",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_teardown",
-      "confidence_score": 1.0
+      "target": "infra_readme_teardown"
     },
     {
       "relation": "contains",
@@ -26833,9 +27220,9 @@
       "source_file": "infra/README.md",
       "source_location": "L172",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_troubleshooting",
-      "confidence_score": 1.0
+      "target": "infra_readme_troubleshooting"
     },
     {
       "relation": "contains",
@@ -26843,9 +27230,9 @@
       "source_file": "infra/README.md",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_local_infrastructure",
-      "target": "infra_readme_urls",
-      "confidence_score": 1.0
+      "target": "infra_readme_urls"
     },
     {
       "relation": "contains",
@@ -26853,9 +27240,9 @@
       "source_file": "infra/README.md",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_prerequisites_installed_by_you",
-      "target": "infra_readme_coming_from_docker_desktop",
-      "confidence_score": 1.0
+      "target": "infra_readme_coming_from_docker_desktop"
     },
     {
       "relation": "contains",
@@ -26863,9 +27250,9 @@
       "source_file": "infra/README.md",
       "source_location": "L113",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_day_to_day",
-      "target": "infra_readme_reaching_what_has_no_ingress",
-      "confidence_score": 1.0
+      "target": "infra_readme_reaching_what_has_no_ingress"
     },
     {
       "relation": "contains",
@@ -26873,9 +27260,9 @@
       "source_file": "infra/README.md",
       "source_location": "L126",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_day_to_day",
-      "target": "infra_readme_the_backend_from_the_ide_against_the_cluster_s_postgres",
-      "confidence_score": 1.0
+      "target": "infra_readme_the_backend_from_the_ide_against_the_cluster_s_postgres"
     },
     {
       "relation": "contains",
@@ -26883,8 +27270,368 @@
       "source_file": "infra/README.md",
       "source_location": "L151",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "infra_readme_backend_tests_and_docker",
-      "target": "infra_readme_intellij_s_docker_connection",
+      "target": "infra_readme_intellij_s_docker_connection"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection",
+      "target": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L222",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_daily_routine"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L244",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_keep_these_files_private"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_1_check_the_cluster_on_the_vps"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_2_make_sure_port_6443_isn_t_open_to_the_internet_on_the_vps"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_3_create_ssh_shortcuts_on_the_mac"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_4_copy_the_admin_kubeconfig_from_the_vps_on_the_mac",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_4_copy_the_kubeconfig_from_the_vps_on_the_mac"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_5_point_it_at_the_tunnel_on_the_mac"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L96",
+      "weight": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_5_point_the_admin_kubeconfig_at_the_tunnel_on_the_mac",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L113",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_6_merge_it_into_your_main_kubeconfig_on_the_mac"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_6_merge_the_admin_kubeconfig_into_your_main_kubeconfig_on_the_mac",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L170",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_7_start_the_tunnel_on_the_mac"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L194",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_8_test_it_in_your_normal_terminal_on_the_mac"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L200",
+      "weight": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_8_test_the_tunnel_in_your_normal_terminal_on_the_mac",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L202",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_step_9_switch_clusters_in_rancher_desktop"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ssh-connection.md",
+      "source_location": "L234",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ssh_connection_reaching_the_vps_cluster_from_the_mac",
+      "target": "instructions_ssh_connection_troubleshooting"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ubuntu_update",
+      "target": "instructions_ubuntu_update_updating_ubuntu_on_the_vps"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ubuntu_update_updating_ubuntu_on_the_vps",
+      "target": "instructions_ubuntu_update_step_1_install_the_updates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ubuntu_update_updating_ubuntu_on_the_vps",
+      "target": "instructions_ubuntu_update_step_2_check_whether_a_reboot_is_needed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "instructions_ubuntu_update_updating_ubuntu_on_the_vps",
+      "target": "instructions_ubuntu_update_step_2_check_whether_the_vps_needs_a_reboot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/ubuntu-update.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_ubuntu_update_updating_ubuntu_on_the_vps",
+      "target": "instructions_ubuntu_update_things_to_know"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap",
+      "target": "instructions_vps_bootstrap_vps_one_time_setup"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_a_node_checks_on_the_vps"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_b_dns_hostinger_dns_zone_editor_for_buralek_com"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L55",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_c_deploy_user_with_a_tunnel_only_key"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L199",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_certificates"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L101",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_d_the_deployer_and_its_kubeconfig"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L169",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_firewall"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L222",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_rebuilding_the_vps"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L215",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_rotating_the_deployer_token"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L154",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_what_ci_applies"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L289",
+      "weight": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_what_the_deploy_workflow_applies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L104",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_c_deploy_user_with_a_tunnel_only_key",
+      "target": "instructions_vps_bootstrap_what_to_do"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_vps_bootstrap_c_deploy_user_with_a_tunnel_only_key",
+      "target": "instructions_vps_bootstrap_why_ci_needs_its_own_way_in"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "instructions_vps_bootstrap_c_deploy_user_with_a_tunnel_only_key",
+      "target": "instructions_vps_bootstrap_why_the_deploy_workflow_needs_its_own_way_in",
       "confidence_score": 1.0
     },
     {
@@ -27678,5 +28425,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "abfab6f352f62bde5a425c1bda8531bee4495cf2"
+  "built_at_commit": "fa385a972af916b0f445e48c4a6d1c62317be93c"
 }

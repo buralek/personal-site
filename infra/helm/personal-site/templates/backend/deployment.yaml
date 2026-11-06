@@ -21,6 +21,10 @@ spec:
         prometheus.io/port: {{ .Values.backend.ports.management | quote }}
         prometheus.io/path: /actuator/prometheus
     spec:
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
       {{- if .Values.postgres.enabled }}
       # Without this, a fresh install crash-loops the backend until Postgres
       # is up, and those restarts would read as failures on the dashboard.
@@ -32,7 +36,8 @@ spec:
       containers:
         - name: backend
           # No imagePullPolicy: with a non-`latest` tag the default is
-          # IfNotPresent, which uses the locally built image.
+          # IfNotPresent — the locally built image as-is, or a registry tag
+          # pulled once and reused, since a pushed tag never changes.
           image: {{ include "personal-site.imageRef" (dict "image" .Values.backend.image "component" "backend") }}
           securityContext:
             runAsNonRoot: true

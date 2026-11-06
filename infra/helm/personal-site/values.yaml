@@ -2,6 +2,17 @@
 # here can only be known by an environment — values-<env>.yaml must set them,
 # and the templates read them with `required`, so rendering without one fails
 # naming the missing key instead of producing empty strings.
+#
+# Resources are sized for one 8 GB node, which every environment is. Memory
+# request = limit, so a pod is never OOM-killed for memory the scheduler
+# promised it; CPU is a request only, so nothing is throttled on an otherwise
+# idle node. Totals about 4.5 Gi, which leaves the k3s system pods room.
+#
+# The Go components (Prometheus, Loki, Alloy, Grafana) also get GOMEMLIMIT at
+# about 90% of their memory limit. Near it, Go's garbage collector works harder
+# — the process slows down instead of being OOM-killed, as long as its live
+# data fits. The remaining 10% is for what the Go heap doesn't count (stacks,
+# memory-mapped files). Change a limit and its GOMEMLIMIT together.
 
 origins:
   # The FE's origin, allowed by the backend's CORS. Set by the env file.
@@ -15,6 +26,21 @@ ingress:
   # The site and API hosts come from `origins`; Grafana has no origin of its
   # own, so its host is set here. Set by the env file.
   grafanaHost: null
+  # Added to the Ingress as-is. Prod names its cert-manager issuer here.
+  annotations: {}
+  # One certificate for every host the Ingress serves, stored in this Secret.
+  # Off locally, where everything is plain HTTP.
+  tls:
+    enabled: false
+    secretName: personal-site-tls
+  # Also route www.<site host> to the FE, whose nginx answers it with a
+  # redirect to the site host. Covered by the certificate when TLS is on.
+  wwwRedirect: false
+
+# Registry credentials for the app images, as Secret names in the release
+# namespace. Empty locally, where images come from dockerd; prod names the
+# GHCR pull secret. Every other image in the chart is public.
+imagePullSecrets: []
 
 backend:
   image:
@@ -27,7 +53,10 @@ backend:
   ports:
     http: 8080
     management: 8081
-  resources: {}
+  # The JVM sizes its heap from this limit (-XX:MaxRAMPercentage=75).
+  resources:
+    requests: { memory: 768Mi, cpu: 250m }
+    limits: { memory: 768Mi }
 
 frontend:
   image:
@@ -37,7 +66,9 @@ frontend:
     # See backend.image.id.
     id: ""
   port: 80
-  resources: {}
+  resources:
+    requests: { memory: 64Mi, cpu: 10m }
+    limits: { memory: 64Mi }
 
 postgres:
   # Off where the database is managed outside the cluster.
@@ -50,7 +81,9 @@ postgres:
   # Read-only, for Grafana's datasource.
   readerUser: grafana_reader
   storage: 2Gi
-  resources: {}
+  resources:
+    requests: { memory: 512Mi, cpu: 100m }
+    limits: { memory: 512Mi }
 
 # `helm test` pods (templates/tests/): curl against the Services from inside
 # the cluster, so they check the wiring without ingress or host DNS.
@@ -106,6 +139,20 @@ loki:
       prometheus.io/scrape: "true"
       prometheus.io/port: "3100"
       prometheus.io/path: /metrics
+    resources:
+      requests: { memory: 768Mi, cpu: 100m }
+      limits: { memory: 768Mi }
+    extraEnv:
+      - name: GOMEMLIMIT
+        value: 690MiB
+  # No Loki ruler runs, so the sidecar that loads rule ConfigMaps has nothing
+  # to load — and it was the only reason the chart created a ClusterRole
+  # reading every Secret in the cluster. With both off, Loki renders no RBAC.
+  sidecar:
+    rules:
+      enabled: false
+  rbac:
+    namespaced: true
   # The chart defaults these to 3 each; Monolithic runs none of them.
   read:
     replicas: 0
@@ -154,6 +201,17 @@ prometheus:
     service:
       # The chart defaults to 80.
       servicePort: 9090
+    resources:
+      requests: { memory: 1Gi, cpu: 100m }
+      limits: { memory: 1Gi }
+    env:
+      - name: GOMEMLIMIT
+        value: 920MiB
+  configmapReload:
+    prometheus:
+      resources:
+        requests: { memory: 32Mi, cpu: 5m }
+        limits: { memory: 32Mi }
   # One job per key, and a parent chart can't delete keys — so the chart's
   # Kubernetes discovery jobs, which would duplicate Alloy's work, are turned
   # off one by one. What's left is Prometheus scraping itself.
@@ -198,6 +256,20 @@ alloy:
       create: false
       name: alloy-config
       key: config.alloy
+    # 576Mi for the pod, split between Alloy and its config reloader. Alloy
+    # holds a log tail per container and a scrape cache per target; the first
+    # install used 331Mi for the pod, already over the 320Mi first given to
+    # Alloy alone.
+    resources:
+      requests: { memory: 512Mi, cpu: 40m }
+      limits: { memory: 512Mi }
+    extraEnv:
+      - name: GOMEMLIMIT
+        value: 460MiB
+  configReloader:
+    resources:
+      requests: { memory: 64Mi, cpu: 10m }
+      limits: { memory: 64Mi }
   rbac:
     create: false
   serviceAccount:
@@ -232,6 +304,9 @@ kube-state-metrics:
     prometheus.io/scrape: "true"
     prometheus.io/port: "8080"
     prometheus.io/path: /metrics
+  resources:
+    requests: { memory: 128Mi, cpu: 10m }
+    limits: { memory: 128Mi }
 
 # Dashboards, provisioned entirely from this chart: admin from our Secret,
 # datasources with fixed UIDs (the dashboard JSON references them by UID), and
@@ -266,6 +341,15 @@ grafana:
   # The chart's own `helm test` pod; ours are in templates/tests/.
   testFramework:
     enabled: false
+  # 640Mi for the pod, split between Grafana and its dashboard sidecar (below).
+  # Both were OOMKilled at smaller limits: Grafana needs 512 MB (its documented
+  # minimum, and its first start runs the database migrations), and the
+  # sidecar, a Python process watching ConfigMaps, needs more than 64Mi.
+  resources:
+    requests: { memory: 512Mi, cpu: 40m }
+    limits: { memory: 512Mi }
+  env:
+    GOMEMLIMIT: 460MiB
   # Read by the PostgreSQL datasource below as $GRAFANA_READER_PASSWORD.
   envValueFrom:
     GRAFANA_READER_PASSWORD:
@@ -300,6 +384,9 @@ grafana:
           secureJsonData:
             password: $GRAFANA_READER_PASSWORD
   sidecar:
+    resources:
+      requests: { memory: 128Mi, cpu: 10m }
+      limits: { memory: 128Mi }
     dashboards:
       enabled: true
       label: grafana_dashboard

@@ -1,0 +1,38 @@
+{{- if .Values.ingress.wwwRedirect }}
+{{- $siteHost := (urlParse (required "origins.site is required" .Values.origins.site)).host }}
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-www-redirect
+  labels:
+    {{- include "personal-site.labels" . | nindent 4 }}
+  annotations:
+    helm.sh/hook: test
+    helm.sh/hook-delete-policy: before-hook-creation
+spec:
+  restartPolicy: Never
+  containers:
+    - name: test
+      image: {{ .Values.tests.image }}
+      env:
+        - name: WWW_HOST
+          value: {{ printf "www.%s" $siteHost | quote }}
+        # The scheme comes from X-Forwarded-Proto, sent as https below, so the
+        # expectation is https in every environment — it checks that the
+        # header is honoured, not which scheme an environment uses.
+        - name: EXPECTED
+          value: {{ printf "301 https://%s/projects?x=1" $siteHost | quote }}
+      command:
+        - sh
+        - -ec
+        - |
+          echo "frontend redirects $WWW_HOST, keeping path and query: $EXPECTED"
+          actual=$(curl -sS -o /dev/null -w '%{http_code} %{redirect_url}' \
+            -H "Host: $WWW_HOST" -H 'X-Forwarded-Proto: https' \
+            'http://frontend:{{ .Values.frontend.port }}/projects?x=1')
+          if [ "$actual" != "$EXPECTED" ]; then
+            echo "got: $actual"
+            exit 1
+          fi
+          echo "ok"
+{{- end }}

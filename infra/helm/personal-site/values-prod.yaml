@@ -1,0 +1,48 @@
+# The k3s cluster on the Hostinger VPS, deployed by .github/workflows/deploy.yml.
+# This file layers over values.yaml. The deploy workflow builds the passwords
+# file from five PROD_* repository secrets. The deploy workflow passes that file
+# to Helm as a second -f. It sets the image tags to the commit SHA with --set.
+
+origins:
+  site: https://buralek.com
+  api: https://api.buralek.com
+
+ingress:
+  grafanaHost: grafana.buralek.com
+  # cert-manager watches for this annotation and keeps the TLS Secret below
+  # issued and renewed. cert-manager and the issuer are installed by the deploy
+  # workflow before this chart.
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+  tls:
+    enabled: true
+  wwwRedirect: true
+
+# GHCR packages are private, like the repo. The deploy workflow creates this
+# Secret from a read-only token before each upgrade.
+imagePullSecrets:
+  - name: ghcr-pull
+
+# No `tag`: values.yaml leaves it null and the templates require it, so a
+# deploy that forgot to pass the SHA fails naming the key instead of running
+# whatever image was there before.
+backend:
+  image:
+    repository: ghcr.io/buralek/personal-site-backend
+
+frontend:
+  image:
+    repository: ghcr.io/buralek/personal-site-frontend
+
+grafana:
+  grafana.ini:
+    server:
+      root_url: https://grafana.buralek.com
+    # The login page is on the internet: say what's off rather than trusting
+    # chart and Grafana defaults to stay as they are.
+    users:
+      allow_sign_up: false
+    auth.anonymous:
+      enabled: false
+    security:
+      cookie_secure: true

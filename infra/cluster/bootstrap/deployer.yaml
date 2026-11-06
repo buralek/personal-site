@@ -1,0 +1,40 @@
+# The identity the deploy workflow authenticates as. The one manifest CI can't
+# apply for itself: applied once by hand, as root on the VPS — see
+# infra/instructions/vps-bootstrap.md. Everything else on the cluster is applied
+# by the workflow.
+#
+# cluster-admin, because the workflow installs cluster-wide pieces too
+# (cert-manager, the Let's Encrypt issuers, Traefik's redirect). The VPS runs
+# only this site, so a leaked token is answered by rebuilding the VPS.
+
+# In kube-system, which always exists, so the deployer doesn't depend on the
+# personal-site namespace the workflow creates.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: personal-site-deployer
+  namespace: kube-system
+---
+# A long-lived token for the workflow's kubeconfig. To rotate it, delete this
+# Secret and apply the file again: Kubernetes issues a new token.
+apiVersion: v1
+kind: Secret
+metadata:
+  name: personal-site-deployer-token
+  namespace: kube-system
+  annotations:
+    kubernetes.io/service-account.name: personal-site-deployer
+type: kubernetes.io/service-account-token
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: personal-site-deployer
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+  - kind: ServiceAccount
+    name: personal-site-deployer
+    namespace: kube-system
