@@ -39,8 +39,9 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # The Credentials to files step sets KUBECONFIG. A job's env can't
+    # read the runner context, so it can't name RUNNER_TEMP here.
     env:
-      KUBECONFIG: ${{ runner.temp }}/kubeconfig
       KUBE_CONTEXT: personal-site-prod
     steps:
       # Picks the commit. gh lists runs newest first. So an empty input picks
@@ -85,6 +86,9 @@ jobs:
           GRAFANA_ADMIN_PASSWORD: ${{ secrets.PROD_GRAFANA_ADMIN_PASSWORD }}
         run: |
           umask 077
+          # Every later step reads the kubeconfig path from GITHUB_ENV.
+          export KUBECONFIG="$RUNNER_TEMP/kubeconfig"
+          echo "KUBECONFIG=$KUBECONFIG" >> "$GITHUB_ENV"
           # GitHub turns a missing or misspelled secret into an empty string.
           # Postgres would accept an empty password on its first start.
           for v in VPS_SSH_KEY VPS_KNOWN_HOSTS KUBECONFIG_DEPLOYER \
@@ -152,15 +156,15 @@ jobs:
             --docker-server=ghcr.io --docker-username=buralek --docker-password="$GHCR_PULL_TOKEN" \
             --dry-run=client -o yaml | kubectl --context "$KUBE_CONTEXT" apply -f -
 
-      # site-power.yml may have stopped the site. A deploy then fails helm
-      # test, because no pod answers. So this step refuses instead. A first
-      # install has no workloads yet and passes.
+      # site-management.yml may have stopped the site. A deploy then fails
+      # helm test, because no pod answers. So this step refuses instead. A
+      # first install has no workloads yet and passes.
       - id: running
         name: Site is running
         run: |
           stopped=$(kubectl --context "$KUBE_CONTEXT" -n personal-site get deployment,statefulset \
                       -o jsonpath='{range .items[?(@.spec.replicas==0)]}{.metadata.name}{" "}{end}')
-          [ -z "$stopped" ] || { echo "::error::The site is stopped ($stopped). Run site-power with start first."; exit 1; }
+          [ -z "$stopped" ] || { echo "::error::The site is stopped ($stopped). Run site-management with start first."; exit 1; }
 
       # No --rollback-on-failure. It would replace the broken pods before the
       # diagnose step can look at them.
