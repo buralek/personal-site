@@ -1,13 +1,15 @@
 # Redirects every plain-HTTP request to HTTPS, at Traefik's `web` entrypoint.
-# k3s installs Traefik from its own Helm chart; a HelmChartConfig layers values
-# over it, and k3s re-rolls Traefik when they change. Applied by the deploy
-# workflow on every run.
+# k3s installs Traefik from its own Helm chart. A HelmChartConfig layers values
+# over that chart, and k3s re-rolls Traefik when they change. The deploy
+# workflow applies this file on every run.
 #
-# Written for Traefik 3.7 (k3s's bundled chart v34 or newer). Older charts spell
-# this `ports.web.redirectTo.port: websecure` and silently ignore the keys
-# below — after a k3s upgrade, check that http:// still redirects.
+# Written for Traefik chart v40 (Traefik 3.7), which k3s v1.36 bundles. That
+# chart reads the redirect under ports.web.http.redirections. Older charts read
+# it one level up, or as ports.web.redirectTo. A chart ignores a spelling it
+# doesn't know, without any error. So after a k3s upgrade, check that
+# `curl -sI http://buralek.com` still answers 301 or 308.
 #
-# Let's Encrypt follows the redirect during its HTTP-01 check, so certificate
+# Let's Encrypt follows the redirect during its HTTP-01 check. So certificate
 # issuance keeps working through it.
 apiVersion: helm.cattle.io/v1
 kind: HelmChartConfig
@@ -18,8 +20,9 @@ spec:
   valuesContent: |-
     ports:
       web:
-        redirections:
-          entryPoint:
-            to: websecure
-            scheme: https
-            permanent: true
+        http:
+          redirections:
+            entryPoint:
+              to: websecure
+              scheme: https
+              permanent: true

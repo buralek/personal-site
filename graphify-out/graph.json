@@ -2385,7 +2385,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.interceptor.ts",
       "source_location": "L1",
       "id": "mock_mock_hobbies_interceptor",
-      "community": 77,
+      "community": 74,
       "norm_label": "mock-hobbies.interceptor.ts"
     },
     {
@@ -2403,7 +2403,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.ts",
       "source_location": "L1",
       "id": "mock_mock_hobbies",
-      "community": 77,
+      "community": 74,
       "norm_label": "mock-hobbies.ts"
     },
     {
@@ -2412,7 +2412,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.ts",
       "source_location": "L12",
       "id": "mock_mock_hobbies_mock_hobbies",
-      "community": 77,
+      "community": 74,
       "norm_label": "mock_hobbies"
     },
     {
@@ -2466,7 +2466,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/model/hobby.model.ts",
       "source_location": "L17",
       "id": "model_hobby_model_hobbiesresponse",
-      "community": 77,
+      "community": 74,
       "norm_label": "hobbiesresponse"
     },
     {
@@ -2772,7 +2772,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing_spec",
-      "community": 0,
+      "community": 86,
       "norm_label": "signal-routing.spec.ts"
     },
     {
@@ -2781,7 +2781,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L17",
       "id": "signal_routing_signal_routing_spec_stages",
-      "community": 0,
+      "community": 86,
       "norm_label": "stages()"
     },
     {
@@ -2790,7 +2790,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L21",
       "id": "signal_routing_signal_routing_spec_textof",
-      "community": 0,
+      "community": 86,
       "norm_label": "textof()"
     },
     {
@@ -2799,7 +2799,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing",
-      "community": 0,
+      "community": 86,
       "norm_label": "signal-routing.ts"
     },
     {
@@ -2808,7 +2808,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L4",
       "id": "signal_routing_signal_routing_stage",
-      "community": 0,
+      "community": 86,
       "norm_label": "stage"
     },
     {
@@ -2817,7 +2817,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L18",
       "id": "signal_routing_signal_routing_stages",
-      "community": 0,
+      "community": 86,
       "norm_label": "stages"
     },
     {
@@ -2826,7 +2826,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L45",
       "id": "signal_routing_signal_routing_signalrouting",
-      "community": 0,
+      "community": 86,
       "norm_label": "signalrouting"
     },
     {
@@ -3870,7 +3870,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction_spec",
-      "community": 0,
+      "community": 4,
       "norm_label": "under-reconstruction.spec.ts"
     },
     {
@@ -3879,7 +3879,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L16",
       "id": "under_reconstruction_under_reconstruction_spec_dto",
-      "community": 0,
+      "community": 4,
       "norm_label": "dto()"
     },
     {
@@ -3888,7 +3888,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L45",
       "id": "under_reconstruction_under_reconstruction_spec_visit",
-      "community": 0,
+      "community": 4,
       "norm_label": "visit()"
     },
     {
@@ -3897,7 +3897,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L51",
       "id": "under_reconstruction_under_reconstruction_spec_respondwith",
-      "community": 0,
+      "community": 4,
       "norm_label": "respondwith()"
     },
     {
@@ -3906,7 +3906,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L56",
       "id": "under_reconstruction_under_reconstruction_spec_text",
-      "community": 0,
+      "community": 4,
       "norm_label": "text()"
     },
     {
@@ -3915,7 +3915,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction",
-      "community": 74,
+      "community": 4,
       "norm_label": "under-reconstruction.ts"
     },
     {
@@ -3924,7 +3924,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L31",
       "id": "under_reconstruction_under_reconstruction_underreconstruction",
-      "community": 0,
+      "community": 4,
       "norm_label": "underreconstruction"
     },
     {
@@ -9407,10 +9407,19 @@
       "norm_label": "a failed deploy rolls back on its own"
     },
     {
-      "label": "Going back from a deploy that worked",
+      "label": "A failed first install",
       "file_type": "document",
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L142",
+      "id": "instructions_deploy_and_rollback_a_failed_first_install",
+      "community": 55,
+      "norm_label": "a failed first install"
+    },
+    {
+      "label": "Going back from a deploy that worked",
+      "file_type": "document",
+      "source_file": "infra/instructions/deploy-and-rollback.md",
+      "source_location": "L170",
       "id": "instructions_deploy_and_rollback_going_back_from_a_deploy_that_worked",
       "community": 55,
       "norm_label": "going back from a deploy that worked"
@@ -9419,7 +9428,7 @@
       "label": "Troubleshooting",
       "file_type": "document",
       "source_file": "infra/instructions/deploy-and-rollback.md",
-      "source_location": "L167",
+      "source_location": "L195",
       "id": "instructions_deploy_and_rollback_troubleshooting",
       "community": 55,
       "norm_label": "troubleshooting"
@@ -9668,10 +9677,55 @@
       "norm_label": "d. the deployer and its kubeconfig"
     },
     {
-      "label": "What the deploy workflow applies",
+      "label": "E. AppArmor profile for containers (on the VPS)",
       "file_type": "document",
       "source_file": "infra/instructions/vps-bootstrap.md",
       "source_location": "L289",
+      "id": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
+      "community": 75,
+      "norm_label": "e. apparmor profile for containers (on the vps)"
+    },
+    {
+      "label": "Why this section exists",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L291",
+      "id": "instructions_vps_bootstrap_why_this_section_exists",
+      "community": 75,
+      "norm_label": "why this section exists"
+    },
+    {
+      "label": "How the fix works",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L314",
+      "id": "instructions_vps_bootstrap_how_the_fix_works",
+      "community": 75,
+      "norm_label": "how the fix works"
+    },
+    {
+      "label": "What to do",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L325",
+      "id": "instructions_vps_bootstrap_what_to_do_325",
+      "community": 75,
+      "norm_label": "what to do"
+    },
+    {
+      "label": "Removing the fix later",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L438",
+      "id": "instructions_vps_bootstrap_removing_the_fix_later",
+      "community": 75,
+      "norm_label": "removing the fix later"
+    },
+    {
+      "label": "What the deploy workflow applies",
+      "file_type": "document",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L447",
       "id": "instructions_vps_bootstrap_what_the_deploy_workflow_applies",
       "community": 75,
       "norm_label": "what the deploy workflow applies"
@@ -9680,7 +9734,7 @@
       "label": "Firewall",
       "file_type": "document",
       "source_file": "infra/instructions/vps-bootstrap.md",
-      "source_location": "L306",
+      "source_location": "L464",
       "id": "instructions_vps_bootstrap_firewall",
       "community": 75,
       "norm_label": "firewall"
@@ -9689,7 +9743,7 @@
       "label": "Certificates",
       "file_type": "document",
       "source_file": "infra/instructions/vps-bootstrap.md",
-      "source_location": "L337",
+      "source_location": "L495",
       "id": "instructions_vps_bootstrap_certificates",
       "community": 75,
       "norm_label": "certificates"
@@ -9698,7 +9752,7 @@
       "label": "Rotating the deployer token",
       "file_type": "document",
       "source_file": "infra/instructions/vps-bootstrap.md",
-      "source_location": "L353",
+      "source_location": "L511",
       "id": "instructions_vps_bootstrap_rotating_the_deployer_token",
       "community": 75,
       "norm_label": "rotating the deployer token"
@@ -9707,7 +9761,7 @@
       "label": "Rebuilding the VPS",
       "file_type": "document",
       "source_file": "infra/instructions/vps-bootstrap.md",
-      "source_location": "L362",
+      "source_location": "L520",
       "id": "instructions_vps_bootstrap_rebuilding_the_vps",
       "community": 75,
       "norm_label": "rebuilding the vps"
@@ -27397,9 +27451,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback",
-      "target": "instructions_deploy_and_rollback_deploying_stopping_and_rolling_back",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_deploying_stopping_and_rolling_back"
     },
     {
       "relation": "contains",
@@ -27407,9 +27461,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_deploying_stopping_and_rolling_back",
-      "target": "instructions_deploy_and_rollback_deploying",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_deploying"
     },
     {
       "relation": "contains",
@@ -27417,9 +27471,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L96",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_deploying_stopping_and_rolling_back",
-      "target": "instructions_deploy_and_rollback_previewing_the_production_render",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_previewing_the_production_render"
     },
     {
       "relation": "contains",
@@ -27427,9 +27481,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L112",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_deploying_stopping_and_rolling_back",
-      "target": "instructions_deploy_and_rollback_reaching_the_cluster_from_the_mac",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_reaching_the_cluster_from_the_mac"
     },
     {
       "relation": "contains",
@@ -27437,9 +27491,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L131",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_deploying_stopping_and_rolling_back",
-      "target": "instructions_deploy_and_rollback_rolling_back",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_rolling_back"
     },
     {
       "relation": "contains",
@@ -27447,9 +27501,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L69",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_deploying_stopping_and_rolling_back",
-      "target": "instructions_deploy_and_rollback_stopping_and_starting_the_site",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_stopping_and_starting_the_site"
     },
     {
       "relation": "contains",
@@ -27457,9 +27511,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L167",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_deploying_stopping_and_rolling_back",
-      "target": "instructions_deploy_and_rollback_troubleshooting",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_troubleshooting"
     },
     {
       "relation": "contains",
@@ -27467,9 +27521,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_deploying",
-      "target": "instructions_deploy_and_rollback_running_a_deploy",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_running_a_deploy"
     },
     {
       "relation": "contains",
@@ -27477,9 +27531,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_deploying",
-      "target": "instructions_deploy_and_rollback_what_a_push_does",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_what_a_push_does"
     },
     {
       "relation": "contains",
@@ -27487,9 +27541,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_deploying",
-      "target": "instructions_deploy_and_rollback_what_the_deploy_does",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_what_the_deploy_does"
     },
     {
       "relation": "contains",
@@ -27497,9 +27551,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L133",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_rolling_back",
-      "target": "instructions_deploy_and_rollback_a_failed_deploy_rolls_back_on_its_own",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_a_failed_deploy_rolls_back_on_its_own"
     },
     {
       "relation": "contains",
@@ -27508,8 +27562,18 @@
       "source_location": "L142",
       "weight": 1.0,
       "source": "instructions_deploy_and_rollback_rolling_back",
-      "target": "instructions_deploy_and_rollback_going_back_from_a_deploy_that_worked",
+      "target": "instructions_deploy_and_rollback_a_failed_first_install",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/deploy-and-rollback.md",
+      "source_location": "L142",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "instructions_deploy_and_rollback_rolling_back",
+      "target": "instructions_deploy_and_rollback_going_back_from_a_deploy_that_worked"
     },
     {
       "relation": "contains",
@@ -27795,6 +27859,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L289",
+      "weight": 1.0,
+      "source": "instructions_vps_bootstrap_vps_one_time_setup",
+      "target": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
       "source_location": "L169",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -27870,6 +27944,46 @@
       "confidence_score": 1.0,
       "source": "instructions_vps_bootstrap_c_deploy_user_with_a_tunnel_only_key",
       "target": "instructions_vps_bootstrap_why_the_deploy_workflow_needs_its_own_way_in"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L314",
+      "weight": 1.0,
+      "source": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
+      "target": "instructions_vps_bootstrap_how_the_fix_works",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L438",
+      "weight": 1.0,
+      "source": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
+      "target": "instructions_vps_bootstrap_removing_the_fix_later",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L325",
+      "weight": 1.0,
+      "source": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
+      "target": "instructions_vps_bootstrap_what_to_do_325",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "infra/instructions/vps-bootstrap.md",
+      "source_location": "L291",
+      "weight": 1.0,
+      "source": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
+      "target": "instructions_vps_bootstrap_why_this_section_exists",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -28662,5 +28776,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "6d3822568b285e16435ec591a34d2b63c15d4d76"
+  "built_at_commit": "68836be232ebced4fddba52a6be9732e3ebe42f8"
 }

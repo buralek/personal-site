@@ -137,7 +137,35 @@ it rolls back to the previous revision. You only read the log and fix the
 cause.
 
 A first install has no earlier revision. The failed release then stays for
-inspection.
+inspection. See [A failed first install](#a-failed-first-install).
+
+### A failed first install
+
+A failed first install can leave a half-initialised Postgres volume behind.
+Every new Postgres pod then finds that volume and fails again. So a retry
+starts clean. This deletes the database, which is empty on a first install.
+
+On the Mac, with your tunnel open:
+
+1. Find and fix the cause first. Otherwise the retry fails the same way.
+2. Remove the failed release:
+   ```bash
+   helm uninstall personal-site --kube-context vps -n personal-site --wait
+   ```
+3. Delete the Postgres volume. `helm uninstall` keeps a StatefulSet's volumes,
+   so this needs its own command:
+   ```bash
+   kubectl --context vps -n personal-site delete pvc data-postgres-0
+   ```
+4. Check that `data-postgres-0` is gone:
+   ```bash
+   kubectl --context vps -n personal-site get pvc
+   ```
+   Loki's volume may stay. The next install reuses it.
+5. Run *deploy* again.
+
+**Never do this after the site has real data.** It deletes the database for
+good, and no backups exist yet.
 
 ### Going back from a deploy that worked
 
@@ -177,5 +205,6 @@ schema. Check that before you roll back past a migration.
 | The *Cluster add-ons* step fails | Its log names the failing command. Usually the cert-manager version doesn't exist, or k3s rejected a Traefik setting. |
 | `ImagePullBackOff` | The GHCR pull token expired or lacks `read:packages`. Replace `GHCR_PULL_TOKEN`, then deploy again. |
 | The certificate isn't Ready | Run `kubectl --context vps describe challenge -n personal-site`. Usually DNS or port 80 is the cause. While you debug, switch to the staging issuer, as [vps-bootstrap.md](vps-bootstrap.md#certificates) describes. |
+| Postgres never gets Ready. `dmesg` on the VPS shows `apparmor="DENIED" operation="signal"`. | AppArmor blocks signals inside containers on Ubuntu 26.04. Apply [vps-bootstrap.md E](vps-bootstrap.md#e-apparmor-profile-for-containers-on-the-vps). |
 | *site-management* `start` fails | Its log shows the `why.sh` output. That output names the pod and the reason. |
 | A run named after a file path, like `.github/workflows/deploy.yml`, fails in 0 seconds on every push | GitHub can't parse that workflow file. Open the run to read the error. Fix the file, and push again. |

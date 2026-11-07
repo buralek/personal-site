@@ -1,4 +1,10 @@
-{{- /* One container per enabled store; with all three off, no pod at all. */ -}}
+{{- /*
+One container checks every enabled store in turn. With all three off, the
+chart renders no pod at all. A single container keeps `helm test --logs`
+working: it can't print the logs of a pod with several containers, and fails
+the whole run instead. Each check prints its name first, so the log shows
+which store failed.
+*/ -}}
 {{- if or .Values.loki.enabled .Values.prometheus.enabled .Values.grafana.enabled }}
 apiVersion: v1
 kind: Pod
@@ -12,37 +18,25 @@ metadata:
 spec:
   restartPolicy: Never
   containers:
-    {{- if .Values.loki.enabled }}
-    - name: loki
+    - name: observability
       image: {{ .Values.tests.image }}
       command:
         - sh
         - -ec
         - |
+          {{- if .Values.loki.enabled }}
           echo "loki is ready"
           curl -fsS http://loki:3100/ready
           echo "ok"
-    {{- end }}
-    {{- if .Values.prometheus.enabled }}
-    - name: prometheus
-      image: {{ .Values.tests.image }}
-      command:
-        - sh
-        - -ec
-        - |
+          {{- end }}
+          {{- if .Values.prometheus.enabled }}
           echo "prometheus is ready"
           curl -fsS http://prometheus:9090/-/ready
           echo "ok"
-    {{- end }}
-    {{- if .Values.grafana.enabled }}
-    - name: grafana
-      image: {{ .Values.tests.image }}
-      command:
-        - sh
-        - -ec
-        - |
+          {{- end }}
+          {{- if .Values.grafana.enabled }}
           echo "grafana is healthy"
           curl -fsS http://grafana/api/health
           echo "ok"
-    {{- end }}
+          {{- end }}
 {{- end }}
