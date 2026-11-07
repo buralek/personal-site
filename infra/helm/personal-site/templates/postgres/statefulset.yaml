@@ -45,14 +45,29 @@ spec:
                 secretKeyRef:
                   name: postgres-credentials
                   key: reader-password
+          # The first start on an empty volume runs initdb and init-roles.sh.
+          # On the VPS that took longer than the liveness probe's 30 seconds,
+          # so the kubelet killed Postgres before it ever answered. The
+          # startup probe holds off the other two probes for up to 5 minutes.
+          # It stops after the first success.
+          startupProbe:
+            exec:
+              command: ["pg_isready", "-U", "postgres"]
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 30
+          # pg_isready can exceed the default 1-second timeout on a busy
+          # node, even when Postgres is healthy.
           readinessProbe:
             exec:
               command: ["pg_isready", "-U", "postgres"]
             periodSeconds: 5
+            timeoutSeconds: 5
           livenessProbe:
             exec:
               command: ["pg_isready", "-U", "postgres"]
             periodSeconds: 10
+            timeoutSeconds: 5
           resources:
             {{- toYaml .Values.postgres.resources | nindent 12 }}
           volumeMounts:
