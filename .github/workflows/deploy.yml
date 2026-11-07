@@ -176,6 +176,11 @@ jobs:
 
       # No --rollback-on-failure. It would replace the broken pods before the
       # diagnose step can look at them.
+      #
+      # helm --wait prints nothing until it finishes. So Helm runs in the
+      # background, and the step prints the pods every 30 seconds. The pod
+      # list holds no secrets, unlike helm --debug. wait returns Helm's exit
+      # code, so a failed upgrade still fails the step.
       - id: upgrade
         name: Upgrade
         run: |
@@ -184,7 +189,20 @@ jobs:
             -f infra/helm/personal-site/values-prod.yaml \
             -f "$RUNNER_TEMP/values-prod.secrets.yaml" \
             --set backend.image.tag="$DEPLOY_SHA" --set frontend.image.tag="$DEPLOY_SHA" \
-            --wait --timeout 10m
+            --wait --timeout 10m &
+          helm_pid=$!
+          while kill -0 "$helm_pid" 2>/dev/null; do
+            # Checks every 5 seconds, so a finished Helm ends the loop quickly.
+            for _ in 1 2 3 4 5 6; do
+              sleep 5
+              kill -0 "$helm_pid" 2>/dev/null || break 2
+            done
+            echo "--- pods at $(date -u +%H:%M:%S) UTC"
+            kubectl --context "$KUBE_CONTEXT" -n personal-site get pods --no-headers \
+              -o custom-columns='POD:.metadata.name,PHASE:.status.phase,READY:.status.containerStatuses[*].ready,RESTARTS:.status.containerStatuses[*].restartCount' \
+              || true
+          done
+          wait "$helm_pid"
 
       - id: test
         name: Helm test
