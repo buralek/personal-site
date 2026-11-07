@@ -286,6 +286,164 @@ repository secrets. They become `KUBECONFIG_DEPLOYER` and `VPS_SSH_KEY`. See
 [github-secrets.md](github-secrets.md). Never commit either file. Close the
 tunnel with Ctrl+C.
 
+## E. AppArmor profile for containers (on the VPS)
+
+### Why this section exists
+
+Ubuntu 26.04 turns on `kernel.apparmor_restrict_unprivileged_unconfined=1` by
+default. With it on, the kernel *stacks* containerd's AppArmor profile instead
+of switching to it. Every container process then carries the label
+`cri-containerd.apparmor.d//&unconfined`.
+
+containerd's own profile lets container processes signal only peers labelled
+exactly `cri-containerd.apparmor.d`. The stacked label doesn't match. So inside
+every container, AppArmor refuses signals between processes. Postgres can't
+wake its own processes, and never finishes starting. Go programs, such as
+`gosu`, Grafana and Loki, hang or start slowly. The kernel log shows each
+refusal:
+
+```
+apparmor="DENIED" operation="signal" profile="cri-containerd.apparmor.d" … peer="cri-containerd.apparmor.d//&unconfined"
+```
+
+containerd tracks the bug in
+[containerd#14485](https://github.com/containerd/containerd/issues/14485). No
+released k3s carries a fix yet. k3s `v1.36.5+k3s1` with containerd `v2.3.4`
+is affected.
+
+### How the fix works
+
+containerd loads its profile only if no profile named
+`cri-containerd.apparmor.d` is loaded yet. So you load your own copy first:
+containerd's exact profile, plus two rules that also allow the stacked peer.
+Everything else in AppArmor stays enforced. Ubuntu's hardening setting stays
+on too.
+
+The profile below is containerd `v2.3.4`'s template, filled in the way
+containerd fills it for k3s. The two lines marked `ADDED` are the fix.
+
+### What to do
+
+**1. Check that the bug applies (on the VPS).**
+
+```bash
+sysctl kernel.apparmor_restrict_unprivileged_unconfined   # = 1: stacking is on
+ls /etc/apparmor.d/abi/3.0                                # must exist
+dmesg -T | grep 'apparmor="DENIED"' | grep -c 'operation="signal"'
+```
+
+The last command counts the refused signals. Above 0 means containers hit the
+bug. On a VPS without any pods yet, it prints 0, and you apply the fix anyway.
+
+**2. Write the profile (on the VPS, as root).** Paste the whole block, from
+`cat` to the final `EOF`:
+
+```bash
+cat > /etc/apparmor.d/cri-containerd.apparmor.d <<'EOF'
+# containerd v2.3.4's default container profile, as containerd generates it
+# for k3s, plus the two ADDED rules. Ubuntu 26.04 stacks container labels as
+# cri-containerd.apparmor.d//&unconfined, and the stock rules don't match that.
+# See https://github.com/containerd/containerd/issues/14485.
+# Delete this file once a k3s release ships the upstream fix.
+abi <abi/3.0>,
+#include <tunables/global>
+
+profile cri-containerd.apparmor.d flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+
+  network,
+  capability,
+  file,
+  umount,
+  # Host (privileged) processes may send signals to container processes.
+  signal (receive) peer=unconfined,
+  # runc may send signals to container processes.
+  signal (receive) peer=runc,
+  # crun may send signals to container processes.
+  signal (receive) peer=crun,
+  # Manager may send signals to container processes.
+  signal (receive) peer=unconfined,
+  # Container processes may send signals amongst themselves.
+  signal (send,receive) peer=cri-containerd.apparmor.d,
+  # ADDED: the same, for the stacked label Ubuntu 26.04 gives containers.
+  signal (send,receive) peer=cri-containerd.apparmor.d//&unconfined,
+
+  deny @{PROC}/* w,   # deny write for all files directly in /proc (not in a subdir)
+  # deny write to files not in /proc/<number>/** or /proc/sys/**
+  deny @{PROC}/{[^1-9/],[^1-9/][^0-9/],[^1-9s/][^0-9y/][^0-9s/],[^1-9/][^0-9/][^0-9/][^0-9/]*}/** w,
+  deny @{PROC}/sys/[^k]** w,  # deny /proc/sys except /proc/sys/k* (effectively /proc/sys/kernel)
+  deny @{PROC}/sys/kernel/{?,??,[^s][^h][^m]**} w,  # deny everything except shm* in /proc/sys/kernel/
+  deny @{PROC}/sysrq-trigger rwklx,
+  deny @{PROC}/kcore rwklx,
+
+  deny mount,
+
+  deny /sys/[^f]*/** wklx,
+  deny /sys/f[^s]*/** wklx,
+  deny /sys/fs/[^c]*/** wklx,
+  deny /sys/fs/c[^g]*/** wklx,
+  deny /sys/fs/cg[^r]*/** wklx,
+  deny /sys/firmware/** rwklx,
+  deny /sys/devices/virtual/powercap/** rwklx,
+  deny /sys/kernel/security/** rwklx,
+
+  # allow processes within the container to trace each other,
+  # provided all other LSM and yama setting allow it.
+  ptrace (trace,tracedby,read,readby) peer=cri-containerd.apparmor.d,
+  # ADDED: the same, for the stacked label.
+  ptrace (trace,tracedby,read,readby) peer=cri-containerd.apparmor.d//&unconfined,
+}
+EOF
+```
+
+The quoted `'EOF'` stops the shell from changing anything inside the block.
+The `@{PROC}` and `&` characters reach the file as written.
+
+**3. Load it (on the VPS).** `-r` replaces the profile containerd loaded:
+
+```bash
+apparmor_parser -r /etc/apparmor.d/cri-containerd.apparmor.d
+grep cri-containerd /sys/kernel/security/apparmor/profiles   # cri-containerd.apparmor.d (enforce)
+```
+
+- `apparmor_parser` prints nothing on success. An error names the line it
+  rejected. Paste it, and don't go on.
+- Running containers switch to the new rules at once.
+- At every boot, Ubuntu's `apparmor` service loads all files in
+  `/etc/apparmor.d/`. It runs before k3s starts. So containerd always finds
+  this profile loaded, and never loads its own.
+
+**4. Check that signals work (on the Mac, with your tunnel open).** This starts
+a throw-away pod, which sends a signal to its own child:
+
+```bash
+kubectl --context vps run sigtest --rm -i --restart=Never --image=busybox:1.37 -- \
+  sh -c 'sleep 100 & p=$!; kill -TERM $p; wait $p; echo "exit=$?"'
+```
+
+It must print `exit=143` at once, then delete the pod. If it prints
+`Permission denied`, the profile didn't take effect.
+
+**5. Check the kernel log (on the VPS).** Wait a minute, then:
+
+```bash
+journalctl -k --since '-2 min' | grep -c 'apparmor="DENIED".*operation="signal"'   # 0
+```
+
+**6. Restart what started before the fix.** Pods already stuck in a hang may not
+recover on their own. Postgres on a first install leaves a half-initialised
+volume behind. Follow
+[deploy-and-rollback.md — A failed first install](deploy-and-rollback.md#a-failed-first-install).
+
+### Removing the fix later
+
+Once a k3s release ships the upstream fix, and you've upgraded k3s:
+
+1. Delete the file: `rm /etc/apparmor.d/cri-containerd.apparmor.d`.
+2. Reboot the VPS: `sudo reboot`. containerd then finds no profile loaded, and
+   loads its own fixed one.
+3. Run step 4's `sigtest` again. It must still print `exit=143`.
+
 ## What the deploy workflow applies
 
 The deploy workflow applies these on every deploy, in this order. Nobody runs
@@ -365,7 +523,7 @@ If someone compromises the VPS, or you lose it:
 
 1. Reinstall the OS in hPanel, and install k3s.
 2. Set up access and the firewall: [ssh-connection.md](ssh-connection.md).
-3. Run A–D above. The reinstall changes the SSH host key. So you must replace
+3. Run A–E above. The reinstall changes the SSH host key. So you must replace
    the `VPS_KNOWN_HOSTS` repository secret. Replace `KUBECONFIG_DEPLOYER` with
    the new deployer kubeconfig. If the deploy key was exposed, replace
    `VPS_SSH_KEY` with a new deploy key.
