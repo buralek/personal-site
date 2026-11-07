@@ -19,6 +19,16 @@ spec:
       containers:
         - name: postgres
           image: {{ .Values.postgres.image }}
+          # The image starts as root and switches to postgres with gosu. On
+          # the VPS, gosu spun at full CPU and never switched, so initdb never
+          # ran. Started as postgres (UID 70 in the Alpine image), the
+          # entrypoint skips gosu entirely. Postgres then never runs as root.
+          # local-path creates each volume with mode 0777, so UID 70 can
+          # create the data directory.
+          securityContext:
+            runAsUser: 70
+            runAsGroup: 70
+            runAsNonRoot: true
           ports:
             - name: postgres
               containerPort: 5432

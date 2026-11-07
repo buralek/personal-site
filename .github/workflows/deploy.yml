@@ -189,7 +189,7 @@ jobs:
             -f infra/helm/personal-site/values-prod.yaml \
             -f "$RUNNER_TEMP/values-prod.secrets.yaml" \
             --set backend.image.tag="$DEPLOY_SHA" --set frontend.image.tag="$DEPLOY_SHA" \
-            --wait --timeout 10m &
+            --wait --timeout 5m &
           helm_pid=$!
           while kill -0 "$helm_pid" 2>/dev/null; do
             # Checks every 5 seconds, so a finished Helm ends the loop quickly.
@@ -222,7 +222,7 @@ jobs:
             exit 0
           fi
           helm rollback personal-site --kube-context "$KUBE_CONTEXT" -n personal-site \
-            --wait --timeout 10m
+            --wait --timeout 5m
           helm history personal-site --kube-context "$KUBE_CONTEXT" -n personal-site --max 3
           echo "rolled_back=true" >> "$GITHUB_OUTPUT"
 
