@@ -13,7 +13,7 @@ const LIST = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' });
 /**
  * The console's left column: a real form that sends a message to the station.
  *
- * The page's own lede promises "type something, choose a return frequency,
+ * The page's own lede promises "type something, choose a return address,
  * press the red key", so it does that. The design mock draws a canned message
  * behind a fixed `mailto:`; that is read here as a picture of the filled-in
  * state rather than as the specification, because a page describing a

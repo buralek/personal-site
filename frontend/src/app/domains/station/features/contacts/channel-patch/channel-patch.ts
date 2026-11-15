@@ -22,18 +22,23 @@ export class ChannelPatch {
   private readonly contactsService = inject(ContactsApiService);
 
   /**
-   * The served channels with the two questions the template asks already
+   * The served channels with the questions the template asks already
    * answered, so it neither calls a method per change-detection pass nor
    * spells a payload rule twice.
    *
-   * `live` and `offSite` are camelCase locals over `snake_case` wire fields,
-   * which is correct on both sides: the payload mirrors the JSON, and what a
-   * component derives from it is ordinary TypeScript.
+   * `live`, `linked` and `offSite` are camelCase locals over `snake_case` wire
+   * fields, which is correct on both sides: the payload mirrors the JSON, and
+   * what a component derives from it is ordinary TypeScript.
    */
   protected readonly channels = computed(() =>
     this.contactsService.contacts().map((contact) => ({
       ...contact,
       live: contact.state === 'LIVE',
+      /**
+       * A live channel served without an address — one a visitor reaches
+       * through the site's own form — has nowhere for a link to go.
+       */
+      linked: contact.state === 'LIVE' && contact.href !== '',
       /**
        * A profile leaves the site and must open in a new tab; a `mailto:`
        * hands off to a mail client and must not. Decided by the scheme rather

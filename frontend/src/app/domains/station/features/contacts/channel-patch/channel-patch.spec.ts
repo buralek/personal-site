@@ -160,6 +160,28 @@ describe('ChannelPatch', () => {
     expect(el.querySelectorAll('a.tc-chan').length).toBe(3);
   });
 
+  it('renders a live channel served without an address lit but as no link', async () => {
+    await respondWith([
+      {
+        id: 'email',
+        channel: 'E-MAIL',
+        label: 'through the form',
+        href: '',
+        hint: 'usually within 3 days',
+        state: 'LIVE',
+        high_priority: false,
+      },
+    ]);
+
+    const email = rows()[0];
+    // No address is served, so there is nowhere for a link to go.
+    expect(email.tagName).not.toBe('A');
+    expect(email.hasAttribute('href')).toBe(false);
+    // Answering, so it must not wear the shut channel's coral lamp.
+    expect(email.classList.contains('off')).toBe(false);
+    expect(email.querySelector('.state')?.textContent).toContain('LIVE');
+  });
+
   it('reports a lost signal, keeping the card, when the endpoint fails', async () => {
     httpMock
       .expectOne(testApiUrl(CONTACTS_PATH))

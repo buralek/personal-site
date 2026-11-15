@@ -11,7 +11,7 @@
   } @else {
     <!-- Empty while loading: the card is fixed furniture and must not pop in. -->
     @for (channel of channels(); track channel.id) {
-      @if (channel.live) {
+      @if (channel.linked) {
         <a
           class="tc-chan"
           [href]="channel.href"
@@ -24,11 +24,12 @@
       } @else {
         <!-- A plain element, not a link with its interactivity styled away:
              styling only removes the look, leaving the link role in the
-             accessibility tree, so a channel that goes nowhere would still be
-             announced as somewhere to go and still take a tab stop. -->
-        <div class="tc-chan off">
+             accessibility tree, so a channel with no address would still be
+             announced as somewhere to go and still take a tab stop. A live
+             one keeps its lit lamp; only a shut one goes coral. -->
+        <div class="tc-chan" [class.off]="!channel.live">
           <ng-container *ngTemplateOutlet="row; context: { $implicit: channel }" />
-          <span class="state">&#9675; OFF</span>
+          <span class="state">{{ channel.live ? '● LIVE' : '○ OFF' }}</span>
         </div>
       }
     }

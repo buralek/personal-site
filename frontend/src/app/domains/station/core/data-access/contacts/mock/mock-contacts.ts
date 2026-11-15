@@ -7,18 +7,20 @@ import { ContactsResponse } from '../model/contact.model';
  * point of moving contacts behind an endpoint is that exactly one system knows
  * the real addresses.
  *
- * Four channels, in the order the console draws them, so the page can be
- * checked against the design: three answering and one shut, and only the two
- * profiles marked `high_priority` — which is why the home page's card shows
- * two rows while the console shows four.
+ * Four channels, in the order the console draws them: three answering and one
+ * shut, and only the two profiles marked `high_priority` — which is why the
+ * home page's card shows two rows while the console shows four.
+ *
+ * E-mail is answering but carries no address: the console's form is how a
+ * visitor writes, so the station never serves the owner's address.
  */
 export const MOCK_CONTACTS: ContactsResponse = {
   contacts: [
     {
       id: 'email',
       channel: 'E-MAIL',
-      label: 'test@gmail.com',
-      href: 'mailto:test@gmail.com',
+      label: 'through the form on this page',
+      href: '',
       hint: 'usually within 3 days',
       state: 'LIVE',
       high_priority: false,

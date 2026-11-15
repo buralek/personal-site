@@ -2167,7 +2167,7 @@
       "label": "MOCK_CONTACTS",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
-      "source_location": "L15",
+      "source_location": "L17",
       "id": "mock_mock_contacts_mock_contacts",
       "community": 77,
       "norm_label": "mock_contacts"
@@ -2203,7 +2203,7 @@
       "label": "ContactsResponse",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
-      "source_location": "L57",
+      "source_location": "L61",
       "id": "model_contact_model_contactsresponse",
       "community": 0,
       "norm_label": "contactsresponse"
@@ -27561,9 +27561,9 @@
       "source_file": "infra/instructions/deploy-and-rollback.md",
       "source_location": "L142",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_deploy_and_rollback_rolling_back",
-      "target": "instructions_deploy_and_rollback_a_failed_first_install",
-      "confidence_score": 1.0
+      "target": "instructions_deploy_and_rollback_a_failed_first_install"
     },
     {
       "relation": "contains",
@@ -27861,9 +27861,9 @@
       "source_file": "infra/instructions/vps-bootstrap.md",
       "source_location": "L289",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_vps_bootstrap_vps_one_time_setup",
-      "target": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
-      "confidence_score": 1.0
+      "target": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps"
     },
     {
       "relation": "contains",
@@ -27951,9 +27951,9 @@
       "source_file": "infra/instructions/vps-bootstrap.md",
       "source_location": "L314",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
-      "target": "instructions_vps_bootstrap_how_the_fix_works",
-      "confidence_score": 1.0
+      "target": "instructions_vps_bootstrap_how_the_fix_works"
     },
     {
       "relation": "contains",
@@ -27961,9 +27961,9 @@
       "source_file": "infra/instructions/vps-bootstrap.md",
       "source_location": "L438",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
-      "target": "instructions_vps_bootstrap_removing_the_fix_later",
-      "confidence_score": 1.0
+      "target": "instructions_vps_bootstrap_removing_the_fix_later"
     },
     {
       "relation": "contains",
@@ -27971,9 +27971,9 @@
       "source_file": "infra/instructions/vps-bootstrap.md",
       "source_location": "L325",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
-      "target": "instructions_vps_bootstrap_what_to_do_325",
-      "confidence_score": 1.0
+      "target": "instructions_vps_bootstrap_what_to_do_325"
     },
     {
       "relation": "contains",
@@ -27981,9 +27981,9 @@
       "source_file": "infra/instructions/vps-bootstrap.md",
       "source_location": "L291",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
-      "target": "instructions_vps_bootstrap_why_this_section_exists",
-      "confidence_score": 1.0
+      "target": "instructions_vps_bootstrap_why_this_section_exists"
     },
     {
       "relation": "contains",
@@ -28776,5 +28776,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "68836be232ebced4fddba52a6be9732e3ebe42f8"
+  "built_at_commit": "fc11a5424697bb7adfc6aabaac51ebf4e142e5ce"
 }
