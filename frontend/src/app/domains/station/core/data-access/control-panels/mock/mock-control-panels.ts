@@ -36,12 +36,12 @@ function designHeatmap(): number[] {
 export const MOCK_CONTROL_PANELS: ControlPanelsResponse = {
   availability: { level: 'BUSY', percent: 80 },
   station_state: {
-    project: 'warehouse-fleet/v2',
-    branch: 'feat/routing',
-    commits_this_week: 42,
+    project: 'personal-site',
+    branch: 'main',
+    commits_this_week: 12,
     tests_passing: 384,
     tests_total: 384,
-    status: 'deploying',
+    status: 'running',
   },
   commit_activity: {
     total: 1284,
@@ -49,12 +49,13 @@ export const MOCK_CONTROL_PANELS: ControlPanelsResponse = {
   },
   stack: {
     channels: [
-      { label: 'GO', level: 90 },
-      { label: 'TS', level: 82 },
-      { label: 'RUST', level: 76 },
-      { label: 'PG', level: 84 },
-      { label: 'K8S', level: 70 },
-      { label: 'REACT', level: 66 },
+      { label: 'Java', level: 100 },
+      { label: 'Spring', level: 80 },
+      { label: 'Angular', level: 60 },
+      { label: 'Database', level: 70 },
+      { label: 'Message broker', level: 80 },
+      { label: 'K8S', level: 60 },
+      { label: 'Tech Design', level: 80 },
     ],
   },
 };

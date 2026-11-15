@@ -54,6 +54,16 @@
   justify-content: flex-end;
   gap: 0.38rem;
 }
+/* The bar's own box, holding no label. A level is then a share of the same
+   height in every column, and every bar stands on the same baseline. */
+.v-track {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
 .v-bar {
   width: 100%;
   max-width: 1rem;
@@ -69,6 +79,11 @@
   letter-spacing: 0.04em;
   font-style: normal;
   color: var(--sage);
+  /* Every label reserves two lines, so a label that wraps ("Tech Design")
+     does not push its bar above the others. */
+  line-height: 1.4;
+  min-height: 1.4rem;
+  text-align: center;
 }
 /* Centred, like the heat grid's, because this screen fills its middle rather
    than printing lines from the top. */
