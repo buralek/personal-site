@@ -12,6 +12,14 @@
   width: 23.75rem;
   flex-shrink: 0;
 }
+/* On a phone the card stacks under the hero text and takes the column's
+   width, up to its design width. */
+@media (max-width: 48rem) {
+  :host {
+    width: 100%;
+    max-width: 23.75rem;
+  }
+}
 .slot-frame {
   position: relative;
   width: 100%;

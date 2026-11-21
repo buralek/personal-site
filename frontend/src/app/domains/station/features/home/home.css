@@ -5,8 +5,12 @@
   position: relative;
   overflow: hidden;
   background: var(--sky-1);
-  aspect-ratio: 1440 / 600;
-  min-height: 37.5rem;
+  /* The design's 1440/600 ratio, written as a height rather than as
+     `aspect-ratio`. With `aspect-ratio`, Chrome turns the 37.5rem floor into a
+     1440px minimum width. A phone then lays the whole page out 1440px wide.
+     41.67vw is 600/1440 of the width; the 50rem cap is that ratio at the
+     120rem max width. */
+  min-height: clamp(37.5rem, 41.67vw, 50rem);
   max-width: 120rem;
   margin-inline: auto;
   display: flex;
@@ -88,4 +92,56 @@
   max-width: 100%;
   text-wrap: pretty;
   margin: 0;
+}
+/* One block per line instead of `<br />`: a line still starts on its own row,
+   and a line too long for a narrow screen wraps inside its block. */
+.overlay-text .lede .line {
+  display: block;
+}
+
+/* ── PHONE ─────────────────────────────────────────────────── */
+/* Below 48rem the text, the card and the scene stack. The hero grows as tall
+   as its text needs. The scene keeps its design height and sits on the bottom
+   edge, so the buildings stay on the horizon and the text stays in the sky.
+   The sky above the scene shows `.main`'s own background, which matches the
+   backdrop's top colour, so no seam appears. */
+@media (max-width: 48rem) {
+  .main {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+    /* The bottom padding reserves the scene's tallest building: the dome
+       starts 315 of the scene's 600 units above its bottom edge. */
+    padding: 2rem 1.25rem 20.5rem;
+  }
+  .main .scene {
+    top: auto;
+    height: 37.5rem;
+  }
+  /* A phone shows one building, the dome, centred in the hero. The canvas
+     still holds the full 1440px scene, so the dome stays on the horizon.
+     `--phone-focus` is the dome's centre as a share of the canvas width;
+     shifting by it puts that centre on the hero's centre. */
+  .main .canvas {
+    transform: translateX(calc(-1 * var(--phone-focus, 50%)));
+  }
+  .main app-building.off-phone {
+    display: none;
+  }
+  .overlay-text h1 {
+    font-size: clamp(2.75rem, 15vw, 4.75rem);
+  }
+  .overlay-text h1 .dot {
+    font-size: inherit;
+    vertical-align: baseline;
+  }
+  .overlay-text .sub {
+    font-size: 1.13rem;
+  }
+  .overlay-text .lede {
+    font-size: 1rem;
+  }
+  .overlay-text .lede .line + .line {
+    margin-top: 0.5rem;
+  }
 }

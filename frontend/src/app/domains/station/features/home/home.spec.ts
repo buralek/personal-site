@@ -6,7 +6,7 @@ import { provideTestAppConfig } from '@app/core/config/testing/provide-test-app-
 import backgroundSprite from '@station/core/components/building/assets/scene-background.svg';
 import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
 import { Home } from './home';
-import { HOME_BUILDINGS, HOME_SCENE } from './home-buildings';
+import { HOME_BUILDINGS, HOME_PHONE_BUILDING, HOME_SCENE } from './home-buildings';
 
 describe('Home', () => {
   let component: Home;
@@ -90,6 +90,28 @@ describe('Home', () => {
 
     expect(sprites).toEqual(
       HOME_BUILDINGS.map((placement) => BUILDINGS[placement.id].sideView.sprite),
+    );
+  });
+
+  it('marks every building except the phone building as hidden on a phone', () => {
+    // The media query that acts on the class is CSS; the spec owns which
+    // buildings carry it.
+    const hosts = Array.from(el.querySelectorAll('app-building'));
+
+    HOME_BUILDINGS.forEach((placement, index) => {
+      expect(hosts[index].classList.contains('off-phone')).toBe(
+        placement.id !== HOME_PHONE_BUILDING,
+      );
+    });
+  });
+
+  it('focuses the canvas on the phone building centre', () => {
+    const placement = HOME_BUILDINGS.find((building) => building.id === HOME_PHONE_BUILDING)!;
+    const canvas = el.querySelector<HTMLElement>('.canvas')!;
+
+    expect(Number.parseFloat(canvas.style.getPropertyValue('--phone-focus'))).toBeCloseTo(
+      ((placement.x + placement.width / 2) / HOME_SCENE.width) * 100,
+      4,
     );
   });
 
