@@ -16,11 +16,11 @@ function project(overrides: Partial<Project> = {}): Project {
     short_label: 'SS7 RELAY TOWER',
     name: 'Mobile SS7 Protocol',
     state: 'ARCHIVED',
-    state_note: 'SIGNALING BACKBONE',
     summary: 'Signaling backbone for mobile operators.',
     year_from: 2017,
     year_to: 2022,
-    team: 'TELECOM CORE',
+    company: 'Mera NN (Orion Innovation)',
+    position: 'Java Engineer',
     stack: ['C', 'SS7', 'SIGTRAN'],
     ...overrides,
   };
@@ -132,7 +132,7 @@ describe('FacilityInspector', () => {
   });
 
   it('prints the state once, with its legend key as a class', () => {
-    expect(text('.status')).toBe('ARCHIVED · SIGNALING BACKBONE');
+    expect(text('.status')).toBe('ARCHIVED');
     expect(host.querySelector('.status')?.classList.contains('arc')).toBe(true);
   });
 
@@ -172,7 +172,9 @@ describe('FacilityInspector', () => {
     await render({ year_from: 2019, year_to: null });
 
     expect(text('.meta-row')).not.toContain('null');
-    expect(text('.meta-row')).toContain('TEAM');
+    expect(text('.meta-row')).toContain('COMPANY');
+    expect(text('.meta-row')).toContain('POSITION');
+    expect(text('.meta-row')).toContain('Java Engineer');
   });
 
   it('lists the stack as chips', () => {

@@ -22,11 +22,11 @@ function dto(overrides: Partial<ProjectDto> = {}): ProjectDto {
     short_label: 'PERSONAL SITE STATION',
     name: 'Haarlem Station · Personal Site',
     state: 'SHIPPING',
-    state_note: 'PORTFOLIO & PRESENCE',
     summary: 'A hand-built portfolio.',
     year_from: 2026,
     year_to: null,
-    team: 'SOLO',
+    company: 'Personal',
+    position: 'Senior Software Engineer',
     stack: ['CSS'],
     ...overrides,
   };

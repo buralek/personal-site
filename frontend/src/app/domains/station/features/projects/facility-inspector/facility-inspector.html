@@ -45,7 +45,7 @@
     />
   </figure>
 
-  <div [class]="'status ' + stateClass()">{{ project().state }} · {{ project().state_note }}</div>
+  <div [class]="'status ' + stateClass()">{{ project().state }}</div>
 
   <p class="summary">{{ project().summary }}</p>
 
@@ -55,8 +55,12 @@
       <b>{{ years() }}</b>
     </div>
     <div class="meta">
-      <div class="label">TEAM</div>
-      <b>{{ project().team }}</b>
+      <div class="label">COMPANY</div>
+      <b>{{ project().company }}</b>
+    </div>
+    <div class="meta">
+      <div class="label">POSITION</div>
+      <b>{{ project().position }}</b>
     </div>
   </div>
 

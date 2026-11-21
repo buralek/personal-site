@@ -59,15 +59,15 @@ export interface ProjectDto {
   /** The facility's full name ("Haarlem Station · Personal Site"). */
   name: string;
   state: ProjectState;
-  /** What the state is about, in the station's idiom ("PORTFOLIO & PRESENCE"). */
-  state_note: string;
   summary: string;
   /** First year of work. An integer: `2017 → 2022` is a rendering, not data. */
   year_from: number;
   /** Last year of work, or `null` while the facility is still running. */
   year_to: number | null;
-  /** Who built it ("SOLO", "TEAM OF 5"). */
-  team: string;
+  /** The company it was built at ("Netcracker", "Picnic"). */
+  company: string;
+  /** The role held there ("Senior Java Engineer"). */
+  position: string;
   stack: string[];
 }
 

@@ -25,11 +25,11 @@ function project(overrides: Partial<Project> = {}): Project {
     short_label: 'AUTOMATION WAREHOUSE',
     name: 'Automated Grocery Warehouse',
     state: 'LIVE',
-    state_note: 'ROBOTICS & CONVEYORS',
     summary: 'Picking and palletizing.',
     year_from: 2022,
     year_to: null,
-    team: 'TEAM OF 6',
+    company: 'Picnic',
+    position: 'Senior Full-stack Engineer',
     stack: ['GO'],
     ...overrides,
   };

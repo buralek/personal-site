@@ -40,7 +40,7 @@ describe('Home', () => {
 
   it('renders the overlay title and lede', () => {
     expect(el.querySelector('h1')?.textContent).toContain('BURASHNIKOV');
-    expect(el.querySelector('.lede')?.textContent).toContain('realtime systems');
+    expect(el.querySelector('.lede')?.textContent).toContain('resilient systems');
   });
 
   it('renders the scene with the backdrop and every building', () => {

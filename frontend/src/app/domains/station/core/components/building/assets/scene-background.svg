@@ -56,7 +56,7 @@
   <g stroke="#f0e6d2" stroke-width="1.4" stroke-linecap="round" opacity=".8">
     <g transform="translate(170 220)"><line x1="-7" y1="0" x2="7" y2="0" /><line x1="0" y1="-7" x2="0" y2="7" /></g>
     <g transform="translate(420 380)"><line x1="-5" y1="0" x2="5" y2="0" /><line x1="0" y1="-5" x2="0" y2="5" /></g>
-    <g transform="translate(660 250)"><line x1="-8" y1="0" x2="8" y2="0" /><line x1="0" y1="-8" x2="0" y2="8" /></g>
+    <g transform="translate(905 320)"><line x1="-8" y1="0" x2="8" y2="0" /><line x1="0" y1="-8" x2="0" y2="8" /></g>
     <g transform="translate(80 400)"><line x1="-5" y1="0" x2="5" y2="0" /><line x1="0" y1="-5" x2="0" y2="5" /></g>
   </g>
   <!-- Constellation -->
@@ -66,7 +66,7 @@
 
   <!-- SAUCERS -->
   <!-- saucer 1 (with little beam) -->
-  <g transform="translate(670 205)">
+  <g transform="translate(840 235)">
     <ellipse cx="0" cy="0" rx="40" ry="9" fill="#f0e6d2" opacity=".95" />
     <ellipse cx="0" cy="-2" rx="44" ry="6" fill="#0a1024" opacity=".5" />
     <ellipse cx="0" cy="-6" rx="16" ry="9" fill="#88aea1" />

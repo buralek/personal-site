@@ -42,11 +42,11 @@ describe('NearbyStations', () => {
   /** Served by the same endpoint, and none of the card's business. */
   const NOT_FOR_THE_CARD: Contact[] = [
     {
-      id: 'email',
-      channel: 'E-MAIL',
-      label: 'someone@example.test',
-      href: 'mailto:someone@example.test',
-      hint: 'usually within 3 days',
+      id: 'mastodon',
+      channel: 'MASTODON',
+      label: '@someone@example.test',
+      href: 'https://example.test/@someone',
+      hint: 'now and then',
       state: 'LIVE',
       high_priority: false,
     },

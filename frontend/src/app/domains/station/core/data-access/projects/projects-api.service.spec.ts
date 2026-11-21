@@ -22,11 +22,11 @@ function dto(overrides: Partial<ProjectDto> = {}): ProjectDto {
     short_label: 'TIDE GAUGE',
     name: 'Tide Gauge Array',
     state: 'LIVE',
-    state_note: 'COASTAL TELEMETRY',
     summary: 'Reading the water.',
     year_from: 2014,
     year_to: 2016,
-    team: 'TEAM OF 2',
+    company: 'Netcracker',
+    position: 'Senior Java Engineer',
     stack: ['RUST'],
     ...overrides,
   };

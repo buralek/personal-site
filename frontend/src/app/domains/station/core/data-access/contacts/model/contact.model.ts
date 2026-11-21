@@ -25,11 +25,15 @@ export interface Contact {
   channel: string;
   /** The address as a reader should see it. */
   label: string;
-  /** Where it points, protocol included (`https://…`, `mailto:…`). */
+  /**
+   * Where it points, protocol included (`https://…`, `mailto:…`). Empty when
+   * the station serves no address — a shut channel, or one a visitor reaches
+   * through the site's own form.
+   */
   href: string;
   /** One line on what to expect from this channel ("usually within 3 days"). */
   hint: string;
-  /** Whether it is answering. An `OFF` channel is shown, but not as a link. */
+  /** Whether it is answering. Only a `LIVE` channel with an `href` is a link. */
   state: ContactState;
   /**
    * Whether the home page's card carries this channel.

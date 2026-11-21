@@ -11,7 +11,9 @@
     <div class="v-eq" aria-hidden="true">
       @for (channel of reading.channels; track channel.label) {
         <div class="v-eqcol">
-          <span class="v-bar" [style.height.%]="channel.level"></span>
+          <span class="v-track">
+            <span class="v-bar" [style.height.%]="channel.level"></span>
+          </span>
           <em>{{ channel.label }}</em>
         </div>
       }
