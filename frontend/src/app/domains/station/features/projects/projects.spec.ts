@@ -131,7 +131,7 @@ describe('Projects', () => {
 
     expect(text('.kicker')).toContain('SECTION 02 · THE FACILITIES · MARS SURFACE');
     expect(text('h1')).toContain('PROJECTS');
-    expect(text('.lede')).toContain('The Tharsis colony — seven facilities staked out');
+    expect(text('.lede')).toContain('The Colony — seven facilities staked out');
     expect(text('.lede em')).toBe('Walk the regolith.');
   });
 
