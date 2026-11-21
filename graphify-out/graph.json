@@ -2007,7 +2007,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L1",
       "id": "page_head_page_head_spec",
-      "community": 74,
+      "community": 0,
       "norm_label": "page-head.spec.ts"
     },
     {
@@ -2016,7 +2016,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L6",
       "id": "page_head_page_head_spec_hostwithoutemphasis",
-      "community": 74,
+      "community": 0,
       "norm_label": "hostwithoutemphasis"
     },
     {
@@ -2025,7 +2025,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L78",
       "id": "page_head_page_head_spec_hostwithemphasis",
-      "community": 74,
+      "community": 0,
       "norm_label": "hostwithemphasis"
     },
     {
@@ -2034,7 +2034,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L102",
       "id": "page_head_page_head_spec_hostwithstats",
-      "community": 74,
+      "community": 0,
       "norm_label": "hostwithstats"
     },
     {
@@ -2043,7 +2043,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L1",
       "id": "page_head_page_head",
-      "community": 74,
+      "community": 0,
       "norm_label": "page-head.ts"
     },
     {
@@ -2061,7 +2061,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L41",
       "id": "page_head_page_head_pagehead",
-      "community": 74,
+      "community": 0,
       "norm_label": "pagehead"
     },
     {
@@ -2169,7 +2169,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
       "source_location": "L17",
       "id": "mock_mock_contacts_mock_contacts",
-      "community": 77,
+      "community": 0,
       "norm_label": "mock_contacts"
     },
     {
@@ -2214,7 +2214,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/control-panels-api.service.spec.ts",
       "source_location": "L1",
       "id": "control_panels_control_panels_api_service_spec",
-      "community": 40,
+      "community": 0,
       "norm_label": "control-panels-api.service.spec.ts"
     },
     {
@@ -2385,7 +2385,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.interceptor.ts",
       "source_location": "L1",
       "id": "mock_mock_hobbies_interceptor",
-      "community": 74,
+      "community": 77,
       "norm_label": "mock-hobbies.interceptor.ts"
     },
     {
@@ -2502,7 +2502,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
       "source_location": "L1",
       "id": "mock_mock_projects",
-      "community": 77,
+      "community": 4,
       "norm_label": "mock-projects.ts"
     },
     {
@@ -2511,7 +2511,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
       "source_location": "L22",
       "id": "mock_mock_projects_mock_projects",
-      "community": 77,
+      "community": 4,
       "norm_label": "mock_projects"
     },
     {
@@ -2646,7 +2646,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/model/transmission.model.ts",
       "source_location": "L1",
       "id": "model_transmission_model",
-      "community": 0,
+      "community": 86,
       "norm_label": "transmission.model.ts"
     },
     {
@@ -2655,7 +2655,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/model/transmission.model.ts",
       "source_location": "L13",
       "id": "model_transmission_model_transmissionrequest",
-      "community": 0,
+      "community": 86,
       "norm_label": "transmissionrequest"
     },
     {
@@ -2664,7 +2664,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.spec.ts",
       "source_location": "L1",
       "id": "transmissions_transmissions_api_service_spec",
-      "community": 0,
+      "community": 86,
       "norm_label": "transmissions-api.service.spec.ts"
     },
     {
@@ -2673,7 +2673,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L1",
       "id": "transmissions_transmissions_api_service",
-      "community": 0,
+      "community": 86,
       "norm_label": "transmissions-api.service.ts"
     },
     {
@@ -2682,7 +2682,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L22",
       "id": "transmissions_transmissions_api_service_transmissionsapiservice",
-      "community": 0,
+      "community": 86,
       "norm_label": "transmissionsapiservice"
     },
     {
@@ -2691,7 +2691,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L31",
       "id": "transmissions_transmissions_api_service_transmissionsapiservice_send",
-      "community": 0,
+      "community": 86,
       "norm_label": ".send()"
     },
     {
@@ -2772,7 +2772,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing_spec",
-      "community": 86,
+      "community": 0,
       "norm_label": "signal-routing.spec.ts"
     },
     {
@@ -2781,7 +2781,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L17",
       "id": "signal_routing_signal_routing_spec_stages",
-      "community": 86,
+      "community": 0,
       "norm_label": "stages()"
     },
     {
@@ -2790,7 +2790,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L21",
       "id": "signal_routing_signal_routing_spec_textof",
-      "community": 86,
+      "community": 0,
       "norm_label": "textof()"
     },
     {
@@ -2799,7 +2799,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing",
-      "community": 86,
+      "community": 0,
       "norm_label": "signal-routing.ts"
     },
     {
@@ -2808,7 +2808,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L4",
       "id": "signal_routing_signal_routing_stage",
-      "community": 86,
+      "community": 0,
       "norm_label": "stage"
     },
     {
@@ -2817,7 +2817,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L18",
       "id": "signal_routing_signal_routing_stages",
-      "community": 86,
+      "community": 0,
       "norm_label": "stages"
     },
     {
@@ -2826,7 +2826,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L45",
       "id": "signal_routing_signal_routing_signalrouting",
-      "community": 86,
+      "community": 0,
       "norm_label": "signalrouting"
     },
     {
@@ -2835,7 +2835,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L1",
       "id": "transmission_composer_transmission_composer_spec",
-      "community": 0,
+      "community": 86,
       "norm_label": "transmission-composer.spec.ts"
     },
     {
@@ -2844,7 +2844,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L32",
       "id": "transmission_composer_transmission_composer_spec_field",
-      "community": 0,
+      "community": 86,
       "norm_label": "field()"
     },
     {
@@ -2853,7 +2853,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L36",
       "id": "transmission_composer_transmission_composer_spec_sendbutton",
-      "community": 0,
+      "community": 86,
       "norm_label": "sendbutton()"
     },
     {
@@ -2862,7 +2862,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L45",
       "id": "transmission_composer_transmission_composer_spec_refuses",
-      "community": 0,
+      "community": 86,
       "norm_label": "refuses()"
     },
     {
@@ -2871,7 +2871,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L54",
       "id": "transmission_composer_transmission_composer_spec_tip",
-      "community": 0,
+      "community": 86,
       "norm_label": "tip()"
     },
     {
@@ -2880,7 +2880,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L59",
       "id": "transmission_composer_transmission_composer_spec_type",
-      "community": 0,
+      "community": 86,
       "norm_label": "type()"
     },
     {
@@ -2889,7 +2889,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L66",
       "id": "transmission_composer_transmission_composer_spec_fillin",
-      "community": 0,
+      "community": 86,
       "norm_label": "fillin()"
     },
     {
@@ -2898,7 +2898,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L1",
       "id": "transmission_composer_transmission_composer",
-      "community": 0,
+      "community": 86,
       "norm_label": "transmission-composer.ts"
     },
     {
@@ -2907,7 +2907,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L8",
       "id": "transmission_composer_transmission_composer_composerstate",
-      "community": 0,
+      "community": 86,
       "norm_label": "composerstate"
     },
     {
@@ -2916,7 +2916,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L11",
       "id": "transmission_composer_transmission_composer_list",
-      "community": 0,
+      "community": 86,
       "norm_label": "list"
     },
     {
@@ -2925,7 +2925,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L48",
       "id": "transmission_composer_transmission_composer_transmissioncomposer",
-      "community": 0,
+      "community": 86,
       "norm_label": "transmissioncomposer"
     },
     {
@@ -2934,7 +2934,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L100",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_submit",
-      "community": 0,
+      "community": 86,
       "norm_label": ".submit()"
     },
     {
@@ -2943,7 +2943,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L136",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_describe",
-      "community": 0,
+      "community": 86,
       "norm_label": ".describe()"
     },
     {
@@ -2952,7 +2952,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L146",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_retry",
-      "community": 0,
+      "community": 86,
       "norm_label": ".retry()"
     },
     {
@@ -3118,10 +3118,19 @@
       "norm_label": "home.ts"
     },
     {
+      "label": "phoneFocusPercent()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/home/home.ts",
+      "source_location": "L10",
+      "id": "home_home_phonefocuspercent",
+      "community": 0,
+      "norm_label": "phonefocuspercent()"
+    },
+    {
       "label": "Home",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/home.ts",
-      "source_location": "L16",
+      "source_location": "L25",
       "id": "home_home_home",
       "community": 0,
       "norm_label": "home"
@@ -3870,7 +3879,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "under-reconstruction.spec.ts"
     },
     {
@@ -3879,7 +3888,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L16",
       "id": "under_reconstruction_under_reconstruction_spec_dto",
-      "community": 4,
+      "community": 0,
       "norm_label": "dto()"
     },
     {
@@ -3888,7 +3897,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L45",
       "id": "under_reconstruction_under_reconstruction_spec_visit",
-      "community": 4,
+      "community": 0,
       "norm_label": "visit()"
     },
     {
@@ -3897,7 +3906,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L51",
       "id": "under_reconstruction_under_reconstruction_spec_respondwith",
-      "community": 4,
+      "community": 0,
       "norm_label": "respondwith()"
     },
     {
@@ -3906,7 +3915,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L56",
       "id": "under_reconstruction_under_reconstruction_spec_text",
-      "community": 4,
+      "community": 0,
       "norm_label": "text()"
     },
     {
@@ -3915,7 +3924,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction",
-      "community": 4,
+      "community": 0,
       "norm_label": "under-reconstruction.ts"
     },
     {
@@ -3924,7 +3933,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L31",
       "id": "under_reconstruction_under_reconstruction_underreconstruction",
-      "community": 4,
+      "community": 0,
       "norm_label": "underreconstruction"
     },
     {
@@ -19218,6 +19227,16 @@
       "target": "home_home_home"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/home/home.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "home_home",
+      "target": "home_home_phonefocuspercent",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -28776,5 +28795,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "fc11a5424697bb7adfc6aabaac51ebf4e142e5ce"
+  "built_at_commit": "401ee9e857ab4cf7267310b325a87226538b7c36"
 }

@@ -61,3 +61,9 @@ export const HOME_BUILDINGS: BuildingPlacement[] = [
     height: 136.6,
   },
 ];
+
+/**
+ * The one building a phone draws. A phone shows about 384 of the scene's 1440
+ * units, so it centres on this building and hides the rest.
+ */
+export const HOME_PHONE_BUILDING: BuildingId = 'main-glass-dome';

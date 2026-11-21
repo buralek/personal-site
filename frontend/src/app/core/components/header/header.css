@@ -105,3 +105,33 @@
 .chassis-nav ul a.is-active .num {
   color: var(--coral);
 }
+
+/* ── PHONE ─────────────────────────────────────────────────── */
+/* Below 48rem the four links no longer fit beside the brand and the quote.
+   The header wraps into two rows: brand and quote on the first, the links
+   two by two on the second. */
+@media (max-width: 48rem) {
+  .chassis-nav {
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+  }
+  /* A zero basis keeps the quote on the brand's row. With the default basis,
+     the quote claims the one-line width of its cite line. That exceeds the
+     row, so the quote wrapped under the brand. Here the cite line wraps
+     instead. */
+  .nav-quote {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .chassis-nav ul {
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.75rem 1rem;
+  }
+  /* Half the row minus half the 1rem column gap, so two links share a row. */
+  .chassis-nav ul li {
+    flex: 0 0 calc(50% - 0.5rem);
+  }
+}
