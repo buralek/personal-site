@@ -210,6 +210,12 @@ h1 .dot {
   .page-head {
     padding: 2rem 1.25rem 1.75rem;
   }
+  /* The band clips its overflow, so a heading wider than the screen loses its
+     end rather than scrolling. "TRANSMISSION." needs 354px at the desktop
+     size; scaled with the screen it fits down to a 360px phone. */
+  h1 {
+    font-size: clamp(2.5rem, 13vw, 3.88rem);
+  }
   .row {
     flex-direction: column;
     align-items: stretch;

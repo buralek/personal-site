@@ -150,3 +150,13 @@
   bottom: 0;
   right: 0;
 }
+
+/* ── PHONE ─────────────────────────────────────────────────── */
+/* Below 48rem the desktop's 3.75rem sides would leave the frames about 260px
+   of a 384px screen. The plate keeps the same side padding as every other
+   band on a phone. */
+@media (max-width: 48rem) {
+  .panel-wrap {
+    padding: 2.75rem 1.25rem 3.25rem;
+  }
+}
