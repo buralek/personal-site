@@ -39,10 +39,6 @@ describe('FacilityInspector', () => {
     await fixture.whenStable();
   }
 
-  function text(selector: string): string {
-    return (host.querySelector(selector)?.textContent ?? '').replace(/\s+/g, ' ').trim();
-  }
-
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [FacilityInspector],
