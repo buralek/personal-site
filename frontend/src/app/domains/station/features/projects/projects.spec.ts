@@ -1,7 +1,9 @@
+import { BreakpointObserver, BreakpointState } from '@angular/cdk/layout';
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import { BehaviorSubject, map } from 'rxjs';
 
 import { provideTestAppConfig, testApiUrl } from '@app/core/config/testing/provide-test-app-config';
 import {
@@ -9,7 +11,7 @@ import {
   ProjectsResponseDto,
 } from '@station/core/data-access/projects/model/project.dto';
 import { PROJECTS_PATH } from '@station/core/data-access/projects/projects-api.service';
-import { Projects } from './projects';
+import { PHONE_QUERY, Projects } from './projects';
 
 /**
  * One dossier's worth of filler, so each case states only what it varies.
@@ -378,5 +380,129 @@ describe('Projects', () => {
       'app-page-head',
       'section',
     ]);
+  });
+});
+
+describe('Projects on a phone', () => {
+  let fixture: ComponentFixture<Projects>;
+  let el: HTMLElement;
+  let httpMock: HttpTestingController;
+
+  /**
+   * Stands in for the screen. jsdom has no `matchMedia`, so the real observer
+   * would always report a wide screen; this one reports whatever a case sets.
+   */
+  const phone = new BehaviorSubject(true);
+  const queries: string[] = [];
+
+  /** Shuffled on purpose: the list must sort, not trust the payload. */
+  const PAYLOAD: ProjectDto[] = [
+    project({ url: 'mast', number: '02', building_id: 'order-entry-needle' }),
+    project({ url: 'kiln', number: '07', building_id: 'warehouse' }),
+    project({ url: 'tide-gauge', number: '01', building_id: 'signal-relay-tower' }),
+  ];
+
+  beforeEach(async () => {
+    phone.next(true);
+    queries.length = 0;
+
+    await TestBed.configureTestingModule({
+      imports: [Projects],
+      providers: [
+        provideTestAppConfig(),
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        provideRouter([]),
+        {
+          provide: BreakpointObserver,
+          useValue: {
+            observe: (query: string) => {
+              queries.push(query);
+
+              return phone.pipe(
+                map((matches): BreakpointState => ({ matches, breakpoints: { [query]: matches } })),
+              );
+            },
+          },
+        },
+      ],
+    }).compileComponents();
+
+    httpMock = TestBed.inject(HttpTestingController);
+    fixture = TestBed.createComponent(Projects);
+    el = fixture.nativeElement as HTMLElement;
+    TestBed.tick();
+  });
+
+  afterEach(() => {
+    httpMock.verify();
+  });
+
+  async function respondWith(projects: ProjectDto[]): Promise<void> {
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH)).flush({ projects } satisfies ProjectsResponseDto);
+    await fixture.whenStable();
+  }
+
+  function numbers(): string[] {
+    return [...el.querySelectorAll('.roster app-facility-dossier .num')].map(
+      (num) => num.textContent?.trim() ?? '',
+    );
+  }
+
+  it('asks for the same 48rem breakpoint the stylesheets use', () => {
+    httpMock.expectOne(testApiUrl(PROJECTS_PATH));
+
+    expect(PHONE_QUERY).toBe('(max-width: 48rem)');
+    expect(queries).toEqual([PHONE_QUERY]);
+  });
+
+  it('draws no map, no structures and none of its chrome', async () => {
+    await respondWith(PAYLOAD);
+
+    expect(el.querySelector('.city-map')).toBeNull();
+    expect(el.querySelector('.terrain')).toBeNull();
+    expect(el.querySelectorAll('app-facility-pad').length).toBe(0);
+    expect(el.querySelector('.map-legend')).toBeNull();
+  });
+
+  it('lists one dossier card per facility', async () => {
+    await respondWith(PAYLOAD);
+
+    expect(el.querySelectorAll('.roster-list > li > app-facility-dossier').length).toBe(3);
+  });
+
+  it('puts the latest facility on top, whatever order the payload used', async () => {
+    await respondWith(PAYLOAD);
+
+    expect(numbers()).toEqual(['07', '02', '01']);
+  });
+
+  it('gives the listed cards nothing to close', async () => {
+    await respondWith(PAYLOAD);
+
+    expect(el.querySelector('.roster .close')).toBeNull();
+    expect(el.querySelector('app-facility-inspector')).toBeNull();
+  });
+
+  it('lists nothing when nothing was served', async () => {
+    await respondWith([]);
+
+    expect(el.querySelectorAll('.roster app-facility-dossier').length).toBe(0);
+  });
+
+  it('swaps the list for the map when the screen widens, and back', async () => {
+    await respondWith(PAYLOAD);
+
+    phone.next(false);
+    await fixture.whenStable();
+
+    expect(el.querySelector('.roster')).toBeNull();
+    expect(el.querySelectorAll('.city-map app-facility-pad').length).toBe(3);
+
+    phone.next(true);
+    await fixture.whenStable();
+
+    expect(el.querySelector('.city-map')).toBeNull();
+    expect(numbers()).toEqual(['07', '02', '01']);
   });
 });

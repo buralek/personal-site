@@ -1,8 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 
-import { BACKDROPS } from '@station/core/components/building/backdrops-catalog';
-import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
 import { Project } from '@station/core/data-access/projects/model/project.model';
 import { Box } from './card-placement';
 import { FacilityInspector } from './facility-inspector';
@@ -41,10 +39,6 @@ describe('FacilityInspector', () => {
     await fixture.whenStable();
   }
 
-  function text(selector: string): string {
-    return (host.querySelector(selector)?.textContent ?? '').replace(/\s+/g, ' ').trim();
-  }
-
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [FacilityInspector],
@@ -57,146 +51,16 @@ describe('FacilityInspector', () => {
     await render();
   });
 
-  it('heads the card with the facility it describes', () => {
-    expect(text('.num')).toBe('01');
-    expect(text('.ftype')).toBe('SIGNAL RELAY TOWER · TYPE-T');
-    expect(text('.fname')).toBe('Mobile SS7 Protocol');
+  it('draws the dossier of the facility it was given', () => {
+    // What the card shows is FacilityDossier's own spec to assert.
+    const dossier = host.querySelector('app-facility-dossier');
+
+    expect(dossier).toBeTruthy();
+    expect(dossier?.querySelector('.fname')?.textContent?.trim()).toBe('Mobile SS7 Protocol');
   });
 
-  it('states the facility type without its state', () => {
-    // The design's type string carried the state as a third segment, which is
-    // how a card ends up able to contradict itself. It appears once, below.
-    expect(text('.ftype')).not.toContain('ARCHIVED');
-  });
-
-  it("draws the side view on a plate of the backdrop's own proportions", async () => {
-    await render({ building_id: 'main-glass-dome' });
-    const art = host.querySelector<HTMLElement>('.art')!;
-    const scene = BACKDROPS['ground'];
-
-    expect(art.querySelector('.scene')?.getAttribute('src')).toBe(scene.sprite);
-    expect(art.querySelector('.building')?.getAttribute('src')).toBe(
-      BUILDINGS['main-glass-dome'].sideView.sprite,
-    );
-    // The backdrop's ratio, not the building's: a stretched scene would carry
-    // its contact line away from where the building is planted on it.
-    expect(art.style.aspectRatio).toBe(`${scene.width} / ${scene.height}`);
-  });
-
-  it('draws both the scene and the building as decoration', () => {
-    // The facility is named in text directly above them.
-    expect(host.querySelector('.art .scene')?.getAttribute('alt')).toBe('');
-    expect(host.querySelector('.art .building')?.getAttribute('alt')).toBe('');
-  });
-
-  it('plants a building with its feet on the ground line', async () => {
-    // The glass dome carries a 6% skirt below its own contact line, so its
-    // drawing has to sit that much lower than the line it stands on.
-    await render({ building_id: 'main-glass-dome' });
-    const { baseline, width, height } = BUILDINGS['main-glass-dome'].sideView;
-    const scene = BACKDROPS['ground'];
-    const band = scene.height - scene.contactY;
-
-    const drawn = Math.min((scene.contactY - 12) / baseline, ((scene.width - 20) * height) / width);
-    const building = host.querySelector<HTMLElement>('.building')!;
-
-    expect(Number.parseFloat(building.style.height)).toBeCloseTo((drawn / scene.height) * 100, 3);
-    expect(Number.parseFloat(building.style.bottom)).toBeCloseTo(
-      ((band - (1 - baseline) * drawn) / scene.height) * 100,
-      3,
-    );
-  });
-
-  it('floats a vessel on the water rather than standing it on the ground', async () => {
-    // The one building that earns a second backdrop: 44.7% of the survey
-    // vessel's drawing is hull, below its own waterline, and the water band is
-    // exactly what that hull sits in.
-    await render({ building_id: 'geodesic-survey-vessel' });
-    const scene = BACKDROPS['water'];
-
-    expect(host.querySelector('.scene')?.getAttribute('src')).toBe(scene.sprite);
-    expect(host.querySelector('.scene')?.getAttribute('src')).not.toBe(BACKDROPS['ground'].sprite);
-    // Its hull reaches the bottom of the plate, which is the depth of the band.
-    const building = host.querySelector<HTMLElement>('.building')!;
-    expect(Number.parseFloat(building.style.bottom)).toBeCloseTo(0, 3);
-  });
-
-  it('never draws a building wider than its plate', async () => {
-    // The energy plaza is the wide one, and the only building the side inset
-    // limits rather than the sky above the line.
-    await render({ building_id: 'energy-management-system' });
-    const width = Number.parseFloat(host.querySelector<HTMLElement>('.building')!.style.width);
-
-    expect(width).toBeGreaterThan(0);
-    expect(width).toBeLessThanOrEqual(100);
-  });
-
-  it('prints the state once, with its legend key as a class', () => {
-    expect(text('.status')).toBe('ARCHIVED');
-    expect(host.querySelector('.status')?.classList.contains('arc')).toBe(true);
-  });
-
-  it('keys the status off state alone, one class per state', async () => {
-    const keys: [Project['state'], string][] = [
-      ['LIVE', 'live'],
-      ['SHIPPING', 'ship'],
-      ['EXPERIMENT', 'exp'],
-      ['ARCHIVED', 'arc'],
-    ];
-
-    for (const [state, expected] of keys) {
-      await render({ state });
-
-      const status = host.querySelector('.status')!;
-      expect(status.classList.contains(expected)).toBe(true);
-      // Exactly one key, so a state change leaves no old colour behind.
-      expect([...status.classList].filter((name) => name !== 'status').length).toBe(1);
-    }
-  });
-
-  it("closes an archived facility's years", () => {
-    // The one thing on the card that could mislead: an archived facility that
-    // claims to be running now.
-    expect(text('.meta-row')).toContain('2017 → 2022');
-  });
-
-  it('leaves a running facility open-ended', async () => {
-    await render({ year_from: 2019, year_to: null });
-
-    expect(text('.meta-row')).toContain('2019 → NOW');
-  });
-
-  it('renders NOW from a null, never from a stored string', async () => {
-    // `year_to` is an integer or null on the wire; the arrow and the word are
-    // both renderings.
-    await render({ year_from: 2019, year_to: null });
-
-    expect(text('.meta-row')).not.toContain('null');
-    expect(text('.meta-row')).toContain('COMPANY');
-    expect(text('.meta-row')).toContain('POSITION');
-    expect(text('.meta-row')).toContain('Java Engineer');
-  });
-
-  it('lists the stack as chips', () => {
-    const chips = [...host.querySelectorAll('.chip')].map((chip) => chip.textContent?.trim());
-
-    expect(chips).toEqual(['C', 'SS7', 'SIGTRAN']);
-  });
-
-  it('offers a real link into the facility', () => {
-    const enter = host.querySelector<HTMLAnchorElement>('.enter');
-
-    expect(enter?.tagName.toLowerCase()).toBe('a');
-    expect(enter?.getAttribute('href')).toBe('/projects/mobile-ss7-protocol');
-    expect(enter?.textContent).toContain('CHECK THE BUILDING');
-  });
-
-  it('links every card, with nothing sealed or disabled', async () => {
-    // `url` is required on the model, so there is no card without a way in.
-    await render({ url: 'personal-site', building_id: 'main-glass-dome' });
-
-    expect(host.querySelector('.enter')?.getAttribute('href')).toBe('/projects/personal-site');
-    expect(host.querySelector('.enter')?.hasAttribute('disabled')).toBe(false);
+  it('puts its × in the dossier head', () => {
+    expect(host.querySelector('app-facility-dossier .head .close')).toBeTruthy();
   });
 
   it('is announced as a region named by the facility', () => {

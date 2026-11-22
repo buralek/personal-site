@@ -102,3 +102,34 @@
   border-bottom: 0.25rem solid transparent;
   border-left: 0.31rem solid var(--ink-2);
 }
+
+/* ── PHONE ─────────────────────────────────────────────────── */
+/* Below 48rem a wrapping row would end each line in a run that leads nowhere.
+   The strip reads top to bottom instead. Each stage stacks its box above its
+   run, and the next stage's arrowhead points down at its own box, so one
+   arrow is still split between two stages exactly as in the row. */
+@media (max-width: 48rem) {
+  .stages {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+  .stage,
+  .stage:last-child {
+    flex: none;
+    flex-direction: column;
+  }
+  .stage:not(:last-child)::after {
+    flex: none;
+    min-width: 0;
+    height: 1rem;
+    border-top: none;
+    border-left: 1px dashed var(--ink-2);
+  }
+  .stage + .stage::before {
+    border-top: 0.31rem solid var(--ink-2);
+    border-right: 0.25rem solid transparent;
+    border-bottom: none;
+    border-left: 0.25rem solid transparent;
+  }
+}

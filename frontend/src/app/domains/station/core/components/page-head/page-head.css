@@ -200,3 +200,39 @@ h1 .dot {
   font-style: normal;
   color: var(--coral-light);
 }
+
+/* ── PHONE ─────────────────────────────────────────────────── */
+/* Below 48rem the text and the stats no longer fit side by side. Left in one
+   row, the stats keep their width and the text shrinks to nothing. The head
+   stacks instead: the text takes the full width, and the stats sit under it,
+   two to a row. */
+@media (max-width: 48rem) {
+  .page-head {
+    padding: 2rem 1.25rem 1.75rem;
+  }
+  /* The band clips its overflow, so a heading wider than the screen loses its
+     end rather than scrolling. "TRANSMISSION." needs 354px at the desktop
+     size; scaled with the screen it fits down to a 360px phone. */
+  h1 {
+    font-size: clamp(2.5rem, 13vw, 3.88rem);
+  }
+  .row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+  /* The rule moves from the left edge to the top edge, because the stats now
+     sit below the text rather than beside it. */
+  .stats {
+    flex-wrap: wrap;
+    gap: 1rem 1.75rem;
+    padding-left: 0;
+    padding-top: 1rem;
+    border-left: none;
+    border-top: 1px solid rgba(240, 230, 210, 0.2);
+  }
+  /* Half the row minus half the 1.75rem column gap, so two stats share a row. */
+  .stat {
+    flex: 0 0 calc(50% - 0.88rem);
+  }
+}

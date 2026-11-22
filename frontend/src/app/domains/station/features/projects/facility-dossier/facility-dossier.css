@@ -1,0 +1,238 @@
+/* ============================================================
+   FACILITY DOSSIER — one facility's card
+   ------------------------------------------------------------
+   A cream card: navy head, the building's elevation drawing,
+   what state it is in, and the way in. Where it sits is the
+   host's business — floated on the map, or listed on a phone.
+   ============================================================ */
+:host {
+  display: block;
+  background: var(--cream-2);
+  border-radius: 0.38rem;
+}
+
+/* ── The head ───────────────────────────────────────────── */
+.head {
+  display: flex;
+  align-items: center;
+  gap: 0.88rem;
+  padding: 0.69rem 0.88rem 0.63rem;
+  background: var(--sky-1);
+  color: var(--cream);
+  border-radius: 0.38rem 0.38rem 0 0;
+  border-bottom: 0.19rem solid var(--coral);
+}
+.num {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  background: var(--coral);
+  color: var(--sky-1);
+  border-radius: 0.25rem;
+  box-shadow: inset 0 -3px 0 var(--coral-dark);
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 900;
+  font-size: 1.63rem;
+  letter-spacing: 0.04em;
+}
+/* Takes the room left over, so a projected close button stays hard right
+   however long the facility's name is. */
+.head-text {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.2;
+}
+.ftype {
+  margin-bottom: 0.25rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  letter-spacing: 0.26em;
+  color: var(--sage);
+}
+.fname {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 800;
+  font-size: 1.38rem;
+  line-height: 1;
+  letter-spacing: -0.005em;
+}
+/* ── The body ───────────────────────────────────────────── */
+.body {
+  padding: 0.88rem 1.13rem 1rem;
+}
+/* The plate: the backdrop's scene, with the building standing on it.
+
+   Its height comes from the backdrop's own proportions via an inline
+   `aspect-ratio`, so the scene fills it exactly and the contact line drawn in
+   the artwork lands where the planting maths expects it. Navy ground, so the
+   load gap shows the night the scene is drawn against rather than white. */
+.art {
+  position: relative;
+  width: 100%;
+  margin: 0 0 1.13rem;
+  background: #0b1024;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 0.25rem;
+  overflow: hidden;
+}
+.scene {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+/* Centred over the scene and sized by the component, which has already worked
+   out the one position that puts this drawing's own ground line on the
+   backdrop's. No `object-fit`: the box it is given is its own proportions. */
+.building {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: block;
+}
+
+/* ── The status line ────────────────────────────────────── */
+/* The dot is the legend's colour; the text is a darker reading of it, because
+   this is the one place a state is printed on cream rather than on navy. Only
+   the live green needs a value of its own — the other three states already
+   have a dark variant in the palette, or are dark enough as they are. */
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: 0.63rem;
+  letter-spacing: 0.26em;
+}
+.status::before {
+  content: '';
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+}
+.status.live {
+  color: #1f9b4e;
+}
+.status.live::before {
+  background: var(--state-live);
+  box-shadow: 0 0 0 2px rgba(63, 204, 110, 0.3);
+}
+.status.ship {
+  color: var(--mustard-dark);
+}
+.status.ship::before {
+  background: var(--state-shipping);
+  box-shadow: 0 0 0 2px rgba(217, 168, 71, 0.25);
+}
+.status.exp {
+  color: var(--state-experiment);
+}
+.status.exp::before {
+  background: var(--state-experiment);
+  box-shadow: 0 0 0 2px rgba(47, 111, 125, 0.25);
+}
+.status.arc {
+  color: var(--coral-dark);
+}
+.status.arc::before {
+  background: var(--state-archived);
+  box-shadow: 0 0 0 2px rgba(224, 114, 96, 0.25);
+}
+
+/* ── Summary, meta and chips ────────────────────────────── */
+/* Clamped to four lines: the card is a fixed width on a map, and a long
+   summary would otherwise push the way-in button off the bottom of it. */
+.summary {
+  margin: 0 0 0.75rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+.meta-row {
+  display: flex;
+  gap: 1rem;
+  margin: 0 0 0.75rem;
+}
+/* Each label sits with its own value, so a third pair can be added without
+   counting positions in two separate rows. */
+.meta {
+  flex: 1;
+  min-width: 0;
+}
+.meta .label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.63rem;
+  letter-spacing: 0.2em;
+  color: var(--ink-mute);
+}
+.meta b {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.31rem;
+  margin-bottom: 0.75rem;
+}
+/* The design borders a chip with a `--panel-edge` token its stylesheet never
+   defines, so the edge is spelled here: a hairline of the plate's own shadow. */
+.chip {
+  padding: 0.25rem 0.56rem;
+  background: var(--cream-3);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 0.19rem;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: 0.63rem;
+  letter-spacing: 0.14em;
+  color: var(--ink-2);
+}
+
+/* ── The way in ─────────────────────────────────────────── */
+.enter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.81rem 1.13rem;
+  background: var(--sky-1);
+  color: var(--cream);
+  border: 2px solid var(--sky-1);
+  box-shadow: inset 0 -3px 0 #000;
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 800;
+  font-size: 0.94rem;
+  letter-spacing: 0.22em;
+  text-decoration: none;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+.enter:hover {
+  background: var(--coral);
+  color: var(--sky-1);
+  border-color: var(--coral-dark);
+  box-shadow: inset 0 -3px 0 var(--coral-dark);
+}
+.enter:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 2px;
+}
+.enter .arr {
+  font-family: 'Space Mono', monospace;
+  font-size: 1.13rem;
+}

@@ -1,23 +1,35 @@
+import { BreakpointObserver } from '@angular/cdk/layout';
 import {
-  afterNextRender,
   Component,
   computed,
   DestroyRef,
+  effect,
   ElementRef,
   inject,
   signal,
   viewChild,
   viewChildren,
 } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { map } from 'rxjs';
 
 import { HeadStat, PageHead } from '@station/core/components/page-head/page-head';
 import { Project } from '@station/core/data-access/projects/model/project.model';
 import { ProjectsApiService } from '@station/core/data-access/projects/projects-api.service';
 import surfaceSprite from './assets/surface.svg';
+import { FacilityDossier } from './facility-dossier/facility-dossier';
 import { Box } from './facility-inspector/card-placement';
 import { FacilityInspector } from './facility-inspector/facility-inspector';
 import { FacilityPad } from './facility-pad/facility-pad';
 import { PROJECT_STRUCTURES, PROJECTS_SCENE, StructurePlacement } from './projects-buildings';
+
+/**
+ * The phone breakpoint, the same `48rem` every stylesheet's phone block uses.
+ * Below it the page lists the facilities as cards instead of drawing the map:
+ * a 1440-unit terrain cropped to a phone shows two structures of seven, and
+ * scaled to fit it shrinks them past tapping.
+ */
+export const PHONE_QUERY = '(max-width: 48rem)';
 
 /** A facility paired with the plot it stands on. */
 interface StakedFacility {
@@ -34,6 +46,9 @@ interface StakedFacility {
  * placed as a percentage of that canvas lands on the ground drawn for it.
  * Everything in the four corners is chrome around that one surface.
  *
+ * A phone gets no map. Below `PHONE_QUERY` the page lists every facility as
+ * its dossier card instead, latest first, one to a row.
+ *
  * What the page says about the colony is counted from what it was served, so
  * no figure on it can outlive the facilities behind it. Each reads empty-safe:
  * with nothing served the head shows `00`, the sector `0 STRUCTURES STAKED`
@@ -42,7 +57,7 @@ interface StakedFacility {
  */
 @Component({
   selector: 'app-projects',
-  imports: [FacilityInspector, FacilityPad, PageHead],
+  imports: [FacilityDossier, FacilityInspector, FacilityPad, PageHead],
   templateUrl: './projects.html',
   styleUrl: './projects.css',
 })
@@ -52,6 +67,32 @@ export class Projects {
   protected readonly surface = surfaceSprite;
   protected readonly projects = this.api.projects;
   protected readonly scene = PROJECTS_SCENE;
+
+  /**
+   * Whether the screen is phone-sized, which decides map or list.
+   *
+   * `requireSync` because the observer answers the current match at once. The
+   * first render then already picks the right branch, so a phone never starts
+   * loading the terrain it is about to drop.
+   */
+  protected readonly isPhone = toSignal(
+    inject(BreakpointObserver)
+      .observe(PHONE_QUERY)
+      .pipe(map((state) => state.matches)),
+    { requireSync: true },
+  );
+
+  /**
+   * Every facility, latest first, for the phone's list.
+   *
+   * Sorted by `number`, which counts the facilities in the order they were
+   * staked, so the descending sort puts the newest on top. Sorted here rather
+   * than relying on the payload's order, which nothing promises. A copy,
+   * because `projects()` is the service's array and the map reads it too.
+   */
+  protected readonly latestFirst = computed(() =>
+    [...this.projects()].sort((a, b) => b.number.localeCompare(a.number, 'en', { numeric: true })),
+  );
 
   /**
    * Which structure a reader has picked, by `url`, or `null` for none.
@@ -126,15 +167,16 @@ export class Projects {
   );
 
   private readonly pads = viewChildren(FacilityPad);
-  private readonly band = viewChild.required<ElementRef<HTMLElement>>('band');
+  /** The map band, absent on a phone, where the page lists cards instead. */
+  private readonly band = viewChild<ElementRef<HTMLElement>>('band');
 
   /**
    * The map band's size in pixels, which is the box the card has to stay
    * inside.
    *
-   * Observed rather than read once: the band is `aspect-ratio`-sized, so it
-   * changes with the window, and an open card has to follow its structure when
-   * it does.
+   * Observed rather than read once: the band's height follows the window's
+   * width, so it changes with the window, and an open card has to follow its
+   * structure when it does.
    */
   protected readonly bandSize = signal({ width: 0, height: 0 });
 
@@ -147,15 +189,16 @@ export class Projects {
    */
   protected readonly structureBox = computed<Box | null>(() => {
     const url = this.selected();
+    const band = this.band();
     this.bandSize();
 
-    if (url === null) {
+    if (url === null || band === undefined) {
       return null;
     }
 
     const pad = this.pads().find((candidate) => candidate.project().url === url);
 
-    return pad?.boxWithin(this.band().nativeElement) ?? null;
+    return pad?.boxWithin(band.nativeElement) ?? null;
   });
 
   constructor() {
@@ -166,8 +209,16 @@ export class Projects {
       }),
     );
 
-    // After the first render, because a view child does not exist before it.
-    afterNextRender(() => observer.observe(this.band().nativeElement));
+    // Follows the band in and out of the DOM: it appears when the screen
+    // widens past the phone breakpoint and leaves when it narrows again.
+    effect((onCleanup) => {
+      const band = this.band()?.nativeElement;
+
+      if (band) {
+        observer.observe(band);
+        onCleanup(() => observer.unobserve(band));
+      }
+    });
     inject(DestroyRef).onDestroy(() => observer.disconnect());
   }
 

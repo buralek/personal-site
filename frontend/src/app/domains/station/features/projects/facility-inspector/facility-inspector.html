@@ -11,72 +11,16 @@
   ></span>
 }
 
-<div class="head" #head>
-  <div class="num">{{ project().number }}</div>
-
-  <div class="head-text">
-    <div class="ftype">{{ project().facility_type }}</div>
-    <!-- The card's accessible name, which is why it carries the id. -->
-    <div class="fname" [id]="nameId">{{ project().name }}</div>
-  </div>
-
-  <button class="close" type="button" aria-label="Close dossier" (click)="closed.emit()">×</button>
-</div>
-
-<div class="body">
-  <!--
-    Decorative, both of them: the facility is named in text directly above, so
-    announcing the drawing would say the same thing twice.
-
-    The plate takes the backdrop's own proportions, so the scene is never
-    stretched and its contact line lands where it was drawn. The building is
-    planted on that line, which is why a vessel sits in the water and a
-    warehouse stands on the ground.
-  -->
-  <figure class="art" [style.aspect-ratio]="backdrop().width + ' / ' + backdrop().height">
-    <img class="scene" [src]="backdrop().sprite" alt="" />
-    <img
-      class="building"
-      [src]="art().sprite"
-      [style.width.%]="plant().widthPercent"
-      [style.height.%]="plant().heightPercent"
-      [style.bottom.%]="plant().bottomPercent"
-      alt=""
-    />
-  </figure>
-
-  <div [class]="'status ' + stateClass()">{{ project().state }}</div>
-
-  <p class="summary">{{ project().summary }}</p>
-
-  <div class="meta-row">
-    <div class="meta">
-      <div class="label">YEAR</div>
-      <b>{{ years() }}</b>
-    </div>
-    <div class="meta">
-      <div class="label">COMPANY</div>
-      <b>{{ project().company }}</b>
-    </div>
-    <div class="meta">
-      <div class="label">POSITION</div>
-      <b>{{ project().position }}</b>
-    </div>
-  </div>
-
-  <div class="chips">
-    @for (item of project().stack; track item) {
-      <span class="chip">{{ item }}</span>
-    }
-  </div>
-
-  <!--
-    A real link on every card, always. The route resolves to the project's own
-    page once it has one and to the under-reconstruction page until then, so
-    there is no sealed card and no absent-url branch to write.
-  -->
-  <a class="enter" [routerLink]="['/projects', project().url]">
-    <span>CHECK THE BUILDING</span>
-    <span class="arr" aria-hidden="true">→</span>
-  </a>
-</div>
+<!-- The card itself. The × is projected into its head, because closing is
+     this component's business and not the card's. -->
+<app-facility-dossier [project]="project()">
+  <button
+    dossierClose
+    class="close"
+    type="button"
+    aria-label="Close dossier"
+    (click)="closed.emit()"
+  >
+    ×
+  </button>
+</app-facility-dossier>

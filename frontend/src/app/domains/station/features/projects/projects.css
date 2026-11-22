@@ -12,13 +12,17 @@
 .city-map {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 1440 / 760;
-  /* Holding the scene's own height below the design width is what makes the
-     canvas below match the terrain's 1440×760 box exactly. Without it the band
-     would get shorter as the window narrows while the canvas stayed 1440 wide,
-     and the art would have to squash to fill it — sliding every structure off
-     its mark. The same trade as the home page's horizon. */
-  min-height: 47.5rem;
+  /* The scene's 1440/760 ratio, written as a height rather than as
+     `aspect-ratio`. With `aspect-ratio`, Chrome turns the 47.5rem floor into a
+     1440px minimum width, and every narrower window lays the page out 1440px
+     wide. 52.78vw is 760/1440 of the width.
+
+     The floor holds the scene's own height below the design width, which is
+     what makes the canvas match the terrain's 1440×760 box exactly. Without it
+     the band would get shorter as the window narrows while the canvas stayed
+     1440 wide, and the art would have to squash to fill it — sliding every
+     structure off its mark. The same trade as the home page's horizon. */
+  min-height: max(47.5rem, 52.78vw);
   background: linear-gradient(180deg, #1c2547 0%, #3a3a5e 58%, #5a4456 100%);
   border-bottom: 0.38rem solid #050a18;
 }
@@ -211,4 +215,29 @@
 .map-sector b {
   font-weight: 400;
   color: var(--sage);
+}
+
+/* ── PHONE: the facilities as a list ────────────────────── */
+/* Below 48rem the page renders this list instead of the map. One column of
+   dossier cards on the map's own navy, so the cream cards stand out as they
+   do over the terrain. Spaced like the hobbies atlas on a phone. */
+.roster {
+  background: linear-gradient(180deg, #1c2547 0%, #3a3a5e 58%, #5a4456 100%);
+  border-bottom: 0.38rem solid #050a18;
+}
+.roster-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 1.5rem 1.25rem 2.5rem;
+  list-style: none;
+}
+/* Each card carries the shadow the floating card has on the map, so it reads
+   as lifted off the band rather than painted onto it. */
+.roster-list app-facility-dossier {
+  box-shadow:
+    0 2px 0 rgba(0, 0, 0, 0.1),
+    0 24px 40px -10px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(0, 0, 0, 0.08);
 }
