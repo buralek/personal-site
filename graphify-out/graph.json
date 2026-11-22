@@ -2007,7 +2007,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L1",
       "id": "page_head_page_head_spec",
-      "community": 0,
+      "community": 74,
       "norm_label": "page-head.spec.ts"
     },
     {
@@ -2016,7 +2016,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L6",
       "id": "page_head_page_head_spec_hostwithoutemphasis",
-      "community": 0,
+      "community": 74,
       "norm_label": "hostwithoutemphasis"
     },
     {
@@ -2025,7 +2025,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L78",
       "id": "page_head_page_head_spec_hostwithemphasis",
-      "community": 0,
+      "community": 74,
       "norm_label": "hostwithemphasis"
     },
     {
@@ -2034,7 +2034,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L102",
       "id": "page_head_page_head_spec_hostwithstats",
-      "community": 0,
+      "community": 74,
       "norm_label": "hostwithstats"
     },
     {
@@ -2043,7 +2043,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L1",
       "id": "page_head_page_head",
-      "community": 0,
+      "community": 74,
       "norm_label": "page-head.ts"
     },
     {
@@ -2061,7 +2061,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L41",
       "id": "page_head_page_head_pagehead",
-      "community": 0,
+      "community": 74,
       "norm_label": "pagehead"
     },
     {
@@ -2214,7 +2214,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/control-panels-api.service.spec.ts",
       "source_location": "L1",
       "id": "control_panels_control_panels_api_service_spec",
-      "community": 0,
+      "community": 40,
       "norm_label": "control-panels-api.service.spec.ts"
     },
     {
@@ -2502,7 +2502,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
       "source_location": "L1",
       "id": "mock_mock_projects",
-      "community": 4,
+      "community": 77,
       "norm_label": "mock-projects.ts"
     },
     {
@@ -2511,7 +2511,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
       "source_location": "L22",
       "id": "mock_mock_projects_mock_projects",
-      "community": 4,
+      "community": 77,
       "norm_label": "mock_projects"
     },
     {
@@ -2520,7 +2520,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L1",
       "id": "model_project_dto",
-      "community": 4,
+      "community": 0,
       "norm_label": "project.dto.ts"
     },
     {
@@ -2538,7 +2538,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L36",
       "id": "model_project_dto_projectdto",
-      "community": 4,
+      "community": 0,
       "norm_label": "projectdto"
     },
     {
@@ -2547,7 +2547,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L87",
       "id": "model_project_dto_projectsresponsedto",
-      "community": 4,
+      "community": 0,
       "norm_label": "projectsresponsedto"
     },
     {
@@ -2574,7 +2574,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
       "source_location": "L25",
       "id": "model_project_model_projectsresponse",
-      "community": 4,
+      "community": 0,
       "norm_label": "projectsresponse"
     },
     {
@@ -2583,7 +2583,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
       "source_location": "L40",
       "id": "model_project_model_isdrawableproject",
-      "community": 4,
+      "community": 0,
       "norm_label": "isdrawableproject()"
     },
     {
@@ -2592,7 +2592,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L1",
       "id": "projects_projects_api_service_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "projects-api.service.spec.ts"
     },
     {
@@ -2601,7 +2601,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L16",
       "id": "projects_projects_api_service_spec_dto",
-      "community": 4,
+      "community": 0,
       "norm_label": "dto()"
     },
     {
@@ -2610,7 +2610,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L1",
       "id": "projects_projects_api_service",
-      "community": 4,
+      "community": 0,
       "norm_label": "projects-api.service.ts"
     },
     {
@@ -2619,7 +2619,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L27",
       "id": "projects_projects_api_service_projectsapiservice",
-      "community": 4,
+      "community": 0,
       "norm_label": "projectsapiservice"
     },
     {
@@ -2646,7 +2646,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/model/transmission.model.ts",
       "source_location": "L1",
       "id": "model_transmission_model",
-      "community": 86,
+      "community": 0,
       "norm_label": "transmission.model.ts"
     },
     {
@@ -2655,7 +2655,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/model/transmission.model.ts",
       "source_location": "L13",
       "id": "model_transmission_model_transmissionrequest",
-      "community": 86,
+      "community": 0,
       "norm_label": "transmissionrequest"
     },
     {
@@ -2664,7 +2664,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.spec.ts",
       "source_location": "L1",
       "id": "transmissions_transmissions_api_service_spec",
-      "community": 86,
+      "community": 0,
       "norm_label": "transmissions-api.service.spec.ts"
     },
     {
@@ -2673,7 +2673,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L1",
       "id": "transmissions_transmissions_api_service",
-      "community": 86,
+      "community": 0,
       "norm_label": "transmissions-api.service.ts"
     },
     {
@@ -2682,7 +2682,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L22",
       "id": "transmissions_transmissions_api_service_transmissionsapiservice",
-      "community": 86,
+      "community": 0,
       "norm_label": "transmissionsapiservice"
     },
     {
@@ -2691,7 +2691,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L31",
       "id": "transmissions_transmissions_api_service_transmissionsapiservice_send",
-      "community": 86,
+      "community": 0,
       "norm_label": ".send()"
     },
     {
@@ -2772,7 +2772,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing_spec",
-      "community": 0,
+      "community": 86,
       "norm_label": "signal-routing.spec.ts"
     },
     {
@@ -2781,7 +2781,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L17",
       "id": "signal_routing_signal_routing_spec_stages",
-      "community": 0,
+      "community": 86,
       "norm_label": "stages()"
     },
     {
@@ -2790,7 +2790,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.spec.ts",
       "source_location": "L21",
       "id": "signal_routing_signal_routing_spec_textof",
-      "community": 0,
+      "community": 86,
       "norm_label": "textof()"
     },
     {
@@ -2799,7 +2799,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L1",
       "id": "signal_routing_signal_routing",
-      "community": 0,
+      "community": 86,
       "norm_label": "signal-routing.ts"
     },
     {
@@ -2808,7 +2808,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L4",
       "id": "signal_routing_signal_routing_stage",
-      "community": 0,
+      "community": 86,
       "norm_label": "stage"
     },
     {
@@ -2817,7 +2817,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L18",
       "id": "signal_routing_signal_routing_stages",
-      "community": 0,
+      "community": 86,
       "norm_label": "stages"
     },
     {
@@ -2826,7 +2826,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/signal-routing/signal-routing.ts",
       "source_location": "L45",
       "id": "signal_routing_signal_routing_signalrouting",
-      "community": 0,
+      "community": 86,
       "norm_label": "signalrouting"
     },
     {
@@ -2835,7 +2835,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L1",
       "id": "transmission_composer_transmission_composer_spec",
-      "community": 86,
+      "community": 0,
       "norm_label": "transmission-composer.spec.ts"
     },
     {
@@ -2844,7 +2844,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L32",
       "id": "transmission_composer_transmission_composer_spec_field",
-      "community": 86,
+      "community": 0,
       "norm_label": "field()"
     },
     {
@@ -2853,7 +2853,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L36",
       "id": "transmission_composer_transmission_composer_spec_sendbutton",
-      "community": 86,
+      "community": 0,
       "norm_label": "sendbutton()"
     },
     {
@@ -2862,7 +2862,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L45",
       "id": "transmission_composer_transmission_composer_spec_refuses",
-      "community": 86,
+      "community": 0,
       "norm_label": "refuses()"
     },
     {
@@ -2871,7 +2871,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L54",
       "id": "transmission_composer_transmission_composer_spec_tip",
-      "community": 86,
+      "community": 0,
       "norm_label": "tip()"
     },
     {
@@ -2880,7 +2880,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L59",
       "id": "transmission_composer_transmission_composer_spec_type",
-      "community": 86,
+      "community": 0,
       "norm_label": "type()"
     },
     {
@@ -2889,7 +2889,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L66",
       "id": "transmission_composer_transmission_composer_spec_fillin",
-      "community": 86,
+      "community": 0,
       "norm_label": "fillin()"
     },
     {
@@ -2898,7 +2898,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L1",
       "id": "transmission_composer_transmission_composer",
-      "community": 86,
+      "community": 0,
       "norm_label": "transmission-composer.ts"
     },
     {
@@ -2907,7 +2907,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L8",
       "id": "transmission_composer_transmission_composer_composerstate",
-      "community": 86,
+      "community": 0,
       "norm_label": "composerstate"
     },
     {
@@ -2916,7 +2916,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L11",
       "id": "transmission_composer_transmission_composer_list",
-      "community": 86,
+      "community": 0,
       "norm_label": "list"
     },
     {
@@ -2925,7 +2925,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L48",
       "id": "transmission_composer_transmission_composer_transmissioncomposer",
-      "community": 86,
+      "community": 0,
       "norm_label": "transmissioncomposer"
     },
     {
@@ -2934,7 +2934,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L100",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_submit",
-      "community": 86,
+      "community": 0,
       "norm_label": ".submit()"
     },
     {
@@ -2943,7 +2943,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L136",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_describe",
-      "community": 86,
+      "community": 0,
       "norm_label": ".describe()"
     },
     {
@@ -2952,7 +2952,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L146",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_retry",
-      "community": 86,
+      "community": 0,
       "norm_label": ".retry()"
     },
     {
@@ -3366,7 +3366,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L1",
       "id": "station_control_panel_station_control_panel_spec",
-      "community": 0,
+      "community": 40,
       "norm_label": "station-control-panel.spec.ts"
     },
     {
@@ -3375,7 +3375,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L54",
       "id": "station_control_panel_station_control_panel_spec_respond",
-      "community": 0,
+      "community": 40,
       "norm_label": "respond()"
     },
     {
@@ -3384,7 +3384,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L59",
       "id": "station_control_panel_station_control_panel_spec_fail",
-      "community": 0,
+      "community": 40,
       "norm_label": "fail()"
     },
     {
@@ -3393,7 +3393,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L66",
       "id": "station_control_panel_station_control_panel_spec_labels",
-      "community": 0,
+      "community": 40,
       "norm_label": "labels()"
     },
     {
@@ -3411,7 +3411,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
       "source_location": "L29",
       "id": "station_control_panel_station_control_panel_stationcontrolpanel",
-      "community": 0,
+      "community": 40,
       "norm_label": "stationcontrolpanel"
     },
     {
@@ -3458,6 +3458,78 @@
       "id": "station_state_crt_station_state_crt_stationstatecrt",
       "community": 40,
       "norm_label": "stationstatecrt"
+    },
+    {
+      "label": "facility-dossier.spec.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L1",
+      "id": "facility_dossier_facility_dossier_spec",
+      "community": 4,
+      "norm_label": "facility-dossier.spec.ts"
+    },
+    {
+      "label": "project()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L9",
+      "id": "facility_dossier_facility_dossier_spec_project",
+      "community": 4,
+      "norm_label": "project()"
+    },
+    {
+      "label": "render()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L32",
+      "id": "facility_dossier_facility_dossier_spec_render",
+      "community": 4,
+      "norm_label": "render()"
+    },
+    {
+      "label": "text()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L37",
+      "id": "facility_dossier_facility_dossier_spec_text",
+      "community": 4,
+      "norm_label": "text()"
+    },
+    {
+      "label": "facility-dossier.ts",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L1",
+      "id": "facility_dossier_facility_dossier",
+      "community": 4,
+      "norm_label": "facility-dossier.ts"
+    },
+    {
+      "label": "STATE_CLASS",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L9",
+      "id": "facility_dossier_facility_dossier_state_class",
+      "community": 4,
+      "norm_label": "state_class"
+    },
+    {
+      "label": "dossierNameId()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L32",
+      "id": "facility_dossier_facility_dossier_dossiernameid",
+      "community": 4,
+      "norm_label": "dossiernameid()"
+    },
+    {
+      "label": "FacilityDossier",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L51",
+      "id": "facility_dossier_facility_dossier_facilitydossier",
+      "community": 4,
+      "norm_label": "facilitydossier"
     },
     {
       "label": "card-placement.spec.ts",
@@ -3553,7 +3625,7 @@
       "label": "project()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.spec.ts",
-      "source_location": "L10",
+      "source_location": "L8",
       "id": "facility_inspector_facility_inspector_spec_project",
       "community": 4,
       "norm_label": "project()"
@@ -3562,7 +3634,7 @@
       "label": "render()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.spec.ts",
-      "source_location": "L37",
+      "source_location": "L35",
       "id": "facility_inspector_facility_inspector_spec_render",
       "community": 4,
       "norm_label": "render()"
@@ -3571,7 +3643,7 @@
       "label": "text()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.spec.ts",
-      "source_location": "L44",
+      "source_location": "L42",
       "id": "facility_inspector_facility_inspector_spec_text",
       "community": 4,
       "norm_label": "text()"
@@ -3586,19 +3658,10 @@
       "norm_label": "facility-inspector.ts"
     },
     {
-      "label": "STATE_CLASS",
-      "file_type": "code",
-      "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
-      "source_location": "L21",
-      "id": "facility_inspector_facility_inspector_state_class",
-      "community": 4,
-      "norm_label": "state_class"
-    },
-    {
       "label": "FacilityInspector",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
-      "source_location": "L77",
+      "source_location": "L55",
       "id": "facility_inspector_facility_inspector_facilityinspector",
       "community": 4,
       "norm_label": "facilityinspector"
@@ -3607,7 +3670,7 @@
       "label": ".constructor()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
-      "source_location": "L123",
+      "source_location": "L102",
       "id": "facility_inspector_facility_inspector_facilityinspector_constructor",
       "community": 4,
       "norm_label": ".constructor()"
@@ -3762,23 +3825,23 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L1",
       "id": "projects_projects_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "projects.spec.ts"
     },
     {
       "label": "project()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L21",
+      "source_location": "L23",
       "id": "projects_projects_spec_project",
-      "community": 4,
+      "community": 0,
       "norm_label": "project()"
     },
     {
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L88",
+      "source_location": "L90",
       "id": "projects_projects_spec_respondwith",
       "community": 0,
       "norm_label": "respondwith()"
@@ -3787,37 +3850,46 @@
       "label": "text()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L94",
+      "source_location": "L96",
       "id": "projects_projects_spec_text",
-      "community": 4,
+      "community": 0,
       "norm_label": "text()"
     },
     {
       "label": "pads()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L98",
+      "source_location": "L100",
       "id": "projects_projects_spec_pads",
-      "community": 4,
+      "community": 0,
       "norm_label": "pads()"
     },
     {
       "label": "activePads()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L109",
+      "source_location": "L111",
       "id": "projects_projects_spec_activepads",
-      "community": 4,
+      "community": 0,
       "norm_label": "activepads()"
     },
     {
       "label": "stat()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L116",
+      "source_location": "L118",
       "id": "projects_projects_spec_stat",
-      "community": 4,
+      "community": 0,
       "norm_label": "stat()"
+    },
+    {
+      "label": "numbers()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
+      "source_location": "L446",
+      "id": "projects_projects_spec_numbers",
+      "community": 0,
+      "norm_label": "numbers()"
     },
     {
       "label": "projects.ts",
@@ -3832,7 +3904,7 @@
       "label": "StakedFacility",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
-      "source_location": "L23",
+      "source_location": "L35",
       "id": "projects_projects_stakedfacility",
       "community": 4,
       "norm_label": "stakedfacility"
@@ -3841,36 +3913,36 @@
       "label": "Projects",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
-      "source_location": "L49",
+      "source_location": "L64",
       "id": "projects_projects_projects",
-      "community": 4,
+      "community": 0,
       "norm_label": "projects"
     },
     {
       "label": ".constructor()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
-      "source_location": "L161",
+      "source_location": "L204",
       "id": "projects_projects_projects_constructor",
-      "community": 4,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
       "label": ".pick()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
-      "source_location": "L174",
+      "source_location": "L225",
       "id": "projects_projects_projects_pick",
-      "community": 4,
+      "community": 0,
       "norm_label": ".pick()"
     },
     {
       "label": ".close()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
-      "source_location": "L185",
+      "source_location": "L236",
       "id": "projects_projects_projects_close",
-      "community": 4,
+      "community": 0,
       "norm_label": ".close()"
     },
     {
@@ -9776,6 +9848,15 @@
       "norm_label": "rebuilding the vps"
     },
     {
+      "label": "STATE_CLASS",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
+      "source_location": "L21",
+      "community": 4,
+      "norm_label": "state_class",
+      "id": "facility_inspector_facility_inspector_state_class"
+    },
+    {
       "label": "Step 4: Copy the kubeconfig from the VPS (on the Mac)",
       "file_type": "document",
       "source_file": "infra/instructions/ssh-connection.md",
@@ -15012,6 +15093,28 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "building_backdrops_catalog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "building_backdrops_catalog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
       "source_location": "L4",
       "weight": 1.0,
@@ -15062,6 +15165,28 @@
       "confidence_score": 1.0,
       "source": "building_buildings_catalog_spec",
       "target": "building_backdrops_catalog_backdrops"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "building_backdrops_catalog_backdrops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "building_backdrops_catalog_backdrops",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -15333,6 +15458,28 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "building_buildings_catalog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "building_buildings_catalog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
       "source_location": "L4",
       "weight": 1.0,
@@ -15504,6 +15651,28 @@
       "confidence_score": 1.0,
       "source": "building_buildings_catalog_buildingelevation",
       "target": "building_buildings_catalog_buildingview"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "building_buildings_catalog_buildings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "building_buildings_catalog_buildings",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -17832,6 +18001,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "model_project_dto_projectstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
       "source_location": "L5",
       "weight": 1.0,
@@ -17948,6 +18128,28 @@
       "confidence_score": 1.0,
       "source": "under_reconstruction_under_reconstruction_spec",
       "target": "model_project_dto_projectsresponsedto"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "model_project_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "model_project_model",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -18076,6 +18278,28 @@
       "confidence_score": 1.0,
       "source": "projects_projects_spec",
       "target": "model_project_model"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "model_project_model_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "model_project_model_project",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -19232,9 +19456,9 @@
       "source_file": "frontend/src/app/domains/station/features/home/home.ts",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "home_home",
-      "target": "home_home_phonefocuspercent",
-      "confidence_score": 1.0
+      "target": "home_home_phonefocuspercent"
     },
     {
       "relation": "imports_from",
@@ -19794,6 +20018,176 @@
       "confidence_score": 1.0,
       "source": "station_state_crt_station_state_crt",
       "target": "station_state_crt_station_state_crt_stationstatecrt"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "facility_dossier_facility_dossier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "facility_dossier_facility_dossier_dossiernameid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "facility_dossier_facility_dossier_facilitydossier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "facility_dossier_facility_dossier_spec_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "facility_dossier_facility_dossier_spec_render",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec",
+      "target": "facility_dossier_facility_dossier_spec_text",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier_spec_render",
+      "target": "facility_dossier_facility_dossier_spec_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "facility_dossier_facility_dossier_dossiernameid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "facility_dossier_facility_dossier_facilitydossier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "facility_dossier_facility_dossier_state_class",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "facility_dossier_facility_dossier",
+      "target": "model_project_model_projectstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "facility_inspector_facility_inspector",
+      "target": "facility_dossier_facility_dossier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "projects_projects",
+      "target": "facility_dossier_facility_dossier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "facility_inspector_facility_inspector",
+      "target": "facility_dossier_facility_dossier_dossiernameid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "facility_inspector_facility_inspector",
+      "target": "facility_dossier_facility_dossier_facilitydossier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "projects_projects",
+      "target": "facility_dossier_facility_dossier_facilitydossier",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -20494,6 +20888,16 @@
       "confidence_score": 1.0,
       "source": "projects_projects_spec",
       "target": "projects_projects_spec_activepads"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
+      "source_location": "L446",
+      "weight": 1.0,
+      "source": "projects_projects_spec",
+      "target": "projects_projects_spec_numbers",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -28795,5 +29199,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "401ee9e857ab4cf7267310b325a87226538b7c36"
+  "built_at_commit": "770d11728144874cf989615e3ef139ad5383aed0"
 }

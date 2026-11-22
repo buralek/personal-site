@@ -6,82 +6,99 @@
   [stats]="stats()"
 />
 
-<section class="city-map" #band>
-  <!--
-    The canvas is the scene's coordinate space. The terrain fills it exactly,
-    which is what lets a structure be placed as a percentage of the same box
-    and land on the ground drawn for it.
-  -->
-  <div class="canvas">
-    <img class="terrain" [src]="surface" alt="" />
+<!--
+  A phone gets the facilities as a list of dossier cards, latest first. The
+  terrain is a 1440-unit scene: cropped to a phone it shows two structures of
+  seven, and scaled to fit it shrinks them past tapping.
+-->
+@if (isPhone()) {
+  <section class="roster" aria-label="Facilities">
+    <!-- `role="list"` because Safari drops list semantics from a list styled
+         with `list-style: none`. -->
+    <ul class="roster-list" role="list">
+      @for (facility of latestFirst(); track facility.url) {
+        <li><app-facility-dossier [project]="facility" /></li>
+      }
+    </ul>
+  </section>
+} @else {
+  <section class="city-map" #band>
+    <!--
+      The canvas is the scene's coordinate space. The terrain fills it exactly,
+      which is what lets a structure be placed as a percentage of the same box
+      and land on the ground drawn for it.
+    -->
+    <div class="canvas">
+      <img class="terrain" [src]="surface" alt="" />
 
-    @for (facility of staked(); track facility.project.url) {
-      <app-facility-pad
-        [project]="facility.project"
-        [placement]="facility.placement"
-        [sceneWidth]="scene.width"
-        [sceneHeight]="scene.height"
-        [selected]="selected() === facility.project.url"
-        (picked)="pick($event)"
-      />
-    }
-  </div>
-
-  <!--
-    Map chrome. Decorative instrument dressing around one interactive surface,
-    so none of it is announced: there is nothing here to act on, and the
-    structures on the surface are what a reader reaches for.
-  -->
-  <div class="map-meta">
-    <div class="compass">N</div>
-    <div class="scale">
-      <div class="bar"></div>
-      <div>0 ── 2km</div>
+      @for (facility of staked(); track facility.project.url) {
+        <app-facility-pad
+          [project]="facility.project"
+          [placement]="facility.placement"
+          [sceneWidth]="scene.width"
+          [sceneHeight]="scene.height"
+          [selected]="selected() === facility.project.url"
+          (picked)="pick($event)"
+        />
+      }
     </div>
-    <div class="stamp">PLATE 02 / 04 · THARSIS COLONY</div>
-  </div>
 
-  <div class="map-coord">
-    <b>14.6°N · 184.2°W</b><br />
-    ELEV −2.1km · SOL 1042
-  </div>
+    <!--
+      Map chrome. Decorative instrument dressing around one interactive surface,
+      so none of it is announced: there is nothing here to act on, and the
+      structures on the surface are what a reader reaches for.
+    -->
+    <div class="map-meta">
+      <div class="compass">N</div>
+      <div class="scale">
+        <div class="bar"></div>
+        <div>0 ── 2km</div>
+      </div>
+      <div class="stamp">PLATE 02 / 04 · THARSIS COLONY</div>
+    </div>
 
-  <div class="map-hint" [class.is-followed]="selected() !== null">
-    <span class="arr">◎</span>CLICK ANY STRUCTURE TO INSPECT<span class="arr">◎</span>
-  </div>
+    <div class="map-coord">
+      <b>14.6°N · 184.2°W</b><br />
+      ELEV −2.1km · SOL 1042
+    </div>
 
-  <!--
-    Four keys, and four is the whole vocabulary: a facility's state can only be
-    one of these, so the legend is written out rather than derived from what
-    happens to be staked today. EXPERIMENT has no facility on it yet and is
-    printed anyway — a key that appeared the day a project changed state would
-    make a reader relearn the map.
-  -->
-  <div class="map-legend">
-    <span class="live">LIVE</span>
-    <span class="ship">SHIPPING</span>
-    <span class="exp">EXPERIMENT</span>
-    <span class="arc">ARCHIVED</span>
-  </div>
+    <div class="map-hint" [class.is-followed]="selected() !== null">
+      <span class="arr">◎</span>CLICK ANY STRUCTURE TO INSPECT<span class="arr">◎</span>
+    </div>
 
-  <div class="map-sector">
-    THARSIS · <b>{{ projects().length }} STRUCTURES STAKED</b><br />
-    ATM 0.6kPa · GRAV 0.38g
-  </div>
+    <!--
+      Four keys, and four is the whole vocabulary: a facility's state can only be
+      one of these, so the legend is written out rather than derived from what
+      happens to be staked today. EXPERIMENT has no facility on it yet and is
+      printed anyway — a key that appeared the day a project changed state would
+      make a reader relearn the map.
+    -->
+    <div class="map-legend">
+      <span class="live">LIVE</span>
+      <span class="ship">SHIPPING</span>
+      <span class="exp">EXPERIMENT</span>
+      <span class="arc">ARCHIVED</span>
+    </div>
 
-  <!--
-    One card at a time, and absent rather than hidden when nothing is selected:
-    a card kept in the DOM with `aria-hidden` would leave its link and its
-    close button reachable by keyboard while invisible.
-  -->
-  @if (selectedProject(); as facility) {
-    @if (structureBox(); as structure) {
-      <app-facility-inspector
-        [project]="facility"
-        [structure]="structure"
-        [band]="bandSize()"
-        (closed)="close()"
-      />
+    <div class="map-sector">
+      THARSIS · <b>{{ projects().length }} STRUCTURES STAKED</b><br />
+      ATM 0.6kPa · GRAV 0.38g
+    </div>
+
+    <!--
+      One card at a time, and absent rather than hidden when nothing is selected:
+      a card kept in the DOM with `aria-hidden` would leave its link and its
+      close button reachable by keyboard while invisible.
+    -->
+    @if (selectedProject(); as facility) {
+      @if (structureBox(); as structure) {
+        <app-facility-inspector
+          [project]="facility"
+          [structure]="structure"
+          [band]="bandSize()"
+          (closed)="close()"
+        />
+      }
     }
-  }
-</section>
+  </section>
+}
