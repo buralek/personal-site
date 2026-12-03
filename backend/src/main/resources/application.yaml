@@ -12,6 +12,19 @@ spring:
       # Flyway owns the schema; Hibernate only checks entities against it.
       ddl-auto: validate
     open-in-view: false
+  # Every JSON property is snake_case on the wire (Zalando rule 118), while Java
+  # fields stay camelCase. The strategy renames every DTO field, so renaming a
+  # field is an API change even when it looks internal. Never name a property
+  # with @JsonProperty: an explicit name bypasses this strategy.
+  # Leave default-property-inclusion unset: clients rely on explicit nulls.
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+
+# The OpenAPI spec and Swagger UI are served on the management port only, as
+# the actuator endpoints `openapi` and `swagger-ui`. This also removes them
+# from port 8080, so the public API host serves resources and nothing else.
+springdoc:
+  use-management-port: true
 
 site:
   cors:
@@ -23,7 +36,7 @@ management:
   endpoints:
     web:
       exposure:
-        include: health, prometheus, flyway
+        include: health, prometheus, flyway, openapi, swagger-ui
   endpoint:
     health:
       probes:
