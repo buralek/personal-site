@@ -1,16 +1,16 @@
 # Graph Report - personal-site  (2026-12-03)
 
 ## Corpus Check
-- 200 files · ~117,042 words
+- 205 files · ~117,814 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1238 nodes · 1653 edges · 88 communities (70 shown, 18 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 42 edges (avg confidence: 0.8)
+- 1261 nodes · 1681 edges · 91 communities (73 shown, 18 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 43 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `93656cbe`
+- Built from commit: `5d849bc5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -98,6 +98,8 @@
 - [[_COMMUNITY_Community 85|Community 85]]
 - [[_COMMUNITY_Community 86|Community 86]]
 - [[_COMMUNITY_Community 87|Community 87]]
+- [[_COMMUNITY_Community 88|Community 88]]
+- [[_COMMUNITY_Community 89|Community 89]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `testApiUrl()` - 20 edges
@@ -120,8 +122,8 @@
   .claude/skills/graphify/references/hooks.md → CLAUDE.md
 - `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
   frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
-- `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
-  frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
+- `BuildingPlacement` --references--> `BuildingId`  [EXTRACTED]
+  frontend/src/app/domains/station/features/home/home-buildings.ts → frontend/src/app/domains/station/core/components/building/buildings-catalog.ts
 
 ## Import Cycles
 - None detected.
@@ -140,11 +142,11 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (88 total, 18 thin omitted)
+## Communities (91 total, 18 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.06
-Nodes (33): ChannelPatch, respondWith(), ContactsApiService, Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home (+25 more)
+Nodes (34): ChannelPatch, respondWith(), ContactsApiService, Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home (+26 more)
 
 ### Community 1 - "Angular Build Configuration"
 Cohesion: 0.04
@@ -159,8 +161,8 @@ Cohesion: 0.05
 Nodes (38): dependencies, @angular/cdk, @angular/common, @angular/compiler, @angular/core, @angular/forms, @angular/material, @angular/platform-browser (+30 more)
 
 ### Community 4 - "Angular App Bootstrap"
-Cohesion: 0.05
-Nodes (51): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BuildingId (+43 more)
+Cohesion: 0.06
+Nodes (47): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BuildingId (+39 more)
 
 ### Community 5 - "Angular Components & Services"
 Cohesion: 0.06
@@ -363,8 +365,8 @@ Cohesion: 0.11
 Nodes (17): Daily routine, Keep these files private, Reaching the VPS cluster from the Mac, Step 1: Check the cluster (on the VPS), Step 2: Make sure port 6443 isn't open to the internet (on the VPS), Step 3: Create SSH shortcuts (on the Mac), Step 4: Copy the admin kubeconfig from the VPS (on the Mac), Step 4: Copy the kubeconfig from the VPS (on the Mac) (+9 more)
 
 ### Community 74 - "Community 74"
-Cohesion: 0.13
-Nodes (16): HobbiesApiService, Hobbies, respondWith(), HOBBY_SKIES, HobbySkyArt, HobbySkyId, HobbiesSky, MOCK_HOBBIES (+8 more)
+Cohesion: 0.11
+Nodes (19): HobbiesApiService, Hobbies, respondWith(), HOBBY_SKIES, HobbySkyArt, HobbySkyId, HobbiesSky, HobbiesResponseDto (+11 more)
 
 ### Community 75 - "Community 75"
 Cohesion: 0.10
@@ -375,8 +377,8 @@ Cohesion: 0.07
 Nodes (28): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, Angular Standalone Component with Signals, APP_CONFIG (+20 more)
 
 ### Community 79 - "Community 79"
-Cohesion: 0.20
-Nodes (8): BackendApplication, BackendApplicationTests, Test, Test, CorsConfigTest, DisplayName, String, Test
+Cohesion: 0.18
+Nodes (9): BackendApplication, BackendApplicationTests, String, Test, Test, CorsConfigTest, DisplayName, String (+1 more)
 
 ### Community 80 - "Community 80"
 Cohesion: 0.10
@@ -402,8 +404,16 @@ Nodes (5): Step 1: Install the updates, Step 2: Check whether a reboot is needed
 Cohesion: 0.38
 Nodes (5): SignalRouting, stages(), textOf(), Stage, STAGES
 
+### Community 88 - "Community 88"
+Cohesion: 0.29
+Nodes (6): Contact, List, Contact, List, ContactRepository, ContactService
+
+### Community 89 - "Community 89"
+Cohesion: 0.25
+Nodes (3): String, ContactState, Contact
+
 ## Knowledge Gaps
-- **605 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+600 more)
+- **607 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+602 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **18 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -411,15 +421,15 @@ Nodes (5): SignalRouting, stages(), textOf(), Stage, STAGES
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `ng generate Command` connect `Angular Components & Services` to `Community 80`, `Angular CLI Commands`?**
-  _High betweenness centrality (0.017) - this node is a cross-community bridge._
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **Why does `@Service Decorator` connect `Community 80` to `Angular Components & Services`?**
   _High betweenness centrality (0.013) - this node is a cross-community bridge._
-- **Why does `App` connect `Community 77` to `Community 79`?**
+- **Why does `@Component Decorator` connect `Angular Components & Services` to `Community 62`?**
   _High betweenness centrality (0.012) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _610 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _612 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.06317907444668008 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.061815336463223784 - nodes in this community are weakly interconnected._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
   _Cohesion score 0.04343971631205674 - nodes in this community are weakly interconnected._
 - **Should `Angular Routing & Resolvers` be split into smaller, more focused modules?**

@@ -332,7 +332,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
       "source_location": "L9",
-      "id": "string",
+      "id": "backend_src_main_java_buralek_site_backend_backendapplication_java_string",
       "community": 79,
       "norm_label": "string"
     },
@@ -398,6 +398,204 @@
       "id": "config_corsproperties",
       "community": 76,
       "norm_label": "corsproperties.java"
+    },
+    {
+      "label": "Contact.java",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L1",
+      "id": "model_contact",
+      "community": 89,
+      "norm_label": "contact.java"
+    },
+    {
+      "label": "Contact",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L16",
+      "id": "model_contact_contact",
+      "community": 89,
+      "norm_label": "contact"
+    },
+    {
+      "label": ".id()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L20",
+      "id": "model_contact_contact_id",
+      "community": 89,
+      "norm_label": ".id()"
+    },
+    {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L20",
+      "id": "backend_src_main_java_buralek_site_backend_contacts_domain_model_contact_java_string",
+      "community": 89,
+      "norm_label": "string"
+    },
+    {
+      "label": ".channel()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L23",
+      "id": "model_contact_contact_channel",
+      "community": 89,
+      "norm_label": ".channel()"
+    },
+    {
+      "label": ".label()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L26",
+      "id": "model_contact_contact_label",
+      "community": 89,
+      "norm_label": ".label()"
+    },
+    {
+      "label": ".href()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L29",
+      "id": "model_contact_contact_href",
+      "community": 89,
+      "norm_label": ".href()"
+    },
+    {
+      "label": ".hint()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L32",
+      "id": "model_contact_contact_hint",
+      "community": 89,
+      "norm_label": ".hint()"
+    },
+    {
+      "label": ".state()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L34",
+      "id": "model_contact_contact_state",
+      "community": 89,
+      "norm_label": ".state()"
+    },
+    {
+      "label": "ContactState",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L34",
+      "id": "contactstate",
+      "community": 89,
+      "norm_label": "contactstate"
+    },
+    {
+      "label": ".highPriority()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L37",
+      "id": "model_contact_contact_highpriority",
+      "community": 89,
+      "norm_label": ".highpriority()"
+    },
+    {
+      "label": "ContactState.java",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/ContactState.java",
+      "source_location": "L1",
+      "id": "model_contactstate",
+      "community": 90,
+      "norm_label": "contactstate.java"
+    },
+    {
+      "label": "ContactRepository.java",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L1",
+      "id": "port_contactrepository",
+      "community": 88,
+      "norm_label": "contactrepository.java"
+    },
+    {
+      "label": "ContactRepository",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L10",
+      "id": "port_contactrepository_contactrepository",
+      "community": 88,
+      "norm_label": "contactrepository"
+    },
+    {
+      "label": ".findAll()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L17",
+      "id": "port_contactrepository_contactrepository_findall",
+      "community": 88,
+      "norm_label": ".findall()"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L17",
+      "id": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_list",
+      "community": 88,
+      "norm_label": "list"
+    },
+    {
+      "label": "Contact",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L17",
+      "id": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_contact",
+      "community": 88,
+      "norm_label": "contact"
+    },
+    {
+      "label": "ContactService.java",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L1",
+      "id": "service_contactservice",
+      "community": 88,
+      "norm_label": "contactservice.java"
+    },
+    {
+      "label": "ContactService",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L18",
+      "id": "service_contactservice_contactservice",
+      "community": 88,
+      "norm_label": "contactservice"
+    },
+    {
+      "label": ".getContacts()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L25",
+      "id": "service_contactservice_contactservice_getcontacts",
+      "community": 88,
+      "norm_label": ".getcontacts()"
+    },
+    {
+      "label": "List",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L25",
+      "id": "backend_src_main_java_buralek_site_backend_contacts_domain_service_contactservice_java_list",
+      "community": 88,
+      "norm_label": "list"
+    },
+    {
+      "label": "Contact",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L25",
+      "id": "backend_src_main_java_buralek_site_backend_contacts_domain_service_contactservice_java_contact",
+      "community": 88,
+      "norm_label": "contact"
     },
     {
       "label": "BackendApplicationTests.java",
@@ -2007,7 +2205,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L1",
       "id": "page_head_page_head_spec",
-      "community": 4,
+      "community": 74,
       "norm_label": "page-head.spec.ts"
     },
     {
@@ -2016,7 +2214,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L6",
       "id": "page_head_page_head_spec_hostwithoutemphasis",
-      "community": 4,
+      "community": 74,
       "norm_label": "hostwithoutemphasis"
     },
     {
@@ -2025,7 +2223,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L78",
       "id": "page_head_page_head_spec_hostwithemphasis",
-      "community": 4,
+      "community": 74,
       "norm_label": "hostwithemphasis"
     },
     {
@@ -2034,7 +2232,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.spec.ts",
       "source_location": "L102",
       "id": "page_head_page_head_spec_hostwithstats",
-      "community": 4,
+      "community": 74,
       "norm_label": "hostwithstats"
     },
     {
@@ -2043,7 +2241,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L1",
       "id": "page_head_page_head",
-      "community": 4,
+      "community": 74,
       "norm_label": "page-head.ts"
     },
     {
@@ -2061,7 +2259,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L41",
       "id": "page_head_page_head_pagehead",
-      "community": 4,
+      "community": 74,
       "norm_label": "pagehead"
     },
     {
@@ -2385,7 +2583,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.interceptor.ts",
       "source_location": "L1",
       "id": "mock_mock_hobbies_interceptor",
-      "community": 74,
+      "community": 77,
       "norm_label": "mock-hobbies.interceptor.ts"
     },
     {
@@ -2403,7 +2601,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.ts",
       "source_location": "L1",
       "id": "mock_mock_hobbies",
-      "community": 74,
+      "community": 77,
       "norm_label": "mock-hobbies.ts"
     },
     {
@@ -2412,7 +2610,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/hobbies/mock/mock-hobbies.ts",
       "source_location": "L12",
       "id": "mock_mock_hobbies_mock_hobbies",
-      "community": 74,
+      "community": 77,
       "norm_label": "mock_hobbies"
     },
     {
@@ -2484,7 +2682,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
       "source_location": "L1",
       "id": "mock_mock_projects_interceptor",
-      "community": 77,
+      "community": 4,
       "norm_label": "mock-projects.interceptor.ts"
     },
     {
@@ -2502,7 +2700,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
       "source_location": "L1",
       "id": "mock_mock_projects",
-      "community": 77,
+      "community": 4,
       "norm_label": "mock-projects.ts"
     },
     {
@@ -2511,7 +2709,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
       "source_location": "L22",
       "id": "mock_mock_projects_mock_projects",
-      "community": 77,
+      "community": 4,
       "norm_label": "mock_projects"
     },
     {
@@ -3969,7 +4167,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L51",
       "id": "under_reconstruction_under_reconstruction_spec_respondwith",
-      "community": 4,
+      "community": 0,
       "norm_label": "respondwith()"
     },
     {
@@ -5306,7 +5504,7 @@
       "label": "Dependency Injection & Components",
       "file_type": "document",
       "source_file": "backend/.claude/rules/java-springboot.md",
-      "source_location": "L18",
+      "source_location": "L19",
       "id": "rules_java_springboot_dependency_injection_components",
       "community": 13,
       "norm_label": "dependency injection & components"
@@ -5315,7 +5513,7 @@
       "label": "Configuration",
       "file_type": "document",
       "source_file": "backend/.claude/rules/java-springboot.md",
-      "source_location": "L22",
+      "source_location": "L23",
       "id": "rules_java_springboot_configuration",
       "community": 13,
       "norm_label": "configuration"
@@ -5324,7 +5522,7 @@
       "label": "Application Layer",
       "file_type": "document",
       "source_file": "backend/.claude/rules/java-springboot.md",
-      "source_location": "L27",
+      "source_location": "L28",
       "id": "rules_java_springboot_application_layer",
       "community": 13,
       "norm_label": "application layer"
@@ -5333,7 +5531,7 @@
       "label": "Domain Layer",
       "file_type": "document",
       "source_file": "backend/.claude/rules/java-springboot.md",
-      "source_location": "L37",
+      "source_location": "L40",
       "id": "rules_java_springboot_domain_layer",
       "community": 13,
       "norm_label": "domain layer"
@@ -5342,7 +5540,7 @@
       "label": "Infrastructure Layer",
       "file_type": "document",
       "source_file": "backend/.claude/rules/java-springboot.md",
-      "source_location": "L43",
+      "source_location": "L46",
       "id": "rules_java_springboot_infrastructure_layer",
       "community": 13,
       "norm_label": "infrastructure layer"
@@ -5351,7 +5549,7 @@
       "label": "Security",
       "file_type": "document",
       "source_file": "backend/.claude/rules/java-springboot.md",
-      "source_location": "L57",
+      "source_location": "L60",
       "id": "rules_java_springboot_security",
       "community": 13,
       "norm_label": "security"
@@ -5360,7 +5558,7 @@
       "label": "Logging",
       "file_type": "document",
       "source_file": "backend/.claude/rules/java-springboot.md",
-      "source_location": "L62",
+      "source_location": "L65",
       "id": "rules_java_springboot_logging",
       "community": 13,
       "norm_label": "logging"
@@ -5369,7 +5567,7 @@
       "label": "Testing",
       "file_type": "document",
       "source_file": "backend/.claude/rules/java-springboot.md",
-      "source_location": "L67",
+      "source_location": "L70",
       "id": "rules_java_springboot_testing",
       "community": 13,
       "norm_label": "testing"
@@ -9839,6 +10037,15 @@
       "norm_label": "rebuilding the vps"
     },
     {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
+      "source_location": "L9",
+      "community": 79,
+      "norm_label": "string",
+      "id": "string"
+    },
+    {
       "label": "text()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.spec.ts",
@@ -12094,30 +12301,19 @@
       "source_location": "L9",
       "weight": 1.0,
       "context": "parameter_type",
+      "source": "backend_backendapplication_backendapplication_main",
+      "target": "backend_src_main_java_buralek_site_backend_backendapplication_java_string",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/BackendApplication.java",
+      "source_location": "L9",
+      "weight": 1.0,
+      "context": "parameter_type",
       "confidence_score": 1.0,
       "source": "backend_backendapplication_backendapplication_main",
-      "target": "string"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
-      "source_location": "L44",
-      "weight": 1.0,
-      "source": "config_corsconfigtest_corsconfigtest_corsfilter1",
-      "target": "string"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
-      "source_location": "L64",
-      "weight": 1.0,
-      "source": "config_corsconfigtest_corsconfigtest_corsfilter3",
       "target": "string"
     },
     {
@@ -12127,9 +12323,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/application/config/CorsConfig.java",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfig",
-      "target": "backend_src_main_java_buralek_site_backend_common_application_config_corsconfig_java_bean",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_common_application_config_corsconfig_java_bean"
     },
     {
       "relation": "contains",
@@ -12180,9 +12376,9 @@
       "source_location": "L38",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfig_corsconfig_corsfilter",
-      "target": "backend_src_main_java_buralek_site_backend_common_application_config_corsconfig_java_bean",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_common_application_config_corsconfig_java_bean"
     },
     {
       "relation": "references",
@@ -12205,6 +12401,291 @@
       "confidence_score": 1.0,
       "source": "config_corsconfig_corsconfig_corsfilter",
       "target": "filterregistrationbean"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "model_contact",
+      "target": "model_contact_contact"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "model_contact_contact",
+      "target": "model_contact_contact_channel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "model_contact_contact",
+      "target": "model_contact_contact_highpriority",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "model_contact_contact",
+      "target": "model_contact_contact_hint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "model_contact_contact",
+      "target": "model_contact_contact_href",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "model_contact_contact",
+      "target": "model_contact_contact_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "model_contact_contact",
+      "target": "model_contact_contact_label",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "model_contact_contact",
+      "target": "model_contact_contact_state",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L20",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "model_contact_contact_id",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_model_contact_java_string",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L23",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "model_contact_contact_channel",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_model_contact_java_string",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L32",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "model_contact_contact_hint",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_model_contact_java_string",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L29",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "model_contact_contact_href",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_model_contact_java_string",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L26",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "model_contact_contact_label",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_model_contact_java_string",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/model/Contact.java",
+      "source_location": "L34",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "model_contact_contact_state",
+      "target": "contactstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "port_contactrepository",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_contact"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "port_contactrepository",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_list"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "port_contactrepository",
+      "target": "port_contactrepository_contactrepository"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "port_contactrepository_contactrepository",
+      "target": "port_contactrepository_contactrepository_findall"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "port_contactrepository_contactrepository_findall",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_contact"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "port_contactrepository_contactrepository_findall",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_list"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "service_contactservice_contactservice_getcontacts",
+      "target": "port_contactrepository_contactrepository_findall"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "service_contactservice",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_service_contactservice_java_contact"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "service_contactservice",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_service_contactservice_java_list"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "service_contactservice",
+      "target": "service_contactservice_contactservice"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "service_contactservice_contactservice",
+      "target": "service_contactservice_contactservice_getcontacts"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "generic_arg",
+      "confidence_score": 1.0,
+      "source": "service_contactservice_contactservice_getcontacts",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_service_contactservice_java_contact"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
+      "source_location": "L25",
+      "weight": 1.0,
+      "context": "return_type",
+      "confidence_score": 1.0,
+      "source": "service_contactservice_contactservice_getcontacts",
+      "target": "backend_src_main_java_buralek_site_backend_contacts_domain_service_contactservice_java_list"
     },
     {
       "relation": "contains",
@@ -12363,9 +12844,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/application/config/CorsConfigTest.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest",
-      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "contains",
@@ -12445,9 +12926,9 @@
       "source_location": "L37",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsfilter1",
-      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -12461,15 +12942,26 @@
       "target": "displayname"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter1",
+      "target": "string"
+    },
+    {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/test/java/buralek/site/backend/common/application/config/CorsConfigTest.java",
       "source_location": "L48",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsfilter2",
-      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -12478,9 +12970,9 @@
       "source_location": "L58",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsfilter3",
-      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -12489,9 +12981,9 @@
       "source_location": "L67",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsproperties1",
-      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -12500,9 +12992,9 @@
       "source_location": "L80",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsproperties2",
-      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_application_config_corsconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -12547,6 +13039,17 @@
       "confidence_score": 1.0,
       "source": "config_corsconfigtest_corsconfigtest_corsproperties2",
       "target": "displayname"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/src/test/java/buralek/site/backend/application/config/CorsConfigTest.java",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "config_corsconfigtest_corsconfigtest_corsfilter3",
+      "target": "string"
     },
     {
       "relation": "contains",
@@ -29168,5 +29671,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "93656cbea2410bffd91f5187b1d7b34ab6fe6351"
+  "built_at_commit": "5d849bc522eb50afacda80d49b8bce54559568f5"
 }
