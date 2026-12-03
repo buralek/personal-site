@@ -11,7 +11,7 @@ Your goal is to help me write high-quality Spring Boot applications by following
 - **Starters:** Use Spring Boot starters (e.g., `spring-boot-starter-web`, `spring-boot-starter-data-jpa`, `spring-boot-starter-oauth2-resource-server`, `spring-boot-starter-security`, `springdoc-openapi-starter-webmvc-ui`).
 - **Records with Immutables builders for value types:** Every DTO (request and response) and every domain model is a Java `record` annotated `@Value.Builder`, from `org.immutables:value` (annotation processor, `provided` scope). Create instances with the generated builder: `new <Name>Builder()…build()`. The builder rejects a missing attribute; a direct constructor call does not, so production code always builds through the builder. Never use `@Value.Immutable`, and never use Lombok on a DTO or a domain model.
 - **Records own their invariants:** a record neither copies collections nor rejects `null`. A record with a collection component copies it with `List.copyOf` in a compact constructor.
-- **Lombok for beans and entities only:** `@RequiredArgsConstructor` and `@Slf4j` on Spring beans — services, controllers, adapters, mappers, configs. `@NoArgsConstructor(access = AccessLevel.PROTECTED)` and `@Getter` on JPA entities. Nothing else uses Lombok.
+- **Lombok for beans and entities only:** `@RequiredArgsConstructor` and `@Slf4j` on Spring beans — services, controllers, adapters, mappers, configs. `@NoArgsConstructor(access = AccessLevel.PROTECTED)`, `@Getter`, `@Builder` and `@AllArgsConstructor(access = AccessLevel.PRIVATE)` on JPA entities. Nothing else uses Lombok.
 - **Package Structure:** Hexagonal (Ports & Adapters) with three top-level packages per feature:
     - `domain/` — pure business logic: `model/`, `service/`, `port/` (interfaces), `exception/`
     - `application/` — use-cases: `controller/`, `service/`, `dto/`, `mapper/`, `config/`, `handler/`
@@ -47,7 +47,8 @@ Your goal is to help me write high-quality Spring Boot applications by following
 - **Adapters:** Implement domain port interfaces with `@Component`. Inject Spring Data JPA repositories and the `EntityMapper`.
 - **JPA Entities:**
     - Annotate with `@Entity`.
-    - Use `@NoArgsConstructor(access = AccessLevel.PROTECTED)` and `@Getter`.
+    - Use `@NoArgsConstructor(access = AccessLevel.PROTECTED)` and `@Getter`. Hibernate uses the no-arg constructor.
+    - Use `@Builder` with `@AllArgsConstructor(access = AccessLevel.PRIVATE)`. Code that needs a filled entity, such as a mapper test, builds it with named arguments. The private constructor exists only for the builder.
     - Add `@Table(indexes = {...})` for columns used in queries/pagination.
     - Use `@ManyToOne(fetch = FetchType.LAZY)` for associations.
     - Expose no setters; use package-private or constructor-based mutation only.
