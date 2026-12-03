@@ -10,29 +10,24 @@ import org.immutables.value.Value;
  *
  * <p>No sort order lives here. A list of contacts carries its order itself.
  *
- * <p>Build instances with {@code ImmutableContact.builder()}. The builder
- * rejects a missing attribute, so a half-built contact cannot exist.
+ * <p>Build instances with {@code new ContactBuilder()}. The builder rejects a
+ * missing attribute; the record constructor does not.
+ *
+ * @param id           stable key, such as {@code github}
+ * @param channel      short channel name, such as {@code GITHUB}
+ * @param label        the address as a reader should see it
+ * @param href         where the channel points, protocol included; empty when it has no address
+ * @param hint         one line on what to expect from this channel
+ * @param state        whether the channel is answering
+ * @param highPriority whether the Home card shows this channel
  */
-@Value.Immutable
-public abstract class Contact {
-
-    /** Stable key, such as {@code github}. */
-    public abstract String id();
-
-    /** Short channel name, such as {@code GITHUB}. */
-    public abstract String channel();
-
-    /** The address as a reader should see it. */
-    public abstract String label();
-
-    /** Where the channel points, protocol included. Empty when it has no address. */
-    public abstract String href();
-
-    /** One line on what to expect from this channel. */
-    public abstract String hint();
-
-    public abstract ContactState state();
-
-    /** Whether the Home card shows this channel. */
-    public abstract boolean highPriority();
+@Value.Builder
+public record Contact(
+        String id,
+        String channel,
+        String label,
+        String href,
+        String hint,
+        ContactState state,
+        boolean highPriority) {
 }

@@ -1,7 +1,7 @@
 # Graph Report - personal-site  (2026-12-03)
 
 ## Corpus Check
-- 205 files · ~117,814 words
+- 205 files · ~117,883 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5d849bc5`
+- Built from commit: `8809f483`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -423,8 +423,8 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `ng generate Command` connect `Angular Components & Services` to `Community 80`, `Angular CLI Commands`?**
   _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **Why does `@Service Decorator` connect `Community 80` to `Angular Components & Services`?**
-  _High betweenness centrality (0.013) - this node is a cross-community bridge._
-- **Why does `@Component Decorator` connect `Angular Components & Services` to `Community 62`?**
+  _High betweenness centrality (0.014) - this node is a cross-community bridge._
+- **Why does `inject() Function (DI)` connect `Community 80` to `Angular Routing & Resolvers`?**
   _High betweenness centrality (0.012) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
   _612 weakly-connected nodes found - possible documentation gaps or missing edges._
