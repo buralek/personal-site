@@ -1,4 +1,4 @@
-package buralek.site.backend.application.config;
+package buralek.site.backend.common.application.config;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

@@ -28,6 +28,9 @@
     </scm>
     <properties>
         <java.version>26</java.version>
+        <!-- Not managed by the Spring Boot BOM. 3.2.0 is the release built
+             against Spring Boot 4.1.2; move both together. -->
+        <springdoc.version>3.2.0</springdoc.version>
     </properties>
     <dependencies>
         <dependency>
@@ -45,6 +48,11 @@
         <dependency>
             <groupId>io.micrometer</groupId>
             <artifactId>micrometer-registry-prometheus</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+            <version>${springdoc.version}</version>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>

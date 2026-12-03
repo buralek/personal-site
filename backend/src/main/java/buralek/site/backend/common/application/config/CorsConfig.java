@@ -1,4 +1,4 @@
-package buralek.site.backend.application.config;
+package buralek.site.backend.common.application.config;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
