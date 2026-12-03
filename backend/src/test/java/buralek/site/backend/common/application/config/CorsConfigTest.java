@@ -17,7 +17,9 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.header;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-@WebMvcTest
+// No controllers and no advice: the filter is under test, not any route. Loading
+// the app's controllers would also demand their services as beans.
+@WebMvcTest(useDefaultFilters = false)
 @Import(CorsConfig.class)
 @TestPropertySource(properties = "site.cors.allowed-origins=" + CorsConfigTest.ALLOWED_ORIGIN)
 class CorsConfigTest {
@@ -58,7 +60,7 @@ class CorsConfigTest {
     @Test
     @DisplayName("WHEN a request from the allowed origin hits no handler, THEN 404 still carries the allow-origin header")
     void corsFilter3() throws Exception {
-        mockMvc.perform(get("/contacts")
+        mockMvc.perform(get("/unmapped")
                         .header("Origin", ALLOWED_ORIGIN))
                 .andExpect(status().isNotFound())
                 .andExpect(header().string("Access-Control-Allow-Origin", ALLOWED_ORIGIN));
