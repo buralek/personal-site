@@ -1,16 +1,20 @@
--- The station's contact channels, served by GET /contacts.
+-- The station's contact channels. GET /contacts reads them, and the owner
+-- writes them through PUT and DELETE on /contacts/{contact-id}.
 --
 -- Columns are named after the JSON properties they become: the snake_case
 -- naming strategy and Hibernate's physical naming meet here, so no entity
 -- field needs a @Column name.
 --
--- The seed is content, not test data. Changing it means a new migration;
--- this file never changes once applied.
+-- The seed is only the initial content. After it, the owner changes contacts
+-- through the API, never through a new migration. Once merged to main, this
+-- file never changes: a schema change is a new migration.
 create table contacts (
     -- Stable key the FE tracks rows by ("github", "linkedin").
     id            text    primary key,
     -- The FE draws channels in payload order. A table has none of its own.
-    sort_order    integer not null unique,
+    -- Not unique: moving one contact is one write, and two rows may share a
+    -- value.
+    sort_order    integer not null,
     channel       text    not null,
     label         text    not null,
     -- Empty, never null, for a channel with no address: the FE contract types
