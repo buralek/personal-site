@@ -82,13 +82,23 @@ origin cannot answer a single path with both `index.html` and JSON.
 | `https://api.buralek.com`  | every resource, at root   |
 
 ```
-GET /control-panels            { "availability": { … }, … }   singleton
-GET /contacts                  { "contacts": [ … ] }
-GET /hobbies                   { "hobbies":  [ … ] }
-GET /projects                  { "projects": [ … ] }   station-owned summaries
-GET /projects/{project-id}     one project
-GET /projects/{project-id}/…   that project's own resources
+GET    /control-panels            { "availability": { … }, … }   singleton
+GET    /contacts                  { "contacts": [ … ] }
+GET    /contacts/{contact-id}     one contact
+PUT    /contacts/{contact-id}     create or replace one contact   owner token
+DELETE /contacts/{contact-id}     delete one contact              owner token
+GET    /hobbies                   { "hobbies":  [ … ] }
+GET    /projects                  { "projects": [ … ] }   station-owned summaries
+GET    /projects/{project-id}     one project
+GET    /projects/{project-id}/…   that project's own resources
 ```
+
+Reads are public. Every write needs the owner's bearer token, so the FE never
+writes: a token in browser code would be public, and CORS refuses the
+`Authorization` header anyway. A contact's id is chosen by the owner, so `PUT`
+creates as well as replaces, per
+[148](https://opensource.zalando.com/restful-api-guidelines/#148): `201` with
+`Location` for a new id, `200` for a replacement.
 
 `/projects` and `/projects/{project-id}` are the station's: the index lists
 every project, so no single project's backend could serve it. Everything
@@ -109,7 +119,7 @@ follow". If a guideline turns out to be wrong for this project, the deviation
 gets written **here**, with its reason, in the same change that takes it —
 never left implicit in code.
 
-Three deviations stand.
+Six deviations stand.
 
 **No one-element collections.**
 [134](https://opensource.zalando.com/restful-api-guidelines/#134)'s second
@@ -157,3 +167,34 @@ API's host for its function (`shipment-orders.zalandoapis.com`).
 `api.buralek.com` fronts every service here, so no functional name would be
 true of it — there is one deployment, and splitting the hostname would mean
 splitting that first.
+
+**Code first, not API first.**
+[100](https://opensource.zalando.com/restful-api-guidelines/#100) requires an
+API to be defined in OpenAPI before its implementation is written. Here the
+backend's springdoc annotations (`@Tag`, `@Operation`, `@Schema`) generate the
+spec, so the code is the contract's source of truth. The contracts this API
+serves were first written as the FE's `model/*.ts` types, before any spec
+existed, so no spec-first step ever took place.
+
+The cost: no review of a contract happens before code exists. The guard
+against that is this rule: a URL is agreed once and spelled twice, and the FE
+model mirrors the payload field for field.
+
+**No committed spec file.**
+[101](https://opensource.zalando.com/restful-api-guidelines/#101) asks for one
+self-contained OpenAPI YAML file under version control. A spec generated from
+the code meets neither condition, and none is exported. A committed YAML would
+be a second copy of the contract, written by a build step and drifting the
+moment someone forgets to run it.
+
+The cost: the contract has no reviewable diff of its own. A change to it shows
+up as a change to a controller or a DTO.
+
+**The spec is not published.**
+[192](https://opensource.zalando.com/restful-api-guidelines/#192) requires the
+spec of any API used outside its own component to be published. Here the spec
+and Swagger UI are served on the management port only, at
+`/actuator/openapi` and `/actuator/swagger-ui`, and that port is never routed
+publicly. The API host serves resources and nothing else. The API has no
+consumers beyond this repo's own FE and its owner, and both read the spec
+from the code or through a port-forward.
