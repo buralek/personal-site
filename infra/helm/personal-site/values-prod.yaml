@@ -1,6 +1,6 @@
 # The k3s cluster on the Hostinger VPS, deployed by .github/workflows/deploy.yml.
 # This file layers over values.yaml. The deploy workflow builds the passwords
-# file from five PROD_* repository secrets. The deploy workflow passes that file
+# file from six PROD_* repository secrets. The deploy workflow passes that file
 # to Helm as a second -f. It sets the image tags to the commit SHA with --set.
 
 origins:

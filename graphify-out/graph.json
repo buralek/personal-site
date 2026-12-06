@@ -4491,7 +4491,7 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L17",
       "id": "testing_provide_test_app_config_testapiurl",
-      "community": 0,
+      "community": 86,
       "norm_label": "testapiurl()"
     },
     {
@@ -4797,7 +4797,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.spec.ts",
       "source_location": "L1",
       "id": "status_strip_status_strip_spec",
-      "community": 76,
+      "community": 5,
       "norm_label": "status-strip.spec.ts"
     },
     {
@@ -4806,7 +4806,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L1",
       "id": "status_strip_status_strip",
-      "community": 76,
+      "community": 5,
       "norm_label": "status-strip.ts"
     },
     {
@@ -4815,7 +4815,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L10",
       "id": "status_strip_status_strip_stripreading",
-      "community": 76,
+      "community": 5,
       "norm_label": "stripreading"
     },
     {
@@ -4824,7 +4824,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L31",
       "id": "status_strip_status_strip_station_readings",
-      "community": 76,
+      "community": 5,
       "norm_label": "station_readings"
     },
     {
@@ -4833,7 +4833,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L50",
       "id": "status_strip_status_strip_statusstrip",
-      "community": 76,
+      "community": 5,
       "norm_label": "statusstrip"
     },
     {
@@ -5436,7 +5436,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
       "source_location": "L77",
       "id": "channel_patch_channel_patch_spec_respondwith",
-      "community": 0,
+      "community": 86,
       "norm_label": "respondwith()"
     },
     {
@@ -5472,7 +5472,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.spec.ts",
       "source_location": "L1",
       "id": "contacts_contacts_spec",
-      "community": 86,
+      "community": 5,
       "norm_label": "contacts.spec.ts"
     },
     {
@@ -5481,7 +5481,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
       "source_location": "L1",
       "id": "contacts_contacts",
-      "community": 76,
+      "community": 5,
       "norm_label": "contacts.ts"
     },
     {
@@ -5490,7 +5490,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
       "source_location": "L25",
       "id": "contacts_contacts_contacts",
-      "community": 76,
+      "community": 5,
       "norm_label": "contacts"
     },
     {
@@ -5877,7 +5877,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
       "source_location": "L89",
       "id": "nearby_stations_nearby_stations_spec_respondwith",
-      "community": 0,
+      "community": 86,
       "norm_label": "respondwith()"
     },
     {
@@ -5904,7 +5904,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L26",
       "id": "nearby_stations_nearby_stations_nearbystations",
-      "community": 86,
+      "community": 76,
       "norm_label": "nearbystations"
     },
     {
@@ -6696,7 +6696,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L51",
       "id": "under_reconstruction_under_reconstruction_spec_respondwith",
-      "community": 0,
+      "community": 104,
       "norm_label": "respondwith()"
     },
     {
@@ -12074,7 +12074,7 @@
       "label": "Backend tests and Docker",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L142",
+      "source_location": "L146",
       "id": "infra_readme_backend_tests_and_docker",
       "community": 84,
       "norm_label": "backend tests and docker"
@@ -12083,7 +12083,7 @@
       "label": "IntelliJ's Docker connection",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L160",
+      "source_location": "L164",
       "id": "infra_readme_intellij_s_docker_connection",
       "community": 84,
       "norm_label": "intellij's docker connection"
@@ -12092,7 +12092,7 @@
       "label": "Teardown",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L167",
+      "source_location": "L171",
       "id": "infra_readme_teardown",
       "community": 84,
       "norm_label": "teardown"
@@ -12101,7 +12101,7 @@
       "label": "Troubleshooting",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L181",
+      "source_location": "L185",
       "id": "infra_readme_troubleshooting",
       "community": 84,
       "norm_label": "troubleshooting"
@@ -15565,9 +15565,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest",
-      "target": "httpheaders",
-      "confidence_score": 1.0
+      "target": "httpheaders"
     },
     {
       "relation": "imports",
@@ -15587,9 +15587,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest",
-      "target": "httpheaders",
-      "confidence_score": 1.0
+      "target": "httpheaders"
     },
     {
       "relation": "references",
@@ -16343,9 +16343,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest",
-      "target": "admintokenproperties",
-      "confidence_score": 1.0
+      "target": "admintokenproperties"
     },
     {
       "relation": "references",
@@ -17428,9 +17428,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest",
-      "target": "savedcontactresult",
-      "confidence_score": 1.0
+      "target": "savedcontactresult"
     },
     {
       "relation": "contains",
@@ -17480,9 +17480,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandlerTest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest",
-      "target": "resourcenotfoundexception",
-      "confidence_score": 1.0
+      "target": "resourcenotfoundexception"
     },
     {
       "relation": "inherits",
@@ -17490,9 +17490,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandlerTest.java",
       "source_location": "L109",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_testresourcenotfoundexception",
-      "target": "resourcenotfoundexception",
-      "confidence_score": 1.0
+      "target": "resourcenotfoundexception"
     },
     {
       "relation": "references",
@@ -17917,9 +17917,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest",
-      "target": "savedcontact",
-      "confidence_score": 1.0
+      "target": "savedcontact"
     },
     {
       "relation": "contains",
@@ -19172,9 +19172,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandlerTest.java",
       "source_location": "L109",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest",
-      "target": "handler_apiexceptionhandlertest_testresourcenotfoundexception",
-      "confidence_score": 1.0
+      "target": "handler_apiexceptionhandlertest_testresourcenotfoundexception"
     },
     {
       "relation": "imports",
@@ -19183,9 +19183,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandlerTest.java",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest",
-      "target": "postmapping",
-      "confidence_score": 1.0
+      "target": "postmapping"
     },
     {
       "relation": "method",
@@ -19193,9 +19193,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandlerTest.java",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_apiexceptionhandlertest",
-      "target": "handler_apiexceptionhandlertest_apiexceptionhandlertest_handlemethodargumentnotvalid1",
-      "confidence_score": 1.0
+      "target": "handler_apiexceptionhandlertest_apiexceptionhandlertest_handlemethodargumentnotvalid1"
     },
     {
       "relation": "method",
@@ -19203,9 +19203,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandlerTest.java",
       "source_location": "L62",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_apiexceptionhandlertest",
-      "target": "handler_apiexceptionhandlertest_apiexceptionhandlertest_handlenotfound1",
-      "confidence_score": 1.0
+      "target": "handler_apiexceptionhandlertest_apiexceptionhandlertest_handlenotfound1"
     },
     {
       "relation": "method",
@@ -19266,9 +19266,9 @@
       "source_location": "L75",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_apiexceptionhandlertest_handlemethodargumentnotvalid1",
-      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_test"
     },
     {
       "relation": "references",
@@ -19277,9 +19277,9 @@
       "source_location": "L62",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_apiexceptionhandlertest_handlenotfound1",
-      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_test"
     },
     {
       "relation": "references",
@@ -19310,9 +19310,9 @@
       "source_location": "L75",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_apiexceptionhandlertest_handlemethodargumentnotvalid1",
-      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_displayname"
     },
     {
       "relation": "references",
@@ -19321,9 +19321,9 @@
       "source_location": "L62",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_apiexceptionhandlertest_handlenotfound1",
-      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_displayname"
     },
     {
       "relation": "references",
@@ -19363,9 +19363,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandlerTest.java",
       "source_location": "L95",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_failingcontroller",
-      "target": "handler_apiexceptionhandlertest_failingcontroller_missing",
-      "confidence_score": 1.0
+      "target": "handler_apiexceptionhandlertest_failingcontroller_missing"
     },
     {
       "relation": "method",
@@ -19373,9 +19373,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandlerTest.java",
       "source_location": "L100",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_failingcontroller",
-      "target": "handler_apiexceptionhandlertest_failingcontroller_validated",
-      "confidence_score": 1.0
+      "target": "handler_apiexceptionhandlertest_failingcontroller_validated"
     },
     {
       "relation": "references",
@@ -19406,9 +19406,9 @@
       "source_location": "L95",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_failingcontroller_missing",
-      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_string"
     },
     {
       "relation": "references",
@@ -19417,9 +19417,9 @@
       "source_location": "L100",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_failingcontroller_validated",
-      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_string"
     },
     {
       "relation": "references",
@@ -19428,9 +19428,9 @@
       "source_location": "L111",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_testresourcenotfoundexception_testresourcenotfoundexception",
-      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_string"
     },
     {
       "relation": "references",
@@ -19439,9 +19439,9 @@
       "source_location": "L95",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_failingcontroller_missing",
-      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_getmapping",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_error_application_handler_apiexceptionhandlertest_java_getmapping"
     },
     {
       "relation": "references",
@@ -19450,9 +19450,9 @@
       "source_location": "L100",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_failingcontroller_validated",
-      "target": "postmapping",
-      "confidence_score": 1.0
+      "target": "postmapping"
     },
     {
       "relation": "references",
@@ -19461,9 +19461,9 @@
       "source_location": "L100",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_failingcontroller_validated",
-      "target": "validatedrequest",
-      "confidence_score": 1.0
+      "target": "validatedrequest"
     },
     {
       "relation": "method",
@@ -19471,9 +19471,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandlerTest.java",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "handler_apiexceptionhandlertest_testresourcenotfoundexception",
-      "target": "handler_apiexceptionhandlertest_testresourcenotfoundexception_testresourcenotfoundexception",
-      "confidence_score": 1.0
+      "target": "handler_apiexceptionhandlertest_testresourcenotfoundexception_testresourcenotfoundexception"
     },
     {
       "relation": "imports",
@@ -19482,9 +19482,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest",
-      "target": "aftereach",
-      "confidence_score": 1.0
+      "target": "aftereach"
     },
     {
       "relation": "imports",
@@ -19493,9 +19493,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname"
     },
     {
       "relation": "imports",
@@ -19504,9 +19504,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test"
     },
     {
       "relation": "contains",
@@ -19514,9 +19514,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest",
-      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest",
-      "confidence_score": 1.0
+      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest"
     },
     {
       "relation": "method",
@@ -19524,9 +19524,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest",
-      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_clearsecuritycontext",
-      "confidence_score": 1.0
+      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_clearsecuritycontext"
     },
     {
       "relation": "method",
@@ -19534,9 +19534,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest",
-      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal1",
-      "confidence_score": 1.0
+      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal1"
     },
     {
       "relation": "method",
@@ -19544,9 +19544,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L53",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest",
-      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal2",
-      "confidence_score": 1.0
+      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal2"
     },
     {
       "relation": "method",
@@ -19554,9 +19554,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L64",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest",
-      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal3",
-      "confidence_score": 1.0
+      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal3"
     },
     {
       "relation": "method",
@@ -19564,9 +19564,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L74",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest",
-      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal4",
-      "confidence_score": 1.0
+      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal4"
     },
     {
       "relation": "method",
@@ -19574,9 +19574,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L83",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest",
-      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal5",
-      "confidence_score": 1.0
+      "target": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal5"
     },
     {
       "relation": "references",
@@ -19585,9 +19585,9 @@
       "source_location": "L31",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_clearsecuritycontext",
-      "target": "aftereach",
-      "confidence_score": 1.0
+      "target": "aftereach"
     },
     {
       "relation": "references",
@@ -19596,9 +19596,9 @@
       "source_location": "L36",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal1",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname"
     },
     {
       "relation": "references",
@@ -19607,9 +19607,9 @@
       "source_location": "L36",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal1",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test"
     },
     {
       "relation": "references",
@@ -19618,9 +19618,9 @@
       "source_location": "L53",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal2",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test"
     },
     {
       "relation": "references",
@@ -19629,9 +19629,9 @@
       "source_location": "L64",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal3",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test"
     },
     {
       "relation": "references",
@@ -19640,9 +19640,9 @@
       "source_location": "L74",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal4",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test"
     },
     {
       "relation": "references",
@@ -19651,9 +19651,9 @@
       "source_location": "L83",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal5",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test"
     },
     {
       "relation": "references",
@@ -19662,9 +19662,9 @@
       "source_location": "L53",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal2",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname"
     },
     {
       "relation": "references",
@@ -19673,9 +19673,9 @@
       "source_location": "L64",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal3",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname"
     },
     {
       "relation": "references",
@@ -19684,9 +19684,9 @@
       "source_location": "L74",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal4",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname"
     },
     {
       "relation": "references",
@@ -19695,9 +19695,9 @@
       "source_location": "L83",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal5",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname"
     },
     {
       "relation": "imports",
@@ -19706,9 +19706,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/properties/AdminTokenPropertiesTest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname"
     },
     {
       "relation": "imports",
@@ -19717,9 +19717,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/properties/AdminTokenPropertiesTest.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test"
     },
     {
       "relation": "contains",
@@ -19727,9 +19727,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/properties/AdminTokenPropertiesTest.java",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest",
-      "target": "properties_admintokenpropertiestest_admintokenpropertiestest",
-      "confidence_score": 1.0
+      "target": "properties_admintokenpropertiestest_admintokenpropertiestest"
     },
     {
       "relation": "contains",
@@ -19737,9 +19737,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/properties/AdminTokenPropertiesTest.java",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest",
-      "target": "properties_admintokenpropertiestest_propertiesconfig",
-      "confidence_score": 1.0
+      "target": "properties_admintokenpropertiestest_propertiesconfig"
     },
     {
       "relation": "method",
@@ -19747,9 +19747,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/properties/AdminTokenPropertiesTest.java",
       "source_location": "L22",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest",
-      "target": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties1",
-      "confidence_score": 1.0
+      "target": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties1"
     },
     {
       "relation": "method",
@@ -19757,9 +19757,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/properties/AdminTokenPropertiesTest.java",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest",
-      "target": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties2",
-      "confidence_score": 1.0
+      "target": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties2"
     },
     {
       "relation": "method",
@@ -19767,9 +19767,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/properties/AdminTokenPropertiesTest.java",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest",
-      "target": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties3",
-      "confidence_score": 1.0
+      "target": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties3"
     },
     {
       "relation": "method",
@@ -19777,9 +19777,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/properties/AdminTokenPropertiesTest.java",
       "source_location": "L50",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest",
-      "target": "properties_admintokenpropertiestest_admintokenpropertiestest_tostring1",
-      "confidence_score": 1.0
+      "target": "properties_admintokenpropertiestest_admintokenpropertiestest_tostring1"
     },
     {
       "relation": "references",
@@ -19788,9 +19788,9 @@
       "source_location": "L22",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties1",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname"
     },
     {
       "relation": "references",
@@ -19799,9 +19799,9 @@
       "source_location": "L22",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties1",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test"
     },
     {
       "relation": "references",
@@ -19810,9 +19810,9 @@
       "source_location": "L33",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties2",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test"
     },
     {
       "relation": "references",
@@ -19821,9 +19821,9 @@
       "source_location": "L44",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties3",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test"
     },
     {
       "relation": "references",
@@ -19832,9 +19832,9 @@
       "source_location": "L50",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest_tostring1",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_test"
     },
     {
       "relation": "references",
@@ -19843,9 +19843,9 @@
       "source_location": "L33",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties2",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname"
     },
     {
       "relation": "references",
@@ -19854,9 +19854,9 @@
       "source_location": "L44",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest_admintokenproperties3",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname"
     },
     {
       "relation": "references",
@@ -19865,9 +19865,9 @@
       "source_location": "L50",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "properties_admintokenpropertiestest_admintokenpropertiestest_tostring1",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_properties_admintokenpropertiestest_java_displayname"
     },
     {
       "relation": "imports",
@@ -19876,9 +19876,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_contactrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_contactrequest"
     },
     {
       "relation": "imports",
@@ -19950,9 +19950,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L301",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramrequest",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramrequest"
     },
     {
       "relation": "method",
@@ -19960,9 +19960,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L313",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramresponse",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramresponse"
     },
     {
       "relation": "method",
@@ -19970,9 +19970,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L283",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_deletecontact1",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_deletecontact1"
     },
     {
       "relation": "method",
@@ -19980,9 +19980,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L293",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_deletecontact2",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_deletecontact2"
     },
     {
       "relation": "method",
@@ -19990,9 +19990,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L152",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_getcontact1",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_getcontact1"
     },
     {
       "relation": "method",
@@ -20000,9 +20000,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L162",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_getcontact2",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_getcontact2"
     },
     {
       "relation": "method",
@@ -20010,9 +20010,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L173",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_getcontact3",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_getcontact3"
     },
     {
       "relation": "method",
@@ -20050,9 +20050,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L184",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact1",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact1"
     },
     {
       "relation": "method",
@@ -20060,9 +20060,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L199",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact2",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact2"
     },
     {
       "relation": "method",
@@ -20070,9 +20070,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L214",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact3",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact3"
     },
     {
       "relation": "method",
@@ -20080,9 +20080,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L227",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact4",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact4"
     },
     {
       "relation": "method",
@@ -20090,9 +20090,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L238",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact5",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact5"
     },
     {
       "relation": "method",
@@ -20100,9 +20100,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L254",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact6",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact6"
     },
     {
       "relation": "method",
@@ -20110,9 +20110,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L269",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest",
-      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact7",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_putcontact7"
     },
     {
       "relation": "references",
@@ -20154,9 +20154,9 @@
       "source_location": "L283",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_deletecontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20165,9 +20165,9 @@
       "source_location": "L293",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_deletecontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20176,9 +20176,9 @@
       "source_location": "L152",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_getcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20187,9 +20187,9 @@
       "source_location": "L162",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_getcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20198,9 +20198,9 @@
       "source_location": "L173",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_getcontact3",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20231,9 +20231,9 @@
       "source_location": "L184",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20242,9 +20242,9 @@
       "source_location": "L199",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20253,9 +20253,9 @@
       "source_location": "L214",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact3",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20264,9 +20264,9 @@
       "source_location": "L227",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact4",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20275,9 +20275,9 @@
       "source_location": "L238",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact5",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20286,9 +20286,9 @@
       "source_location": "L254",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact6",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20297,9 +20297,9 @@
       "source_location": "L269",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact7",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -20308,9 +20308,9 @@
       "source_location": "L283",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_deletecontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20319,9 +20319,9 @@
       "source_location": "L293",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_deletecontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20330,9 +20330,9 @@
       "source_location": "L152",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_getcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20341,9 +20341,9 @@
       "source_location": "L162",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_getcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20352,9 +20352,9 @@
       "source_location": "L173",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_getcontact3",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20385,9 +20385,9 @@
       "source_location": "L184",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20396,9 +20396,9 @@
       "source_location": "L199",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20407,9 +20407,9 @@
       "source_location": "L214",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact3",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20418,9 +20418,9 @@
       "source_location": "L227",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact4",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20429,9 +20429,9 @@
       "source_location": "L238",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact5",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20440,9 +20440,9 @@
       "source_location": "L254",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact6",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20451,9 +20451,9 @@
       "source_location": "L269",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact7",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_displayname"
     },
     {
       "relation": "calls",
@@ -20462,9 +20462,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L155",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_getcontact1",
-      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramresponse",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramresponse"
     },
     {
       "relation": "calls",
@@ -20473,9 +20473,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L187",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact1",
-      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramrequest",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramrequest"
     },
     {
       "relation": "calls",
@@ -20484,9 +20484,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L188",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact1",
-      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramresponse",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramresponse"
     },
     {
       "relation": "calls",
@@ -20495,9 +20495,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L202",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact2",
-      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramrequest",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramrequest"
     },
     {
       "relation": "calls",
@@ -20506,9 +20506,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/controller/ContactsControllerTest.java",
       "source_location": "L203",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_putcontact2",
-      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramresponse",
-      "confidence_score": 1.0
+      "target": "controller_contactscontrollertest_contactscontrollertest_buildtelegramresponse"
     },
     {
       "relation": "references",
@@ -20517,9 +20517,9 @@
       "source_location": "L301",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_buildtelegramrequest",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_contactrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_contactrequest"
     },
     {
       "relation": "references",
@@ -20528,9 +20528,9 @@
       "source_location": "L313",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "controller_contactscontrollertest_contactscontrollertest_buildtelegramresponse",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_contactresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_controller_contactscontrollertest_java_contactresponse"
     },
     {
       "relation": "references",
@@ -20646,9 +20646,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/mapper/ContactMapperTest.java",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_contactmappertest_contactmappertest",
-      "target": "mapper_contactmappertest_contactmappertest_tocontact1",
-      "confidence_score": 1.0
+      "target": "mapper_contactmappertest_contactmappertest_tocontact1"
     },
     {
       "relation": "method",
@@ -20720,9 +20720,9 @@
       "source_location": "L63",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_contactmappertest_contactmappertest_tocontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_mapper_contactmappertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_mapper_contactmappertest_java_test"
     },
     {
       "relation": "references",
@@ -20753,9 +20753,9 @@
       "source_location": "L63",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_contactmappertest_contactmappertest_tocontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_mapper_contactmappertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_mapper_contactmappertest_java_displayname"
     },
     {
       "relation": "references",
@@ -20830,9 +20830,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contact",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contact"
     },
     {
       "relation": "imports",
@@ -20841,9 +20841,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contactrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contactrequest"
     },
     {
       "relation": "imports",
@@ -20852,9 +20852,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contactresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contactresponse"
     },
     {
       "relation": "imports",
@@ -20905,9 +20905,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L108",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact"
     },
     {
       "relation": "method",
@@ -20915,9 +20915,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L121",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactrequest",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactrequest"
     },
     {
       "relation": "method",
@@ -20925,9 +20925,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L133",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactresponse",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactresponse"
     },
     {
       "relation": "method",
@@ -20935,9 +20935,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L100",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_deletecontact1",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_deletecontact1"
     },
     {
       "relation": "method",
@@ -20945,9 +20945,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_getcontact1",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_getcontact1"
     },
     {
       "relation": "method",
@@ -20965,9 +20965,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact1",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact1"
     },
     {
       "relation": "method",
@@ -20975,9 +20975,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L85",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact2",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact2"
     },
     {
       "relation": "references",
@@ -21008,9 +21008,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_getcontacts1",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact"
     },
     {
       "relation": "references",
@@ -21019,9 +21019,9 @@
       "source_location": "L100",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_deletecontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21030,9 +21030,9 @@
       "source_location": "L55",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_getcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21041,9 +21041,9 @@
       "source_location": "L68",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21052,9 +21052,9 @@
       "source_location": "L85",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21063,9 +21063,9 @@
       "source_location": "L100",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_deletecontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -21074,9 +21074,9 @@
       "source_location": "L55",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_getcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -21085,9 +21085,9 @@
       "source_location": "L68",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -21096,9 +21096,9 @@
       "source_location": "L85",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_displayname"
     },
     {
       "relation": "calls",
@@ -21107,9 +21107,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_getcontact1",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact"
     },
     {
       "relation": "calls",
@@ -21118,9 +21118,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_getcontact1",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactresponse",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactresponse"
     },
     {
       "relation": "calls",
@@ -21129,9 +21129,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact1",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact"
     },
     {
       "relation": "calls",
@@ -21140,9 +21140,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L71",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact1",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactrequest",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactrequest"
     },
     {
       "relation": "calls",
@@ -21151,9 +21151,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact1",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactresponse",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactresponse"
     },
     {
       "relation": "calls",
@@ -21162,9 +21162,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L89",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact2",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact"
     },
     {
       "relation": "calls",
@@ -21173,9 +21173,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L88",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact2",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactrequest",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactrequest"
     },
     {
       "relation": "calls",
@@ -21184,9 +21184,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/application/service/ContactApplicationServiceTest.java",
       "source_location": "L93",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_putcontact2",
-      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactresponse",
-      "confidence_score": 1.0
+      "target": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactresponse"
     },
     {
       "relation": "references",
@@ -21195,9 +21195,9 @@
       "source_location": "L108",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontact",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contact",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contact"
     },
     {
       "relation": "references",
@@ -21206,9 +21206,9 @@
       "source_location": "L121",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactrequest",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contactrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contactrequest"
     },
     {
       "relation": "references",
@@ -21217,9 +21217,9 @@
       "source_location": "L133",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_contactapplicationservicetest_contactapplicationservicetest_buildcontactresponse",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contactresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_application_service_contactapplicationservicetest_java_contactresponse"
     },
     {
       "relation": "imports",
@@ -21291,9 +21291,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L120",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest",
-      "target": "service_contactservicetest_contactservicetest_deletecontact1",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_deletecontact1"
     },
     {
       "relation": "method",
@@ -21301,9 +21301,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L128",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest",
-      "target": "service_contactservicetest_contactservicetest_deletecontact2",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_deletecontact2"
     },
     {
       "relation": "method",
@@ -21311,9 +21311,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L57",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest",
-      "target": "service_contactservicetest_contactservicetest_getcontact1",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_getcontact1"
     },
     {
       "relation": "method",
@@ -21321,9 +21321,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest",
-      "target": "service_contactservicetest_contactservicetest_getcontact2",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_getcontact2"
     },
     {
       "relation": "method",
@@ -21351,9 +21351,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L80",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest",
-      "target": "service_contactservicetest_contactservicetest_putcontact1",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_putcontact1"
     },
     {
       "relation": "method",
@@ -21361,9 +21361,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L94",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest",
-      "target": "service_contactservicetest_contactservicetest_putcontact2",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_putcontact2"
     },
     {
       "relation": "method",
@@ -21371,9 +21371,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest",
-      "target": "service_contactservicetest_contactservicetest_putcontact3",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_putcontact3"
     },
     {
       "relation": "references",
@@ -21415,9 +21415,9 @@
       "source_location": "L120",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_deletecontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21426,9 +21426,9 @@
       "source_location": "L128",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_deletecontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21437,9 +21437,9 @@
       "source_location": "L57",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_getcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21448,9 +21448,9 @@
       "source_location": "L68",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_getcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21470,9 +21470,9 @@
       "source_location": "L80",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_putcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21481,9 +21481,9 @@
       "source_location": "L94",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_putcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21492,9 +21492,9 @@
       "source_location": "L107",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_putcontact3",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_test"
     },
     {
       "relation": "references",
@@ -21503,9 +21503,9 @@
       "source_location": "L120",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_deletecontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -21514,9 +21514,9 @@
       "source_location": "L128",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_deletecontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -21525,9 +21525,9 @@
       "source_location": "L57",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_getcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -21536,9 +21536,9 @@
       "source_location": "L68",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_getcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -21558,9 +21558,9 @@
       "source_location": "L80",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_putcontact1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -21569,9 +21569,9 @@
       "source_location": "L94",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_putcontact2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -21580,9 +21580,9 @@
       "source_location": "L107",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_putcontact3",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_domain_service_contactservicetest_java_displayname"
     },
     {
       "relation": "calls",
@@ -21591,9 +21591,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L60",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_getcontact1",
-      "target": "service_contactservicetest_contactservicetest_buildcontact",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_buildcontact"
     },
     {
       "relation": "calls",
@@ -21602,9 +21602,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L83",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_putcontact1",
-      "target": "service_contactservicetest_contactservicetest_buildcontact",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_buildcontact"
     },
     {
       "relation": "calls",
@@ -21613,9 +21613,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L97",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_putcontact2",
-      "target": "service_contactservicetest_contactservicetest_buildcontact",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_buildcontact"
     },
     {
       "relation": "calls",
@@ -21624,9 +21624,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/domain/service/ContactServiceTest.java",
       "source_location": "L110",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_contactservicetest_contactservicetest_putcontact3",
-      "target": "service_contactservicetest_contactservicetest_buildcontact",
-      "confidence_score": 1.0
+      "target": "service_contactservicetest_contactservicetest_buildcontact"
     },
     {
       "relation": "references",
@@ -21752,9 +21752,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/adapter/ContactPersistentRepositoryTest.java",
       "source_location": "L115",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest",
-      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_deletebyid1",
-      "confidence_score": 1.0
+      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_deletebyid1"
     },
     {
       "relation": "method",
@@ -21762,9 +21762,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/adapter/ContactPersistentRepositoryTest.java",
       "source_location": "L88",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest",
-      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_existsbyid1",
-      "confidence_score": 1.0
+      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_existsbyid1"
     },
     {
       "relation": "method",
@@ -21792,9 +21792,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/adapter/ContactPersistentRepositoryTest.java",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest",
-      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid1",
-      "confidence_score": 1.0
+      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid1"
     },
     {
       "relation": "method",
@@ -21802,9 +21802,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/adapter/ContactPersistentRepositoryTest.java",
       "source_location": "L78",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest",
-      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid2",
-      "confidence_score": 1.0
+      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid2"
     },
     {
       "relation": "method",
@@ -21812,9 +21812,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/adapter/ContactPersistentRepositoryTest.java",
       "source_location": "L98",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest",
-      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_save1",
-      "confidence_score": 1.0
+      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_save1"
     },
     {
       "relation": "calls",
@@ -21878,9 +21878,9 @@
       "source_location": "L115",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_deletebyid1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test"
     },
     {
       "relation": "references",
@@ -21889,9 +21889,9 @@
       "source_location": "L88",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_existsbyid1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test"
     },
     {
       "relation": "references",
@@ -21911,9 +21911,9 @@
       "source_location": "L65",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test"
     },
     {
       "relation": "references",
@@ -21922,9 +21922,9 @@
       "source_location": "L78",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test"
     },
     {
       "relation": "references",
@@ -21933,9 +21933,9 @@
       "source_location": "L98",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_save1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_test"
     },
     {
       "relation": "references",
@@ -21944,9 +21944,9 @@
       "source_location": "L115",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_deletebyid1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname"
     },
     {
       "relation": "references",
@@ -21955,9 +21955,9 @@
       "source_location": "L88",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_existsbyid1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname"
     },
     {
       "relation": "references",
@@ -21977,9 +21977,9 @@
       "source_location": "L65",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname"
     },
     {
       "relation": "references",
@@ -21988,9 +21988,9 @@
       "source_location": "L78",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid2",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname"
     },
     {
       "relation": "references",
@@ -21999,9 +21999,9 @@
       "source_location": "L98",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_save1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_adapter_contactpersistentrepositorytest_java_displayname"
     },
     {
       "relation": "calls",
@@ -22021,9 +22021,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/adapter/ContactPersistentRepositoryTest.java",
       "source_location": "L69",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid1",
-      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_buildcontact",
-      "confidence_score": 1.0
+      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_buildcontact"
     },
     {
       "relation": "calls",
@@ -22032,9 +22032,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/adapter/ContactPersistentRepositoryTest.java",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_findbyid1",
-      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_buildentity",
-      "confidence_score": 1.0
+      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_buildentity"
     },
     {
       "relation": "calls",
@@ -22043,9 +22043,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/adapter/ContactPersistentRepositoryTest.java",
       "source_location": "L101",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_save1",
-      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_buildcontact",
-      "confidence_score": 1.0
+      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_buildcontact"
     },
     {
       "relation": "calls",
@@ -22054,9 +22054,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/adapter/ContactPersistentRepositoryTest.java",
       "source_location": "L102",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_save1",
-      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_buildentity",
-      "confidence_score": 1.0
+      "target": "adapter_contactpersistentrepositorytest_contactpersistentrepositorytest_buildentity"
     },
     {
       "relation": "references",
@@ -22171,9 +22171,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/contacts/infrastructure/persistent/mapper/ContactEntityMapperTest.java",
       "source_location": "L66",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_contactentitymappertest_contactentitymappertest",
-      "target": "mapper_contactentitymappertest_contactentitymappertest_toentity1",
-      "confidence_score": 1.0
+      "target": "mapper_contactentitymappertest_contactentitymappertest_toentity1"
     },
     {
       "relation": "references",
@@ -22215,9 +22215,9 @@
       "source_location": "L66",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_contactentitymappertest_contactentitymappertest_toentity1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_mapper_contactentitymappertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_mapper_contactentitymappertest_java_test"
     },
     {
       "relation": "references",
@@ -22237,9 +22237,9 @@
       "source_location": "L66",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_contactentitymappertest_contactentitymappertest_toentity1",
-      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_mapper_contactentitymappertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_contacts_infrastructure_persistent_mapper_contactentitymappertest_java_displayname"
     },
     {
       "relation": "contains",
@@ -39019,5 +39019,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "41e3bc3a8cf43327a9b54a6510ab869d85f32e6e"
+  "built_at_commit": "8125deada794eeaf79fd6a25a1df17eec8b1d98a"
 }

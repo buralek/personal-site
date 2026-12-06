@@ -1,7 +1,7 @@
 # Graph Report - personal-site  (2026-12-06)
 
 ## Corpus Check
-- 233 files · ~124,781 words
+- 233 files · ~124,855 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `41e3bc3a`
+- Built from commit: `8125dead`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -134,8 +134,8 @@
   .claude/skills/graphify/references/hooks.md → CLAUDE.md
 - `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
   frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
-- `fail()` --calls--> `testApiUrl()`  [EXTRACTED]
-  frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
+- `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
+  frontend/src/app/domains/station/features/projects/projects.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
 
 ## Import Cycles
 - None detected.
@@ -157,8 +157,8 @@
 ## Communities (107 total, 18 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.14
-Nodes (8): respondWith(), respondWith(), Projects, activePads(), pads(), respondWith(), testApiUrl(), respondWith()
+Cohesion: 0.18
+Nodes (4): Projects, activePads(), pads(), respondWith()
 
 ### Community 1 - "Angular Build Configuration"
 Cohesion: 0.04
@@ -177,8 +177,8 @@ Cohesion: 0.08
 Nodes (38): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BuildingId (+30 more)
 
 ### Community 5 - "Angular Components & Services"
-Cohesion: 0.38
-Nodes (5): SignalRouting, stages(), textOf(), Stage, STAGES
+Cohesion: 0.23
+Nodes (9): Contacts, SignalRouting, stages(), textOf(), Stage, STAGES, STATION_READINGS, StatusStrip (+1 more)
 
 ### Community 6 - "Graphify Pipeline Concepts"
 Cohesion: 0.07
@@ -385,8 +385,8 @@ Cohesion: 0.10
 Nodes (19): A. Node checks (on the VPS), B. DNS (Hostinger DNS zone editor for `buralek.com`), C. Deploy user with a tunnel-only key, Certificates, D. The deployer and its kubeconfig, E. AppArmor profile for containers (on the VPS), Firewall, How the fix works (+11 more)
 
 ### Community 76 - "Community 76"
-Cohesion: 0.25
-Nodes (9): Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, stationRoutes, STATION_READINGS, StatusStrip (+1 more)
+Cohesion: 0.32
+Nodes (6): BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, NearbyStations, stationRoutes
 
 ### Community 77 - "Community 77"
 Cohesion: 0.06
@@ -418,7 +418,7 @@ Nodes (5): Step 1: Install the updates, Step 2: Check whether a reboot is needed
 
 ### Community 86 - "Community 86"
 Cohesion: 0.25
-Nodes (7): ChannelPatch, ContactsApiService, Contact, ContactsResponse, ContactState, NearbyStations, provideTestAppConfig()
+Nodes (9): ChannelPatch, respondWith(), ContactsApiService, Contact, ContactsResponse, ContactState, respondWith(), provideTestAppConfig() (+1 more)
 
 ### Community 88 - "Community 88"
 Cohesion: 0.11
@@ -465,8 +465,8 @@ Cohesion: 0.25
 Nodes (8): Accessing Controls, Core Classes, Manual State Management, Reactive Forms, Setup, Template Binding, Unified Change Events, Updating Values
 
 ### Community 104 - "Community 104"
-Cohesion: 0.25
-Nodes (6): ProjectDto, ProjectsResponseDto, isDrawableProject(), ProjectsResponse, ProjectsApiService, UnderReconstruction
+Cohesion: 0.23
+Nodes (7): ProjectDto, ProjectsResponseDto, isDrawableProject(), ProjectsResponse, ProjectsApiService, respondWith(), UnderReconstruction
 
 ### Community 113 - "Community 113"
 Cohesion: 0.40
@@ -488,9 +488,9 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.012) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
   _625 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.14166666666666666 - nodes in this community are weakly interconnected._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
   _Cohesion score 0.04343971631205674 - nodes in this community are weakly interconnected._
 - **Should `Frontend Package Dependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.05128205128205128 - nodes in this community are weakly interconnected._
+- **Should `Angular App Bootstrap` be split into smaller, more focused modules?**
+  _Cohesion score 0.07884615384615384 - nodes in this community are weakly interconnected._

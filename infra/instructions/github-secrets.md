@@ -3,16 +3,16 @@
 This file lists the secrets the deploy workflow reads from the repository.
 For each secret, it says where the value comes from and how you replace it.
 You do the first-time setup once, after [vps-bootstrap.md](vps-bootstrap.md).
-That runbook produces three of the ten values. Later, you rotate one secret at
+That runbook produces three of the eleven values. Later, you rotate one secret at
 a time.
 
 You run each command on the Mac, from the repository root. If a heading names
 the VPS, you run its commands there. Replace `YOUR_VPS_IP` with the VPS's IP
 address.
 
-## The ten secrets
+## The eleven secrets
 
-All ten are repository secrets. Environment secrets would limit the secrets to
+All eleven are repository secrets. Environment secrets would limit the secrets to
 the deploy job. GitHub Free doesn't offer environment secrets for a private
 repository.
 
@@ -40,7 +40,8 @@ The resulting error doesn't name the secret. Both ways in
 
 ### Application secrets
 
-These five hold the site's passwords and the Grafana login. Each holds one value.
+These six hold the site's passwords, the Grafana login and the API's admin
+token. Each holds one value.
 
 | Secret | Content | Source |
 | --- | --- | --- |
@@ -49,8 +50,9 @@ These five hold the site's passwords and the Grafana login. Each holds one value
 | `PROD_POSTGRES_READER_PASSWORD` | The password of role `grafana_reader`. Grafana's read-only datasource logs in with it. | `openssl rand -base64 32`. |
 | `PROD_GRAFANA_ADMIN_USER` | The Grafana login name. | You choose it. Don't use `admin`. |
 | `PROD_GRAFANA_ADMIN_PASSWORD` | The Grafana login password. | `openssl rand -base64 32`. |
+| `PROD_SITE_ADMIN_TOKEN` | The owner's bearer token. Every write to the API, such as `PUT /contacts/{contact-id}`, needs it. At least 32 characters. | `openssl rand -hex 32`. |
 
-The deploy workflow builds a secrets file from these five values on every
+The deploy workflow builds a secrets file from these six values on every
 deploy. It passes the file to Helm and deletes it afterwards. You never write
 that file yourself.
 [values-prod.secrets.yaml.example](../helm/personal-site/values-prod.secrets.yaml.example)
@@ -94,6 +96,16 @@ Save each password in the password manager, under its secret's name. Then
 choose a Grafana admin username other than `admin`. Save it too. Reuse nothing
 from `values-local.secrets.yaml`.
 
+Generate the admin token, and save it the same way:
+
+```bash
+openssl rand -hex 32
+```
+
+Unlike the passwords, the token can change at any time. Update
+`PROD_SITE_ADMIN_TOKEN` and deploy: the backend pod restarts with the new
+token.
+
 **The password manager holds the only readable copy.** Postgres reads these
 passwords only once, on its first start with an empty volume. GitHub never
 shows a secret's value back.
@@ -127,7 +139,7 @@ That trust lets the check on the VPS confirm what `ssh-keyscan` returned.
 
 ### 4. Set the secrets
 
-Choose one of two ways. Both produce the same ten secrets.
+Choose one of two ways. Both produce the same eleven secrets.
 
 #### Option A: with `gh`
 
@@ -142,6 +154,7 @@ gh secret set PROD_POSTGRES_APP_PASSWORD
 gh secret set PROD_POSTGRES_READER_PASSWORD
 gh secret set PROD_GRAFANA_ADMIN_USER
 gh secret set PROD_GRAFANA_ADMIN_PASSWORD
+gh secret set PROD_SITE_ADMIN_TOKEN
 ```
 
 `gh` picks the repository from the checkout's `origin` remote. Without a file
@@ -151,7 +164,7 @@ your shell history.
 Then check:
 
 ```bash
-gh secret list    # exactly the ten names, each with today's date
+gh secret list    # exactly the eleven names, each with today's date
 ```
 
 #### Option B: on the GitHub website
@@ -162,7 +175,7 @@ gh secret list    # exactly the ten names, each with today's date
 4. Type the secret's name in *Name*, for example `VPS_SSH_KEY`.
 5. Paste the value in *Secret*. The table below says how to get each value.
 6. Click *Add secret*.
-7. Repeat steps 3–6 for each of the ten secrets.
+7. Repeat steps 3–6 for each of the eleven secrets.
 
 Copy each file with `pbcopy`, not by selecting text in an editor. `pbcopy`
 copies the file byte for byte, including the last newline. Run each `pbcopy`
@@ -180,6 +193,7 @@ right before its paste. The next `pbcopy` replaces the clipboard.
 | `PROD_POSTGRES_READER_PASSWORD` | nothing | The value from the password manager. |
 | `PROD_GRAFANA_ADMIN_USER` | nothing | The value from the password manager. |
 | `PROD_GRAFANA_ADMIN_PASSWORD` | nothing | The value from the password manager. |
+| `PROD_SITE_ADMIN_TOKEN` | nothing | The value from the password manager. |
 
 Watch for three things:
 
@@ -195,7 +209,7 @@ GitHub never shows a value again after you save it. To fix a wrong value,
 click the secret's pencil icon and enter the value again.
 
 Then check: the *Repository secrets* list on the same page shows exactly the
-ten names.
+eleven names.
 
 ### 5. Remove the local copies
 
@@ -248,6 +262,7 @@ Every rotation follows four steps:
 | `GHCR_PULL_TOKEN` | The GHCR pull token expires within a week, or is exposed. | Create a new GHCR pull token as in [1](#1-create-the-ghcr-pull-token). The next deploy rewrites the `ghcr-pull` Kubernetes Secret. Then delete the old token in *Developer settings*. |
 | `PROD_POSTGRES_*_PASSWORD` | The password is exposed. | See below. Don't change the passwords casually. |
 | `PROD_GRAFANA_ADMIN_*` | The login is exposed. | See below. |
+| `PROD_SITE_ADMIN_TOKEN` | The token is exposed, or you want a new one. | `openssl rand -hex 32`. Nothing else keeps the old token: the deploy restarts the backend with the new one, and the old token stops working. |
 
 **The application secrets need the most care.** Postgres created its roles
 from these passwords on its first start. The roles keep those passwords. If you

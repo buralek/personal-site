@@ -134,10 +134,14 @@ kubectl -n personal-site port-forward svc/postgres 5432
 
 ### The backend from the IDE, against the cluster's Postgres
 
-Port-forward `svc/postgres 5432` as above, then set `DB_PASSWORD` in the
-`BackendApplication` run configuration to `secrets.postgres.appPassword` from
-the secrets file. The datasource URL and username default to the forwarded
-database.
+Port-forward `svc/postgres 5432` as above. Then set two variables in the
+`BackendApplication` run configuration, from the secrets file:
+
+- `DB_PASSWORD` to `secrets.postgres.appPassword`.
+- `SITE_ADMIN_TOKEN` to `secrets.backend.adminToken`. The backend refuses to
+  start without it.
+
+The datasource URL and username default to the forwarded database.
 
 ## Backend tests and Docker
 
