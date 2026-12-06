@@ -19,6 +19,11 @@ spring:
   # Leave default-property-inclusion unset: clients rely on explicit nulls.
   jackson:
     property-naming-strategy: SNAKE_CASE
+  # SecurityConfig authenticates the owner by bearer token, so no user store
+  # exists. Without this exclusion Boot creates one and logs a generated
+  # password that nothing accepts.
+  autoconfigure:
+    exclude: org.springframework.boot.security.autoconfigure.UserDetailsServiceAutoConfiguration
 
 # The OpenAPI spec and Swagger UI are served on the management port only, as
 # the actuator endpoints `openapi` and `swagger-ui`. This also removes them
@@ -29,6 +34,10 @@ springdoc:
 site:
   cors:
     allowed-origins: http://localhost:4200
+  # No default, in any profile: a missing token fails startup instead of
+  # leaving writes open. The IDE run configuration supplies it.
+  admin:
+    token: ${SITE_ADMIN_TOKEN}
 
 management:
   server:

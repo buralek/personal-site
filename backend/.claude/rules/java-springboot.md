@@ -14,8 +14,12 @@ Your goal is to help me write high-quality Spring Boot applications by following
 - **Lombok for beans and entities only:** `@RequiredArgsConstructor` and `@Slf4j` on Spring beans — services, controllers, adapters, mappers, configs. `@NoArgsConstructor(access = AccessLevel.PROTECTED)`, `@Getter`, `@Builder` and `@AllArgsConstructor(access = AccessLevel.PRIVATE)` on JPA entities. Nothing else uses Lombok.
 - **Package Structure:** Hexagonal (Ports & Adapters) with three top-level packages per feature:
     - `domain/` — pure business logic: `model/`, `service/`, `port/` (interfaces), `exception/`
-    - `application/` — use-cases: `controller/`, `service/`, `dto/`, `mapper/`, `config/`, `handler/`
+    - `application/` — use-cases: `controller/`, `service/`, `dto/`, `mapper/`, `config/`, `properties/`, `filter/`, `handler/`
     - `infrastructure/` — JPA adapters: `persistent/entity/`, `persistent/repository/`, `persistent/adapter/`, `persistent/mapper/`
+- **Shared code:** cross-cutting concerns live under `common/`, one module per concern, shaped like a feature: the concern first, the layers inside (`common/security/application/config/`, `common/error/domain/exception/`). Never put layers first in `common/`: one concern would then spread across every layer folder.
+    - A feature may import a `common` module. A `common` module never imports a feature.
+    - Create a layer folder only when its first class arrives.
+    - Move code into `common` on its second real use, not in advance.
 
 ## Dependency Injection & Components
 - **Constructor Injection:** Always use `@RequiredArgsConstructor`; declare all dependencies `private final`.
@@ -23,7 +27,7 @@ Your goal is to help me write high-quality Spring Boot applications by following
 
 ## Configuration
 - **`application.yaml`:** Prefer YAML over `.properties` for hierarchical readability.
-- **Type-Safe Properties:** Bind custom config blocks with `@ConfigurationProperties` (e.g., `SampleThresholdProperties` for threshold values).
+- **Type-Safe Properties:** Bind custom config blocks with `@ConfigurationProperties` (e.g., `SampleThresholdProperties` for threshold values). Each properties record lives in `application/properties/`, beside the `application/config/` class that enables it with `@EnableConfigurationProperties`.
 - **Secrets:** Never hardcode; inject via `@Value("${...}")` from environment variables or config files. Document which keys must be overridden in production.
 
 ## Application Layer

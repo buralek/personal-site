@@ -1,5 +1,6 @@
-package buralek.site.backend.common.application.config;
+package buralek.site.backend.common.cors.application.config;
 
+import buralek.site.backend.common.security.application.config.SecurityConfig;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -18,10 +19,13 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 // No controllers and no advice: the filter is under test, not any route. Loading
-// the app's controllers would also demand their services as beans.
+// the app's controllers would also demand their services as beans. The real
+// security chain runs, as it does in the app, so it cannot hide a CORS header.
 @WebMvcTest(useDefaultFilters = false)
-@Import(CorsConfig.class)
-@TestPropertySource(properties = "site.cors.allowed-origins=" + CorsConfigTest.ALLOWED_ORIGIN)
+@Import({CorsConfig.class, SecurityConfig.class})
+@TestPropertySource(properties = {
+        "site.cors.allowed-origins=" + CorsConfigTest.ALLOWED_ORIGIN,
+        "site.admin.token=test-admin-token-0123456789abcdef"})
 class CorsConfigTest {
 
     static final String ALLOWED_ORIGIN = "http://site.test";
@@ -57,12 +61,23 @@ class CorsConfigTest {
                 .andExpect(header().doesNotExist("Access-Control-Allow-Origin"));
     }
 
+    // /contacts is a public read, and this slice loads no controller, so no
+    // handler answers it.
     @Test
-    @DisplayName("WHEN a request from the allowed origin hits no handler, THEN 404 still carries the allow-origin header")
+    @DisplayName("WHEN a public read from the allowed origin hits no handler, THEN 404 still carries the allow-origin header")
     void corsFilter3() throws Exception {
-        mockMvc.perform(get("/unmapped")
+        mockMvc.perform(get("/contacts")
                         .header("Origin", ALLOWED_ORIGIN))
                 .andExpect(status().isNotFound())
+                .andExpect(header().string("Access-Control-Allow-Origin", ALLOWED_ORIGIN));
+    }
+
+    @Test
+    @DisplayName("WHEN security rejects a request from the allowed origin, THEN 401 still carries the allow-origin header")
+    void corsFilter4() throws Exception {
+        mockMvc.perform(get("/unmapped")
+                        .header("Origin", ALLOWED_ORIGIN))
+                .andExpect(status().isUnauthorized())
                 .andExpect(header().string("Access-Control-Allow-Origin", ALLOWED_ORIGIN));
     }
 

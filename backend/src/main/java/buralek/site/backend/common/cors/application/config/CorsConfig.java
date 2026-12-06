@@ -1,5 +1,6 @@
-package buralek.site.backend.common.application.config;
+package buralek.site.backend.common.cors.application.config;
 
+import buralek.site.backend.common.cors.application.properties.CorsProperties;
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.boot.web.servlet.FilterRegistrationBean;

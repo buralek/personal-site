@@ -1,4 +1,4 @@
-package buralek.site.backend.common.application.handler;
+package buralek.site.backend.common.error.application.handler;
 
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;

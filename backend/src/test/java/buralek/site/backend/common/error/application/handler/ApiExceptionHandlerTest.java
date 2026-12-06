@@ -1,4 +1,4 @@
-package buralek.site.backend.common.application.handler;
+package buralek.site.backend.common.error.application.handler;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

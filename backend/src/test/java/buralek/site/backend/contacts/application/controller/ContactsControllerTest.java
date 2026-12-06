@@ -1,5 +1,6 @@
 package buralek.site.backend.contacts.application.controller;
 
+import buralek.site.backend.common.security.application.config.SecurityConfig;
 import buralek.site.backend.contacts.application.dto.ContactResponse;
 import buralek.site.backend.contacts.application.dto.ContactResponseBuilder;
 import buralek.site.backend.contacts.application.dto.ContactsResponse;
@@ -10,7 +11,9 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
+import org.springframework.context.annotation.Import;
 import org.springframework.http.MediaType;
+import org.springframework.test.context.TestPropertySource;
 import org.springframework.test.context.bean.override.mockito.MockitoBean;
 import org.springframework.test.json.JsonCompareMode;
 import org.springframework.test.web.servlet.MockMvc;
@@ -24,7 +27,11 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
+// The real security chain runs, so these GET tests also prove that reads need
+// no token.
 @WebMvcTest(ContactsController.class)
+@Import(SecurityConfig.class)
+@TestPropertySource(properties = "site.admin.token=test-admin-token-0123456789abcdef")
 class ContactsControllerTest {
 
     @Autowired

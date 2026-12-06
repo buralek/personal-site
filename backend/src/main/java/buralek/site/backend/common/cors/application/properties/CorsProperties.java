@@ -1,4 +1,4 @@
-package buralek.site.backend.common.application.config;
+package buralek.site.backend.common.cors.application.properties;
 
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.Pattern;
