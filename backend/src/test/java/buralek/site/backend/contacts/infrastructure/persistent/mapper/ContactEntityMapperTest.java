@@ -61,4 +61,33 @@ class ContactEntityMapperTest {
         assertThat(result.state()).isEqualTo(ContactState.OFF);
         assertThat(result.highPriority()).isFalse();
     }
+
+    // The entity has no equals, so the comparison walks its fields.
+    @Test
+    @DisplayName("WHEN calling toEntity, THEN every domain field, sort_order included, reaches the row")
+    void toEntity1() {
+        Contact contact = new ContactBuilder()
+                .id("linkedin")
+                .sortOrder(3)
+                .channel("LINKEDIN")
+                .label("/in/owner")
+                .href("https://linkedin.test/in/owner")
+                .hint("for work")
+                .state(ContactState.LIVE)
+                .highPriority(true)
+                .build();
+
+        ContactEntity result = contactEntityMapper.toEntity(contact);
+
+        assertThat(result).usingRecursiveComparison().isEqualTo(ContactEntity.builder()
+                .id("linkedin")
+                .sortOrder(3)
+                .channel("LINKEDIN")
+                .label("/in/owner")
+                .href("https://linkedin.test/in/owner")
+                .hint("for work")
+                .state(ContactState.LIVE)
+                .highPriority(true)
+                .build());
+    }
 }

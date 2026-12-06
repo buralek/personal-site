@@ -1,5 +1,6 @@
 package buralek.site.backend.contacts.application.mapper;
 
+import buralek.site.backend.contacts.application.dto.ContactRequestBuilder;
 import buralek.site.backend.contacts.application.dto.ContactResponse;
 import buralek.site.backend.contacts.application.dto.ContactResponseBuilder;
 import buralek.site.backend.contacts.application.dto.ContactsResponse;
@@ -57,6 +58,31 @@ class ContactMapperTest {
         ContactsResponse result = contactMapper.toContactsResponse(List.of());
 
         assertThat(result.contacts()).isEmpty();
+    }
+
+    @Test
+    @DisplayName("WHEN calling toContact, THEN the path id and every request field reach the domain model")
+    void toContact1() {
+        Contact result = contactMapper.toContact("telegram", new ContactRequestBuilder()
+                .channel("TELEGRAM")
+                .label("@owner")
+                .href("https://t.me/owner")
+                .hint("quick questions")
+                .state(ContactState.OFF)
+                .highPriority(false)
+                .sortOrder(7)
+                .build());
+
+        assertThat(result).isEqualTo(new ContactBuilder()
+                .id("telegram")
+                .sortOrder(7)
+                .channel("TELEGRAM")
+                .label("@owner")
+                .href("https://t.me/owner")
+                .hint("quick questions")
+                .state(ContactState.OFF)
+                .highPriority(false)
+                .build());
     }
 
     private static Contact buildContact(String id, ContactState state, boolean highPriority) {
