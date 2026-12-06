@@ -38,7 +38,7 @@ Your goal is to help me write high-quality Spring Boot applications by following
     - Request DTOs: Bean Validation (`@NotNull`, `@Positive`, etc.) on the record components. Jackson calls the record constructor directly, so `@NotNull` is the only guard against a missing JSON property.
     - Use `@Schema` for documentation on every DTO and its components.
     - Never expose JPA entities to the API layer.
-- **Validation:** Annotate controller classes with `@Validated`. Use `@Valid` on `@RequestBody`. Use `@Min`/`@Max` on query params.
+- **Validation:** Put constraints directly on controller parameters: `@Valid` on `@RequestBody`, `@Pattern`/`@Size` on path variables, `@Min`/`@Max` on query params. Spring MVC validates them itself and raises `HandlerMethodValidationException`. Never put `@Validated` on a controller class: it switches that off in favour of an AOP proxy, whose `ConstraintViolationException` ends as a `500`.
 - **Error Handling:** Single `@RestControllerAdvice` that extends `ResponseEntityExceptionHandler`. Return RFC 7807 `ProblemDetail` for all errors. Override `handleMethodArgumentNotValid` and `handleHandlerMethodValidationException` to include structured field-level error lists.
 
 ## Domain Layer

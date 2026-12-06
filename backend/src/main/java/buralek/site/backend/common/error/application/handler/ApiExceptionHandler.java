@@ -1,11 +1,29 @@
 package buralek.site.backend.common.error.application.handler;
 
+import buralek.site.backend.common.error.application.dto.InvalidField;
+import buralek.site.backend.common.error.application.dto.InvalidFieldBuilder;
+import buralek.site.backend.common.error.domain.exception.ResourceNotFoundException;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.context.MessageSourceResolvable;
+import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.HttpStatusCode;
 import org.springframework.http.ProblemDetail;
+import org.springframework.http.ResponseEntity;
+import org.springframework.validation.FieldError;
+import org.springframework.validation.method.ParameterErrors;
+import org.springframework.validation.method.ParameterValidationResult;
+import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import org.springframework.web.context.request.WebRequest;
+import org.springframework.web.method.annotation.HandlerMethodValidationException;
 import org.springframework.web.servlet.mvc.method.annotation.ResponseEntityExceptionHandler;
+
+import java.util.Comparator;
+import java.util.List;
+import java.util.stream.Stream;
 
 /**
  * The API's single error handler. Every error leaves as an RFC 7807
@@ -15,6 +33,9 @@ import org.springframework.web.servlet.mvc.method.annotation.ResponseEntityExcep
  * path, wrong method) with their proper 4xx status. Spring picks the most
  * specific handler, so those never reach the catch-all below.
  *
+ * <p>No response carries an exception message or echoes a submitted value.
+ * Messages can hold internals, and an echo turns the API into a reflector.
+ *
  * <p>This class lives in {@code common} and never imports a feature. A
  * feature-specific error extends a base type in {@code common} instead.
  */
@@ -23,6 +44,48 @@ import org.springframework.web.servlet.mvc.method.annotation.ResponseEntityExcep
 public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
 
     static final String UNEXPECTED_ERROR_DETAIL = "An unexpected error occurred.";
+    static final String NOT_FOUND_DETAIL = "The requested resource does not exist.";
+    static final String INVALID_REQUEST_DETAIL = "The request has invalid fields. See errors.";
+    static final String ERRORS_PROPERTY = "errors";
+
+    // Field errors come back in no fixed order. Sorting keeps every response,
+    // and every test, the same for the same input.
+    private static final Comparator<InvalidField> FIELD_ORDER =
+            Comparator.comparing(InvalidField::field).thenComparing(InvalidField::message);
+
+    @ExceptionHandler(ResourceNotFoundException.class)
+    public ProblemDetail handleNotFound(ResourceNotFoundException exception) {
+        log.debug("Not found: {}", exception.getMessage());
+        return ProblemDetail.forStatusAndDetail(HttpStatus.NOT_FOUND, NOT_FOUND_DETAIL);
+    }
+
+    /** A {@code @Valid} body failed, and no other parameter carries a constraint. */
+    @Override
+    protected ResponseEntity<Object> handleMethodArgumentNotValid(
+            MethodArgumentNotValidException exception, HttpHeaders headers, HttpStatusCode status,
+            WebRequest request) {
+        List<InvalidField> errors = exception.getBindingResult().getFieldErrors().stream()
+                .map(ApiExceptionHandler::toInvalidField)
+                .sorted(FIELD_ORDER)
+                .toList();
+        return handleExceptionInternal(exception, invalidRequest(status, errors), headers, status, request);
+    }
+
+    /**
+     * A constrained parameter failed, such as the path id. When any parameter
+     * carries a constraint, Spring validates the {@code @Valid} body here too,
+     * so this override also reports body fields.
+     */
+    @Override
+    protected ResponseEntity<Object> handleHandlerMethodValidationException(
+            HandlerMethodValidationException exception, HttpHeaders headers, HttpStatusCode status,
+            WebRequest request) {
+        List<InvalidField> errors = exception.getParameterValidationResults().stream()
+                .flatMap(ApiExceptionHandler::toInvalidFields)
+                .sorted(FIELD_ORDER)
+                .toList();
+        return handleExceptionInternal(exception, invalidRequest(status, errors), headers, status, request);
+    }
 
     /**
      * Anything nothing else handled. The stack trace goes to the log only: an
@@ -32,5 +95,47 @@ public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
     public ProblemDetail handleUnexpected(Exception exception) {
         log.error("Unhandled exception", exception);
         return ProblemDetail.forStatusAndDetail(HttpStatus.INTERNAL_SERVER_ERROR, UNEXPECTED_ERROR_DETAIL);
+    }
+
+    private static ProblemDetail invalidRequest(HttpStatusCode status, List<InvalidField> errors) {
+        ProblemDetail problem = ProblemDetail.forStatusAndDetail(status, INVALID_REQUEST_DETAIL);
+        problem.setProperty(ERRORS_PROPERTY, errors);
+        return problem;
+    }
+
+    private static Stream<InvalidField> toInvalidFields(ParameterValidationResult result) {
+        if (result instanceof ParameterErrors bodyErrors) {
+            return bodyErrors.getFieldErrors().stream().map(ApiExceptionHandler::toInvalidField);
+        }
+        String name = parameterName(result);
+        return result.getResolvableErrors().stream()
+                .map(error -> invalidField(name, error));
+    }
+
+    // A path parameter is named as it appears in the URL template, such as
+    // contact-id, not as the Java parameter.
+    private static String parameterName(ParameterValidationResult result) {
+        PathVariable pathVariable = result.getMethodParameter().getParameterAnnotation(PathVariable.class);
+        if (pathVariable != null && !pathVariable.value().isEmpty()) {
+            return pathVariable.value();
+        }
+        return result.getMethodParameter().getParameterName();
+    }
+
+    private static InvalidField toInvalidField(FieldError error) {
+        return invalidField(toSnakeCase(error.getField()), error);
+    }
+
+    private static InvalidField invalidField(String field, MessageSourceResolvable error) {
+        return new InvalidFieldBuilder()
+                .field(field)
+                .message(String.valueOf(error.getDefaultMessage()))
+                .build();
+    }
+
+    // Body fields are Java component names. The client sent them through the
+    // global snake_case strategy, so the error names them the same way.
+    private static String toSnakeCase(String javaName) {
+        return javaName.replaceAll("([a-z0-9])([A-Z])", "$1_$2").toLowerCase();
     }
 }

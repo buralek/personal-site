@@ -17,6 +17,10 @@ public record ContactResponse(
         @Schema(description = "Stable key, such as github.", example = "github")
         String id,
 
+        @Schema(description = "Position in the list readers see. Two contacts may share one; ties sort by id.",
+                example = "2")
+        int sortOrder,
+
         @Schema(description = "Short channel name.", example = "GITHUB")
         String channel,
 

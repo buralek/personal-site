@@ -2,6 +2,8 @@ package buralek.site.backend.common.security.application.config;
 
 import buralek.site.backend.common.security.application.filter.AdminTokenAuthenticationFilter;
 import buralek.site.backend.common.security.application.properties.AdminTokenProperties;
+import io.swagger.v3.oas.annotations.enums.SecuritySchemeType;
+import io.swagger.v3.oas.annotations.security.SecurityScheme;
 import jakarta.servlet.DispatcherType;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
@@ -49,8 +51,13 @@ import java.io.IOException;
  */
 @Configuration
 @EnableConfigurationProperties(AdminTokenProperties.class)
+@SecurityScheme(name = SecurityConfig.BEARER_SCHEME, type = SecuritySchemeType.HTTP, scheme = "bearer",
+        description = "The owner's admin token. Every write needs it; reads do not.")
 @RequiredArgsConstructor
 public class SecurityConfig {
+
+    /** The OpenAPI name of the bearer scheme. A write operation names it in {@code @SecurityRequirement}. */
+    public static final String BEARER_SCHEME = "bearer";
 
     static final String UNAUTHORIZED_DETAIL = "This request needs a valid bearer token.";
 

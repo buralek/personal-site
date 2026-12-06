@@ -45,8 +45,8 @@ class ContactsControllerTest {
     void getContacts1() throws Exception {
         ContactsResponse response = new ContactsResponseBuilder()
                 .contacts(List.of(
-                        buildContactResponse("email", ContactState.LIVE, true),
-                        buildContactResponse("post", ContactState.OFF, false)))
+                        buildContactResponse("email", 1, ContactState.LIVE, true),
+                        buildContactResponse("post", 2, ContactState.OFF, false)))
                 .build();
         when(contactApplicationService.getContacts()).thenReturn(response);
 
@@ -60,6 +60,7 @@ class ContactsControllerTest {
                           "contacts": [
                             {
                               "id": "email",
+                              "sort_order": 1,
                               "channel": "EMAIL-CHANNEL",
                               "label": "email-label",
                               "href": "https://email.test",
@@ -69,6 +70,7 @@ class ContactsControllerTest {
                             },
                             {
                               "id": "post",
+                              "sort_order": 2,
                               "channel": "POST-CHANNEL",
                               "label": "post-label",
                               "href": "https://post.test",
@@ -105,9 +107,11 @@ class ContactsControllerTest {
                 .andExpect(content().string(not(containsString("hunter2"))));
     }
 
-    private static ContactResponse buildContactResponse(String id, ContactState state, boolean highPriority) {
+    private static ContactResponse buildContactResponse(String id, int sortOrder, ContactState state,
+                                                        boolean highPriority) {
         return new ContactResponseBuilder()
                 .id(id)
+                .sortOrder(sortOrder)
                 .channel(id.toUpperCase() + "-CHANNEL")
                 .label(id + "-label")
                 .href("https://" + id + ".test")

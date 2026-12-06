@@ -26,6 +26,7 @@ class ContactMapperTest {
 
         assertThat(result).isEqualTo(new ContactResponseBuilder()
                 .id("github")
+                .sortOrder(1)
                 .channel("GITHUB-CHANNEL")
                 .label("github-label")
                 .href("https://github.test")
