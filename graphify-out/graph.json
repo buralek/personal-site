@@ -999,7 +999,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L1",
       "id": "controller_contactscontroller",
-      "community": 66,
+      "community": 83,
       "norm_label": "contactscontroller.java"
     },
     {
@@ -1008,7 +1008,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L39",
       "id": "controller_contactscontroller_contactscontroller",
-      "community": 66,
+      "community": 83,
       "norm_label": "contactscontroller"
     },
     {
@@ -1017,7 +1017,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L49",
       "id": "controller_contactscontroller_contactscontroller_getcontacts",
-      "community": 66,
+      "community": 83,
       "norm_label": ".getcontacts()"
     },
     {
@@ -1026,7 +1026,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L49",
       "id": "backend_src_main_java_buralek_site_backend_contacts_application_controller_contactscontroller_java_contactsresponse",
-      "community": 66,
+      "community": 83,
       "norm_label": "contactsresponse"
     },
     {
@@ -1035,7 +1035,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L49",
       "id": "backend_src_main_java_buralek_site_backend_contacts_application_controller_contactscontroller_java_getmapping",
-      "community": 66,
+      "community": 83,
       "norm_label": "getmapping"
     },
     {
@@ -1044,7 +1044,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L49",
       "id": "operation",
-      "community": 66,
+      "community": 83,
       "norm_label": "operation"
     },
     {
@@ -1053,7 +1053,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L56",
       "id": "controller_contactscontroller_contactscontroller_getcontact",
-      "community": 66,
+      "community": 83,
       "norm_label": ".getcontact()"
     },
     {
@@ -1062,7 +1062,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L56",
       "id": "backend_src_main_java_buralek_site_backend_contacts_application_controller_contactscontroller_java_string",
-      "community": 66,
+      "community": 83,
       "norm_label": "string"
     },
     {
@@ -1071,7 +1071,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L56",
       "id": "backend_src_main_java_buralek_site_backend_contacts_application_controller_contactscontroller_java_contactresponse",
-      "community": 66,
+      "community": 83,
       "norm_label": "contactresponse"
     },
     {
@@ -1080,7 +1080,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L65",
       "id": "controller_contactscontroller_contactscontroller_putcontact",
-      "community": 66,
+      "community": 83,
       "norm_label": ".putcontact()"
     },
     {
@@ -1089,7 +1089,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L65",
       "id": "backend_src_main_java_buralek_site_backend_contacts_application_controller_contactscontroller_java_contactrequest",
-      "community": 66,
+      "community": 83,
       "norm_label": "contactrequest"
     },
     {
@@ -1098,7 +1098,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L65",
       "id": "backend_src_main_java_buralek_site_backend_contacts_application_controller_contactscontroller_java_responseentity",
-      "community": 66,
+      "community": 83,
       "norm_label": "responseentity"
     },
     {
@@ -1107,7 +1107,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L65",
       "id": "putmapping",
-      "community": 66,
+      "community": 83,
       "norm_label": "putmapping"
     },
     {
@@ -1116,7 +1116,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L65",
       "id": "securityrequirement",
-      "community": 66,
+      "community": 83,
       "norm_label": "securityrequirement"
     },
     {
@@ -1125,7 +1125,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L85",
       "id": "controller_contactscontroller_contactscontroller_deletecontact",
-      "community": 66,
+      "community": 83,
       "norm_label": ".deletecontact()"
     },
     {
@@ -1134,7 +1134,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L85",
       "id": "deletemapping",
-      "community": 66,
+      "community": 83,
       "norm_label": "deletemapping"
     },
     {
@@ -1143,7 +1143,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L85",
       "id": "responsestatus",
-      "community": 66,
+      "community": 83,
       "norm_label": "responsestatus"
     },
     {
@@ -4284,7 +4284,7 @@
       "source_file": "frontend/src/app/app.routes.ts",
       "source_location": "L13",
       "id": "app_app_routes_routes",
-      "community": 77,
+      "community": 79,
       "norm_label": "routes"
     },
     {
@@ -4293,7 +4293,7 @@
       "source_file": "frontend/src/app/app.spec.ts",
       "source_location": "L1",
       "id": "app_app_spec",
-      "community": 77,
+      "community": 79,
       "norm_label": "app.spec.ts"
     },
     {
@@ -4302,7 +4302,7 @@
       "source_file": "frontend/src/app/app.ts",
       "source_location": "L1",
       "id": "app_app",
-      "community": 77,
+      "community": 79,
       "norm_label": "app.ts"
     },
     {
@@ -4311,7 +4311,7 @@
       "source_file": "frontend/src/app/app.ts",
       "source_location": "L11",
       "id": "app_app_app",
-      "community": 77,
+      "community": 79,
       "norm_label": "app"
     },
     {
@@ -4320,7 +4320,7 @@
       "source_file": "frontend/src/app/core/components/footer/footer.spec.ts",
       "source_location": "L1",
       "id": "footer_footer_spec",
-      "community": 77,
+      "community": 79,
       "norm_label": "footer.spec.ts"
     },
     {
@@ -4329,7 +4329,7 @@
       "source_file": "frontend/src/app/core/components/footer/footer.ts",
       "source_location": "L1",
       "id": "footer_footer",
-      "community": 77,
+      "community": 79,
       "norm_label": "footer.ts"
     },
     {
@@ -4338,7 +4338,7 @@
       "source_file": "frontend/src/app/core/components/footer/footer.ts",
       "source_location": "L9",
       "id": "footer_footer_footer",
-      "community": 77,
+      "community": 79,
       "norm_label": "footer"
     },
     {
@@ -4347,7 +4347,7 @@
       "source_file": "frontend/src/app/core/components/header/header.spec.ts",
       "source_location": "L1",
       "id": "header_header_spec",
-      "community": 77,
+      "community": 79,
       "norm_label": "header.spec.ts"
     },
     {
@@ -4356,7 +4356,7 @@
       "source_file": "frontend/src/app/core/components/header/header.ts",
       "source_location": "L1",
       "id": "header_header",
-      "community": 77,
+      "community": 79,
       "norm_label": "header.ts"
     },
     {
@@ -4365,7 +4365,7 @@
       "source_file": "frontend/src/app/core/components/header/header.ts",
       "source_location": "L10",
       "id": "header_header_header",
-      "community": 77,
+      "community": 79,
       "norm_label": "header"
     },
     {
@@ -4374,7 +4374,7 @@
       "source_file": "frontend/src/app/core/components/shell/shell.spec.ts",
       "source_location": "L1",
       "id": "shell_shell_spec",
-      "community": 77,
+      "community": 79,
       "norm_label": "shell.spec.ts"
     },
     {
@@ -4383,7 +4383,7 @@
       "source_file": "frontend/src/app/core/components/shell/shell.ts",
       "source_location": "L1",
       "id": "shell_shell",
-      "community": 77,
+      "community": 79,
       "norm_label": "shell.ts"
     },
     {
@@ -4392,7 +4392,7 @@
       "source_file": "frontend/src/app/core/components/shell/shell.ts",
       "source_location": "L13",
       "id": "shell_shell_shell",
-      "community": 77,
+      "community": 79,
       "norm_label": "shell"
     },
     {
@@ -4518,7 +4518,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/backdrops-catalog.ts",
       "source_location": "L4",
       "id": "building_backdrops_catalog_backdropid",
-      "community": 4,
+      "community": 0,
       "norm_label": "backdropid"
     },
     {
@@ -4545,7 +4545,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/building.spec.ts",
       "source_location": "L1",
       "id": "building_building_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "building.spec.ts"
     },
     {
@@ -4554,7 +4554,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/building.spec.ts",
       "source_location": "L7",
       "id": "building_building_spec_scene",
-      "community": 4,
+      "community": 0,
       "norm_label": "scene"
     },
     {
@@ -4563,7 +4563,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/building.spec.ts",
       "source_location": "L14",
       "id": "building_building_spec_placement",
-      "community": 4,
+      "community": 0,
       "norm_label": "placement()"
     },
     {
@@ -4572,7 +4572,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/building.ts",
       "source_location": "L1",
       "id": "building_building",
-      "community": 4,
+      "community": 0,
       "norm_label": "building.ts"
     },
     {
@@ -4581,7 +4581,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/building.ts",
       "source_location": "L32",
       "id": "building_building_building",
-      "community": 4,
+      "community": 0,
       "norm_label": "building"
     },
     {
@@ -4590,7 +4590,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/buildings-catalog.spec.ts",
       "source_location": "L1",
       "id": "building_buildings_catalog_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "buildings-catalog.spec.ts"
     },
     {
@@ -4599,7 +4599,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/buildings-catalog.spec.ts",
       "source_location": "L8",
       "id": "building_buildings_catalog_spec_views",
-      "community": 4,
+      "community": 0,
       "norm_label": "views()"
     },
     {
@@ -4608,7 +4608,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/buildings-catalog.ts",
       "source_location": "L1",
       "id": "building_buildings_catalog",
-      "community": 4,
+      "community": 0,
       "norm_label": "buildings-catalog.ts"
     },
     {
@@ -4617,7 +4617,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/buildings-catalog.ts",
       "source_location": "L18",
       "id": "building_buildings_catalog_buildingid",
-      "community": 4,
+      "community": 0,
       "norm_label": "buildingid"
     },
     {
@@ -4626,7 +4626,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/buildings-catalog.ts",
       "source_location": "L35",
       "id": "building_buildings_catalog_buildingview",
-      "community": 4,
+      "community": 0,
       "norm_label": "buildingview"
     },
     {
@@ -4635,7 +4635,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/buildings-catalog.ts",
       "source_location": "L49",
       "id": "building_buildings_catalog_buildingelevation",
-      "community": 4,
+      "community": 0,
       "norm_label": "buildingelevation"
     },
     {
@@ -4644,7 +4644,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/buildings-catalog.ts",
       "source_location": "L79",
       "id": "building_buildings_catalog_buildingart",
-      "community": 4,
+      "community": 0,
       "norm_label": "buildingart"
     },
     {
@@ -4653,7 +4653,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/building/buildings-catalog.ts",
       "source_location": "L98",
       "id": "building_buildings_catalog_buildings",
-      "community": 4,
+      "community": 0,
       "norm_label": "buildings"
     },
     {
@@ -4797,7 +4797,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.spec.ts",
       "source_location": "L1",
       "id": "status_strip_status_strip_spec",
-      "community": 5,
+      "community": 76,
       "norm_label": "status-strip.spec.ts"
     },
     {
@@ -4806,7 +4806,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L1",
       "id": "status_strip_status_strip",
-      "community": 5,
+      "community": 76,
       "norm_label": "status-strip.ts"
     },
     {
@@ -4815,7 +4815,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L10",
       "id": "status_strip_status_strip_stripreading",
-      "community": 5,
+      "community": 76,
       "norm_label": "stripreading"
     },
     {
@@ -4824,7 +4824,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L31",
       "id": "status_strip_status_strip_station_readings",
-      "community": 5,
+      "community": 76,
       "norm_label": "station_readings"
     },
     {
@@ -4833,7 +4833,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/status-strip/status-strip.ts",
       "source_location": "L50",
       "id": "status_strip_status_strip_statusstrip",
-      "community": 5,
+      "community": 76,
       "norm_label": "statusstrip"
     },
     {
@@ -4862,42 +4862,6 @@
       "id": "contacts_contacts_api_service_contactsapiservice",
       "community": 86,
       "norm_label": "contactsapiservice"
-    },
-    {
-      "label": "mock-contacts.interceptor.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
-      "source_location": "L1",
-      "id": "mock_mock_contacts_interceptor",
-      "community": 77,
-      "norm_label": "mock-contacts.interceptor.ts"
-    },
-    {
-      "label": "mockContactsInterceptor()",
-      "file_type": "code",
-      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
-      "source_location": "L25",
-      "id": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
-      "community": 77,
-      "norm_label": "mockcontactsinterceptor()"
-    },
-    {
-      "label": "mock-contacts.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
-      "source_location": "L1",
-      "id": "mock_mock_contacts",
-      "community": 86,
-      "norm_label": "mock-contacts.ts"
-    },
-    {
-      "label": "MOCK_CONTACTS",
-      "file_type": "code",
-      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
-      "source_location": "L17",
-      "id": "mock_mock_contacts_mock_contacts",
-      "community": 77,
-      "norm_label": "mock_contacts"
     },
     {
       "label": "contact.model.ts",
@@ -4930,7 +4894,7 @@
       "label": "ContactsResponse",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/contacts/model/contact.model.ts",
-      "source_location": "L61",
+      "source_location": "L67",
       "id": "model_contact_model_contactsresponse",
       "community": 86,
       "norm_label": "contactsresponse"
@@ -5373,7 +5337,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/model/transmission.model.ts",
       "source_location": "L1",
       "id": "model_transmission_model",
-      "community": 83,
+      "community": 77,
       "norm_label": "transmission.model.ts"
     },
     {
@@ -5382,7 +5346,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/model/transmission.model.ts",
       "source_location": "L13",
       "id": "model_transmission_model_transmissionrequest",
-      "community": 83,
+      "community": 77,
       "norm_label": "transmissionrequest"
     },
     {
@@ -5391,7 +5355,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.spec.ts",
       "source_location": "L1",
       "id": "transmissions_transmissions_api_service_spec",
-      "community": 83,
+      "community": 77,
       "norm_label": "transmissions-api.service.spec.ts"
     },
     {
@@ -5400,7 +5364,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L1",
       "id": "transmissions_transmissions_api_service",
-      "community": 83,
+      "community": 77,
       "norm_label": "transmissions-api.service.ts"
     },
     {
@@ -5409,7 +5373,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L22",
       "id": "transmissions_transmissions_api_service_transmissionsapiservice",
-      "community": 83,
+      "community": 77,
       "norm_label": "transmissionsapiservice"
     },
     {
@@ -5418,7 +5382,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/transmissions-api.service.ts",
       "source_location": "L31",
       "id": "transmissions_transmissions_api_service_transmissionsapiservice_send",
-      "community": 83,
+      "community": 77,
       "norm_label": ".send()"
     },
     {
@@ -5434,7 +5398,7 @@
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
-      "source_location": "L77",
+      "source_location": "L81",
       "id": "channel_patch_channel_patch_spec_respondwith",
       "community": 86,
       "norm_label": "respondwith()"
@@ -5443,7 +5407,7 @@
       "label": "rows()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/contacts/channel-patch/channel-patch.spec.ts",
-      "source_location": "L82",
+      "source_location": "L86",
       "id": "channel_patch_channel_patch_spec_rows",
       "community": 86,
       "norm_label": "rows()"
@@ -5472,7 +5436,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.spec.ts",
       "source_location": "L1",
       "id": "contacts_contacts_spec",
-      "community": 5,
+      "community": 76,
       "norm_label": "contacts.spec.ts"
     },
     {
@@ -5481,7 +5445,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
       "source_location": "L1",
       "id": "contacts_contacts",
-      "community": 5,
+      "community": 76,
       "norm_label": "contacts.ts"
     },
     {
@@ -5490,7 +5454,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.ts",
       "source_location": "L25",
       "id": "contacts_contacts_contacts",
-      "community": 5,
+      "community": 76,
       "norm_label": "contacts"
     },
     {
@@ -5562,7 +5526,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L1",
       "id": "transmission_composer_transmission_composer_spec",
-      "community": 83,
+      "community": 77,
       "norm_label": "transmission-composer.spec.ts"
     },
     {
@@ -5571,7 +5535,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L32",
       "id": "transmission_composer_transmission_composer_spec_field",
-      "community": 83,
+      "community": 77,
       "norm_label": "field()"
     },
     {
@@ -5580,7 +5544,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L36",
       "id": "transmission_composer_transmission_composer_spec_sendbutton",
-      "community": 83,
+      "community": 77,
       "norm_label": "sendbutton()"
     },
     {
@@ -5589,7 +5553,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L45",
       "id": "transmission_composer_transmission_composer_spec_refuses",
-      "community": 83,
+      "community": 77,
       "norm_label": "refuses()"
     },
     {
@@ -5598,7 +5562,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L54",
       "id": "transmission_composer_transmission_composer_spec_tip",
-      "community": 83,
+      "community": 77,
       "norm_label": "tip()"
     },
     {
@@ -5607,7 +5571,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L59",
       "id": "transmission_composer_transmission_composer_spec_type",
-      "community": 83,
+      "community": 77,
       "norm_label": "type()"
     },
     {
@@ -5616,7 +5580,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.spec.ts",
       "source_location": "L66",
       "id": "transmission_composer_transmission_composer_spec_fillin",
-      "community": 83,
+      "community": 77,
       "norm_label": "fillin()"
     },
     {
@@ -5625,7 +5589,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L1",
       "id": "transmission_composer_transmission_composer",
-      "community": 83,
+      "community": 77,
       "norm_label": "transmission-composer.ts"
     },
     {
@@ -5634,7 +5598,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L8",
       "id": "transmission_composer_transmission_composer_composerstate",
-      "community": 83,
+      "community": 77,
       "norm_label": "composerstate"
     },
     {
@@ -5643,7 +5607,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L11",
       "id": "transmission_composer_transmission_composer_list",
-      "community": 83,
+      "community": 77,
       "norm_label": "list"
     },
     {
@@ -5652,7 +5616,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L48",
       "id": "transmission_composer_transmission_composer_transmissioncomposer",
-      "community": 83,
+      "community": 77,
       "norm_label": "transmissioncomposer"
     },
     {
@@ -5661,7 +5625,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L100",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_submit",
-      "community": 83,
+      "community": 77,
       "norm_label": ".submit()"
     },
     {
@@ -5670,7 +5634,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L136",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_describe",
-      "community": 83,
+      "community": 77,
       "norm_label": ".describe()"
     },
     {
@@ -5679,7 +5643,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/transmission-composer/transmission-composer.ts",
       "source_location": "L146",
       "id": "transmission_composer_transmission_composer_transmissioncomposer_retry",
-      "community": 83,
+      "community": 77,
       "norm_label": ".retry()"
     },
     {
@@ -5875,7 +5839,7 @@
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
-      "source_location": "L89",
+      "source_location": "L93",
       "id": "nearby_stations_nearby_stations_spec_respondwith",
       "community": 86,
       "norm_label": "respondwith()"
@@ -5884,7 +5848,7 @@
       "label": "links()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.spec.ts",
-      "source_location": "L94",
+      "source_location": "L98",
       "id": "nearby_stations_nearby_stations_spec_links",
       "community": 86,
       "norm_label": "links()"
@@ -5904,7 +5868,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L26",
       "id": "nearby_stations_nearby_stations_nearbystations",
-      "community": 76,
+      "community": 86,
       "norm_label": "nearbystations"
     },
     {
@@ -6264,7 +6228,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.spec.ts",
       "source_location": "L1",
       "id": "facility_inspector_card_placement_spec",
-      "community": 4,
+      "community": 109,
       "norm_label": "card-placement.spec.ts"
     },
     {
@@ -6273,7 +6237,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.spec.ts",
       "source_location": "L4",
       "id": "facility_inspector_card_placement_spec_band",
-      "community": 4,
+      "community": 109,
       "norm_label": "band"
     },
     {
@@ -6282,7 +6246,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.spec.ts",
       "source_location": "L5",
       "id": "facility_inspector_card_placement_spec_card",
-      "community": 4,
+      "community": 109,
       "norm_label": "card"
     },
     {
@@ -6291,7 +6255,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.spec.ts",
       "source_location": "L9",
       "id": "facility_inspector_card_placement_spec_structure",
-      "community": 4,
+      "community": 109,
       "norm_label": "structure()"
     },
     {
@@ -6300,7 +6264,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.ts",
       "source_location": "L1",
       "id": "facility_inspector_card_placement",
-      "community": 4,
+      "community": 109,
       "norm_label": "card-placement.ts"
     },
     {
@@ -6318,7 +6282,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.ts",
       "source_location": "L25",
       "id": "facility_inspector_card_placement_cardplacement",
-      "community": 4,
+      "community": 109,
       "norm_label": "cardplacement"
     },
     {
@@ -6327,7 +6291,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.ts",
       "source_location": "L51",
       "id": "facility_inspector_card_placement_clamp",
-      "community": 4,
+      "community": 109,
       "norm_label": "clamp()"
     },
     {
@@ -6336,7 +6300,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.ts",
       "source_location": "L63",
       "id": "facility_inspector_card_placement_placecard",
-      "community": 4,
+      "community": 109,
       "norm_label": "placecard()"
     },
     {
@@ -6399,7 +6363,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
       "source_location": "L1",
       "id": "facility_pad_facility_pad_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "facility-pad.spec.ts"
     },
     {
@@ -6408,7 +6372,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
       "source_location": "L9",
       "id": "facility_pad_facility_pad_spec_scene",
-      "community": 4,
+      "community": 0,
       "norm_label": "scene"
     },
     {
@@ -6417,7 +6381,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
       "source_location": "L11",
       "id": "facility_pad_facility_pad_spec_placement",
-      "community": 4,
+      "community": 0,
       "norm_label": "placement"
     },
     {
@@ -6426,7 +6390,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
       "source_location": "L19",
       "id": "facility_pad_facility_pad_spec_project",
-      "community": 4,
+      "community": 0,
       "norm_label": "project()"
     },
     {
@@ -6435,7 +6399,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
       "source_location": "L42",
       "id": "facility_pad_facility_pad_spec_render",
-      "community": 4,
+      "community": 0,
       "norm_label": "render()"
     },
     {
@@ -6444,7 +6408,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
       "source_location": "L51",
       "id": "facility_pad_facility_pad_spec_button",
-      "community": 4,
+      "community": 0,
       "norm_label": "button()"
     },
     {
@@ -6498,7 +6462,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects-buildings.spec.ts",
       "source_location": "L1",
       "id": "projects_projects_buildings_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "projects-buildings.spec.ts"
     },
     {
@@ -6507,7 +6471,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects-buildings.ts",
       "source_location": "L1",
       "id": "projects_projects_buildings",
-      "community": 4,
+      "community": 0,
       "norm_label": "projects-buildings.ts"
     },
     {
@@ -6516,7 +6480,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects-buildings.ts",
       "source_location": "L9",
       "id": "projects_projects_buildings_projects_scene",
-      "community": 4,
+      "community": 0,
       "norm_label": "projects_scene"
     },
     {
@@ -6534,7 +6498,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects-buildings.ts",
       "source_location": "L49",
       "id": "projects_projects_buildings_project_structures",
-      "community": 4,
+      "community": 0,
       "norm_label": "project_structures"
     },
     {
@@ -6543,7 +6507,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L1",
       "id": "projects_projects_spec",
-      "community": 0,
+      "community": 104,
       "norm_label": "projects.spec.ts"
     },
     {
@@ -6552,7 +6516,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L23",
       "id": "projects_projects_spec_project",
-      "community": 0,
+      "community": 104,
       "norm_label": "project()"
     },
     {
@@ -6561,7 +6525,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L90",
       "id": "projects_projects_spec_respondwith",
-      "community": 0,
+      "community": 86,
       "norm_label": "respondwith()"
     },
     {
@@ -6570,7 +6534,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L96",
       "id": "projects_projects_spec_text",
-      "community": 0,
+      "community": 104,
       "norm_label": "text()"
     },
     {
@@ -6579,7 +6543,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L100",
       "id": "projects_projects_spec_pads",
-      "community": 0,
+      "community": 104,
       "norm_label": "pads()"
     },
     {
@@ -6588,7 +6552,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L111",
       "id": "projects_projects_spec_activepads",
-      "community": 0,
+      "community": 104,
       "norm_label": "activepads()"
     },
     {
@@ -6597,7 +6561,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L118",
       "id": "projects_projects_spec_stat",
-      "community": 0,
+      "community": 104,
       "norm_label": "stat()"
     },
     {
@@ -6606,7 +6570,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L446",
       "id": "projects_projects_spec_numbers",
-      "community": 0,
+      "community": 104,
       "norm_label": "numbers()"
     },
     {
@@ -6633,7 +6597,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L64",
       "id": "projects_projects_projects",
-      "community": 0,
+      "community": 104,
       "norm_label": "projects"
     },
     {
@@ -6642,7 +6606,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L204",
       "id": "projects_projects_projects_constructor",
-      "community": 0,
+      "community": 104,
       "norm_label": ".constructor()"
     },
     {
@@ -6651,7 +6615,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L225",
       "id": "projects_projects_projects_pick",
-      "community": 0,
+      "community": 104,
       "norm_label": ".pick()"
     },
     {
@@ -6660,7 +6624,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L236",
       "id": "projects_projects_projects_close",
-      "community": 0,
+      "community": 104,
       "norm_label": ".close()"
     },
     {
@@ -6696,7 +6660,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L51",
       "id": "under_reconstruction_under_reconstruction_spec_respondwith",
-      "community": 104,
+      "community": 86,
       "norm_label": "respondwith()"
     },
     {
@@ -6739,7 +6703,7 @@
       "label": "stationInterceptors",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/station.providers.ts",
-      "source_location": "L29",
+      "source_location": "L28",
       "id": "station_station_providers_stationinterceptors",
       "community": 77,
       "norm_label": "stationinterceptors"
@@ -6849,7 +6813,7 @@
       "source_file": "frontend/tsconfig.app.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_app",
-      "community": 77,
+      "community": 79,
       "norm_label": "tsconfig.app.json"
     },
     {
@@ -6867,7 +6831,7 @@
       "source_file": "frontend/tsconfig.spec.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_spec",
-      "community": 77,
+      "community": 79,
       "norm_label": "tsconfig.spec.json"
     },
     {
@@ -9007,7 +8971,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/angular-aria.md",
       "source_location": "L1",
       "id": "references_angular_aria",
-      "community": 9,
+      "community": 96,
       "norm_label": "angular-aria.md"
     },
     {
@@ -9124,7 +9088,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/angular-aria.md",
       "source_location": "L489",
       "id": "references_angular_aria_10_integration_with_signal_forms",
-      "community": 9,
+      "community": 119,
       "norm_label": "10. integration with signal forms"
     },
     {
@@ -9133,7 +9097,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/angular-aria.md",
       "source_location": "L503",
       "id": "references_angular_aria_example_1_autocomplete_combobox_inside_a_form",
-      "community": 9,
+      "community": 119,
       "norm_label": "example 1: autocomplete combobox inside a form"
     },
     {
@@ -9142,7 +9106,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/angular-aria.md",
       "source_location": "L544",
       "id": "references_angular_aria_example_2_select_component_inside_a_form",
-      "community": 9,
+      "community": 119,
       "norm_label": "example 2: select component inside a form"
     },
     {
@@ -9151,7 +9115,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/angular-aria.md",
       "source_location": "L581",
       "id": "references_angular_aria_example_3_standalone_listbox_multi_select_inside_a_form",
-      "community": 9,
+      "community": 119,
       "norm_label": "example 3: standalone listbox (multi-select) inside a form"
     },
     {
@@ -9169,7 +9133,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/cli.md",
       "source_location": "L1",
       "id": "references_cli",
-      "community": 7,
+      "community": 116,
       "norm_label": "cli.md"
     },
     {
@@ -9178,7 +9142,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/cli.md",
       "source_location": "L1",
       "id": "references_cli_angular_cli_guide_for_agents",
-      "community": 7,
+      "community": 110,
       "norm_label": "angular cli guide for agents"
     },
     {
@@ -9187,7 +9151,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/cli.md",
       "source_location": "L5",
       "id": "references_cli_1_managing_dependencies",
-      "community": 7,
+      "community": 110,
       "norm_label": "1. managing dependencies"
     },
     {
@@ -9196,7 +9160,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/cli.md",
       "source_location": "L21",
       "id": "references_cli_2_generating_code_ng_generate_or_ng_g",
-      "community": 7,
+      "community": 110,
       "norm_label": "2. generating code (`ng generate` or `ng g`)"
     },
     {
@@ -9205,7 +9169,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/cli.md",
       "source_location": "L36",
       "id": "references_cli_3_development_server_proxying",
-      "community": 7,
+      "community": 110,
       "norm_label": "3. development server & proxying"
     },
     {
@@ -9214,7 +9178,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/cli.md",
       "source_location": "L44",
       "id": "references_cli_backend_api_proxying",
-      "community": 7,
+      "community": 110,
       "norm_label": "backend api proxying"
     },
     {
@@ -9223,7 +9187,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/cli.md",
       "source_location": "L62",
       "id": "references_cli_4_building_the_application",
-      "community": 7,
+      "community": 110,
       "norm_label": "4. building the application"
     },
     {
@@ -9232,7 +9196,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/cli.md",
       "source_location": "L73",
       "id": "references_cli_5_testing",
-      "community": 7,
+      "community": 110,
       "norm_label": "5. testing"
     },
     {
@@ -9241,7 +9205,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/cli.md",
       "source_location": "L78",
       "id": "references_cli_6_deployment",
-      "community": 7,
+      "community": 110,
       "norm_label": "6. deployment"
     },
     {
@@ -9250,7 +9214,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/component-harnesses.md",
       "source_location": "L1",
       "id": "references_component_harnesses",
-      "community": 7,
+      "community": 101,
       "norm_label": "component-harnesses.md"
     },
     {
@@ -9259,7 +9223,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/component-harnesses.md",
       "source_location": "L1",
       "id": "references_component_harnesses_testing_with_component_harnesses",
-      "community": 7,
+      "community": 101,
       "norm_label": "testing with component harnesses"
     },
     {
@@ -9268,7 +9232,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/component-harnesses.md",
       "source_location": "L5",
       "id": "references_component_harnesses_why_use_harnesses",
-      "community": 7,
+      "community": 101,
       "norm_label": "why use harnesses?"
     },
     {
@@ -9277,7 +9241,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/component-harnesses.md",
       "source_location": "L13",
       "id": "references_component_harnesses_using_a_harness_in_a_unit_test",
-      "community": 7,
+      "community": 101,
       "norm_label": "using a harness in a unit test"
     },
     {
@@ -9286,7 +9250,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/component-harnesses.md",
       "source_location": "L17",
       "id": "references_component_harnesses_example_testing_with_a_matbuttonharness",
-      "community": 7,
+      "community": 101,
       "norm_label": "example: testing with a `matbuttonharness`"
     },
     {
@@ -9295,7 +9259,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/component-harnesses.md",
       "source_location": "L49",
       "id": "references_component_harnesses_key_concepts",
-      "community": 7,
+      "community": 101,
       "norm_label": "key concepts"
     },
     {
@@ -9403,7 +9367,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L1",
       "id": "references_components",
-      "community": 62,
+      "community": 111,
       "norm_label": "components.md"
     },
     {
@@ -9412,7 +9376,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L1",
       "id": "references_components_components",
-      "community": 62,
+      "community": 107,
       "norm_label": "components"
     },
     {
@@ -9421,7 +9385,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L5",
       "id": "references_components_component_definition",
-      "community": 62,
+      "community": 107,
       "norm_label": "component definition"
     },
     {
@@ -9430,7 +9394,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L29",
       "id": "references_components_metadata_options",
-      "community": 62,
+      "community": 107,
       "norm_label": "metadata options"
     },
     {
@@ -9439,7 +9403,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L38",
       "id": "references_components_using_components",
-      "community": 62,
+      "community": 107,
       "norm_label": "using components"
     },
     {
@@ -9448,7 +9412,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L51",
       "id": "references_components_template_control_flow",
-      "community": 62,
+      "community": 107,
       "norm_label": "template control flow"
     },
     {
@@ -9457,7 +9421,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L55",
       "id": "references_components_conditional_rendering_if",
-      "community": 62,
+      "community": 107,
       "norm_label": "conditional rendering (`@if`)"
     },
     {
@@ -9466,7 +9430,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L77",
       "id": "references_components_loops_for",
-      "community": 62,
+      "community": 107,
       "norm_label": "loops (`@for`)"
     },
     {
@@ -9475,7 +9439,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L93",
       "id": "references_components_switching_content_switch",
-      "community": 62,
+      "community": 107,
       "norm_label": "switching content (`@switch`)"
     },
     {
@@ -9484,7 +9448,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/components.md",
       "source_location": "L111",
       "id": "references_components_core_concepts",
-      "community": 62,
+      "community": 107,
       "norm_label": "core concepts"
     },
     {
@@ -9871,7 +9835,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/e2e-testing.md",
       "source_location": "L1",
       "id": "references_e2e_testing",
-      "community": 7,
+      "community": 118,
       "norm_label": "e2e-testing.md"
     },
     {
@@ -9880,7 +9844,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/e2e-testing.md",
       "source_location": "L1",
       "id": "references_e2e_testing_end_to_end_e2e_testing",
-      "community": 7,
+      "community": 118,
       "norm_label": "end-to-end (e2e) testing"
     },
     {
@@ -9889,7 +9853,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/e2e-testing.md",
       "source_location": "L6",
       "id": "references_e2e_testing_setting_up_and_running_e2e_tests",
-      "community": 7,
+      "community": 118,
       "norm_label": "setting up and running e2e tests"
     },
     {
@@ -9898,7 +9862,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/e2e-testing.md",
       "source_location": "L37",
       "id": "references_e2e_testing_custom_enterprise_testing_tools",
-      "community": 7,
+      "community": 118,
       "norm_label": "custom & enterprise testing tools"
     },
     {
@@ -10078,7 +10042,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/host-elements.md",
       "source_location": "L1",
       "id": "references_host_elements",
-      "community": 62,
+      "community": 112,
       "norm_label": "host-elements.md"
     },
     {
@@ -10087,7 +10051,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/host-elements.md",
       "source_location": "L1",
       "id": "references_host_elements_component_host_elements",
-      "community": 62,
+      "community": 112,
       "norm_label": "component host elements"
     },
     {
@@ -10096,7 +10060,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/host-elements.md",
       "source_location": "L5",
       "id": "references_host_elements_binding_to_the_host_element",
-      "community": 62,
+      "community": 112,
       "norm_label": "binding to the host element"
     },
     {
@@ -10105,7 +10069,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/host-elements.md",
       "source_location": "L33",
       "id": "references_host_elements_legacy_decorators",
-      "community": 62,
+      "community": 112,
       "norm_label": "legacy decorators"
     },
     {
@@ -10114,7 +10078,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/host-elements.md",
       "source_location": "L51",
       "id": "references_host_elements_binding_collisions",
-      "community": 62,
+      "community": 112,
       "norm_label": "binding collisions"
     },
     {
@@ -10123,7 +10087,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/host-elements.md",
       "source_location": "L59",
       "id": "references_host_elements_injecting_host_attributes",
-      "community": 62,
+      "community": 112,
       "norm_label": "injecting host attributes"
     },
     {
@@ -10177,7 +10141,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md",
       "source_location": "L1",
       "id": "references_inputs",
-      "community": 9,
+      "community": 120,
       "norm_label": "inputs.md"
     },
     {
@@ -10186,7 +10150,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md",
       "source_location": "L1",
       "id": "references_inputs_inputs",
-      "community": 9,
+      "community": 114,
       "norm_label": "inputs"
     },
     {
@@ -10195,7 +10159,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md",
       "source_location": "L5",
       "id": "references_inputs_signal_based_inputs",
-      "community": 9,
+      "community": 114,
       "norm_label": "signal-based inputs"
     },
     {
@@ -10204,7 +10168,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md",
       "source_location": "L28",
       "id": "references_inputs_usage_in_template",
-      "community": 9,
+      "community": 114,
       "norm_label": "usage in template"
     },
     {
@@ -10213,7 +10177,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md",
       "source_location": "L34",
       "id": "references_inputs_configuration_options",
-      "community": 9,
+      "community": 114,
       "norm_label": "configuration options"
     },
     {
@@ -10222,7 +10186,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md",
       "source_location": "L54",
       "id": "references_inputs_model_inputs_two_way_binding",
-      "community": 9,
+      "community": 114,
       "norm_label": "model inputs (two-way binding)"
     },
     {
@@ -10231,7 +10195,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md",
       "source_location": "L72",
       "id": "references_inputs_usage",
-      "community": 9,
+      "community": 114,
       "norm_label": "usage"
     },
     {
@@ -10240,7 +10204,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md",
       "source_location": "L82",
       "id": "references_inputs_decorator_based_inputs_input",
-      "community": 9,
+      "community": 114,
       "norm_label": "decorator-based inputs (@input)"
     },
     {
@@ -10249,7 +10213,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/inputs.md",
       "source_location": "L96",
       "id": "references_inputs_best_practices",
-      "community": 9,
+      "community": 114,
       "norm_label": "best practices"
     },
     {
@@ -10465,7 +10429,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/migrations.md",
       "source_location": "L1",
       "id": "references_migrations",
-      "community": 62,
+      "community": 111,
       "norm_label": "migrations.md"
     },
     {
@@ -10474,7 +10438,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/migrations.md",
       "source_location": "L1",
       "id": "references_migrations_automatic_migrations_code_modernization",
-      "community": 62,
+      "community": 121,
       "norm_label": "automatic migrations & code modernization"
     },
     {
@@ -10483,7 +10447,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/migrations.md",
       "source_location": "L5",
       "id": "references_migrations_discovering_migrations",
-      "community": 62,
+      "community": 121,
       "norm_label": "discovering migrations"
     },
     {
@@ -10492,7 +10456,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/migrations.md",
       "source_location": "L10",
       "id": "references_migrations_common_migration_schematics",
-      "community": 62,
+      "community": 121,
       "norm_label": "common migration schematics"
     },
     {
@@ -10501,7 +10465,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/migrations.md",
       "source_location": "L24",
       "id": "references_migrations_specialized_workflow_migrating_to_standalone",
-      "community": 62,
+      "community": 121,
       "norm_label": "specialized workflow: migrating to standalone"
     },
     {
@@ -10996,7 +10960,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards",
-      "community": 37,
+      "community": 115,
       "norm_label": "route-guards.md"
     },
     {
@@ -11005,7 +10969,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards_route_guards",
-      "community": 37,
+      "community": 117,
       "norm_label": "route guards"
     },
     {
@@ -11014,7 +10978,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L5",
       "id": "references_route_guards_types_of_guards",
-      "community": 37,
+      "community": 117,
       "norm_label": "types of guards"
     },
     {
@@ -11023,7 +10987,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L12",
       "id": "references_route_guards_creating_a_guard",
-      "community": 37,
+      "community": 117,
       "norm_label": "creating a guard"
     },
     {
@@ -11032,7 +10996,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L30",
       "id": "references_route_guards_applying_guards",
-      "community": 37,
+      "community": 117,
       "norm_label": "applying guards"
     },
     {
@@ -11041,7 +11005,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L44",
       "id": "references_route_guards_return_values",
-      "community": 37,
+      "community": 117,
       "norm_label": "return values"
     },
     {
@@ -11050,7 +11014,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L50",
       "id": "references_route_guards_security_note",
-      "community": 37,
+      "community": 117,
       "norm_label": "security note"
     },
     {
@@ -11059,7 +11023,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle",
-      "community": 37,
+      "community": 115,
       "norm_label": "router-lifecycle.md"
     },
     {
@@ -11068,7 +11032,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L1",
       "id": "references_router_lifecycle_router_lifecycle_and_events",
-      "community": 37,
+      "community": 115,
       "norm_label": "router lifecycle and events"
     },
     {
@@ -11077,7 +11041,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L5",
       "id": "references_router_lifecycle_common_router_events_chronological",
-      "community": 37,
+      "community": 115,
       "norm_label": "common router events (chronological)"
     },
     {
@@ -11086,7 +11050,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L15",
       "id": "references_router_lifecycle_subscribing_to_events",
-      "community": 37,
+      "community": 115,
       "norm_label": "subscribing to events"
     },
     {
@@ -11095,7 +11059,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L33",
       "id": "references_router_lifecycle_debugging",
-      "community": 37,
+      "community": 115,
       "norm_label": "debugging"
     },
     {
@@ -11104,7 +11068,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/router-lifecycle.md",
       "source_location": "L41",
       "id": "references_router_lifecycle_common_use_cases",
-      "community": 37,
+      "community": 115,
       "norm_label": "common use cases"
     },
     {
@@ -11869,7 +11833,7 @@
       "source_file": "frontend/.claude/skills/angular/SKILL.md",
       "source_location": "L1",
       "id": "angular_skill",
-      "community": 113,
+      "community": 65,
       "norm_label": "skill.md"
     },
     {
@@ -12597,7 +12561,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/controller/ContactsController.java",
       "source_location": "L25",
-      "community": 66,
+      "community": 83,
       "norm_label": "getmapping",
       "id": "getmapping"
     },
@@ -12955,7 +12919,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 77,
+      "community": 79,
       "norm_label": "angular cli mcp server",
       "id": "vscode_mcp_angularcliserver"
     },
@@ -12981,7 +12945,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 77,
+      "community": 79,
       "norm_label": "angular workspace config",
       "id": "frontend_angularjson_angularworkspace"
     },
@@ -12994,7 +12958,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 77,
+      "community": 79,
       "norm_label": "frontend package (angular 22)",
       "id": "frontend_packagejson_frontendpackage"
     },
@@ -13007,7 +12971,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 77,
+      "community": 79,
       "norm_label": "appconfig",
       "id": "app_appconfig_appconfig"
     },
@@ -13020,7 +12984,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 77,
+      "community": 79,
       "norm_label": "routes (angular router)",
       "id": "app_approutes_routes"
     },
@@ -13033,7 +12997,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 77,
+      "community": 79,
       "norm_label": "app component tests",
       "id": "app_appspec_appspec"
     },
@@ -13046,7 +13010,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 77,
+      "community": 79,
       "norm_label": "bootstrapapplication (main entry)",
       "id": "src_main_bootstrapapplication"
     },
@@ -13059,7 +13023,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 77,
+      "community": 79,
       "norm_label": "tsconfig.json (root typescript config)",
       "id": "frontend_tsconfigjson_tsconfig"
     },
@@ -13126,7 +13090,7 @@
       "author": null,
       "contributor": null,
       "rationale": "The root App component uses Angular signals (signal()) instead of plain class properties, following Angular 22's reactivity model. It is standalone with RouterOutlet imported directly.",
-      "community": 77,
+      "community": 79,
       "norm_label": "angular standalone component with signals",
       "id": "concept_angular_standalone_signals"
     },
@@ -13634,7 +13598,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "@angular/aria package",
       "id": "references_angular_aria_package"
     },
@@ -13647,7 +13611,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "angular aria accordion directive",
       "id": "references_angular_aria_accordion"
     },
@@ -13660,7 +13624,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "angular aria listbox directive",
       "id": "references_angular_aria_listbox"
     },
@@ -13673,7 +13637,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "angular aria combobox/select/multiselect directive",
       "id": "references_angular_aria_combobox"
     },
@@ -13686,7 +13650,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "angular aria menu and menubar directive",
       "id": "references_angular_aria_menu"
     },
@@ -13699,7 +13663,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "angular aria tabs directive",
       "id": "references_angular_aria_tabs"
     },
@@ -13712,7 +13676,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "angular aria toolbar directive",
       "id": "references_angular_aria_toolbar"
     },
@@ -13725,7 +13689,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "angular aria tree directive",
       "id": "references_angular_aria_tree"
     },
@@ -13738,7 +13702,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "angular aria grid directive",
       "id": "references_angular_aria_grid"
     },
@@ -13751,7 +13715,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "headless accessible directives pattern",
       "id": "references_angular_aria_headless"
     },
@@ -13764,7 +13728,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 96,
       "norm_label": "angular aria signal forms integration",
       "id": "references_angular_aria_signal_forms"
     },
@@ -13777,7 +13741,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 7,
+      "community": 116,
       "norm_label": "ng add command",
       "id": "references_cli_ng_add"
     },
@@ -13790,7 +13754,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 62,
+      "community": 111,
       "norm_label": "ng generate command",
       "id": "references_cli_ng_generate"
     },
@@ -13803,7 +13767,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 7,
+      "community": 116,
       "norm_label": "ng serve development server",
       "id": "references_cli_ng_serve"
     },
@@ -13816,7 +13780,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 7,
+      "community": 116,
       "norm_label": "ng build command",
       "id": "references_cli_ng_build"
     },
@@ -13829,7 +13793,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 7,
+      "community": 116,
       "norm_label": "ng test command",
       "id": "references_cli_ng_test"
     },
@@ -13842,7 +13806,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 7,
+      "community": 116,
       "norm_label": "ng deploy command",
       "id": "references_cli_ng_deploy"
     },
@@ -13855,7 +13819,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 7,
+      "community": 101,
       "norm_label": "harnessloader",
       "id": "references_component_harnesses_harnessloader"
     },
@@ -13868,7 +13832,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 7,
+      "community": 101,
       "norm_label": "testbedharnessenvironment",
       "id": "references_component_harnesses_testbedharnessenv"
     },
@@ -13881,7 +13845,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 7,
+      "community": 101,
       "norm_label": "matbuttonharness",
       "id": "references_component_harnesses_matbuttonharness"
     },
@@ -13907,7 +13871,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 62,
+      "community": 111,
       "norm_label": "@component decorator",
       "id": "references_components_component_decorator"
     },
@@ -13920,7 +13884,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 62,
+      "community": 111,
       "norm_label": "angular template control flow (@if @for @switch)",
       "id": "references_components_control_flow"
     },
@@ -13933,7 +13897,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 62,
+      "community": 111,
       "norm_label": "standalone components",
       "id": "references_components_standalone"
     },
@@ -14102,7 +14066,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 7,
+      "community": 118,
       "norm_label": "cypress e2e framework",
       "id": "references_e2e_testing_cypress"
     },
@@ -14193,7 +14157,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 62,
+      "community": 112,
       "norm_label": "host property in @component",
       "id": "references_host_elements_host_property"
     },
@@ -14206,7 +14170,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 62,
+      "community": 112,
       "norm_label": "hostattributetoken",
       "id": "references_host_elements_host_attribute_token"
     },
@@ -14245,7 +14209,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 120,
       "norm_label": "signal-based input() api",
       "id": "references_inputs_signal_input"
     },
@@ -14258,7 +14222,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 120,
       "norm_label": "model() two-way binding input",
       "id": "references_inputs_model_input"
     },
@@ -14271,7 +14235,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 120,
       "norm_label": "@input decorator (legacy)",
       "id": "references_inputs_decorator_input"
     },
@@ -14349,7 +14313,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 62,
+      "community": 111,
       "norm_label": "angular core migration schematics",
       "id": "references_migrations_schematics"
     },
@@ -14362,7 +14326,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 62,
+      "community": 111,
       "norm_label": "standalone migration workflow",
       "id": "references_migrations_standalone_workflow"
     },
@@ -14570,7 +14534,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 37,
+      "community": 115,
       "norm_label": "angular router navigation events",
       "id": "references_navigation_events"
     },
@@ -23282,28 +23246,6 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "app_app_config",
-      "target": "mock_mock_contacts_interceptor"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.config.ts",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_config",
-      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/app.config.ts",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_app_config",
       "target": "station_station_providers"
     },
     {
@@ -23739,17 +23681,6 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts_interceptor",
-      "target": "config_app_config"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/mock/mock-control-panels.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
@@ -23898,28 +23829,6 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "hobbies_hobbies_api_service",
-      "target": "config_app_config_injectapiurl"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts_interceptor",
-      "target": "config_app_config_injectapiurl"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
-      "source_location": "L26",
-      "weight": 1.0,
-      "source": "mock_mock_contacts_interceptor_mockcontactsinterceptor",
       "target": "config_app_config_injectapiurl"
     },
     {
@@ -26163,17 +26072,6 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts_interceptor",
-      "target": "contacts_contacts_api_service"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/features/home/nearby-stations/nearby-stations.ts",
       "source_location": "L3",
       "weight": 1.0,
@@ -26213,103 +26111,6 @@
       "confidence_score": 1.0,
       "source": "nearby_stations_nearby_stations",
       "target": "contacts_contacts_api_service_contactsapiservice"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts_interceptor",
-      "target": "mock_mock_contacts"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
-      "source_location": "L23",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts_interceptor",
-      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.interceptor.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts_interceptor",
-      "target": "mock_mock_contacts_mock_contacts"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/station.providers.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "station_station_providers",
-      "target": "mock_mock_contacts_interceptor"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/station.providers.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "station_station_providers",
-      "target": "mock_mock_contacts_interceptor_mockcontactsinterceptor"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
-      "source_location": "L10",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts",
-      "target": "mock_mock_contacts_mock_contacts"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts",
-      "target": "model_contact_model"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/core/data-access/contacts/mock/mock-contacts.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts",
-      "target": "model_contact_model_contact"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/contacts/mock/mock-contacts.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_contacts",
-      "target": "model_contact_model_contactsresponse"
     },
     {
       "relation": "imports_from",
@@ -39019,5 +38820,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "8125deada794eeaf79fd6a25a1df17eec8b1d98a"
+  "built_at_commit": "ce3a609f955d574e4b77cb29480836257d114e5b"
 }

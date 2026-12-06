@@ -21,6 +21,12 @@ export type ContactState = 'LIVE' | 'OFF';
 export interface Contact {
   /** Stable key (`github`, `linkedin`) — what a template tracks by. */
   id: string;
+  /**
+   * Position in the list the station serves. The response is already sorted
+   * by it, ties broken by `id`, so a consumer draws rows in payload order and
+   * never sorts. Two channels may share a value.
+   */
+  sort_order: number;
   /** Short channel name shown beside the link ("GITHUB"). */
   channel: string;
   /** The address as a reader should see it. */

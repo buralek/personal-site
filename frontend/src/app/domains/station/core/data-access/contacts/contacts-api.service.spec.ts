@@ -25,6 +25,7 @@ describe('ContactsApiService', () => {
     contacts: [
       {
         id: 'github',
+        sort_order: 1,
         channel: 'GITHUB',
         label: 'github.com/someone',
         href: 'https://github.com/someone',
@@ -34,6 +35,7 @@ describe('ContactsApiService', () => {
       },
       {
         id: 'post',
+        sort_order: 2,
         channel: 'POST',
         label: 'somewhere',
         href: '',
