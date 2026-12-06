@@ -14,7 +14,7 @@ class ContactEntityMapperTest {
     private final ContactEntityMapper contactEntityMapper = new ContactEntityMapper();
 
     @Test
-    @DisplayName("WHEN calling toDomain with a full row, THEN every column except sort_order reaches the domain model")
+    @DisplayName("WHEN calling toDomain with a full row, THEN every column reaches the domain model")
     void toDomain1() {
         ContactEntity entity = ContactEntity.builder()
                 .id("linkedin")
@@ -31,6 +31,7 @@ class ContactEntityMapperTest {
 
         assertThat(result).isEqualTo(new ContactBuilder()
                 .id("linkedin")
+                .sortOrder(3)
                 .channel("LINKEDIN")
                 .label("/in/owner")
                 .href("https://linkedin.test/in/owner")

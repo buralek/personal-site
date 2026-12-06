@@ -8,12 +8,11 @@ import org.immutables.value.Value;
  * <p>Holds no view decisions. Each consumer derives its own: the Home card
  * shows only high-priority live channels, the Contacts console shows all.
  *
- * <p>No sort order lives here. A list of contacts carries its order itself.
- *
  * <p>Build instances with {@code new ContactBuilder()}. The builder rejects a
  * missing attribute; the record constructor does not.
  *
  * @param id           stable key, such as {@code github}
+ * @param sortOrder    position in the list readers see; two contacts may share one
  * @param channel      short channel name, such as {@code GITHUB}
  * @param label        the address as a reader should see it
  * @param href         where the channel points, protocol included; empty when it has no address
@@ -24,6 +23,7 @@ import org.immutables.value.Value;
 @Value.Builder
 public record Contact(
         String id,
+        int sortOrder,
         String channel,
         String label,
         String href,

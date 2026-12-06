@@ -35,26 +35,26 @@ class ContactPersistentRepositoryTest {
     private ContactPersistentRepository contactPersistentRepository;
 
     @Test
-    @DisplayName("WHEN calling findAll, THEN the sort_order query runs and each row is mapped in the order returned")
+    @DisplayName("WHEN calling findAll, THEN the query ordered by sort_order and id runs and each row is mapped in the order returned")
     void findAll1() {
         ContactEntity first = buildEntity("email", 1);
         ContactEntity second = buildEntity("post", 2);
-        Contact firstContact = buildContact("email");
-        Contact secondContact = buildContact("post");
-        when(contactJpaRepository.findAllByOrderBySortOrderAsc()).thenReturn(List.of(first, second));
+        Contact firstContact = buildContact("email", 1);
+        Contact secondContact = buildContact("post", 2);
+        when(contactJpaRepository.findAllByOrderBySortOrderAscIdAsc()).thenReturn(List.of(first, second));
         when(contactEntityMapper.toDomain(first)).thenReturn(firstContact);
         when(contactEntityMapper.toDomain(second)).thenReturn(secondContact);
 
         List<Contact> result = contactPersistentRepository.findAll();
 
         assertThat(result).containsExactly(firstContact, secondContact);
-        verify(contactJpaRepository).findAllByOrderBySortOrderAsc();
+        verify(contactJpaRepository).findAllByOrderBySortOrderAscIdAsc();
     }
 
     @Test
     @DisplayName("WHEN the table holds no rows, THEN an empty list is returned")
     void findAll2() {
-        when(contactJpaRepository.findAllByOrderBySortOrderAsc()).thenReturn(List.of());
+        when(contactJpaRepository.findAllByOrderBySortOrderAscIdAsc()).thenReturn(List.of());
 
         List<Contact> result = contactPersistentRepository.findAll();
 
@@ -74,9 +74,10 @@ class ContactPersistentRepositoryTest {
                 .build();
     }
 
-    private static Contact buildContact(String id) {
+    private static Contact buildContact(String id, int sortOrder) {
         return new ContactBuilder()
                 .id(id)
+                .sortOrder(sortOrder)
                 .channel(id.toUpperCase())
                 .label(id + "-label")
                 .href("https://" + id + ".test")

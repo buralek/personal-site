@@ -37,6 +37,7 @@ class ContactApplicationServiceTest {
     void getContacts1() {
         List<Contact> contacts = List.of(new ContactBuilder()
                 .id("email")
+                .sortOrder(1)
                 .channel("EMAIL")
                 .label("email-label")
                 .href("mailto:owner@site.test")

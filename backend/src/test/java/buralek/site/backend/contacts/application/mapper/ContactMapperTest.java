@@ -61,6 +61,7 @@ class ContactMapperTest {
     private static Contact buildContact(String id, ContactState state, boolean highPriority) {
         return new ContactBuilder()
                 .id(id)
+                .sortOrder(1)
                 .channel(id.toUpperCase() + "-CHANNEL")
                 .label(id + "-label")
                 .href("https://" + id + ".test")
