@@ -29,7 +29,7 @@ IMAGE_IDS = --set backend.image.id=$$(docker image inspect -f '{{.Id}}' $(BACKEN
 .DEFAULT_GOAL := help
 .PHONY: help local-check local-images local-deps local-up local-template \
         local-lint local-test local-status local-why local-stop local-start \
-        local-down
+        local-db-reset local-down
 
 help: ## List the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F ':.*## ' '{ printf "  %-16s %s\n", $$1, $$2 }'
@@ -103,6 +103,17 @@ local-start: ## Start the pods local-stop stopped, and wait until they're Ready
 	@for r in $$($(KUBECTL) get deployment,statefulset -n $(NAMESPACE) -o name); do \
 	  $(KUBECTL) rollout status $$r -n $(NAMESPACE) --timeout $(UP_TIMEOUT) || { $(MAKE) --no-print-directory local-why; exit 1; }; \
 	done
+
+# For an edited migration: Flyway refuses to start when an applied script's
+# checksum changed. Only the Postgres volume goes; Grafana, metrics and logs
+# stay. The backend restarts into a fresh pod, so it waits in its init
+# container for the new database, rather than sitting in crash-loop back-off.
+local-db-reset: local-check ## Delete only the database, then reinstall
+	@echo "Deleting the Postgres volume: every table and row goes with it."
+	$(KUBECTL) delete statefulset postgres -n $(NAMESPACE) --ignore-not-found --cascade=foreground --wait
+	$(KUBECTL) delete pvc data-postgres-0 -n $(NAMESPACE) --ignore-not-found --wait
+	$(KUBECTL) rollout restart deployment backend -n $(NAMESPACE)
+	@$(MAKE) --no-print-directory local-up
 
 local-down: ## Uninstall and delete the namespace — deletes all data
 	@echo "Deleting release $(RELEASE) and namespace $(NAMESPACE): the database, Grafana state and all metrics and logs go with it."

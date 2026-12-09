@@ -20,6 +20,7 @@ describe('ChannelPatch', () => {
   const PAYLOAD: Contact[] = [
     {
       id: 'email',
+      sort_order: 1,
       channel: 'E-MAIL',
       label: 'someone@example.test',
       href: 'mailto:someone@example.test',
@@ -29,6 +30,7 @@ describe('ChannelPatch', () => {
     },
     {
       id: 'github',
+      sort_order: 2,
       channel: 'GITHUB',
       label: 'github.com/someone',
       href: 'https://github.com/someone',
@@ -38,6 +40,7 @@ describe('ChannelPatch', () => {
     },
     {
       id: 'linkedin',
+      sort_order: 3,
       channel: 'LINKEDIN',
       label: '/in/someone',
       href: 'https://linkedin.com/in/someone',
@@ -47,6 +50,7 @@ describe('ChannelPatch', () => {
     },
     {
       id: 'post',
+      sort_order: 4,
       channel: 'POST',
       label: 'somewhere · sub-bsmt 03',
       href: '',
@@ -164,6 +168,7 @@ describe('ChannelPatch', () => {
     await respondWith([
       {
         id: 'email',
+        sort_order: 1,
         channel: 'E-MAIL',
         label: 'through the form',
         href: '',

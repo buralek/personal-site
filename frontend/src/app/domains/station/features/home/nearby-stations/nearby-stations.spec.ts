@@ -21,6 +21,7 @@ describe('NearbyStations', () => {
   const PAYLOAD: Contact[] = [
     {
       id: 'github',
+      sort_order: 1,
       channel: 'GITHUB',
       label: 'github.com/someone',
       href: 'https://github.com/someone',
@@ -30,6 +31,7 @@ describe('NearbyStations', () => {
     },
     {
       id: 'linkedin',
+      sort_order: 2,
       channel: 'LINKEDIN',
       label: '/in/someone',
       href: 'https://linkedin.com/in/someone',
@@ -43,6 +45,7 @@ describe('NearbyStations', () => {
   const NOT_FOR_THE_CARD: Contact[] = [
     {
       id: 'mastodon',
+      sort_order: 3,
       channel: 'MASTODON',
       label: '@someone@example.test',
       href: 'https://example.test/@someone',
@@ -52,6 +55,7 @@ describe('NearbyStations', () => {
     },
     {
       id: 'post',
+      sort_order: 4,
       channel: 'POST',
       label: 'somewhere',
       href: '',

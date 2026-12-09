@@ -84,7 +84,7 @@ without it.
 | What | URL |
 | --- | --- |
 | Site | <http://buralek.localhost> — `www.` redirects here |
-| API | <http://api.buralek.localhost> |
+| Swagger UI | <http://api.buralek.localhost/swagger-ui> — the spec is at `/openapi`. Reads need nothing; for a write, click *Authorize* and paste `secrets.backend.adminToken` |
 | Grafana | <http://grafana.localhost> — *Dashboards → Personal site → Lifecheck* |
 
 Grafana's login is `secrets.grafana.adminUser` / `adminPassword` from the
@@ -114,6 +114,7 @@ Chrome, Firefox and curl resolve `*.localhost` to your machine on their own.
 | `make local-why` | which pods aren't Ready, and why — `local-up` prints it on failure |
 | `make local-stop` | stops every pod, **keeping the data** — frees the VM's CPU and memory |
 | `make local-start` | starts them again and waits until every one is Ready |
+| `make local-db-reset` | deletes **only the database**, then reinstalls — for an edited migration |
 | `make local-down` | uninstalls and deletes the namespace — see Teardown |
 
 Every target pins the `rancher-desktop` context, whatever `kubectl` currently
@@ -134,10 +135,14 @@ kubectl -n personal-site port-forward svc/postgres 5432
 
 ### The backend from the IDE, against the cluster's Postgres
 
-Port-forward `svc/postgres 5432` as above, then set `DB_PASSWORD` in the
-`BackendApplication` run configuration to `secrets.postgres.appPassword` from
-the secrets file. The datasource URL and username default to the forwarded
-database.
+Port-forward `svc/postgres 5432` as above. Then set two variables in the
+`BackendApplication` run configuration, from the secrets file:
+
+- `DB_PASSWORD` to `secrets.postgres.appPassword`.
+- `SITE_ADMIN_TOKEN` to `secrets.backend.adminToken`. The backend refuses to
+  start without it.
+
+The datasource URL and username default to the forwarded database.
 
 ## Backend tests and Docker
 
@@ -183,6 +188,7 @@ creates its roles once, on first start. To change one, edit the file, then
 | Symptom | Cause |
 | --- | --- |
 | `ErrImagePull` on a `localhost/personal-site/…` image | The images aren't built — `make local-images`. The `localhost/` prefix means a missing image never falls through to Docker Hub. |
+| Backend fails with `Migration checksum mismatch` | An applied migration script changed. Locally, run `make local-images` and `make local-db-reset`. Never edit a migration that production has applied; add a new one. |
 | Backend stuck at `Init:0/1` | It waits for Postgres. `kubectl -n personal-site get pod postgres-0` and its logs. |
 | A red Lifecheck panel | The pod's logs usually name the cause: *Explore → Loki*, `{app="<app>"}`, or `kubectl -n personal-site logs <pod>`. `NO DATA` in red means the metrics pipeline itself (Alloy or kube-state-metrics) is down. |
 | `make local-deps` says *no repository definition* | The chart repositories aren't added — see Prerequisites. |

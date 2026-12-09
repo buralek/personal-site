@@ -12,10 +12,37 @@ spring:
       # Flyway owns the schema; Hibernate only checks entities against it.
       ddl-auto: validate
     open-in-view: false
+  # Every JSON property is snake_case on the wire (Zalando rule 118), while Java
+  # fields stay camelCase. The strategy renames every DTO field, so renaming a
+  # field is an API change even when it looks internal. Never name a property
+  # with @JsonProperty: an explicit name bypasses this strategy.
+  # Leave default-property-inclusion unset: clients rely on explicit nulls.
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+  # SecurityConfig authenticates the owner by bearer token, so no user store
+  # exists. Without this exclusion Boot creates one and logs a generated
+  # password that nothing accepts.
+  autoconfigure:
+    exclude: org.springframework.boot.security.autoconfigure.UserDetailsServiceAutoConfiguration
+
+# The OpenAPI spec and the Swagger UI are public, on the API host, at
+# versionless paths (Zalando rules 192 and 115): /openapi and /swagger-ui.
+# Reads in the UI need nothing; writes need the owner's token, entered through
+# Authorize. The token stays in the tab's memory only: never persist it.
+springdoc:
+  api-docs:
+    path: /openapi
+  swagger-ui:
+    path: /swagger-ui
+    persist-authorization: false
 
 site:
   cors:
     allowed-origins: http://localhost:4200
+  # No default, in any profile: a missing token fails startup instead of
+  # leaving writes open. The IDE run configuration supplies it.
+  admin:
+    token: ${SITE_ADMIN_TOKEN}
 
 management:
   server:

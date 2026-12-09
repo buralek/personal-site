@@ -2,7 +2,7 @@ personal-site is installed in namespace {{ .Release.Namespace }} (revision {{ .R
 
 Open:
   Site     {{ .Values.origins.site }}
-  API      {{ .Values.origins.api }}
+  Swagger  {{ .Values.origins.api }}/swagger-ui  (spec: /openapi; writes need the admin token)
 {{- if .Values.grafana.enabled }}
   Grafana  http://{{ .Values.ingress.grafanaHost }}  (Dashboards → Personal site → Lifecheck)
 {{- end }}
