@@ -118,6 +118,9 @@ the step file actually sits.
   plan was approved — revise the latest `plan-vN.md` in place. A new
   `plan-vN.md` is written only when the user explicitly asks for one, per
   [planning.md](../../rules/planning.md).
+- **Tests go in the substep that writes the code they test.** List each test
+  class beside the class it covers. Never add a separate "unit tests" substep
+  or step: every substep ends with its code already tested.
 - **Never run builds, tests, or servers** to validate a plan or a step — see
   [manual-verification.md](../../rules/manual-verification.md). Every "Done when"
   is written as something the user checks.
