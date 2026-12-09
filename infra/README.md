@@ -84,7 +84,7 @@ without it.
 | What | URL |
 | --- | --- |
 | Site | <http://buralek.localhost> — `www.` redirects here |
-| API | <http://api.buralek.localhost> |
+| Swagger UI | <http://api.buralek.localhost/swagger-ui> — the spec is at `/openapi`. Reads need nothing; for a write, click *Authorize* and paste `secrets.backend.adminToken` |
 | Grafana | <http://grafana.localhost> — *Dashboards → Personal site → Lifecheck* |
 
 Grafana's login is `secrets.grafana.adminUser` / `adminPassword` from the

@@ -14,3 +14,10 @@ spring:
 site:
   cors:
     allowed-origins: ${SITE_CORS_ALLOWED_ORIGINS}
+
+# The ingress terminates TLS and sends X-Forwarded-Proto. Trusting it makes
+# absolute URLs https: the Location header on 201, and the server URL the
+# Swagger UI calls. Boot would also detect Kubernetes and do this; stated here
+# so it never depends on that detection.
+server:
+  forward-headers-strategy: native

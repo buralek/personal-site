@@ -25,11 +25,16 @@ spring:
   autoconfigure:
     exclude: org.springframework.boot.security.autoconfigure.UserDetailsServiceAutoConfiguration
 
-# The OpenAPI spec and Swagger UI are served on the management port only, as
-# the actuator endpoints `openapi` and `swagger-ui`. This also removes them
-# from port 8080, so the public API host serves resources and nothing else.
+# The OpenAPI spec and the Swagger UI are public, on the API host, at
+# versionless paths (Zalando rules 192 and 115): /openapi and /swagger-ui.
+# Reads in the UI need nothing; writes need the owner's token, entered through
+# Authorize. The token stays in the tab's memory only: never persist it.
 springdoc:
-  use-management-port: true
+  api-docs:
+    path: /openapi
+  swagger-ui:
+    path: /swagger-ui
+    persist-authorization: false
 
 site:
   cors:
@@ -45,7 +50,7 @@ management:
   endpoints:
     web:
       exposure:
-        include: health, prometheus, flyway, openapi, swagger-ui
+        include: health, prometheus, flyway
   endpoint:
     health:
       probes:

@@ -91,11 +91,18 @@ GET    /hobbies                   { "hobbies":  [ … ] }
 GET    /projects                  { "projects": [ … ] }   station-owned summaries
 GET    /projects/{project-id}     one project
 GET    /projects/{project-id}/…   that project's own resources
+GET    /openapi                   the OpenAPI spec                public
+GET    /swagger-ui                the Swagger UI over that spec   public
 ```
 
 Reads are public. Every write needs the owner's bearer token, so the FE never
 writes: a token in browser code would be public, and CORS refuses the
-`Authorization` header anyway. A contact's id is chosen by the owner, so `PUT`
+`Authorization` header anyway. The spec and the Swagger UI are published, per
+[192](https://opensource.zalando.com/restful-api-guidelines/#192), at
+versionless paths, per
+[115](https://opensource.zalando.com/restful-api-guidelines/#115). They
+describe only what anyone can already call. The owner writes through the UI's
+*Authorize* button; the UI is same-origin, so CORS never applies to it. A contact's id is chosen by the owner, so `PUT`
 creates as well as replaces, per
 [148](https://opensource.zalando.com/restful-api-guidelines/#148): `201` with
 `Location` for a new id, `200` for a replacement.
@@ -119,7 +126,7 @@ follow". If a guideline turns out to be wrong for this project, the deviation
 gets written **here**, with its reason, in the same change that takes it —
 never left implicit in code.
 
-Six deviations stand.
+Five deviations stand.
 
 **No one-element collections.**
 [134](https://opensource.zalando.com/restful-api-guidelines/#134)'s second
@@ -189,12 +196,3 @@ moment someone forgets to run it.
 
 The cost: the contract has no reviewable diff of its own. A change to it shows
 up as a change to a controller or a DTO.
-
-**The spec is not published.**
-[192](https://opensource.zalando.com/restful-api-guidelines/#192) requires the
-spec of any API used outside its own component to be published. Here the spec
-and Swagger UI are served on the management port only, at
-`/actuator/openapi` and `/actuator/swagger-ui`, and that port is never routed
-publicly. The API host serves resources and nothing else. The API has no
-consumers beyond this repo's own FE and its owner, and both read the spec
-from the code or through a port-forward.

@@ -40,6 +40,9 @@ import java.io.IOException;
  *       {@code 404}, to a caller without the token.</li>
  *   <li>The actuator endpoints stay open. They listen on the management port,
  *       which is never routed publicly.</li>
+ *   <li>The OpenAPI spec and the Swagger UI are public reads on the API host.
+ *       They describe what anyone can already call; every write they offer
+ *       still needs the token.</li>
  * </ul>
  *
  * <p>The API keeps no session, so there is no CSRF protection, form login or
@@ -58,6 +61,8 @@ public class SecurityConfig {
 
     /** The OpenAPI name of the bearer scheme. A write operation names it in {@code @SecurityRequirement}. */
     public static final String BEARER_SCHEME = "bearer";
+
+    private static final String[] API_DOCS_PATHS = {"/openapi", "/openapi/**", "/swagger-ui", "/swagger-ui/**"};
 
     static final String UNAUTHORIZED_DETAIL = "This request needs a valid bearer token.";
 
@@ -79,6 +84,7 @@ public class SecurityConfig {
                         // chain already let through, so it must not be denied twice.
                         .dispatcherTypeMatchers(DispatcherType.ERROR).permitAll()
                         .requestMatchers(HttpMethod.GET, "/contacts", "/contacts/*").permitAll()
+                        .requestMatchers(HttpMethod.GET, API_DOCS_PATHS).permitAll()
                         .anyRequest().authenticated())
                 .addFilterBefore(new AdminTokenAuthenticationFilter(adminTokenProperties),
                         AnonymousAuthenticationFilter.class)
