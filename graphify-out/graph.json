@@ -12092,7 +12092,7 @@
       "label": "Reaching what has no ingress",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L122",
+      "source_location": "L123",
       "id": "infra_readme_reaching_what_has_no_ingress",
       "community": 84,
       "norm_label": "reaching what has no ingress"
@@ -12101,7 +12101,7 @@
       "label": "The backend from the IDE, against the cluster's Postgres",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L135",
+      "source_location": "L136",
       "id": "infra_readme_the_backend_from_the_ide_against_the_cluster_s_postgres",
       "community": 84,
       "norm_label": "the backend from the ide, against the cluster's postgres"
@@ -12110,7 +12110,7 @@
       "label": "Backend tests and Docker",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L146",
+      "source_location": "L147",
       "id": "infra_readme_backend_tests_and_docker",
       "community": 84,
       "norm_label": "backend tests and docker"
@@ -12119,7 +12119,7 @@
       "label": "IntelliJ's Docker connection",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L164",
+      "source_location": "L165",
       "id": "infra_readme_intellij_s_docker_connection",
       "community": 84,
       "norm_label": "intellij's docker connection"
@@ -12128,7 +12128,7 @@
       "label": "Teardown",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L171",
+      "source_location": "L172",
       "id": "infra_readme_teardown",
       "community": 84,
       "norm_label": "teardown"
@@ -12137,7 +12137,7 @@
       "label": "Troubleshooting",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L185",
+      "source_location": "L186",
       "id": "infra_readme_troubleshooting",
       "community": 84,
       "norm_label": "troubleshooting"
@@ -19811,9 +19811,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/config/SecurityConfigTest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname"
     },
     {
       "relation": "imports",
@@ -19822,9 +19822,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/config/SecurityConfigTest.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test"
     },
     {
       "relation": "contains",
@@ -19832,9 +19832,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/config/SecurityConfigTest.java",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest",
-      "target": "config_securityconfigtest_securityconfigtest",
-      "confidence_score": 1.0
+      "target": "config_securityconfigtest_securityconfigtest"
     },
     {
       "relation": "method",
@@ -19842,9 +19842,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/config/SecurityConfigTest.java",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest",
-      "target": "config_securityconfigtest_securityconfigtest_securityfilterchain1",
-      "confidence_score": 1.0
+      "target": "config_securityconfigtest_securityconfigtest_securityfilterchain1"
     },
     {
       "relation": "method",
@@ -19852,9 +19852,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/config/SecurityConfigTest.java",
       "source_location": "L33",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest",
-      "target": "config_securityconfigtest_securityconfigtest_securityfilterchain2",
-      "confidence_score": 1.0
+      "target": "config_securityconfigtest_securityconfigtest_securityfilterchain2"
     },
     {
       "relation": "method",
@@ -19862,9 +19862,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/config/SecurityConfigTest.java",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest",
-      "target": "config_securityconfigtest_securityconfigtest_securityfilterchain3",
-      "confidence_score": 1.0
+      "target": "config_securityconfigtest_securityconfigtest_securityfilterchain3"
     },
     {
       "relation": "method",
@@ -19872,9 +19872,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/config/SecurityConfigTest.java",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest",
-      "target": "config_securityconfigtest_securityconfigtest_securityfilterchain4",
-      "confidence_score": 1.0
+      "target": "config_securityconfigtest_securityconfigtest_securityfilterchain4"
     },
     {
       "relation": "references",
@@ -19883,9 +19883,9 @@
       "source_location": "L26",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest_securityfilterchain1",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname"
     },
     {
       "relation": "references",
@@ -19894,9 +19894,9 @@
       "source_location": "L26",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest_securityfilterchain1",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -19905,9 +19905,9 @@
       "source_location": "L33",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest_securityfilterchain2",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -19916,9 +19916,9 @@
       "source_location": "L40",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest_securityfilterchain3",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -19927,9 +19927,9 @@
       "source_location": "L47",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest_securityfilterchain4",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_test"
     },
     {
       "relation": "references",
@@ -19938,9 +19938,9 @@
       "source_location": "L33",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest_securityfilterchain2",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname"
     },
     {
       "relation": "references",
@@ -19949,9 +19949,9 @@
       "source_location": "L40",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest_securityfilterchain3",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname"
     },
     {
       "relation": "references",
@@ -19960,9 +19960,9 @@
       "source_location": "L47",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "config_securityconfigtest_securityconfigtest_securityfilterchain4",
-      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_common_security_application_config_securityconfigtest_java_displayname"
     },
     {
       "relation": "imports",
@@ -39388,5 +39388,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "616f6cefddef39144772f6c6fa2ef6c9e01e7f00"
+  "built_at_commit": "b822395a18efadc01e2efdeb53837909871c8e8b"
 }

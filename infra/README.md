@@ -114,6 +114,7 @@ Chrome, Firefox and curl resolve `*.localhost` to your machine on their own.
 | `make local-why` | which pods aren't Ready, and why — `local-up` prints it on failure |
 | `make local-stop` | stops every pod, **keeping the data** — frees the VM's CPU and memory |
 | `make local-start` | starts them again and waits until every one is Ready |
+| `make local-db-reset` | deletes **only the database**, then reinstalls — for an edited migration |
 | `make local-down` | uninstalls and deletes the namespace — see Teardown |
 
 Every target pins the `rancher-desktop` context, whatever `kubectl` currently
@@ -187,6 +188,7 @@ creates its roles once, on first start. To change one, edit the file, then
 | Symptom | Cause |
 | --- | --- |
 | `ErrImagePull` on a `localhost/personal-site/…` image | The images aren't built — `make local-images`. The `localhost/` prefix means a missing image never falls through to Docker Hub. |
+| Backend fails with `Migration checksum mismatch` | An applied migration script changed. Locally, run `make local-images` and `make local-db-reset`. Never edit a migration that production has applied; add a new one. |
 | Backend stuck at `Init:0/1` | It waits for Postgres. `kubectl -n personal-site get pod postgres-0` and its logs. |
 | A red Lifecheck panel | The pod's logs usually name the cause: *Explore → Loki*, `{app="<app>"}`, or `kubectl -n personal-site logs <pod>`. `NO DATA` in red means the metrics pipeline itself (Alloy or kube-state-metrics) is down. |
 | `make local-deps` says *no repository definition* | The chart repositories aren't added — see Prerequisites. |

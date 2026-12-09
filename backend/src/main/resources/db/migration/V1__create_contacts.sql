@@ -30,6 +30,6 @@ create table contacts (
 -- because a visitor writes through the site's form instead.
 insert into contacts (id, sort_order, channel, label, href, hint, state, high_priority) values
     ('email',    1, 'E-MAIL',   'through the form on this page',  '',                                  'usually within 3 days', 'LIVE', false),
-    ('github',   2, 'GITHUB',   'github.com/test-user',           'https://github.com/buralek',      'for code & issues',     'LIVE', true),
-    ('linkedin', 3, 'LINKEDIN', '/in/test-user',                  'https://www.linkedin.com/in/aleksandr-burashnikov-524569172/', 'recruiters welcome',    'LIVE', true),
+    ('github',   2, 'GITHUB',   'github/buralek',           'https://github.com/buralek',      'for code & issues',     'LIVE', true),
+    ('linkedin', 3, 'LINKEDIN', 'linkedin/aleksandr-burashnikov',                  'https://www.linkedin.com/in/aleksandr-burashnikov-524569172/', 'recruiters welcome',    'LIVE', true),
     ('post',     4, 'POST',     'Haarlem Station',  '',                                  'the slow lane',         'OFF',  false);
