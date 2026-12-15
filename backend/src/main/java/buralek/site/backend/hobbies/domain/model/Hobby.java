@@ -15,8 +15,8 @@ import org.immutables.value.Value;
  *                       an id it does not know over an empty sky
  * @param sortOrder      position in the list readers see; two hobbies may share one
  * @param name           short name, such as {@code READING}
- * @param fullName       the constellation's name
- * @param myth           one paragraph on what the hobby means
+ * @param fullName       the sub-name under the hobby's name
+ * @param myth           the constellation's figure and its one-line story
  * @param rightAscension the chart coordinate, such as {@code 02h 15m}
  * @param magnitude      brightness; a lower value is brighter
  */

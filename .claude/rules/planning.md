@@ -66,10 +66,12 @@ in this order:
 ### Step order follows TDD
 
 1. Write the business logic first. Its helpers exist only as interfaces or
-   empty methods.
+   empty methods. An interface the application injects gets an
+   implementation with empty methods, so the application still starts.
 2. Then implement the helpers, one step each.
 3. Every step writes the tests for its own code. No step exists only to
    write tests.
+4. After every step, the project compiles and the whole test suite passes.
 
 ## Versioning
 
