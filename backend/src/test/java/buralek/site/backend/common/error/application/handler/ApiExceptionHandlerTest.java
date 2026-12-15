@@ -60,7 +60,7 @@ class ApiExceptionHandlerTest {
     }
 
     @Test
-    @DisplayName("WHEN a handler throws a ResourceNotFoundException subtype, THEN 404 with the fixed detail and no id")
+    @DisplayName("WHEN a handler throws a ResourceNotFoundException, THEN 404 with the fixed detail and no id")
     void handleNotFound1() throws Exception {
         mockMvc.perform(get("/missing"))
                 .andExpect(status().isNotFound())
@@ -94,7 +94,7 @@ class ApiExceptionHandlerTest {
 
         @GetMapping("/missing")
         String missing() {
-            throw new TestResourceNotFoundException(MISSING_ID);
+            throw new ResourceNotFoundException("thing", MISSING_ID);
         }
 
         @PostMapping("/validated")
@@ -104,12 +104,5 @@ class ApiExceptionHandlerTest {
     }
 
     record ValidatedRequest(@NotNull Boolean highPriority) {
-    }
-
-    static class TestResourceNotFoundException extends ResourceNotFoundException {
-
-        TestResourceNotFoundException(String id) {
-            super("thing", id);
-        }
     }
 }

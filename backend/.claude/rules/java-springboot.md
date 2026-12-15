@@ -42,7 +42,8 @@ Your goal is to help me write high-quality Spring Boot applications by following
 - **Error Handling:** Single `@RestControllerAdvice` that extends `ResponseEntityExceptionHandler`. Return RFC 7807 `ProblemDetail` for all errors. Override `handleMethodArgumentNotValid` and `handleHandlerMethodValidationException` to include structured field-level error lists.
 
 ## Domain Layer
-- **Business Logic:** All rules live in `@Service` domain services. Domain services throw typed domain exceptions (e.g., `SampleNotFoundException(UUID id)`).
+- **Business Logic:** All rules live in `@Service` domain services. Domain services throw typed domain exceptions.
+- **Shared exceptions first:** A missing resource throws the shared `ResourceNotFoundException("sample", id)` from `common/error/domain/exception/`. Never subclass it per feature. Create a feature exception only for a failure unique to that feature, one no shared type describes.
 - **Ports:** Define repository interfaces in `domain/port/`. Infrastructure implements them; domain never imports infrastructure.
 - **Models:** Domain models are records with `@Value.Builder`. They never carry Jackson annotations. Use `Instant` for timestamps, `ZoneId` for timezone, `UUID` for IDs.
 - **Statelessness:** Services hold no mutable state.

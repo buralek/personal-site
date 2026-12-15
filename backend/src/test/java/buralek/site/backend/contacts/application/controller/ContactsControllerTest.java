@@ -1,5 +1,6 @@
 package buralek.site.backend.contacts.application.controller;
 
+import buralek.site.backend.common.error.domain.exception.ResourceNotFoundException;
 import buralek.site.backend.common.security.application.config.SecurityConfig;
 import buralek.site.backend.contacts.application.dto.ContactRequest;
 import buralek.site.backend.contacts.application.dto.ContactRequestBuilder;
@@ -9,7 +10,6 @@ import buralek.site.backend.contacts.application.dto.ContactsResponse;
 import buralek.site.backend.contacts.application.dto.ContactsResponseBuilder;
 import buralek.site.backend.contacts.application.dto.SavedContactResultBuilder;
 import buralek.site.backend.contacts.application.service.ContactApplicationService;
-import buralek.site.backend.contacts.domain.exception.ContactNotFoundException;
 import buralek.site.backend.contacts.domain.model.ContactState;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -162,7 +162,7 @@ class ContactsControllerTest {
     @Test
     @DisplayName("WHEN no contact has the id, THEN 404 as problem+json with the fixed detail")
     void getContact2() throws Exception {
-        when(contactApplicationService.getContact("missing")).thenThrow(new ContactNotFoundException("missing"));
+        when(contactApplicationService.getContact("missing")).thenThrow(new ResourceNotFoundException("contact", "missing"));
 
         mockMvc.perform(get("/contacts/missing"))
                 .andExpect(status().isNotFound())

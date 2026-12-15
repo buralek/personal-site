@@ -39,14 +39,37 @@ codebase or asking the user where the plan is.
 
 - The folder name always starts with `issue-<number>-`. With no issue number,
   use `no-issue-<kebab-description>` (mirrors the commit-message convention).
-- `plan-v1.md` is **required** and holds only the high-level plan: scope,
-  constraints, architecture decisions and their rationale, and a one-line
-  summary per step. Implementation detail belongs in step files, not here.
+- `plan-v1.md` is **required** and holds only the high-level plan, in the
+  sections below. Implementation detail belongs in step files, not here.
 - Step subfolders are **optional** — add them when the work is large enough
   that steps need their own detail, or when it spans frontend and backend.
   Small tasks can stop at `plan-v1.md`.
 - Group step files by area only when the plan spans areas. A single-area plan
   can use one `implementation-plans/` folder.
+
+## Sections of a plan file
+
+Every plan file (`plan-vN.md`, `<n>-<topic>-plan-vN.md`) has these sections,
+in this order:
+
+1. **Goal** — what the change achieves, stated as outcomes.
+2. **High level design** — how the parts fit together: layers, data flow,
+   the file tree the change produces.
+3. **Open questions** — what the source material does not answer. Mark each
+   settled question `✅ Solved` and write its answer beside it. Never delete
+   a solved question.
+4. **Decisions** — numbered. Each states the choice and its reason.
+5. **Steps** — ordered by the TDD principle below.
+6. **Manual tests** — what the user runs and checks to confirm the change.
+7. **Out of scope** — what the change deliberately leaves out.
+
+### Step order follows TDD
+
+1. Write the business logic first. Its helpers exist only as interfaces or
+   empty methods.
+2. Then implement the helpers, one step each.
+3. Every step writes the tests for its own code. No step exists only to
+   write tests.
 
 ## Versioning
 
