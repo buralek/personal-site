@@ -84,6 +84,7 @@ public class SecurityConfig {
                         // chain already let through, so it must not be denied twice.
                         .dispatcherTypeMatchers(DispatcherType.ERROR).permitAll()
                         .requestMatchers(HttpMethod.GET, "/contacts", "/contacts/*").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/hobbies", "/hobbies/*").permitAll()
                         .requestMatchers(HttpMethod.GET, API_DOCS_PATHS).permitAll()
                         .anyRequest().authenticated())
                 .addFilterBefore(new AdminTokenAuthenticationFilter(adminTokenProperties),
