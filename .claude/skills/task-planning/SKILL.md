@@ -87,8 +87,10 @@ Numbered. Each states the choice, the reason, and what was rejected.
 
 ## Steps
 In TDD order: business logic first, with helpers as interfaces or empty
-methods; then each helper. Each step names the tests it writes. One line per
-step, linking to the step file if one exists.
+methods; then each helper. Each step names the tests it writes. Each step
+opens with its name in bold, per the step format in
+[planning.md](../../rules/planning.md), and links to its step file if one
+exists.
 
 ## Manual tests
 _(Checked by the user, not run by Claude — see

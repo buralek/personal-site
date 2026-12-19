@@ -73,6 +73,18 @@ in this order:
    write tests.
 4. After every step, the project compiles and the whole test suite passes.
 
+### Step format
+
+Each step opens with its name in bold. Its details follow as sub-bullets.
+A short qualifier may follow the name, outside the bold.
+
+```markdown
+1. **Domain business logic**
+   - `Project` and `ProjectState`.
+2. **Persistence helper**, which implements the port:
+   - `V3__create_projects.sql`: table and seed.
+```
+
 ## Versioning
 
 **Edit the latest `plan-vN.md` or step file in place.** This is the default for
