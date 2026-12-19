@@ -1,16 +1,16 @@
 # Graph Report - personal-site  (2026-12-19)
 
 ## Corpus Check
-- 251 files · ~130,786 words
+- 258 files · ~132,044 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1764 nodes · 2743 edges · 132 communities (112 shown, 20 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 104 edges (avg confidence: 0.8)
+- 1819 nodes · 2862 edges · 143 communities (123 shown, 20 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 116 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `80bbe43e`
+- Built from commit: `519a5c0e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -131,6 +131,14 @@
 - [[_COMMUNITY_Community 129|Community 129]]
 - [[_COMMUNITY_Community 130|Community 130]]
 - [[_COMMUNITY_Community 131|Community 131]]
+- [[_COMMUNITY_Community 132|Community 132]]
+- [[_COMMUNITY_Community 133|Community 133]]
+- [[_COMMUNITY_Community 134|Community 134]]
+- [[_COMMUNITY_Community 135|Community 135]]
+- [[_COMMUNITY_Community 136|Community 136]]
+- [[_COMMUNITY_Community 137|Community 137]]
+- [[_COMMUNITY_Community 138|Community 138]]
+- [[_COMMUNITY_Community 139|Community 139]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `testApiUrl()` - 20 edges
@@ -154,7 +162,7 @@
 - `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
   frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
 - `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
-  frontend/src/app/domains/station/features/projects/projects.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
+  frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
 
 ## Import Cycles
 - None detected.
@@ -173,11 +181,11 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (132 total, 20 thin omitted)
+## Communities (143 total, 20 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.13
-Nodes (18): HobbiesResponse, Hobby, HobbyRequest, HobbyResponse, List, String, DisplayName, Hobby (+10 more)
+Cohesion: 0.07
+Nodes (36): DeleteMapping, GetMapping, HobbiesResponse, HobbyRequest, HobbyResponse, Operation, PutMapping, ResponseEntity (+28 more)
 
 ### Community 1 - "Angular Build Configuration"
 Cohesion: 0.04
@@ -196,8 +204,8 @@ Cohesion: 0.22
 Nodes (6): DisplayName, HobbyRequest, HobbyResponse, String, Test, HobbiesControllerTest
 
 ### Community 5 - "Angular Components & Services"
-Cohesion: 0.12
-Nodes (16): HobbiesResponse, HobbyRequest, HobbyResponse, String, Hobby, List, String, DisplayName (+8 more)
+Cohesion: 0.09
+Nodes (22): HobbyPersistentRepository, Hobby, List, Optional, String, Hobby, List, String (+14 more)
 
 ### Community 6 - "Graphify Pipeline Concepts"
 Cohesion: 0.07
@@ -212,8 +220,8 @@ Cohesion: 0.06
 Nodes (34): Accessing State, Async Validation, Big Form Example, Binding, Common Pitfalls (DO NOT DO THESE), Conditional Validation, Context, Creating a Form (+26 more)
 
 ### Community 9 - "Angular CDK Accessibility"
-Cohesion: 0.05
-Nodes (39): 10. Integration with Signal Forms, 1. Accordion, 2. Listbox, 3. Combobox, Select, and Multiselect, 4. Menu and Menubar, 5. Tabs, 6. Toolbar, 7. Tree (+31 more)
+Cohesion: 0.15
+Nodes (13): 1. Accordion, 2. Listbox, 3. Combobox, Select, and Multiselect, 4. Menu and Menubar, 5. Tabs, 6. Toolbar, 7. Tree, 8. Grid (+5 more)
 
 ### Community 10 - "Angular Material & Skills"
 Cohesion: 0.06
@@ -236,8 +244,8 @@ Cohesion: 0.08
 Nodes (23): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Honesty Rules, Interpreter guard for subcommands, Part A - Structural extraction for code files (+15 more)
 
 ### Community 15 - "Component Styling & Host"
-Cohesion: 0.15
-Nodes (12): AdminTokenProperties, AfterEach, HttpServletRequest, HttpServletResponse, Override, String, DisplayName, Test (+4 more)
+Cohesion: 0.09
+Nodes (23): ProjectPersistentRepository, List, Optional, Project, String, List, Project, String (+15 more)
 
 ### Community 16 - "Angular Testing Fundamentals"
 Cohesion: 0.08
@@ -300,8 +308,8 @@ Cohesion: 0.17
 Nodes (11): Angular Material — Patterns, Buttons, Cards & Chips, Dialog, Form fields, Navigation, Progress indicators, Setup (+3 more)
 
 ### Community 40 - "Community 40"
-Cohesion: 0.11
-Nodes (15): AvailabilityGauge, needleAngle(), needleRotation(), CommitActivityHeatmap, MONTHS, ControlPanelsApiService, MOCK_CONTROL_PANELS, AvailabilityLevel (+7 more)
+Cohesion: 0.13
+Nodes (14): AvailabilityGauge, needleAngle(), needleRotation(), CommitActivityHeatmap, MONTHS, ControlPanelsApiService, AvailabilityLevel, AvailabilityPanel (+6 more)
 
 ### Community 41 - "Community 41"
 Cohesion: 0.25
@@ -352,8 +360,8 @@ Cohesion: 0.12
 Nodes (18): Composition root, `core/data-access/` mirrors the backend's URLs, `core/` holds everything a feature may reach for, `core/` — the full map, `core/` vs `shared/`: decide by instance count, Dependency direction, `domains/` — one folder per backend, Features stay flat (+10 more)
 
 ### Community 62 - "Community 62"
-Cohesion: 0.12
-Nodes (18): Component Styling, Defining Styles, External Styles, `:host`, `:host-context()`, :host CSS Selector, `::ng-deep`, Special Selectors (+10 more)
+Cohesion: 0.20
+Nodes (11): Component Styling, Defining Styles, External Styles, `:host`, `:host-context()`, :host CSS Selector, `::ng-deep`, Special Selectors (+3 more)
 
 ### Community 64 - "Community 64"
 Cohesion: 0.22
@@ -396,24 +404,24 @@ Cohesion: 0.11
 Nodes (17): Daily routine, Keep these files private, Reaching the VPS cluster from the Mac, Step 1: Check the cluster (on the VPS), Step 2: Make sure port 6443 isn't open to the internet (on the VPS), Step 3: Create SSH shortcuts (on the Mac), Step 4: Copy the admin kubeconfig from the VPS (on the Mac), Step 4: Copy the kubeconfig from the VPS (on the Mac) (+9 more)
 
 ### Community 74 - "Community 74"
-Cohesion: 0.25
-Nodes (12): DeleteMapping, GetMapping, HobbiesResponse, HobbyRequest, HobbyResponse, Operation, PutMapping, ResponseEntity (+4 more)
+Cohesion: 0.16
+Nodes (9): TransmissionRequest, ComposerState, LIST, field(), refuses(), sendButton(), type(), TransmissionComposer (+1 more)
 
 ### Community 75 - "Community 75"
 Cohesion: 0.10
 Nodes (19): A. Node checks (on the VPS), B. DNS (Hostinger DNS zone editor for `buralek.com`), C. Deploy user with a tunnel-only key, Certificates, D. The deployer and its kubeconfig, E. AppArmor profile for containers (on the VPS), Firewall, How the fix works (+11 more)
 
 ### Community 76 - "Community 76"
-Cohesion: 0.20
-Nodes (12): ChannelPatch, respondWith(), ContactsApiService, Contact, ContactsResponse, ContactState, NearbyStations, respondWith() (+4 more)
+Cohesion: 0.18
+Nodes (13): ChannelPatch, respondWith(), ContactsApiService, Contact, ContactsResponse, ContactState, NearbyStations, respondWith() (+5 more)
 
 ### Community 77 - "Community 77"
-Cohesion: 0.15
-Nodes (12): HobbiesApiService, Hobbies, respondWith(), HobbiesResponseDto, HobbyDto, ChartableHobbyDto, HobbiesResponse, Hobby (+4 more)
+Cohesion: 0.10
+Nodes (23): HobbiesApiService, Hobbies, respondWith(), EMPTY_SKY, HOBBY_SKIES, HobbySkyArt, HobbySkyId, SkyArt (+15 more)
 
 ### Community 79 - "Community 79"
-Cohesion: 0.17
-Nodes (12): HobbyPersistentRepository, Hobby, List, Optional, String, Hobby, List, Optional (+4 more)
+Cohesion: 0.18
+Nodes (13): dossierNameId(), FacilityDossier, STATE_CLASS, Box, CardPlacement, clamp(), placeCard(), BAND (+5 more)
 
 ### Community 80 - "Community 80"
 Cohesion: 0.25
@@ -424,8 +432,8 @@ Cohesion: 0.26
 Nodes (7): Override, String, DisplayName, Test, toString(), AdminTokenPropertiesTest, PropertiesConfig
 
 ### Community 83 - "Community 83"
-Cohesion: 0.22
-Nodes (10): Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, StationControlPanel, stationRoutes, STATION_READINGS (+2 more)
+Cohesion: 0.32
+Nodes (6): BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, StationControlPanel, stationRoutes
 
 ### Community 84 - "Community 84"
 Cohesion: 0.14
@@ -436,16 +444,16 @@ Cohesion: 0.33
 Nodes (5): Step 1: Install the updates, Step 2: Check whether a reboot is needed, Step 2: Check whether the VPS needs a reboot, Things to know, Updating Ubuntu on the VPS
 
 ### Community 86 - "Community 86"
-Cohesion: 0.06
-Nodes (46): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BuildingId (+38 more)
+Cohesion: 0.19
+Nodes (11): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BUILDINGS (+3 more)
 
 ### Community 88 - "Community 88"
-Cohesion: 0.11
-Nodes (19): ContactPersistentRepository, Contact, List, Optional, String, Contact, List, String (+11 more)
+Cohesion: 0.20
+Nodes (11): BuildingId, FacilityPad, PLACEMENT, project(), render(), SCENE, Project, PROJECT_STRUCTURES (+3 more)
 
 ### Community 89 - "Community 89"
-Cohesion: 0.07
-Nodes (22): ContactPersistentRepositoryTest, String, String, Contact, ContactEntity, ContactEntity, List, Optional (+14 more)
+Cohesion: 0.08
+Nodes (26): ContactPersistentRepository, ContactPersistentRepositoryTest, Contact, List, Optional, Override, String, Transactional (+18 more)
 
 ### Community 91 - "Community 91"
 Cohesion: 0.29
@@ -460,16 +468,16 @@ Cohesion: 0.40
 Nodes (4): inject() Function (Services), @Service Decorator, inject() Function (DI), Service Class Pattern
 
 ### Community 94 - "Community 94"
-Cohesion: 0.19
-Nodes (6): PageHead, HostWithEmphasis, HostWithoutEmphasis, HostWithStats, respondWith(), UnderReconstruction
+Cohesion: 0.17
+Nodes (9): ProjectDto, ProjectsResponseDto, isDrawableProject(), ProjectsResponse, ProjectsApiService, activePads(), pads(), respondWith() (+1 more)
 
 ### Community 95 - "Community 95"
-Cohesion: 0.08
-Nodes (36): AuthenticationException, Bean, List, String, List, Override, ResourceNotFoundException, ResponseEntity (+28 more)
+Cohesion: 0.06
+Nodes (41): AdminTokenProperties, AfterEach, AuthenticationException, List, Override, ResourceNotFoundException, ResponseEntity, String (+33 more)
 
 ### Community 96 - "Community 96"
-Cohesion: 0.18
-Nodes (9): String, Contact, ContactState, DisplayName, String, Test, ResourceNotFoundException, RuntimeException (+1 more)
+Cohesion: 0.09
+Nodes (19): String, Contact, List, Optional, String, Contact, List, String (+11 more)
 
 ### Community 99 - "Community 99"
 Cohesion: 0.29
@@ -480,8 +488,8 @@ Cohesion: 0.20
 Nodes (9): DisplayName, GetMapping, String, Test, ApiExceptionHandlerTest, FailingController, TestResourceNotFoundException, PostMapping (+1 more)
 
 ### Community 101 - "Community 101"
-Cohesion: 0.17
-Nodes (9): BackendApplication, BackendApplicationTests, String, Test, DisplayName, Test, CorsConfigTest, String (+1 more)
+Cohesion: 0.07
+Nodes (23): App, routes, appConfig, routes (Angular Router), App Component Tests, BackendApplication, BackendApplicationTests, String (+15 more)
 
 ### Community 102 - "Community 102"
 Cohesion: 0.20
@@ -500,12 +508,12 @@ Cohesion: 0.54
 Nodes (3): DisplayName, Test, SecurityConfigTest
 
 ### Community 109 - "Community 109"
-Cohesion: 0.42
-Nodes (7): EMPTY_SKY, HOBBY_SKIES, HobbySkyArt, HobbySkyId, SkyArt, skyFor(), HobbiesSky
+Cohesion: 0.15
+Nodes (5): String, String, ContactState, ContactEntity, Contact
 
 ### Community 110 - "Community 110"
-Cohesion: 0.05
-Nodes (33): App, appConfig, routes, appConfig, routes (Angular Router), App Component Tests, Angular Standalone Component with Signals, APP_CONFIG (+25 more)
+Cohesion: 0.16
+Nodes (11): appConfig, APP_CONFIG, AppConfig, injectApiUrl(), loadAppConfig(), mockControlPanelsInterceptor(), MOCK_CONTROL_PANELS, mockProjectsInterceptor() (+3 more)
 
 ### Community 111 - "Community 111"
 Cohesion: 0.25
@@ -516,12 +524,12 @@ Cohesion: 0.31
 Nodes (5): HobbyEntity, List, Optional, String, HobbyJpaRepository
 
 ### Community 115 - "Community 115"
-Cohesion: 0.38
-Nodes (5): SignalRouting, stages(), textOf(), Stage, STAGES
+Cohesion: 0.23
+Nodes (9): Contacts, SignalRouting, stages(), textOf(), Stage, STAGES, STATION_READINGS, StatusStrip (+1 more)
 
 ### Community 116 - "Community 116"
-Cohesion: 0.18
-Nodes (10): ng generate Command, @Component Decorator, Angular Template Control Flow (@if @for @switch), Standalone Components, Automatic Migrations & Code Modernization, Common Migration Schematics, Discovering Migrations, Angular Core Migration Schematics (+2 more)
+Cohesion: 0.29
+Nodes (6): ng generate Command, @Component Decorator, Angular Template Control Flow (@if @for @switch), Standalone Components, Angular Core Migration Schematics, Standalone Migration Workflow
 
 ### Community 117 - "Community 117"
 Cohesion: 0.25
@@ -559,24 +567,56 @@ Nodes (9): Component Definition, Components, Conditional Rendering (`@if`), Core
 Cohesion: 0.40
 Nodes (4): Custom & Enterprise Testing Tools, Cypress E2E Framework, End-to-End (E2E) Testing, Setting Up and Running E2E Tests
 
+### Community 132 - "Community 132"
+Cohesion: 0.24
+Nodes (11): Angular Aria Accordion Directive, Angular Aria Combobox/Select/Multiselect Directive, Angular Aria Grid Directive, Headless Accessible Directives Pattern, Angular Aria Listbox Directive, Angular Aria Menu and Menubar Directive, @angular/aria Package, Angular Aria Signal Forms Integration (+3 more)
+
+### Community 133 - "Community 133"
+Cohesion: 0.33
+Nodes (7): Bean, List, String, CorsConfig, CorsConfiguration, CorsFilter, FilterRegistrationBean
+
+### Community 134 - "Community 134"
+Cohesion: 0.29
+Nodes (7): Binding Collisions, Binding to the Host Element, Component Host Elements, HostAttributeToken, host Property in @Component, Injecting Host Attributes, Legacy Decorators
+
+### Community 135 - "Community 135"
+Cohesion: 0.25
+Nodes (8): Best Practices, Configuration Options, Decorator-based Inputs (@Input), Inputs, Model Inputs (Two-Way Binding), Signal-based Inputs, Usage, Usage in Template
+
+### Community 136 - "Community 136"
+Cohesion: 0.40
+Nodes (3): FacilityInspector, project(), render()
+
+### Community 137 - "Community 137"
+Cohesion: 0.50
+Nodes (4): 10. Integration with Signal Forms, Example 1: Autocomplete Combobox inside a Form, Example 2: Select Component inside a Form, Example 3: Standalone Listbox (Multi-select) inside a Form
+
+### Community 138 - "Community 138"
+Cohesion: 0.50
+Nodes (3): @Input Decorator (Legacy), model() Two-Way Binding Input, Signal-based input() API
+
+### Community 139 - "Community 139"
+Cohesion: 0.50
+Nodes (4): Automatic Migrations & Code Modernization, Common Migration Schematics, Discovering Migrations, Specialized Workflow: Migrating to Standalone
+
 ## Knowledge Gaps
-- **628 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+623 more)
+- **630 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+625 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ResourceNotFoundException` connect `Community 95` to `Community 96`, `Community 100`, `Angular App Bootstrap`, `Community 102`, `Angular Components & Services`, `Community 88`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
-- **Why does `Stream` connect `Community 95` to `Community 88`, `Community 0`, `Community 66`, `Community 79`?**
-  _High betweenness centrality (0.026) - this node is a cross-community bridge._
-- **Why does `HttpHeaders` connect `Community 95` to `Angular App Bootstrap`, `Community 102`, `Component Styling & Host`?**
-  _High betweenness centrality (0.017) - this node is a cross-community bridge._
+- **Why does `ResourceNotFoundException` connect `Community 95` to `Community 96`, `Community 100`, `Angular Components & Services`, `Angular App Bootstrap`, `Community 102`, `Component Styling & Host`?**
+  _High betweenness centrality (0.041) - this node is a cross-community bridge._
+- **Why does `Stream` connect `Community 95` to `Community 0`, `Community 89`, `Community 66`, `Angular Components & Services`?**
+  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+- **Why does `ContactRepository` connect `Community 96` to `Community 89`?**
+  _High betweenness centrality (0.013) - this node is a cross-community bridge._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _633 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _635 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.12612612612612611 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0673076923076923 - nodes in this community are weakly interconnected._
 - **Should `Angular Build Configuration` be split into smaller, more focused modules?**
   _Cohesion score 0.04343971631205674 - nodes in this community are weakly interconnected._
 - **Should `Frontend Package Dependencies` be split into smaller, more focused modules?**
