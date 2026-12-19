@@ -11,11 +11,16 @@ import { HobbyDto } from './hobby.dto';
  * cast, so a served `"id": "nope"` would satisfy it and then draw nothing —
  * which is what {@link isChartableHobby} is for.
  *
- * `number` is the chart's catalogue number ("01"). The wire does not carry it:
- * the FE derives it from the hobby's position in the list. A string, because
- * the leading zero is part of the name, not formatting.
+ * `number` is the chart's catalogue number ("01"). The wire does not carry it.
+ * {@link HobbiesApiService} generates it from the hobby's position in the
+ * list, not from `sort_order`, which may have gaps and ties. A string, because
+ * the leading zero is part of the name, not formatting. The number is not
+ * stable: inserting or deleting a hobby renumbers every hobby after it.
  */
-export type Hobby = Omit<HobbyDto, 'id'> & { id: HobbySkyId; number: string };
+export type Hobby = ChartableHobbyDto & { number: string };
+
+/** A served hobby whose `id` names a sky in the catalog, not yet numbered. */
+export type ChartableHobbyDto = Omit<HobbyDto, 'id'> & { id: HobbySkyId };
 
 /** The hobbies, with the envelope and the unknown skies gone. */
 export interface HobbiesResponse {
@@ -29,6 +34,6 @@ export interface HobbiesResponse {
  * `CHARTED` and `BRIGHTEST`, the strip's count and the charts themselves are
  * all derived from one list and cannot disagree about which hobbies exist.
  */
-export function isChartableHobby(dto: HobbyDto): dto is Hobby {
+export function isChartableHobby(dto: HobbyDto): dto is ChartableHobbyDto {
   return Object.hasOwn(HOBBY_SKIES, dto.id);
 }

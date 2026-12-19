@@ -30,13 +30,19 @@ export class HobbiesApiService {
    * rather than failing the resource is deliberate: one bad row costs that one
    * chart, not the whole atlas.
    *
+   * `parse` then numbers the kept hobbies by position, so the charts on screen
+   * run "01", "02", … without gaps. The backend already sorts the list.
+   *
    * Public because the error state belongs to the consumer.
    */
   readonly resource = httpResource<HobbiesResponse>(() => this.url, {
     parse: (raw) => {
       const served = (raw as HobbiesResponseDto | null)?.hobbies ?? [];
+      const hobbies = served
+        .filter(isChartableHobby)
+        .map((hobby, index) => ({ ...hobby, number: chartNumber(index) }));
 
-      return { hobbies: served.filter(isChartableHobby) };
+      return { hobbies };
     },
     defaultValue: { hobbies: [] },
   });
@@ -47,4 +53,12 @@ export class HobbiesApiService {
     // list empty instead.
     this.resource.hasValue() ? this.resource.value().hobbies : [],
   );
+}
+
+/**
+ * The catalogue number of the hobby at a zero-based position: "01" for the
+ * first. Padded to two digits, so a hundredth hobby prints "100".
+ */
+function chartNumber(index: number): string {
+  return String(index + 1).padStart(2, '0');
 }
