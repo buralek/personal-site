@@ -7839,7 +7839,7 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L1",
       "id": "app_app_config",
-      "community": 40,
+      "community": 121,
       "norm_label": "app.config.ts"
     },
     {
@@ -7848,7 +7848,7 @@
       "source_file": "frontend/src/app/app.config.ts",
       "source_location": "L12",
       "id": "app_app_config_appconfig",
-      "community": 40,
+      "community": 121,
       "norm_label": "appconfig"
     },
     {
@@ -7983,7 +7983,7 @@
       "source_file": "frontend/src/app/core/config/app-config.ts",
       "source_location": "L1",
       "id": "config_app_config",
-      "community": 40,
+      "community": 121,
       "norm_label": "app-config.ts"
     },
     {
@@ -7992,7 +7992,7 @@
       "source_file": "frontend/src/app/core/config/app-config.ts",
       "source_location": "L4",
       "id": "config_app_config_appconfig",
-      "community": 40,
+      "community": 121,
       "norm_label": "appconfig"
     },
     {
@@ -8001,7 +8001,7 @@
       "source_file": "frontend/src/app/core/config/app-config.ts",
       "source_location": "L31",
       "id": "config_app_config_app_config",
-      "community": 40,
+      "community": 121,
       "norm_label": "app_config"
     },
     {
@@ -8010,7 +8010,7 @@
       "source_file": "frontend/src/app/core/config/app-config.ts",
       "source_location": "L40",
       "id": "config_app_config_injectapiurl",
-      "community": 40,
+      "community": 121,
       "norm_label": "injectapiurl()"
     },
     {
@@ -8019,7 +8019,7 @@
       "source_file": "frontend/src/app/core/config/load-app-config.spec.ts",
       "source_location": "L1",
       "id": "config_load_app_config_spec",
-      "community": 40,
+      "community": 121,
       "norm_label": "load-app-config.spec.ts"
     },
     {
@@ -8028,7 +8028,7 @@
       "source_file": "frontend/src/app/core/config/load-app-config.spec.ts",
       "source_location": "L4",
       "id": "config_load_app_config_spec_serve",
-      "community": 40,
+      "community": 121,
       "norm_label": "serve()"
     },
     {
@@ -8037,7 +8037,7 @@
       "source_file": "frontend/src/app/core/config/load-app-config.ts",
       "source_location": "L1",
       "id": "config_load_app_config",
-      "community": 40,
+      "community": 121,
       "norm_label": "load-app-config.ts"
     },
     {
@@ -8046,7 +8046,7 @@
       "source_file": "frontend/src/app/core/config/load-app-config.ts",
       "source_location": "L15",
       "id": "config_load_app_config_loadappconfig",
-      "community": 40,
+      "community": 121,
       "norm_label": "loadappconfig()"
     },
     {
@@ -8055,7 +8055,7 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L1",
       "id": "testing_provide_test_app_config",
-      "community": 76,
+      "community": 94,
       "norm_label": "provide-test-app-config.ts"
     },
     {
@@ -8064,7 +8064,7 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L9",
       "id": "testing_provide_test_app_config_providetestappconfig",
-      "community": 76,
+      "community": 94,
       "norm_label": "providetestappconfig()"
     },
     {
@@ -8073,7 +8073,7 @@
       "source_file": "frontend/src/app/core/config/testing/provide-test-app-config.ts",
       "source_location": "L17",
       "id": "testing_provide_test_app_config_testapiurl",
-      "community": 76,
+      "community": 125,
       "norm_label": "testapiurl()"
     },
     {
@@ -8244,7 +8244,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.spec.ts",
       "source_location": "L1",
       "id": "hobbies_sky_hobbies_sky_catalog_spec",
-      "community": 121,
+      "community": 77,
       "norm_label": "hobbies-sky-catalog.spec.ts"
     },
     {
@@ -8253,7 +8253,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L1",
       "id": "hobbies_sky_hobbies_sky_catalog",
-      "community": 121,
+      "community": 77,
       "norm_label": "hobbies-sky-catalog.ts"
     },
     {
@@ -8262,7 +8262,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L12",
       "id": "hobbies_sky_hobbies_sky_catalog_hobbyskyid",
-      "community": 121,
+      "community": 77,
       "norm_label": "hobbyskyid"
     },
     {
@@ -8271,7 +8271,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L31",
       "id": "hobbies_sky_hobbies_sky_catalog_skyart",
-      "community": 121,
+      "community": 77,
       "norm_label": "skyart"
     },
     {
@@ -8280,7 +8280,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L41",
       "id": "hobbies_sky_hobbies_sky_catalog_hobbyskyart",
-      "community": 121,
+      "community": 77,
       "norm_label": "hobbyskyart"
     },
     {
@@ -8289,7 +8289,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L52",
       "id": "hobbies_sky_hobbies_sky_catalog_hobby_skies",
-      "community": 121,
+      "community": 77,
       "norm_label": "hobby_skies"
     },
     {
@@ -8298,7 +8298,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L128",
       "id": "hobbies_sky_hobbies_sky_catalog_empty_sky",
-      "community": 121,
+      "community": 77,
       "norm_label": "empty_sky"
     },
     {
@@ -8307,7 +8307,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L142",
       "id": "hobbies_sky_hobbies_sky_catalog_skyfor",
-      "community": 121,
+      "community": 77,
       "norm_label": "skyfor()"
     },
     {
@@ -8316,7 +8316,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky.spec.ts",
       "source_location": "L1",
       "id": "hobbies_sky_hobbies_sky_spec",
-      "community": 121,
+      "community": 77,
       "norm_label": "hobbies-sky.spec.ts"
     },
     {
@@ -8325,7 +8325,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky.ts",
       "source_location": "L1",
       "id": "hobbies_sky_hobbies_sky",
-      "community": 121,
+      "community": 77,
       "norm_label": "hobbies-sky.ts"
     },
     {
@@ -8334,7 +8334,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky.ts",
       "source_location": "L24",
       "id": "hobbies_sky_hobbies_sky_hobbiessky",
-      "community": 121,
+      "community": 77,
       "norm_label": "hobbiessky"
     },
     {
@@ -8388,7 +8388,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/page-head/page-head.ts",
       "source_location": "L7",
       "id": "page_head_page_head_headstat",
-      "community": 77,
+      "community": 135,
       "norm_label": "headstat"
     },
     {
@@ -8541,7 +8541,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/mock/mock-control-panels.interceptor.ts",
       "source_location": "L1",
       "id": "mock_mock_control_panels_interceptor",
-      "community": 40,
+      "community": 121,
       "norm_label": "mock-control-panels.interceptor.ts"
     },
     {
@@ -8550,7 +8550,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/mock/mock-control-panels.interceptor.ts",
       "source_location": "L25",
       "id": "mock_mock_control_panels_interceptor_mockcontrolpanelsinterceptor",
-      "community": 40,
+      "community": 121,
       "norm_label": "mockcontrolpanelsinterceptor()"
     },
     {
@@ -8559,7 +8559,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/mock/mock-control-panels.ts",
       "source_location": "L1",
       "id": "mock_mock_control_panels",
-      "community": 40,
+      "community": 121,
       "norm_label": "mock-control-panels.ts"
     },
     {
@@ -8568,7 +8568,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/mock/mock-control-panels.ts",
       "source_location": "L15",
       "id": "mock_mock_control_panels_designheatmap",
-      "community": 40,
+      "community": 121,
       "norm_label": "designheatmap()"
     },
     {
@@ -8577,7 +8577,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/mock/mock-control-panels.ts",
       "source_location": "L36",
       "id": "mock_mock_control_panels_mock_control_panels",
-      "community": 40,
+      "community": 121,
       "norm_label": "mock_control_panels"
     },
     {
@@ -8595,7 +8595,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/model/control-panel.model.ts",
       "source_location": "L29",
       "id": "model_control_panel_model_availabilitylevel",
-      "community": 40,
+      "community": 126,
       "norm_label": "availabilitylevel"
     },
     {
@@ -8743,42 +8743,6 @@
       "norm_label": "hobbiesresponse"
     },
     {
-      "label": "mock-projects.interceptor.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
-      "source_location": "L1",
-      "id": "mock_mock_projects_interceptor",
-      "community": 40,
-      "norm_label": "mock-projects.interceptor.ts"
-    },
-    {
-      "label": "mockProjectsInterceptor()",
-      "file_type": "code",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
-      "source_location": "L25",
-      "id": "mock_mock_projects_interceptor_mockprojectsinterceptor",
-      "community": 40,
-      "norm_label": "mockprojectsinterceptor()"
-    },
-    {
-      "label": "mock-projects.ts",
-      "file_type": "code",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
-      "source_location": "L1",
-      "id": "mock_mock_projects",
-      "community": 40,
-      "norm_label": "mock-projects.ts"
-    },
-    {
-      "label": "MOCK_PROJECTS",
-      "file_type": "code",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
-      "source_location": "L22",
-      "id": "mock_mock_projects_mock_projects",
-      "community": 40,
-      "norm_label": "mock_projects"
-    },
-    {
       "label": "project.dto.ts",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
@@ -8793,7 +8757,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L16",
       "id": "model_project_dto_projectstate",
-      "community": 79,
+      "community": 94,
       "norm_label": "projectstate"
     },
     {
@@ -8809,7 +8773,7 @@
       "label": "ProjectsResponseDto",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
-      "source_location": "L87",
+      "source_location": "L91",
       "id": "model_project_dto_projectsresponsedto",
       "community": 94,
       "norm_label": "projectsresponsedto"
@@ -8824,10 +8788,19 @@
       "norm_label": "project.model.ts"
     },
     {
+      "label": "DrawableProjectDto",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
+      "source_location": "L21",
+      "id": "model_project_model_drawableprojectdto",
+      "community": 94,
+      "norm_label": "drawableprojectdto"
+    },
+    {
       "label": "Project",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
-      "source_location": "L22",
+      "source_location": "L35",
       "id": "model_project_model_project",
       "community": 88,
       "norm_label": "project"
@@ -8836,7 +8809,7 @@
       "label": "ProjectsResponse",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
-      "source_location": "L25",
+      "source_location": "L38",
       "id": "model_project_model_projectsresponse",
       "community": 94,
       "norm_label": "projectsresponse"
@@ -8845,7 +8818,7 @@
       "label": "isDrawableProject()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
-      "source_location": "L40",
+      "source_location": "L53",
       "id": "model_project_model_isdrawableproject",
       "community": 94,
       "norm_label": "isdrawableproject()"
@@ -8863,10 +8836,19 @@
       "label": "dto()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
-      "source_location": "L16",
+      "source_location": "L17",
       "id": "projects_projects_api_service_spec_dto",
       "community": 94,
       "norm_label": "dto()"
+    },
+    {
+      "label": "numbered()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
+      "source_location": "L40",
+      "id": "projects_projects_api_service_spec_numbered",
+      "community": 94,
+      "norm_label": "numbered()"
     },
     {
       "label": "projects-api.service.ts",
@@ -8881,10 +8863,28 @@
       "label": "ProjectsApiService",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
-      "source_location": "L27",
+      "source_location": "L32",
       "id": "projects_projects_api_service_projectsapiservice",
       "community": 94,
       "norm_label": "projectsapiservice"
+    },
+    {
+      "label": "keepDrawable()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
+      "source_location": "L83",
+      "id": "projects_projects_api_service_keepdrawable",
+      "community": 94,
+      "norm_label": "keepdrawable()"
+    },
+    {
+      "label": "facilityNumber()",
+      "file_type": "code",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
+      "source_location": "L95",
+      "id": "projects_projects_api_service_facilitynumber",
+      "community": 94,
+      "norm_label": "facilitynumber()"
     },
     {
       "label": "mock-transmissions.interceptor.ts",
@@ -8892,7 +8892,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/mock/mock-transmissions.interceptor.ts",
       "source_location": "L1",
       "id": "mock_mock_transmissions_interceptor",
-      "community": 40,
+      "community": 121,
       "norm_label": "mock-transmissions.interceptor.ts"
     },
     {
@@ -8901,7 +8901,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/mock/mock-transmissions.interceptor.ts",
       "source_location": "L22",
       "id": "mock_mock_transmissions_interceptor_mocktransmissionsinterceptor",
-      "community": 40,
+      "community": 121,
       "norm_label": "mocktransmissionsinterceptor()"
     },
     {
@@ -9009,7 +9009,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.spec.ts",
       "source_location": "L1",
       "id": "contacts_contacts_spec",
-      "community": 109,
+      "community": 94,
       "norm_label": "contacts.spec.ts"
     },
     {
@@ -9243,7 +9243,7 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.spec.ts",
       "source_location": "L60",
       "id": "hobbies_hobbies_spec_respondwith",
-      "community": 77,
+      "community": 125,
       "norm_label": "respondwith()"
     },
     {
@@ -9279,7 +9279,7 @@
       "source_file": "frontend/src/app/domains/station/features/hobbies/hobbies.ts",
       "source_location": "L28",
       "id": "hobbies_hobbies_hobbies",
-      "community": 77,
+      "community": 135,
       "norm_label": "hobbies"
     },
     {
@@ -9333,7 +9333,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L1",
       "id": "home_home_buildings",
-      "community": 109,
+      "community": 86,
       "norm_label": "home-buildings.ts"
     },
     {
@@ -9342,7 +9342,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L8",
       "id": "home_home_buildings_home_scene",
-      "community": 109,
+      "community": 86,
       "norm_label": "home_scene"
     },
     {
@@ -9351,7 +9351,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L11",
       "id": "home_home_buildings_buildingplacement",
-      "community": 109,
+      "community": 86,
       "norm_label": "buildingplacement"
     },
     {
@@ -9360,7 +9360,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home-buildings.ts",
       "source_location": "L24",
       "id": "home_home_buildings_home_buildings",
-      "community": 109,
+      "community": 86,
       "norm_label": "home_buildings"
     },
     {
@@ -9369,7 +9369,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/home.spec.ts",
       "source_location": "L1",
       "id": "home_home_spec",
-      "community": 109,
+      "community": 86,
       "norm_label": "home.spec.ts"
     },
     {
@@ -9450,7 +9450,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L1",
       "id": "availability_gauge_availability_gauge_spec",
-      "community": 40,
+      "community": 126,
       "norm_label": "availability-gauge.spec.ts"
     },
     {
@@ -9459,7 +9459,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L52",
       "id": "availability_gauge_availability_gauge_spec_show",
-      "community": 40,
+      "community": 126,
       "norm_label": "show()"
     },
     {
@@ -9468,7 +9468,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L58",
       "id": "availability_gauge_availability_gauge_spec_shownothing",
-      "community": 40,
+      "community": 126,
       "norm_label": "shownothing()"
     },
     {
@@ -9477,7 +9477,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L63",
       "id": "availability_gauge_availability_gauge_spec_needlerotation",
-      "community": 40,
+      "community": 126,
       "norm_label": "needlerotation()"
     },
     {
@@ -9486,7 +9486,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L67",
       "id": "availability_gauge_availability_gauge_spec_needleangle",
-      "community": 40,
+      "community": 126,
       "norm_label": "needleangle()"
     },
     {
@@ -9495,7 +9495,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/availability-gauge/availability-gauge.spec.ts",
       "source_location": "L71",
       "id": "availability_gauge_availability_gauge_spec_reading",
-      "community": 40,
+      "community": 126,
       "norm_label": "reading()"
     },
     {
@@ -9630,7 +9630,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L1",
       "id": "station_control_panel_station_control_panel_spec",
-      "community": 76,
+      "community": 125,
       "norm_label": "station-control-panel.spec.ts"
     },
     {
@@ -9639,7 +9639,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L54",
       "id": "station_control_panel_station_control_panel_spec_respond",
-      "community": 76,
+      "community": 125,
       "norm_label": "respond()"
     },
     {
@@ -9648,7 +9648,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L59",
       "id": "station_control_panel_station_control_panel_spec_fail",
-      "community": 76,
+      "community": 125,
       "norm_label": "fail()"
     },
     {
@@ -9657,7 +9657,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L66",
       "id": "station_control_panel_station_control_panel_spec_labels",
-      "community": 76,
+      "community": 125,
       "norm_label": "labels()"
     },
     {
@@ -9675,7 +9675,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
       "source_location": "L29",
       "id": "station_control_panel_station_control_panel_stationcontrolpanel",
-      "community": 109,
+      "community": 125,
       "norm_label": "stationcontrolpanel"
     },
     {
@@ -9745,7 +9745,7 @@
       "label": "render()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
-      "source_location": "L32",
+      "source_location": "L33",
       "id": "facility_dossier_facility_dossier_spec_render",
       "community": 79,
       "norm_label": "render()"
@@ -9754,7 +9754,7 @@
       "label": "text()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
-      "source_location": "L37",
+      "source_location": "L38",
       "id": "facility_dossier_facility_dossier_spec_text",
       "community": 79,
       "norm_label": "text()"
@@ -9801,7 +9801,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.spec.ts",
       "source_location": "L1",
       "id": "facility_inspector_card_placement_spec",
-      "community": 132,
+      "community": 79,
       "norm_label": "card-placement.spec.ts"
     },
     {
@@ -9810,7 +9810,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.spec.ts",
       "source_location": "L4",
       "id": "facility_inspector_card_placement_spec_band",
-      "community": 132,
+      "community": 79,
       "norm_label": "band"
     },
     {
@@ -9819,7 +9819,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.spec.ts",
       "source_location": "L5",
       "id": "facility_inspector_card_placement_spec_card",
-      "community": 132,
+      "community": 79,
       "norm_label": "card"
     },
     {
@@ -9828,7 +9828,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.spec.ts",
       "source_location": "L9",
       "id": "facility_inspector_card_placement_spec_structure",
-      "community": 132,
+      "community": 79,
       "norm_label": "structure()"
     },
     {
@@ -9837,7 +9837,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.ts",
       "source_location": "L1",
       "id": "facility_inspector_card_placement",
-      "community": 132,
+      "community": 79,
       "norm_label": "card-placement.ts"
     },
     {
@@ -9846,7 +9846,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.ts",
       "source_location": "L18",
       "id": "facility_inspector_card_placement_box",
-      "community": 88,
+      "community": 79,
       "norm_label": "box"
     },
     {
@@ -9855,7 +9855,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.ts",
       "source_location": "L25",
       "id": "facility_inspector_card_placement_cardplacement",
-      "community": 132,
+      "community": 79,
       "norm_label": "cardplacement"
     },
     {
@@ -9864,7 +9864,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.ts",
       "source_location": "L51",
       "id": "facility_inspector_card_placement_clamp",
-      "community": 132,
+      "community": 79,
       "norm_label": "clamp()"
     },
     {
@@ -9873,7 +9873,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/card-placement.ts",
       "source_location": "L63",
       "id": "facility_inspector_card_placement_placecard",
-      "community": 132,
+      "community": 79,
       "norm_label": "placecard()"
     },
     {
@@ -9882,7 +9882,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.spec.ts",
       "source_location": "L1",
       "id": "facility_inspector_facility_inspector_spec",
-      "community": 136,
+      "community": 79,
       "norm_label": "facility-inspector.spec.ts"
     },
     {
@@ -9891,16 +9891,16 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.spec.ts",
       "source_location": "L8",
       "id": "facility_inspector_facility_inspector_spec_project",
-      "community": 136,
+      "community": 79,
       "norm_label": "project()"
     },
     {
       "label": "render()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.spec.ts",
-      "source_location": "L35",
+      "source_location": "L36",
       "id": "facility_inspector_facility_inspector_spec_render",
-      "community": 136,
+      "community": 79,
       "norm_label": "render()"
     },
     {
@@ -9918,7 +9918,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
       "source_location": "L55",
       "id": "facility_inspector_facility_inspector_facilityinspector",
-      "community": 136,
+      "community": 79,
       "norm_label": "facilityinspector"
     },
     {
@@ -9927,7 +9927,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.ts",
       "source_location": "L102",
       "id": "facility_inspector_facility_inspector_facilityinspector_constructor",
-      "community": 136,
+      "community": 79,
       "norm_label": ".constructor()"
     },
     {
@@ -9970,7 +9970,7 @@
       "label": "render()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
-      "source_location": "L42",
+      "source_location": "L43",
       "id": "facility_pad_facility_pad_spec_render",
       "community": 88,
       "norm_label": "render()"
@@ -9979,7 +9979,7 @@
       "label": "button()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
-      "source_location": "L51",
+      "source_location": "L52",
       "id": "facility_pad_facility_pad_spec_button",
       "community": 88,
       "norm_label": "button()"
@@ -10098,7 +10098,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L90",
       "id": "projects_projects_spec_respondwith",
-      "community": 76,
+      "community": 125,
       "norm_label": "respondwith()"
     },
     {
@@ -10141,7 +10141,7 @@
       "label": "numbers()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L446",
+      "source_location": "L449",
       "id": "projects_projects_spec_numbers",
       "community": 94,
       "norm_label": "numbers()"
@@ -10170,34 +10170,34 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L64",
       "id": "projects_projects_projects",
-      "community": 131,
+      "community": 135,
       "norm_label": "projects"
     },
     {
       "label": ".constructor()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
-      "source_location": "L204",
+      "source_location": "L203",
       "id": "projects_projects_projects_constructor",
-      "community": 131,
+      "community": 135,
       "norm_label": ".constructor()"
     },
     {
       "label": ".pick()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
-      "source_location": "L225",
+      "source_location": "L224",
       "id": "projects_projects_projects_pick",
-      "community": 131,
+      "community": 135,
       "norm_label": ".pick()"
     },
     {
       "label": ".close()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
-      "source_location": "L236",
+      "source_location": "L235",
       "id": "projects_projects_projects_close",
-      "community": 131,
+      "community": 135,
       "norm_label": ".close()"
     },
     {
@@ -10233,7 +10233,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L51",
       "id": "under_reconstruction_under_reconstruction_spec_respondwith",
-      "community": 94,
+      "community": 125,
       "norm_label": "respondwith()"
     },
     {
@@ -10251,7 +10251,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction",
-      "community": 94,
+      "community": 135,
       "norm_label": "under-reconstruction.ts"
     },
     {
@@ -10269,16 +10269,16 @@
       "source_file": "frontend/src/app/domains/station/station.providers.ts",
       "source_location": "L1",
       "id": "station_station_providers",
-      "community": 40,
+      "community": 121,
       "norm_label": "station.providers.ts"
     },
     {
       "label": "stationInterceptors",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/station.providers.ts",
-      "source_location": "L27",
+      "source_location": "L26",
       "id": "station_station_providers_stationinterceptors",
-      "community": 40,
+      "community": 121,
       "norm_label": "stationinterceptors"
     },
     {
@@ -10323,7 +10323,7 @@
       "source_file": "frontend/src/main.ts",
       "source_location": "L1",
       "id": "src_main",
-      "community": 40,
+      "community": 121,
       "norm_label": "main.ts"
     },
     {
@@ -14074,7 +14074,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/navigate-to-routes.md",
       "source_location": "L1",
       "id": "references_navigate_to_routes_navigate_to_routes",
-      "community": 37,
+      "community": 131,
       "norm_label": "navigate to routes"
     },
     {
@@ -14083,7 +14083,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/navigate-to-routes.md",
       "source_location": "L5",
       "id": "references_navigate_to_routes_declarative_navigation_routerlink",
-      "community": 37,
+      "community": 131,
       "norm_label": "declarative navigation (`routerlink`)"
     },
     {
@@ -14092,7 +14092,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/navigate-to-routes.md",
       "source_location": "L29",
       "id": "references_navigate_to_routes_programmatic_navigation_router",
-      "community": 37,
+      "community": 131,
       "norm_label": "programmatic navigation (`router`)"
     },
     {
@@ -14101,7 +14101,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/navigate-to-routes.md",
       "source_location": "L33",
       "id": "references_navigate_to_routes_router_navigate",
-      "community": 37,
+      "community": 131,
       "norm_label": "`router.navigate()`"
     },
     {
@@ -14110,7 +14110,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/navigate-to-routes.md",
       "source_location": "L54",
       "id": "references_navigate_to_routes_router_navigatebyurl",
-      "community": 37,
+      "community": 131,
       "norm_label": "`router.navigatebyurl()`"
     },
     {
@@ -14119,7 +14119,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/navigate-to-routes.md",
       "source_location": "L65",
       "id": "references_navigate_to_routes_url_parameters",
-      "community": 37,
+      "community": 131,
       "norm_label": "url parameters"
     },
     {
@@ -14281,7 +14281,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L1",
       "id": "references_reactive_forms_reactive_forms",
-      "community": 137,
+      "community": 99,
       "norm_label": "reactive forms"
     },
     {
@@ -14290,7 +14290,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L5",
       "id": "references_reactive_forms_core_classes",
-      "community": 137,
+      "community": 99,
       "norm_label": "core classes"
     },
     {
@@ -14299,7 +14299,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L14",
       "id": "references_reactive_forms_setup",
-      "community": 137,
+      "community": 99,
       "norm_label": "setup"
     },
     {
@@ -14308,7 +14308,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L47",
       "id": "references_reactive_forms_template_binding",
-      "community": 137,
+      "community": 99,
       "norm_label": "template binding"
     },
     {
@@ -14317,7 +14317,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L75",
       "id": "references_reactive_forms_accessing_controls",
-      "community": 137,
+      "community": 99,
       "norm_label": "accessing controls"
     },
     {
@@ -14326,7 +14326,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L85",
       "id": "references_reactive_forms_updating_values",
-      "community": 137,
+      "community": 99,
       "norm_label": "updating values"
     },
     {
@@ -14335,7 +14335,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L99",
       "id": "references_reactive_forms_unified_change_events",
-      "community": 137,
+      "community": 99,
       "norm_label": "unified change events"
     },
     {
@@ -14344,7 +14344,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/reactive-forms.md",
       "source_location": "L113",
       "id": "references_reactive_forms_manual_state_management",
-      "community": 137,
+      "community": 99,
       "norm_label": "manual state management"
     },
     {
@@ -14560,7 +14560,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L1",
       "id": "references_route_guards_route_guards",
-      "community": 119,
+      "community": 132,
       "norm_label": "route guards"
     },
     {
@@ -14569,7 +14569,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L5",
       "id": "references_route_guards_types_of_guards",
-      "community": 119,
+      "community": 132,
       "norm_label": "types of guards"
     },
     {
@@ -14578,7 +14578,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L12",
       "id": "references_route_guards_creating_a_guard",
-      "community": 119,
+      "community": 132,
       "norm_label": "creating a guard"
     },
     {
@@ -14587,7 +14587,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L30",
       "id": "references_route_guards_applying_guards",
-      "community": 119,
+      "community": 132,
       "norm_label": "applying guards"
     },
     {
@@ -14596,7 +14596,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L44",
       "id": "references_route_guards_return_values",
-      "community": 119,
+      "community": 132,
       "norm_label": "return values"
     },
     {
@@ -14605,7 +14605,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/route-guards.md",
       "source_location": "L50",
       "id": "references_route_guards_security_note",
-      "community": 119,
+      "community": 132,
       "norm_label": "security note"
     },
     {
@@ -14902,7 +14902,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L281",
       "id": "references_signal_forms_handling_errors",
-      "community": 126,
+      "community": 8,
       "norm_label": "handling errors"
     },
     {
@@ -14911,7 +14911,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L295",
       "id": "references_signal_forms_context",
-      "community": 126,
+      "community": 8,
       "norm_label": "context"
     },
     {
@@ -14920,7 +14920,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L320",
       "id": "references_signal_forms_important_paths_are_not_signals",
-      "community": 126,
+      "community": 8,
       "norm_label": "important: paths are not signals"
     },
     {
@@ -14929,7 +14929,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L335",
       "id": "references_signal_forms_multiple_items",
-      "community": 126,
+      "community": 8,
       "norm_label": "multiple items"
     },
     {
@@ -14938,7 +14938,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L357",
       "id": "references_signal_forms_nested_for_loops",
-      "community": 126,
+      "community": 8,
       "norm_label": "nested @for loops"
     },
     {
@@ -14947,7 +14947,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L375",
       "id": "references_signal_forms_disabling_form_button",
-      "community": 126,
+      "community": 8,
       "norm_label": "disabling form button"
     },
     {
@@ -14956,7 +14956,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L387",
       "id": "references_signal_forms_async_validation",
-      "community": 126,
+      "community": 8,
       "norm_label": "async validation"
     },
     {
@@ -14965,7 +14965,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L446",
       "id": "references_signal_forms_using_resource",
-      "community": 126,
+      "community": 8,
       "norm_label": "using resource"
     },
     {
@@ -14974,7 +14974,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L479",
       "id": "references_signal_forms_conditional_validation",
-      "community": 126,
+      "community": 8,
       "norm_label": "conditional validation"
     },
     {
@@ -15019,7 +15019,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L763",
       "id": "references_signal_forms_recovering_from_build_errors",
-      "community": 125,
+      "community": 8,
       "norm_label": "recovering from build errors"
     },
     {
@@ -15028,7 +15028,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L767",
       "id": "references_signal_forms_property_value_does_not_exist_on_type_fieldtree",
-      "community": 125,
+      "community": 8,
       "norm_label": "`property 'value' does not exist on type 'fieldtree'`"
     },
     {
@@ -15037,7 +15037,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L778",
       "id": "references_signal_forms_property_set_does_not_exist_on_type_fieldtree",
-      "community": 125,
+      "community": 8,
       "norm_label": "`property 'set' does not exist on type 'fieldtree'`"
     },
     {
@@ -15046,7 +15046,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L789",
       "id": "references_signal_forms_type_string_is_not_assignable_to_type_string",
-      "community": 125,
+      "community": 8,
       "norm_label": "`type 'string[]' is not assignable to type 'string'`"
     },
     {
@@ -15055,7 +15055,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L805",
       "id": "references_signal_forms_ng8022_setting_the_readonly_min_max_value_attribute_is_not_allowed",
-      "community": 125,
+      "community": 8,
       "norm_label": "`ng8022: setting the 'readonly/min/max/value' attribute is not allowed`"
     },
     {
@@ -15064,7 +15064,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L819",
       "id": "references_signal_forms_ts2322_type_string_is_not_assignable_to_type_boolean",
-      "community": 125,
+      "community": 8,
       "norm_label": "`ts2322: type 'string[]' is not assignable to type 'boolean'`"
     },
     {
@@ -15073,7 +15073,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L837",
       "id": "references_signal_forms_when_does_not_exist_in_type_for_pattern_email_min_max",
-      "community": 125,
+      "community": 8,
       "norm_label": "`'when' does not exist in type` for pattern/email/min/max"
     },
     {
@@ -15082,7 +15082,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L851",
       "id": "references_signal_forms_expected_3_arguments_but_got_2_for_applywhen",
-      "community": 125,
+      "community": 8,
       "norm_label": "`expected 3 arguments, but got 2` for applywhen"
     },
     {
@@ -15091,7 +15091,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L865",
       "id": "references_signal_forms_module_has_no_exported_member_formstate",
-      "community": 125,
+      "community": 8,
       "norm_label": "`module has no exported member 'formstate'`"
     },
     {
@@ -15100,7 +15100,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L877",
       "id": "references_signal_forms_no_pipe_found_with_name_number_json_date",
-      "community": 125,
+      "community": 8,
       "norm_label": "`no pipe found with name 'number'` / `'json'` / `'date'`"
     },
     {
@@ -15109,7 +15109,7 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signal-forms.md",
       "source_location": "L891",
       "id": "references_signal_forms_parent_index_in_nested_for_loops",
-      "community": 125,
+      "community": 8,
       "norm_label": "`$parent.$index` in nested @for loops"
     },
     {
@@ -16485,7 +16485,7 @@
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.spec.ts",
       "source_location": "L42",
-      "community": 136,
+      "community": 79,
       "norm_label": "text()",
       "id": "facility_inspector_facility_inspector_spec_text"
     },
@@ -18150,7 +18150,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 37,
+      "community": 119,
       "norm_label": "router.navigate programmatic navigation",
       "id": "references_router_navigate"
     },
@@ -18319,7 +18319,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 37,
+      "community": 119,
       "norm_label": "canactivatefn functional guard",
       "id": "references_can_activate_fn"
     },
@@ -18898,9 +18898,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/dto/InvalidField.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_invalidfield",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "imports",
@@ -19282,9 +19282,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest",
-      "target": "resourcenotfoundexception",
-      "confidence_score": 1.0
+      "target": "resourcenotfoundexception"
     },
     {
       "relation": "imports",
@@ -19556,9 +19556,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest",
-      "target": "httpheaders",
-      "confidence_score": 1.0
+      "target": "httpheaders"
     },
     {
       "relation": "imports",
@@ -21109,9 +21109,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/dto/ContactRequest.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_contactrequest",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "imports",
@@ -21131,9 +21131,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/dto/ContactResponse.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_contactresponse",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "imports",
@@ -21142,9 +21142,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/application/dto/ContactsResponse.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_contactsresponse",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "imports",
@@ -23363,9 +23363,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/hobbies/application/dto/HobbiesResponse.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_hobbiesresponse",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "imports",
@@ -23374,9 +23374,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/hobbies/application/dto/HobbyRequest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_hobbyrequest",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "imports",
@@ -23385,9 +23385,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/hobbies/application/dto/HobbyResponse.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_hobbyresponse",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "imports",
@@ -25009,9 +25009,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_deletemapping",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_deletemapping"
     },
     {
       "relation": "imports",
@@ -25020,9 +25020,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_getmapping",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_getmapping"
     },
     {
       "relation": "imports",
@@ -25031,9 +25031,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation"
     },
     {
       "relation": "imports",
@@ -25042,9 +25042,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectrequest"
     },
     {
       "relation": "imports",
@@ -25053,9 +25053,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectresponse"
     },
     {
       "relation": "imports",
@@ -25064,9 +25064,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectsresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectsresponse"
     },
     {
       "relation": "imports",
@@ -25075,9 +25075,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L23",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_putmapping",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_putmapping"
     },
     {
       "relation": "imports",
@@ -25086,9 +25086,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responseentity",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responseentity"
     },
     {
       "relation": "imports",
@@ -25097,9 +25097,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responsestatus",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responsestatus"
     },
     {
       "relation": "imports",
@@ -25108,9 +25108,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_securityrequirement",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_securityrequirement"
     },
     {
       "relation": "contains",
@@ -25118,9 +25118,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L43",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "controller_projectscontroller_projectscontroller",
-      "confidence_score": 1.0
+      "target": "controller_projectscontroller_projectscontroller"
     },
     {
       "relation": "imports",
@@ -25129,9 +25129,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller",
-      "target": "savedprojectresult",
-      "confidence_score": 1.0
+      "target": "savedprojectresult"
     },
     {
       "relation": "method",
@@ -25139,9 +25139,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L92",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller",
-      "target": "controller_projectscontroller_projectscontroller_deleteproject",
-      "confidence_score": 1.0
+      "target": "controller_projectscontroller_projectscontroller_deleteproject"
     },
     {
       "relation": "method",
@@ -25149,9 +25149,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L61",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller",
-      "target": "controller_projectscontroller_projectscontroller_getproject",
-      "confidence_score": 1.0
+      "target": "controller_projectscontroller_projectscontroller_getproject"
     },
     {
       "relation": "method",
@@ -25159,9 +25159,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller",
-      "target": "controller_projectscontroller_projectscontroller_getprojects",
-      "confidence_score": 1.0
+      "target": "controller_projectscontroller_projectscontroller_getprojects"
     },
     {
       "relation": "method",
@@ -25169,9 +25169,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L71",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller",
-      "target": "controller_projectscontroller_projectscontroller_putproject",
-      "confidence_score": 1.0
+      "target": "controller_projectscontroller_projectscontroller_putproject"
     },
     {
       "relation": "references",
@@ -25180,9 +25180,9 @@
       "source_location": "L55",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_getprojects",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_getmapping",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_getmapping"
     },
     {
       "relation": "references",
@@ -25191,9 +25191,9 @@
       "source_location": "L55",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_getprojects",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation"
     },
     {
       "relation": "references",
@@ -25202,9 +25202,9 @@
       "source_location": "L55",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_getprojects",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectsresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectsresponse"
     },
     {
       "relation": "references",
@@ -25213,9 +25213,9 @@
       "source_location": "L61",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_getproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_getmapping",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_getmapping"
     },
     {
       "relation": "references",
@@ -25224,9 +25224,9 @@
       "source_location": "L92",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_deleteproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation"
     },
     {
       "relation": "references",
@@ -25235,9 +25235,9 @@
       "source_location": "L61",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_getproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation"
     },
     {
       "relation": "references",
@@ -25246,9 +25246,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_putproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation"
     },
     {
       "relation": "references",
@@ -25257,9 +25257,9 @@
       "source_location": "L61",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_getproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectresponse"
     },
     {
       "relation": "references",
@@ -25268,9 +25268,9 @@
       "source_location": "L61",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_getproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_string"
     },
     {
       "relation": "references",
@@ -25279,9 +25279,9 @@
       "source_location": "L92",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_deleteproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_string"
     },
     {
       "relation": "references",
@@ -25290,9 +25290,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_putproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_string"
     },
     {
       "relation": "references",
@@ -25301,9 +25301,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_putproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectresponse"
     },
     {
       "relation": "references",
@@ -25312,9 +25312,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_putproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectrequest"
     },
     {
       "relation": "references",
@@ -25323,9 +25323,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_putproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_putmapping",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_putmapping"
     },
     {
       "relation": "references",
@@ -25334,9 +25334,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_putproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responseentity",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responseentity"
     },
     {
       "relation": "references",
@@ -25345,9 +25345,9 @@
       "source_location": "L71",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_putproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_securityrequirement",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_securityrequirement"
     },
     {
       "relation": "references",
@@ -25356,9 +25356,9 @@
       "source_location": "L92",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_deleteproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_securityrequirement",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_securityrequirement"
     },
     {
       "relation": "references",
@@ -25367,9 +25367,9 @@
       "source_location": "L92",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_deleteproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_deletemapping",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_deletemapping"
     },
     {
       "relation": "references",
@@ -25378,9 +25378,9 @@
       "source_location": "L92",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontroller_projectscontroller_deleteproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responsestatus",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responsestatus"
     },
     {
       "relation": "imports",
@@ -25389,9 +25389,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_projectrequest",
-      "target": "asserttrue",
-      "confidence_score": 1.0
+      "target": "asserttrue"
     },
     {
       "relation": "contains",
@@ -25399,9 +25399,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
       "source_location": "L95",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_projectrequest",
-      "target": "dto_projectrequest_isyeartonotbeforeyearfrom",
-      "confidence_score": 1.0
+      "target": "dto_projectrequest_isyeartonotbeforeyearfrom"
     },
     {
       "relation": "contains",
@@ -25409,9 +25409,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
       "source_location": "L102",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_projectrequest",
-      "target": "dto_projectrequest_isyeartosetwhenarchived",
-      "confidence_score": 1.0
+      "target": "dto_projectrequest_isyeartosetwhenarchived"
     },
     {
       "relation": "imports",
@@ -25420,9 +25420,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_projectrequest",
-      "target": "projectstate",
-      "confidence_score": 1.0
+      "target": "projectstate"
     },
     {
       "relation": "imports",
@@ -25431,9 +25431,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_projectrequest",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "references",
@@ -25442,9 +25442,9 @@
       "source_location": "L95",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "dto_projectrequest_isyeartonotbeforeyearfrom",
-      "target": "asserttrue",
-      "confidence_score": 1.0
+      "target": "asserttrue"
     },
     {
       "relation": "references",
@@ -25453,9 +25453,9 @@
       "source_location": "L95",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "dto_projectrequest_isyeartonotbeforeyearfrom",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "references",
@@ -25464,9 +25464,9 @@
       "source_location": "L102",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "dto_projectrequest_isyeartosetwhenarchived",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "imports",
@@ -25475,9 +25475,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectResponse.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_projectresponse",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "imports",
@@ -25486,9 +25486,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectsResponse.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_projectsresponse",
-      "target": "schema",
-      "confidence_score": 1.0
+      "target": "schema"
     },
     {
       "relation": "references",
@@ -25497,9 +25497,9 @@
       "source_location": "L102",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "dto_projectrequest_isyeartosetwhenarchived",
-      "target": "asserttrue",
-      "confidence_score": 1.0
+      "target": "asserttrue"
     },
     {
       "relation": "imports",
@@ -25508,9 +25508,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectResponse.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "dto_projectresponse",
-      "target": "projectstate",
-      "confidence_score": 1.0
+      "target": "projectstate"
     },
     {
       "relation": "imports",
@@ -25519,9 +25519,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/mapper/ProjectMapper.java",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_list"
     },
     {
       "relation": "imports",
@@ -25530,9 +25530,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/mapper/ProjectMapper.java",
       "source_location": "L8",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_project",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_project"
     },
     {
       "relation": "imports",
@@ -25541,9 +25541,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/mapper/ProjectMapper.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectrequest"
     },
     {
       "relation": "imports",
@@ -25552,9 +25552,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/mapper/ProjectMapper.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectresponse"
     },
     {
       "relation": "imports",
@@ -25563,9 +25563,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/mapper/ProjectMapper.java",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectsresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectsresponse"
     },
     {
       "relation": "contains",
@@ -25573,9 +25573,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/mapper/ProjectMapper.java",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper",
-      "target": "mapper_projectmapper_projectmapper",
-      "confidence_score": 1.0
+      "target": "mapper_projectmapper_projectmapper"
     },
     {
       "relation": "method",
@@ -25583,9 +25583,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/mapper/ProjectMapper.java",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper",
-      "target": "mapper_projectmapper_projectmapper_toproject",
-      "confidence_score": 1.0
+      "target": "mapper_projectmapper_projectmapper_toproject"
     },
     {
       "relation": "method",
@@ -25593,9 +25593,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/mapper/ProjectMapper.java",
       "source_location": "L27",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper",
-      "target": "mapper_projectmapper_projectmapper_toprojectresponse",
-      "confidence_score": 1.0
+      "target": "mapper_projectmapper_projectmapper_toprojectresponse"
     },
     {
       "relation": "method",
@@ -25603,9 +25603,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/mapper/ProjectMapper.java",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper",
-      "target": "mapper_projectmapper_projectmapper_toprojectsresponse",
-      "confidence_score": 1.0
+      "target": "mapper_projectmapper_projectmapper_toprojectsresponse"
     },
     {
       "relation": "references",
@@ -25614,9 +25614,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper_toprojectsresponse",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_list",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_list"
     },
     {
       "relation": "references",
@@ -25625,9 +25625,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "context": "generic_arg",
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper_toprojectsresponse",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_project",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_project"
     },
     {
       "relation": "references",
@@ -25636,9 +25636,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper_toprojectsresponse",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectsresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectsresponse"
     },
     {
       "relation": "calls",
@@ -25691,9 +25691,9 @@
       "source_location": "L49",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper_toproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_project",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_project"
     },
     {
       "relation": "references",
@@ -25702,9 +25702,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper_toprojectresponse",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_project",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_project"
     },
     {
       "relation": "references",
@@ -25713,9 +25713,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper_toprojectresponse",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectresponse"
     },
     {
       "relation": "calls",
@@ -25801,9 +25801,9 @@
       "source_location": "L49",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper_toproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_projectrequest"
     },
     {
       "relation": "references",
@@ -25812,9 +25812,9 @@
       "source_location": "L49",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmapper_projectmapper_toproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_mapper_projectmapper_java_string"
     },
     {
       "relation": "calls",
@@ -25867,9 +25867,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectrequest"
     },
     {
       "relation": "imports",
@@ -25878,9 +25878,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectresponse"
     },
     {
       "relation": "imports",
@@ -25889,9 +25889,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectsresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectsresponse"
     },
     {
       "relation": "imports",
@@ -25900,9 +25900,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice",
-      "target": "savedproject",
-      "confidence_score": 1.0
+      "target": "savedproject"
     },
     {
       "relation": "imports",
@@ -25911,9 +25911,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice",
-      "target": "savedprojectresult",
-      "confidence_score": 1.0
+      "target": "savedprojectresult"
     },
     {
       "relation": "contains",
@@ -25921,9 +25921,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice",
-      "target": "service_projectapplicationservice_projectapplicationservice",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservice_projectapplicationservice"
     },
     {
       "relation": "method",
@@ -25931,9 +25931,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice",
-      "target": "service_projectapplicationservice_projectapplicationservice_deleteproject",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservice_projectapplicationservice_deleteproject"
     },
     {
       "relation": "method",
@@ -25941,9 +25941,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L28",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice",
-      "target": "service_projectapplicationservice_projectapplicationservice_getproject",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservice_projectapplicationservice_getproject"
     },
     {
       "relation": "method",
@@ -25951,9 +25951,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice",
-      "target": "service_projectapplicationservice_projectapplicationservice_getprojects",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservice_projectapplicationservice_getprojects"
     },
     {
       "relation": "method",
@@ -25961,9 +25961,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/service/ProjectApplicationService.java",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice",
-      "target": "service_projectapplicationservice_projectapplicationservice_putproject",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservice_projectapplicationservice_putproject"
     },
     {
       "relation": "references",
@@ -25972,9 +25972,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice_getprojects",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectsresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectsresponse"
     },
     {
       "relation": "references",
@@ -25983,9 +25983,9 @@
       "source_location": "L28",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice_getproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectresponse"
     },
     {
       "relation": "references",
@@ -25994,9 +25994,9 @@
       "source_location": "L28",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice_getproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_string"
     },
     {
       "relation": "references",
@@ -26005,9 +26005,9 @@
       "source_location": "L40",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice_deleteproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_string"
     },
     {
       "relation": "references",
@@ -26016,9 +26016,9 @@
       "source_location": "L32",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice_putproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_string"
     },
     {
       "relation": "references",
@@ -26027,9 +26027,9 @@
       "source_location": "L32",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice_putproject",
-      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_projects_application_service_projectapplicationservice_java_projectrequest"
     },
     {
       "relation": "references",
@@ -26038,9 +26038,9 @@
       "source_location": "L32",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservice_projectapplicationservice_putproject",
-      "target": "savedprojectresult",
-      "confidence_score": 1.0
+      "target": "savedprojectresult"
     },
     {
       "relation": "imports",
@@ -26049,9 +26049,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest",
-      "target": "savedprojectresult",
-      "confidence_score": 1.0
+      "target": "savedprojectresult"
     },
     {
       "relation": "imports",
@@ -33208,9 +33208,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "imports",
@@ -33219,9 +33219,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectrequest"
     },
     {
       "relation": "imports",
@@ -33230,9 +33230,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectresponse"
     },
     {
       "relation": "imports",
@@ -33241,9 +33241,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectstate",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectstate"
     },
     {
       "relation": "imports",
@@ -33252,9 +33252,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L15",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "contains",
@@ -33262,9 +33262,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L42",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest"
     },
     {
       "relation": "method",
@@ -33272,9 +33272,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L399",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse"
     },
     {
       "relation": "method",
@@ -33282,9 +33282,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L364",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest"
     },
     {
       "relation": "method",
@@ -33292,9 +33292,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L381",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse"
     },
     {
       "relation": "method",
@@ -33302,9 +33302,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L346",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_deleteproject1",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_deleteproject1"
     },
     {
       "relation": "method",
@@ -33312,9 +33312,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L356",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_deleteproject2",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_deleteproject2"
     },
     {
       "relation": "method",
@@ -33322,9 +33322,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L165",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_getproject1",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_getproject1"
     },
     {
       "relation": "method",
@@ -33332,9 +33332,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L175",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_getproject2",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_getproject2"
     },
     {
       "relation": "method",
@@ -33342,9 +33342,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L187",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_getproject3",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_getproject3"
     },
     {
       "relation": "method",
@@ -33352,9 +33352,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L95",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_getprojects1",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_getprojects1"
     },
     {
       "relation": "method",
@@ -33362,9 +33362,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L152",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_getprojects2",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_getprojects2"
     },
     {
       "relation": "method",
@@ -33372,9 +33372,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L198",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject1",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject1"
     },
     {
       "relation": "method",
@@ -33382,9 +33382,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L326",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject10",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject10"
     },
     {
       "relation": "method",
@@ -33392,9 +33392,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L213",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject2",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject2"
     },
     {
       "relation": "method",
@@ -33402,9 +33402,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L228",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject3",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject3"
     },
     {
       "relation": "method",
@@ -33412,9 +33412,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L241",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject4",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject4"
     },
     {
       "relation": "method",
@@ -33422,9 +33422,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L252",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject5",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject5"
     },
     {
       "relation": "method",
@@ -33432,9 +33432,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L270",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject6",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject6"
     },
     {
       "relation": "method",
@@ -33442,9 +33442,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L284",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject7",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject7"
     },
     {
       "relation": "method",
@@ -33452,9 +33452,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L299",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject8",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject8"
     },
     {
       "relation": "method",
@@ -33462,9 +33462,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L314",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest",
-      "target": "controller_projectscontrollertest_projectscontrollertest_putproject9",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_putproject9"
     },
     {
       "relation": "references",
@@ -33473,9 +33473,9 @@
       "source_location": "L95",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getprojects1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33484,9 +33484,9 @@
       "source_location": "L95",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getprojects1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "calls",
@@ -33495,9 +33495,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L100",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getprojects1",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse"
     },
     {
       "relation": "references",
@@ -33506,9 +33506,9 @@
       "source_location": "L346",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_deleteproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33517,9 +33517,9 @@
       "source_location": "L356",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_deleteproject2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33528,9 +33528,9 @@
       "source_location": "L165",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33539,9 +33539,9 @@
       "source_location": "L175",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getproject2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33550,9 +33550,9 @@
       "source_location": "L187",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getproject3",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33561,9 +33561,9 @@
       "source_location": "L152",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getprojects2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33572,9 +33572,9 @@
       "source_location": "L198",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33583,9 +33583,9 @@
       "source_location": "L326",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject10",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33594,9 +33594,9 @@
       "source_location": "L213",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33605,9 +33605,9 @@
       "source_location": "L228",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject3",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33616,9 +33616,9 @@
       "source_location": "L241",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject4",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33627,9 +33627,9 @@
       "source_location": "L252",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject5",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33638,9 +33638,9 @@
       "source_location": "L270",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject6",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33649,9 +33649,9 @@
       "source_location": "L284",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject7",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33660,9 +33660,9 @@
       "source_location": "L299",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject8",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33671,9 +33671,9 @@
       "source_location": "L314",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject9",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
     },
     {
       "relation": "references",
@@ -33682,9 +33682,9 @@
       "source_location": "L346",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_deleteproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33693,9 +33693,9 @@
       "source_location": "L356",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_deleteproject2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33704,9 +33704,9 @@
       "source_location": "L165",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33715,9 +33715,9 @@
       "source_location": "L175",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getproject2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33726,9 +33726,9 @@
       "source_location": "L187",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getproject3",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33737,9 +33737,9 @@
       "source_location": "L152",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getprojects2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33748,9 +33748,9 @@
       "source_location": "L198",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33759,9 +33759,9 @@
       "source_location": "L326",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject10",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33770,9 +33770,9 @@
       "source_location": "L213",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33781,9 +33781,9 @@
       "source_location": "L228",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject3",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33792,9 +33792,9 @@
       "source_location": "L241",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject4",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33803,9 +33803,9 @@
       "source_location": "L252",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject5",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33814,9 +33814,9 @@
       "source_location": "L270",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject6",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33825,9 +33825,9 @@
       "source_location": "L284",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject7",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33836,9 +33836,9 @@
       "source_location": "L299",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject8",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "references",
@@ -33847,9 +33847,9 @@
       "source_location": "L314",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject9",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname"
     },
     {
       "relation": "calls",
@@ -33858,9 +33858,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L168",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_getproject1",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse"
     },
     {
       "relation": "calls",
@@ -33869,9 +33869,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L201",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject1",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest"
     },
     {
       "relation": "calls",
@@ -33880,9 +33880,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L202",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject1",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse"
     },
     {
       "relation": "calls",
@@ -33891,9 +33891,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L216",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject2",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest"
     },
     {
       "relation": "calls",
@@ -33902,9 +33902,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L217",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject2",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse"
     },
     {
       "relation": "calls",
@@ -33913,9 +33913,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L330",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject10",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest"
     },
     {
       "relation": "calls",
@@ -33924,9 +33924,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L334",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_putproject10",
-      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse",
-      "confidence_score": 1.0
+      "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse"
     },
     {
       "relation": "references",
@@ -33935,9 +33935,9 @@
       "source_location": "L364",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectrequest"
     },
     {
       "relation": "references",
@@ -33946,9 +33946,9 @@
       "source_location": "L381",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectresponse"
     },
     {
       "relation": "references",
@@ -33957,9 +33957,9 @@
       "source_location": "L399",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectresponse"
     },
     {
       "relation": "references",
@@ -33968,9 +33968,9 @@
       "source_location": "L399",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_integer",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_integer"
     },
     {
       "relation": "references",
@@ -33979,9 +33979,9 @@
       "source_location": "L399",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectstate",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectstate"
     },
     {
       "relation": "references",
@@ -33990,9 +33990,9 @@
       "source_location": "L399",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_string"
     },
     {
       "relation": "imports",
@@ -34001,9 +34001,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname"
     },
     {
       "relation": "imports",
@@ -34012,9 +34012,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_project",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_project"
     },
     {
       "relation": "imports",
@@ -34023,9 +34023,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test"
     },
     {
       "relation": "contains",
@@ -34033,9 +34033,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest",
-      "target": "mapper_projectmappertest_projectmappertest",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest"
     },
     {
       "relation": "imports",
@@ -34044,9 +34044,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest",
-      "target": "projectstate",
-      "confidence_score": 1.0
+      "target": "projectstate"
     },
     {
       "relation": "method",
@@ -34054,9 +34054,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L113",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest",
-      "target": "mapper_projectmappertest_projectmappertest_buildproject",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest_buildproject"
     },
     {
       "relation": "method",
@@ -34064,9 +34064,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L78",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest",
-      "target": "mapper_projectmappertest_projectmappertest_toproject1",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest_toproject1"
     },
     {
       "relation": "method",
@@ -34074,9 +34074,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L21",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest",
-      "target": "mapper_projectmappertest_projectmappertest_toprojectresponse1",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest_toprojectresponse1"
     },
     {
       "relation": "method",
@@ -34084,9 +34084,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L45",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest",
-      "target": "mapper_projectmappertest_projectmappertest_toprojectresponse2",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest_toprojectresponse2"
     },
     {
       "relation": "method",
@@ -34094,9 +34094,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest",
-      "target": "mapper_projectmappertest_projectmappertest_toprojectsresponse1",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest_toprojectsresponse1"
     },
     {
       "relation": "method",
@@ -34104,9 +34104,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L70",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest",
-      "target": "mapper_projectmappertest_projectmappertest_toprojectsresponse2",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest_toprojectsresponse2"
     },
     {
       "relation": "references",
@@ -34115,9 +34115,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectresponse1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname"
     },
     {
       "relation": "references",
@@ -34126,9 +34126,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectresponse1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test"
     },
     {
       "relation": "calls",
@@ -34137,9 +34137,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectresponse1",
-      "target": "mapper_projectmappertest_projectmappertest_buildproject",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest_buildproject"
     },
     {
       "relation": "references",
@@ -34148,9 +34148,9 @@
       "source_location": "L78",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test"
     },
     {
       "relation": "references",
@@ -34159,9 +34159,9 @@
       "source_location": "L45",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectresponse2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test"
     },
     {
       "relation": "references",
@@ -34170,9 +34170,9 @@
       "source_location": "L55",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectsresponse1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test"
     },
     {
       "relation": "references",
@@ -34181,9 +34181,9 @@
       "source_location": "L70",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectsresponse2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_test"
     },
     {
       "relation": "references",
@@ -34192,9 +34192,9 @@
       "source_location": "L78",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname"
     },
     {
       "relation": "references",
@@ -34203,9 +34203,9 @@
       "source_location": "L45",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectresponse2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname"
     },
     {
       "relation": "references",
@@ -34214,9 +34214,9 @@
       "source_location": "L55",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectsresponse1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname"
     },
     {
       "relation": "references",
@@ -34225,9 +34225,9 @@
       "source_location": "L70",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectsresponse2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_displayname"
     },
     {
       "relation": "calls",
@@ -34236,9 +34236,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L48",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectresponse2",
-      "target": "mapper_projectmappertest_projectmappertest_buildproject",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest_buildproject"
     },
     {
       "relation": "calls",
@@ -34247,9 +34247,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/mapper/ProjectMapperTest.java",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_toprojectsresponse1",
-      "target": "mapper_projectmappertest_projectmappertest_buildproject",
-      "confidence_score": 1.0
+      "target": "mapper_projectmappertest_projectmappertest_buildproject"
     },
     {
       "relation": "references",
@@ -34258,9 +34258,9 @@
       "source_location": "L113",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_buildproject",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_integer",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_integer"
     },
     {
       "relation": "references",
@@ -34269,9 +34269,9 @@
       "source_location": "L113",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_buildproject",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_project",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_project"
     },
     {
       "relation": "references",
@@ -34280,9 +34280,9 @@
       "source_location": "L113",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "mapper_projectmappertest_projectmappertest_buildproject",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_string",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_mapper_projectmappertest_java_string"
     },
     {
       "relation": "imports",
@@ -34291,9 +34291,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname"
     },
     {
       "relation": "imports",
@@ -34302,9 +34302,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_project",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_project"
     },
     {
       "relation": "imports",
@@ -34313,9 +34313,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_projectrequest"
     },
     {
       "relation": "imports",
@@ -34324,9 +34324,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_projectresponse"
     },
     {
       "relation": "imports",
@@ -34335,9 +34335,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test"
     },
     {
       "relation": "imports",
@@ -34346,9 +34346,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest",
-      "target": "projectstate",
-      "confidence_score": 1.0
+      "target": "projectstate"
     },
     {
       "relation": "contains",
@@ -34356,9 +34356,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest"
     },
     {
       "relation": "method",
@@ -34366,9 +34366,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L108",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject"
     },
     {
       "relation": "method",
@@ -34376,9 +34376,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L126",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectrequest",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectrequest"
     },
     {
       "relation": "method",
@@ -34386,9 +34386,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L143",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectresponse",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectresponse"
     },
     {
       "relation": "method",
@@ -34396,9 +34396,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L100",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_deleteproject1",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_deleteproject1"
     },
     {
       "relation": "method",
@@ -34406,9 +34406,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L55",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_getproject1",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_getproject1"
     },
     {
       "relation": "method",
@@ -34416,9 +34416,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_getprojects1",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_getprojects1"
     },
     {
       "relation": "method",
@@ -34426,9 +34426,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_putproject1",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_putproject1"
     },
     {
       "relation": "method",
@@ -34436,9 +34436,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L85",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_putproject2",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_putproject2"
     },
     {
       "relation": "references",
@@ -34447,9 +34447,9 @@
       "source_location": "L41",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_getprojects1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -34458,9 +34458,9 @@
       "source_location": "L41",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_getprojects1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test"
     },
     {
       "relation": "calls",
@@ -34469,9 +34469,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L44",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_getprojects1",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject"
     },
     {
       "relation": "references",
@@ -34480,9 +34480,9 @@
       "source_location": "L100",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_deleteproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test"
     },
     {
       "relation": "references",
@@ -34491,9 +34491,9 @@
       "source_location": "L55",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_getproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test"
     },
     {
       "relation": "references",
@@ -34502,9 +34502,9 @@
       "source_location": "L68",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test"
     },
     {
       "relation": "references",
@@ -34513,9 +34513,9 @@
       "source_location": "L85",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_test"
     },
     {
       "relation": "references",
@@ -34524,9 +34524,9 @@
       "source_location": "L100",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_deleteproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -34535,9 +34535,9 @@
       "source_location": "L55",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_getproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -34546,9 +34546,9 @@
       "source_location": "L68",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject1",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -34557,9 +34557,9 @@
       "source_location": "L85",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject2",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_displayname"
     },
     {
       "relation": "calls",
@@ -34568,9 +34568,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_getproject1",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject"
     },
     {
       "relation": "calls",
@@ -34579,9 +34579,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L59",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_getproject1",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectresponse",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectresponse"
     },
     {
       "relation": "calls",
@@ -34590,9 +34590,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L72",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject1",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject"
     },
     {
       "relation": "calls",
@@ -34601,9 +34601,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L71",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject1",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectrequest",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectrequest"
     },
     {
       "relation": "calls",
@@ -34612,9 +34612,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L73",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject1",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectresponse",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectresponse"
     },
     {
       "relation": "calls",
@@ -34623,9 +34623,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L89",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject2",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject"
     },
     {
       "relation": "calls",
@@ -34634,9 +34634,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L88",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject2",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectrequest",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectrequest"
     },
     {
       "relation": "calls",
@@ -34645,9 +34645,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/service/ProjectApplicationServiceTest.java",
       "source_location": "L93",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_putproject2",
-      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectresponse",
-      "confidence_score": 1.0
+      "target": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectresponse"
     },
     {
       "relation": "references",
@@ -34656,9 +34656,9 @@
       "source_location": "L108",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_buildproject",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_project",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_project"
     },
     {
       "relation": "references",
@@ -34667,9 +34667,9 @@
       "source_location": "L126",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectrequest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_projectrequest",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_projectrequest"
     },
     {
       "relation": "references",
@@ -34678,9 +34678,9 @@
       "source_location": "L143",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "service_projectapplicationservicetest_projectapplicationservicetest_buildprojectresponse",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_projectresponse",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_service_projectapplicationservicetest_java_projectresponse"
     },
     {
       "relation": "imports",
@@ -34711,9 +34711,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/projects/domain/service/ProjectServiceTest.java",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_projectservicetest",
-      "target": "backend_src_test_java_buralek_site_backend_projects_domain_service_projectservicetest_java_projectstate",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_domain_service_projectservicetest_java_projectstate"
     },
     {
       "relation": "imports",
@@ -35172,9 +35172,9 @@
       "source_location": "L148",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "service_projectservicetest_projectservicetest_buildproject",
-      "target": "backend_src_test_java_buralek_site_backend_projects_domain_service_projectservicetest_java_projectstate",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_projects_domain_service_projectservicetest_java_projectstate"
     },
     {
       "relation": "references",
@@ -37459,17 +37459,6 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_projects_interceptor",
-      "target": "config_app_config"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/core/data-access/transmissions/mock/mock-transmissions.interceptor.ts",
       "source_location": "L4",
       "weight": 1.0,
@@ -37607,28 +37596,6 @@
       "source_location": "L26",
       "weight": 1.0,
       "source": "mock_mock_control_panels_interceptor_mockcontrolpanelsinterceptor",
-      "target": "config_app_config_injectapiurl"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_projects_interceptor",
-      "target": "config_app_config_injectapiurl"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
-      "source_location": "L26",
-      "weight": 1.0,
-      "source": "mock_mock_projects_interceptor_mockprojectsinterceptor",
       "target": "config_app_config_injectapiurl"
     },
     {
@@ -41032,103 +40999,6 @@
       "target": "model_hobby_model_hobby"
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_projects_interceptor",
-      "target": "mock_mock_projects"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
-      "source_location": "L24",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_projects_interceptor",
-      "target": "mock_mock_projects_interceptor_mockprojectsinterceptor"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_projects_interceptor",
-      "target": "mock_mock_projects_mock_projects"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.interceptor.ts",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_projects_interceptor",
-      "target": "projects_projects_api_service"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/station.providers.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "station_station_providers",
-      "target": "mock_mock_projects_interceptor"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/station.providers.ts",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "station_station_providers",
-      "target": "mock_mock_projects_interceptor_mockprojectsinterceptor"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
-      "source_location": "L16",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_projects",
-      "target": "mock_mock_projects_mock_projects"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_projects",
-      "target": "model_project_model"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "frontend/src/app/domains/station/core/data-access/projects/mock/mock-projects.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "mock_mock_projects",
-      "target": "model_project_model_projectsresponse"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
@@ -41272,6 +41142,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "projects_projects_api_service",
+      "target": "model_project_dto_projectdto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L6",
       "weight": 1.0,
@@ -41410,6 +41291,16 @@
       "confidence_score": 1.0,
       "source": "facility_pad_facility_pad_spec",
       "target": "model_project_model"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "model_project_model",
+      "target": "model_project_model_drawableprojectdto",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -41499,6 +41390,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "projects_projects_api_service",
+      "target": "model_project_model_drawableprojectdto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
       "source_location": "L6",
       "weight": 1.0,
@@ -41587,6 +41489,17 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "projects_projects_api_service_spec",
+      "target": "model_project_model_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
@@ -41650,6 +41563,17 @@
       "target": "model_project_model_isdrawableproject"
     },
     {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "projects_projects_api_service_keepdrawable",
+      "target": "model_project_model_isdrawableproject",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -41682,6 +41606,16 @@
       "target": "projects_projects_api_service_spec_dto"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "projects_projects_api_service_spec",
+      "target": "projects_projects_api_service_spec_numbered",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -41691,6 +41625,26 @@
       "confidence_score": 1.0,
       "source": "projects_projects",
       "target": "projects_projects_api_service"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "projects_projects_api_service",
+      "target": "projects_projects_api_service_facilitynumber",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "projects_projects_api_service",
+      "target": "projects_projects_api_service_keepdrawable",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -52646,5 +52600,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "2210fa894dcac7258c05c30fdbb547af47f1df84"
+  "built_at_commit": "d0bc416ab219074e2031a98cda6977d07f29dc4c"
 }

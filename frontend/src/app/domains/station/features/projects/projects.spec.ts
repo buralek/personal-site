@@ -23,7 +23,7 @@ import { PHONE_QUERY, Projects } from './projects';
 function project(overrides: Partial<ProjectDto> = {}): ProjectDto {
   return {
     url: 'tide-gauge',
-    number: '11',
+    sort_order: 1,
     building_id: 'signal-relay-tower',
     facility_type: 'TIDE GAUGE · TYPE-Q',
     short_label: 'TIDE GAUGE',
@@ -176,7 +176,9 @@ describe('Projects', () => {
     // The structures on the map and the figures above them come from one list,
     // filtered at the boundary, so they cannot disagree about how many there
     // are. The span proves the drop happens before anything is derived: 1999
-    // belongs to the facility that was thrown away.
+    // belongs to the facility that was thrown away. The service warns about
+    // the drop; its own spec covers the warning.
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => undefined);
     await respondWith([
       project({ url: 'tide-gauge', year_from: 2019 }),
       project({ url: 'ghost', building_id: 'no-such-building', year_from: 1999 }),
@@ -185,6 +187,7 @@ describe('Projects', () => {
     expect(stat('FACILITIES')).toBe('01');
     expect(stat('SPAN')).toBe('2019 →');
     expect(text('.map-sector')).toContain('THARSIS · 1 STRUCTURES STAKED');
+    warn.mockRestore();
   });
 
   it('admits it knows nothing when the endpoint serves nothing', async () => {
@@ -395,11 +398,11 @@ describe('Projects on a phone', () => {
   const phone = new BehaviorSubject(true);
   const queries: string[] = [];
 
-  /** Shuffled on purpose: the list must sort, not trust the payload. */
+  /** In served order, so the facilities are numbered 01, 02 and 03. */
   const PAYLOAD: ProjectDto[] = [
-    project({ url: 'mast', number: '02', building_id: 'order-entry-needle' }),
-    project({ url: 'kiln', number: '07', building_id: 'warehouse' }),
-    project({ url: 'tide-gauge', number: '01', building_id: 'signal-relay-tower' }),
+    project({ url: 'mast', sort_order: 1, building_id: 'order-entry-needle' }),
+    project({ url: 'kiln', sort_order: 2, building_id: 'warehouse' }),
+    project({ url: 'tide-gauge', sort_order: 3, building_id: 'signal-relay-tower' }),
   ];
 
   beforeEach(async () => {
@@ -471,10 +474,10 @@ describe('Projects on a phone', () => {
     expect(el.querySelectorAll('.roster-list > li > app-facility-dossier').length).toBe(3);
   });
 
-  it('puts the latest facility on top, whatever order the payload used', async () => {
+  it('puts the last served facility on top', async () => {
     await respondWith(PAYLOAD);
 
-    expect(numbers()).toEqual(['07', '02', '01']);
+    expect(numbers()).toEqual(['03', '02', '01']);
   });
 
   it('gives the listed cards nothing to close', async () => {
@@ -503,6 +506,6 @@ describe('Projects on a phone', () => {
     await fixture.whenStable();
 
     expect(el.querySelector('.city-map')).toBeNull();
-    expect(numbers()).toEqual(['07', '02', '01']);
+    expect(numbers()).toEqual(['03', '02', '01']);
   });
 });

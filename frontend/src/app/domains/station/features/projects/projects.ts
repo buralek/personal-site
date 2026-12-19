@@ -85,9 +85,8 @@ export class Projects {
   /**
    * Every facility, latest first, for the phone's list.
    *
-   * Sorted by `number`, which counts the facilities in the order they were
-   * staked, so the descending sort puts the newest on top. Sorted here rather
-   * than relying on the payload's order, which nothing promises. A copy,
+   * Sorted by `number`, which counts the facilities in the order the backend
+   * serves them, so the descending sort puts the last served on top. A copy,
    * because `projects()` is the service's array and the map reads it too.
    */
   protected readonly latestFirst = computed(() =>

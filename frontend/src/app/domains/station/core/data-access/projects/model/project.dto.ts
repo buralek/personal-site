@@ -45,11 +45,13 @@ export interface ProjectDto {
    */
   url: string;
   /**
-   * The dossier number a reader sees on the map tag and the card ("07").
+   * Where the facility sits in the list. The response already arrives sorted
+   * by it, so no consumer sorts.
    *
-   * A string because the leading zero is part of the name, not formatting.
+   * Two facilities may share a value; the backend breaks the tie by `url`.
+   * The FE never prints it: the dossier number comes from the position.
    */
-  number: string;
+  sort_order: number;
   /** Which structure the facility is drawn as, by catalog id. */
   building_id: string;
   /** What kind of structure it is ("GEODESIC GLASS DOME · TYPE-H"). */
@@ -73,6 +75,8 @@ export interface ProjectDto {
 
 /**
  * The payload `GET /projects` answers with.
+ *
+ * The list arrives in display order: by `sort_order`, then by `url`.
  *
  * An object wrapping the list, never a bare array: an envelope is what lets
  * the collection grow a cursor or a total later without breaking its clients.
