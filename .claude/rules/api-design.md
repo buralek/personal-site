@@ -91,6 +91,8 @@ GET    /{resources}/{resource-id}    one item, its fields at the top level
 PUT    /{resources}/{resource-id}    create or replace one item   owner token
 DELETE /{resources}/{resource-id}    delete one item              owner token
 GET    /{resources}                  { "{field}": { … }, … }    singleton
+GET    /{resources}/{part}           one part of a singleton
+PUT    /{resources}/{part}           replace one part             owner token
 GET    /openapi                      the OpenAPI spec             public
 GET    /swagger-ui                   the Swagger UI over that spec public
 ```
