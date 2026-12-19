@@ -39,20 +39,23 @@ versioned — follow it exactly; this file does not repeat those rules.
 4. **Find the gaps and write them down first.** Before proposing an approach,
    list what the source material does *not* answer — a missing stylesheet, an
    undefined API shape, no mobile mockup, an ambiguous requirement. Put these in
-   a dedicated section near the top of the plan. Ask the user about anything that
+   the plan's **Open questions** section. Ask the user about anything that
    would change the approach materially; state an assumption explicitly for the
-   rest. A gap discovered mid-implementation is far more expensive than one
+   rest. When the user settles a question, mark it `✅ Solved` and record the
+   answer. A gap discovered mid-implementation is far more expensive than one
    written down here.
 
-5. **Write `plan-v1.md`.** High-level only — see the template below. Every
-   architecture decision carries its rationale, including the alternatives
-   rejected and why. A decision without a "why" gets re-litigated later.
+5. **Write `plan-v1.md`.** High-level only — use the template below, whose
+   sections [planning.md](../../rules/planning.md) fixes. Every decision
+   carries its rationale, including the alternatives rejected and why. A
+   decision without a "why" gets re-litigated later.
 
 6. **Stop and get the plan approved** before writing step files or code. The plan
    is the thing being reviewed at this stage.
 
 7. **Write step files** (only if the task warrants them, per the layout rule).
-   One file per step, numbered in dependency order, each independently
+   One file per step, numbered in the TDD order that
+   [planning.md](../../rules/planning.md) sets, each independently
    verifiable by the user. Prefer a step small enough to finish and check in one
    sitting over a step that bundles three concerns.
 
@@ -65,23 +68,36 @@ versioned — follow it exactly; this file does not repeat those rules.
 ```markdown
 # Issue <N> — <Title>
 
-## Scope
-What gets built, as outcomes. Include what is deliberately *out* of scope.
+**Status:** Not started
 
-## Open questions & source-of-truth gaps (read first)
-What the design/requirements don't answer, and the assumption taken for each.
+## Goal
+What the change achieves, as outcomes.
 
-## Architecture decisions
+## High level design
+How the parts fit together: layers, data flow, and the annotated file tree
+the change produces.
+
+## Open questions
+### 1. <Question> — ✅ Solved
+What the source material doesn't answer, and the answer or assumption taken.
+Unsettled questions carry no mark.
+
+## Decisions
 Numbered. Each states the choice, the reason, and what was rejected.
 
-## Structure
-The file/folder tree the change produces, annotated.
-
 ## Steps
-One line per step, in dependency order, linking to the step file if one exists.
+In TDD order: business logic first, with helpers as interfaces or empty
+methods; then each helper. Each step names the tests it writes. One line per
+step, linking to the step file if one exists.
 
-## Verification
-What the *user* runs and checks to confirm the whole issue is done.
+## Manual tests
+_(Checked by the user, not run by Claude — see
+[manual-verification.md](../../rules/manual-verification.md).)_
+
+- Commands to run and what each must show.
+
+## Out of scope
+What the change deliberately leaves out, and where it goes instead.
 ```
 
 ## Step file template
@@ -118,6 +134,9 @@ the step file actually sits.
   plan was approved — revise the latest `plan-vN.md` in place. A new
   `plan-vN.md` is written only when the user explicitly asks for one, per
   [planning.md](../../rules/planning.md).
+- **List each test class beside the class it covers**, in the substep that
+  writes that class. Every substep ends with its code already tested, per the
+  step order in [planning.md](../../rules/planning.md).
 - **Never run builds, tests, or servers** to validate a plan or a step — see
   [manual-verification.md](../../rules/manual-verification.md). Every "Done when"
   is written as something the user checks.

@@ -1,12 +1,13 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { HOBBY_SKIES } from '@station/core/components/hobbies-sky/hobbies-sky-catalog';
+import { EMPTY_SKY, HOBBY_SKIES } from '@station/core/components/hobbies-sky/hobbies-sky-catalog';
 import { Hobby } from '@station/core/data-access/hobbies/model/hobby.model';
 import { StarChart } from './star-chart';
 
 /** Values nothing else in the app knows, so what renders came from the input. */
 const HOBBY: Hobby = {
   id: 'plants',
+  sort_order: 7,
   number: '42',
   name: 'KITE FLYING',
   full_name: 'THE STRING',
@@ -55,12 +56,24 @@ describe('StarChart', () => {
     expect(image?.getAttribute('src')).toBe(HOBBY_SKIES['plants'].sprite);
   });
 
-  it('prints the served number over the sky, hidden from screen readers', () => {
+  it("prints the hobby's number over the sky, hidden from screen readers", () => {
     // The caption already says it; heard twice it would read as two numbers.
     const label = el.querySelector('.sky .sky-number');
 
     expect(text('.sky .sky-number')).toBe('№ 42');
     expect(label?.getAttribute('aria-hidden')).toBe('true');
+  });
+
+  it('charts a hobby the catalog has no sky for, number and caption included', async () => {
+    fixture.componentRef.setInput('hobby', { ...HOBBY, id: 'no-such-sky' });
+    await fixture.whenStable();
+
+    expect(el.querySelector('.sky app-hobbies-sky img')?.getAttribute('src')).toBe(
+      EMPTY_SKY.sprite,
+    );
+    expect(text('.sky .sky-number')).toBe('№ 42');
+    expect(text('figcaption .cname')).toBe('KITE FLYING.');
+    expect(text('figcaption .cfull')).toBe('THE STRING');
   });
 
   it('frames the card with four decorative brackets', () => {

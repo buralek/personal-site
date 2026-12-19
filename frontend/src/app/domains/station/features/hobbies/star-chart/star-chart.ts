@@ -8,7 +8,7 @@ import { Hobby } from '@station/core/data-access/hobbies/model/hobby.model';
  * over that sky, a caption, and four corner brackets around the card.
  *
  * The number and the brackets are this component's markup rather than part of
- * the sky's artwork. The number then has one source, the served `number`,
+ * the sky's artwork. The number then has one source, the hobby's `number`,
  * read by the label over the sky and by the caption alike; and the brackets
  * frame the whole card, caption included, which no sky image could reach.
  *

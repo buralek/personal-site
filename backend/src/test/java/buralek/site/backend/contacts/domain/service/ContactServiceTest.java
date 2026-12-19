@@ -1,6 +1,6 @@
 package buralek.site.backend.contacts.domain.service;
 
-import buralek.site.backend.contacts.domain.exception.ContactNotFoundException;
+import buralek.site.backend.common.error.domain.exception.ResourceNotFoundException;
 import buralek.site.backend.contacts.domain.model.Contact;
 import buralek.site.backend.contacts.domain.model.ContactBuilder;
 import buralek.site.backend.contacts.domain.model.ContactState;
@@ -66,12 +66,12 @@ class ContactServiceTest {
     }
 
     @Test
-    @DisplayName("WHEN calling getContact with an unknown id, THEN ContactNotFoundException names the id")
+    @DisplayName("WHEN calling getContact with an unknown id, THEN ResourceNotFoundException names the contact and the id")
     void getContact2() {
         when(contactRepository.findById("missing")).thenReturn(Optional.empty());
 
-        ContactNotFoundException exception =
-                assertThrows(ContactNotFoundException.class, () -> contactService.getContact("missing"));
+        ResourceNotFoundException exception =
+                assertThrows(ResourceNotFoundException.class, () -> contactService.getContact("missing"));
 
         assertThat(exception.getResourceType()).isEqualTo("contact");
         assertThat(exception.getResourceId()).isEqualTo("missing");

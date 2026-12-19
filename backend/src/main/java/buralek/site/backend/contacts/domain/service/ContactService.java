@@ -1,6 +1,6 @@
 package buralek.site.backend.contacts.domain.service;
 
-import buralek.site.backend.contacts.domain.exception.ContactNotFoundException;
+import buralek.site.backend.common.error.domain.exception.ResourceNotFoundException;
 import buralek.site.backend.contacts.domain.model.Contact;
 import buralek.site.backend.contacts.domain.model.SavedContact;
 import buralek.site.backend.contacts.domain.model.SavedContactBuilder;
@@ -18,7 +18,7 @@ import java.util.List;
  * Filtering belongs to each client, because the Home card and the Contacts
  * console show different subsets of the same list.
  *
- * <p>Only a read fails on an unknown id, with {@link ContactNotFoundException}.
+ * <p>Only a read fails on an unknown id, with {@link ResourceNotFoundException}.
  * Storing creates the contact. Deleting does nothing, because the contact is
  * already gone.
  */
@@ -37,7 +37,7 @@ public class ContactService {
 
     public Contact getContact(String id) {
         return contactRepository.findById(id)
-                .orElseThrow(() -> new ContactNotFoundException(id));
+                .orElseThrow(() -> new ResourceNotFoundException("contact", id));
     }
 
     /**

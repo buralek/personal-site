@@ -81,19 +81,25 @@ origin cannot answer a single path with both `index.html` and JSON.
 | `https://buralek.com`      | the Angular FE            |
 | `https://api.buralek.com`  | every resource, at root   |
 
+Every resource takes one of these shapes. `{resources}` is the plural
+collection name, and `{resource-id}` names one item in the singular, such as
+`{contact-id}`.
+
 ```
-GET    /control-panels            { "availability": { … }, … }   singleton
-GET    /contacts                  { "contacts": [ … ] }
-GET    /contacts/{contact-id}     one contact
-PUT    /contacts/{contact-id}     create or replace one contact   owner token
-DELETE /contacts/{contact-id}     delete one contact              owner token
-GET    /hobbies                   { "hobbies":  [ … ] }
-GET    /projects                  { "projects": [ … ] }   station-owned summaries
-GET    /projects/{project-id}     one project
-GET    /projects/{project-id}/…   that project's own resources
-GET    /openapi                   the OpenAPI spec                public
-GET    /swagger-ui                the Swagger UI over that spec   public
+GET    /{resources}                  { "{resources}": [ … ] }   collection
+GET    /{resources}/{resource-id}    one item, its fields at the top level
+PUT    /{resources}/{resource-id}    create or replace one item   owner token
+DELETE /{resources}/{resource-id}    delete one item              owner token
+GET    /{resources}                  { "{field}": { … }, … }    singleton
+GET    /openapi                      the OpenAPI spec             public
+GET    /swagger-ui                   the Swagger UI over that spec public
 ```
+
+A resource serves only the operations it needs. A read-only resource serves
+its `GET`s alone.
+
+This file lists no resource by name. The spec at `/swagger-ui` on the API host
+lists every route the API serves.
 
 Reads are public. Every write needs the owner's bearer token, so the FE never
 writes: a token in browser code would be public, and CORS refuses the
@@ -102,10 +108,13 @@ writes: a token in browser code would be public, and CORS refuses the
 versionless paths, per
 [115](https://opensource.zalando.com/restful-api-guidelines/#115). They
 describe only what anyone can already call. The owner writes through the UI's
-*Authorize* button; the UI is same-origin, so CORS never applies to it. A contact's id is chosen by the owner, so `PUT`
-creates as well as replaces, per
-[148](https://opensource.zalando.com/restful-api-guidelines/#148): `201` with
-`Location` for a new id, `200` for a replacement.
+*Authorize* button; the UI is same-origin, so CORS never applies to it.
+
+The owner chooses each item's id, so `PUT` creates as well as replaces, per
+[148](https://opensource.zalando.com/restful-api-guidelines/#148). It answers
+`201` with `Location` for a new id, and `200` for a replacement. `DELETE`
+answers `204`, also for an unknown id: the outcome the caller asked for
+already holds.
 
 `/projects` and `/projects/{project-id}` are the station's: the index lists
 every project, so no single project's backend could serve it. Everything

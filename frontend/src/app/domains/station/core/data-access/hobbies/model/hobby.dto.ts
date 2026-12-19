@@ -9,20 +9,22 @@
  * actually arrives over HTTP.
  *
  * Nothing outside {@link HobbiesApiService} should use this type. The service
- * validates a response into {@link Hobby}, which is what the rest of the app is
- * written against.
+ * turns a response into {@link Hobby}s, which the rest of the app is written
+ * against.
  *
  * Property names are `snake_case` because the JSON is.
  */
 export interface HobbyDto {
-  /** Stable key, and which sky the chart is drawn with, by catalog id. */
+  /**
+   * Stable key, and which sky the chart is drawn with, by catalog id. An id the
+   * catalog does not know is drawn over an empty sky.
+   */
   id: string;
   /**
-   * The chart's catalogue number ("01").
-   *
-   * A string because the leading zero is part of the name, not formatting.
+   * Position in the list readers see. Two hobbies may share one, and the
+   * values may have gaps. The response already arrives in this order.
    */
-  number: string;
+  sort_order: number;
   /** The hobby's name ("BOARD GAMES"). */
   name: string;
   /** The sub-name under it ("NOUGHTS & CROSSES"). */
@@ -44,6 +46,8 @@ export interface HobbyDto {
  * An object wrapping the list, never a bare array, so the collection can grow
  * a cursor or a total later without breaking its clients. It stops at
  * {@link HobbiesApiService}, which unwraps it.
+ *
+ * The backend sorts the list by `sort_order`, then `id`, so no consumer sorts.
  */
 export interface HobbiesResponseDto {
   hobbies: HobbyDto[];

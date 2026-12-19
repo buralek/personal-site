@@ -16,7 +16,7 @@ import { HobbiesResponseDto, HobbyDto } from './model/hobby.dto';
 function dto(overrides: Partial<HobbyDto> = {}): HobbyDto {
   return {
     id: 'reading',
-    number: '11',
+    sort_order: 1,
     name: 'KITE FLYING',
     full_name: 'THE STRING',
     myth: 'The Kite — tethered, and pulling anyway.',
@@ -33,7 +33,7 @@ describe('HobbiesApiService', () => {
 
   /** Values nothing else in the app knows, so what comes out came from the wire. */
   const PAYLOAD: HobbiesResponseDto = {
-    hobbies: [dto({ id: 'reading', number: '11' }), dto({ id: 'plants', number: '12' })],
+    hobbies: [dto({ id: 'reading', sort_order: 1 }), dto({ id: 'plants', sort_order: 2 })],
   };
 
   beforeEach(() => {
@@ -66,22 +66,69 @@ describe('HobbiesApiService', () => {
     expect(service.hobbies()).toEqual([]);
   });
 
+  /** {@link PAYLOAD}'s hobbies as parsed: the same rows, numbered by position. */
+  const PARSED = [
+    { ...PAYLOAD.hobbies[0], number: '01' },
+    { ...PAYLOAD.hobbies[1], number: '02' },
+  ];
+
   it('unwraps the envelope so consumers see a plain array', async () => {
     httpMock.expectOne(testApiUrl(HOBBIES_PATH)).flush(PAYLOAD);
     await appRef.whenStable();
 
-    expect(service.hobbies()).toEqual(PAYLOAD.hobbies);
+    expect(service.hobbies()).toEqual(PARSED);
   });
 
-  it('drops a hobby naming a sky the catalog cannot draw, keeping the rest', async () => {
-    // Dropping the row, not the response: one unknown sky costs that one
-    // chart, never the whole atlas.
+  it('numbers the hobbies by their served position, not by sort_order', async () => {
+    // sort_order values with a gap: the numbers must still run 01, 02, 03.
     httpMock.expectOne(testApiUrl(HOBBIES_PATH)).flush({
-      hobbies: [dto({ id: 'no-such-sky' }), ...PAYLOAD.hobbies],
+      hobbies: [
+        dto({ id: 'reading', sort_order: 10 }),
+        dto({ id: 'plants', sort_order: 20 }),
+        dto({ id: 'cycling', sort_order: 30 }),
+      ],
     } satisfies HobbiesResponseDto);
     await appRef.whenStable();
 
-    expect(service.hobbies()).toEqual(PAYLOAD.hobbies);
+    expect(service.hobbies().map((hobby) => hobby.number)).toEqual(['01', '02', '03']);
+  });
+
+  it('gives two hobbies with the same sort_order distinct numbers', async () => {
+    httpMock.expectOne(testApiUrl(HOBBIES_PATH)).flush({
+      hobbies: [dto({ id: 'reading', sort_order: 5 }), dto({ id: 'plants', sort_order: 5 })],
+    } satisfies HobbiesResponseDto);
+    await appRef.whenStable();
+
+    expect(service.hobbies().map((hobby) => hobby.number)).toEqual(['01', '02']);
+  });
+
+  it('pads the number to two digits and lets a hundredth hobby print three', async () => {
+    const hundred = Array.from({ length: 100 }, (_, index) => dto({ sort_order: index }));
+    httpMock
+      .expectOne(testApiUrl(HOBBIES_PATH))
+      .flush({ hobbies: hundred } satisfies HobbiesResponseDto);
+    await appRef.whenStable();
+
+    const numbers = service.hobbies().map((hobby) => hobby.number);
+    expect(numbers[0]).toBe('01');
+    expect(numbers[9]).toBe('10');
+    expect(numbers[99]).toBe('100');
+  });
+
+  it('keeps a hobby whose sky the catalog cannot draw', async () => {
+    // The page draws that hobby over an empty sky, so it keeps its place and
+    // its number.
+    const unknown = dto({ id: 'no-such-sky' });
+    httpMock.expectOne(testApiUrl(HOBBIES_PATH)).flush({
+      hobbies: [unknown, ...PAYLOAD.hobbies],
+    } satisfies HobbiesResponseDto);
+    await appRef.whenStable();
+
+    expect(service.hobbies()).toEqual([
+      { ...unknown, number: '01' },
+      { ...PAYLOAD.hobbies[0], number: '02' },
+      { ...PAYLOAD.hobbies[1], number: '03' },
+    ]);
     expect(service.resource.error()).toBeUndefined();
   });
 

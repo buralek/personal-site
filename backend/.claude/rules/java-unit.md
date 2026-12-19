@@ -49,7 +49,7 @@ class SampleControllerTest {
     @DisplayName("WHEN the sample is not found, THEN 404 is returned")
     void getSampleById2() throws Exception {
         when(sampleApplicationService.getSampleById(SAMPLE_ID))
-                .thenThrow(new SampleNotFoundException(SAMPLE_ID));
+                .thenThrow(new ResourceNotFoundException("sample", SAMPLE_ID.toString()));
 
         mockMvc.perform(get("/api/v1/samples/{id}", SAMPLE_ID))
                 .andExpect(status().isNotFound());

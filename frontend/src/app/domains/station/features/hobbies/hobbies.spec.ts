@@ -16,7 +16,7 @@ import { Hobbies } from './hobbies';
 function hobby(overrides: Partial<HobbyDto> = {}): HobbyDto {
   return {
     id: 'reading',
-    number: '01',
+    sort_order: 1,
     name: 'READING',
     full_name: 'THE BOOK',
     myth: 'The Reader — a book left open, glasses resting.',
@@ -112,17 +112,17 @@ describe('Hobbies', () => {
     expect(stat('SKY')).toBe('CLEAR');
   });
 
-  it('counts only the hobbies it can chart', async () => {
-    // The drop happens before anything is derived: the unchartable row is the
-    // brightest, and it must not be named.
+  it('counts a hobby the catalog has no sky for, and may name it brightest', async () => {
+    // A hobby without artwork is still a hobby: it is charted over an empty
+    // sky, so every figure derived from the list includes it.
     await respondWith([
       hobby({ id: 'reading', full_name: 'THE BOOK', magnitude: 3.4 }),
       hobby({ id: 'no-such-sky', full_name: 'GHOST', magnitude: 0.1 }),
     ]);
 
-    expect(stat('CHARTED')).toBe('01');
-    expect(stat('BRIGHTEST')).toBe('THE BOOK m3.4');
-    expect(text('.strip .center')).toBe('1 CONSTELLATIONS · ALL ABOVE THE HORIZON');
+    expect(stat('CHARTED')).toBe('02');
+    expect(stat('BRIGHTEST')).toBe('GHOST m0.1');
+    expect(text('.strip .center')).toBe('2 CONSTELLATIONS · ALL ABOVE THE HORIZON');
   });
 
   it('admits it knows nothing when the endpoint serves nothing', async () => {
@@ -155,9 +155,9 @@ describe('Hobbies', () => {
     ]);
   });
 
-  it('draws no chart for a hobby it cannot chart', async () => {
+  it('draws a chart for a hobby the catalog has no sky for', async () => {
     await respondWith([hobby({ id: 'reading' }), hobby({ id: 'no-such-sky' })]);
 
-    expect(el.querySelectorAll('ul.atlas > li').length).toBe(1);
+    expect(el.querySelectorAll('ul.atlas > li').length).toBe(2);
   });
 });

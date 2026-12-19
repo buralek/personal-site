@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { HOBBY_SKIES } from './hobbies-sky-catalog';
+import { EMPTY_SKY, HOBBY_SKIES } from './hobbies-sky-catalog';
 import { HobbiesSky } from './hobbies-sky';
 
 describe('HobbiesSky', () => {
@@ -36,5 +36,15 @@ describe('HobbiesSky', () => {
     fixture.detectChanges();
 
     expect(host.querySelector('img')?.getAttribute('src')).toBe(HOBBY_SKIES['plants'].sprite);
+  });
+
+  it('draws the empty sky, with its generic alt, for an id the catalog does not know', () => {
+    fixture.componentRef.setInput('skyId', 'no-such-sky');
+    fixture.detectChanges();
+
+    const image = host.querySelector('img');
+    expect(image?.getAttribute('src')).toBe(EMPTY_SKY.sprite);
+    expect(image?.getAttribute('alt')).toBe('An uncharted patch of sky');
+    expect(host.style.aspectRatio).toBe(`${EMPTY_SKY.width} / ${EMPTY_SKY.height}`);
   });
 });

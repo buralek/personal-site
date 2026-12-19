@@ -3,7 +3,7 @@ import { computed, Service } from '@angular/core';
 
 import { injectApiUrl } from '@app/core/config/app-config';
 import { HobbiesResponseDto } from './model/hobby.dto';
-import { HobbiesResponse, Hobby, isChartableHobby } from './model/hobby.model';
+import { HobbiesResponse, Hobby } from './model/hobby.model';
 
 /** Single place the path is spelled, so the mock responder can't drift from it. */
 export const HOBBIES_PATH = '/hobbies';
@@ -16,7 +16,7 @@ export const HOBBIES_PATH = '/hobbies';
  * added here cannot leave a count behind contradicting it.
  *
  * This is the one place the wire format is spoken: the response arrives as
- * {@link HobbiesResponseDto} and leaves as {@link Hobby}s, validated.
+ * {@link HobbiesResponseDto} and leaves as numbered {@link Hobby}s.
  */
 @Service()
 export class HobbiesApiService {
@@ -26,17 +26,19 @@ export class HobbiesApiService {
    * `defaultValue` so consumers can iterate in every state — while loading and
    * after a failure the list is simply empty.
    *
-   * `parse` drops a hobby whose sky the catalog cannot draw. Dropping the row
-   * rather than failing the resource is deliberate: one bad row costs that one
-   * chart, not the whole atlas.
+   * `parse` keeps every served hobby, including one whose sky the catalog cannot
+   * draw: that hobby is charted over an empty sky. It numbers the hobbies by
+   * position, so the charts run "01", "02", … without gaps. The backend already
+   * sorts the list.
    *
    * Public because the error state belongs to the consumer.
    */
   readonly resource = httpResource<HobbiesResponse>(() => this.url, {
     parse: (raw) => {
       const served = (raw as HobbiesResponseDto | null)?.hobbies ?? [];
+      const hobbies = served.map((hobby, index) => ({ ...hobby, number: chartNumber(index) }));
 
-      return { hobbies: served.filter(isChartableHobby) };
+      return { hobbies };
     },
     defaultValue: { hobbies: [] },
   });
@@ -47,4 +49,12 @@ export class HobbiesApiService {
     // list empty instead.
     this.resource.hasValue() ? this.resource.value().hobbies : [],
   );
+}
+
+/**
+ * The catalogue number of the hobby at a zero-based position: "01" for the
+ * first. Padded to two digits, so a hundredth hobby prints "100".
+ */
+function chartNumber(index: number): string {
+  return String(index + 1).padStart(2, '0');
 }
