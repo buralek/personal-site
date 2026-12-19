@@ -16,7 +16,7 @@ import { Hobbies } from './hobbies';
 function hobby(overrides: Partial<HobbyDto> = {}): HobbyDto {
   return {
     id: 'reading',
-    number: '01',
+    sort_order: 1,
     name: 'READING',
     full_name: 'THE BOOK',
     myth: 'The Reader — a book left open, glasses resting.',

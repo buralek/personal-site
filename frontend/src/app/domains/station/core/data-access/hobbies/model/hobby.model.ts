@@ -10,8 +10,12 @@ import { HobbyDto } from './hobby.dto';
  * narrow type can only be earned at the boundary — a response is an unchecked
  * cast, so a served `"id": "nope"` would satisfy it and then draw nothing —
  * which is what {@link isChartableHobby} is for.
+ *
+ * `number` is the chart's catalogue number ("01"). The wire does not carry it:
+ * the FE derives it from the hobby's position in the list. A string, because
+ * the leading zero is part of the name, not formatting.
  */
-export type Hobby = Omit<HobbyDto, 'id'> & { id: HobbySkyId };
+export type Hobby = Omit<HobbyDto, 'id'> & { id: HobbySkyId; number: string };
 
 /** The hobbies, with the envelope and the unknown skies gone. */
 export interface HobbiesResponse {

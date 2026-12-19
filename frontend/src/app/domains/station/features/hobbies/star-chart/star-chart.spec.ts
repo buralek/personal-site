@@ -7,6 +7,7 @@ import { StarChart } from './star-chart';
 /** Values nothing else in the app knows, so what renders came from the input. */
 const HOBBY: Hobby = {
   id: 'plants',
+  sort_order: 7,
   number: '42',
   name: 'KITE FLYING',
   full_name: 'THE STRING',

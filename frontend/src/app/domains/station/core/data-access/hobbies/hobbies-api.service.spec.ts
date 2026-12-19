@@ -16,7 +16,7 @@ import { HobbiesResponseDto, HobbyDto } from './model/hobby.dto';
 function dto(overrides: Partial<HobbyDto> = {}): HobbyDto {
   return {
     id: 'reading',
-    number: '11',
+    sort_order: 1,
     name: 'KITE FLYING',
     full_name: 'THE STRING',
     myth: 'The Kite — tethered, and pulling anyway.',
@@ -33,7 +33,7 @@ describe('HobbiesApiService', () => {
 
   /** Values nothing else in the app knows, so what comes out came from the wire. */
   const PAYLOAD: HobbiesResponseDto = {
-    hobbies: [dto({ id: 'reading', number: '11' }), dto({ id: 'plants', number: '12' })],
+    hobbies: [dto({ id: 'reading', sort_order: 1 }), dto({ id: 'plants', sort_order: 2 })],
   };
 
   beforeEach(() => {
