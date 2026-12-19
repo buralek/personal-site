@@ -1,12 +1,14 @@
 package buralek.site.backend.controlpanels.infrastructure.github.adapter;
 
+import buralek.site.backend.controlpanels.application.properties.ControlPanelsProperties;
 import buralek.site.backend.controlpanels.domain.model.StationActivity;
 import buralek.site.backend.controlpanels.infrastructure.github.mapper.StationActivityMapper;
-import buralek.site.backend.integration.github.application.properties.GithubProperties;
 import buralek.site.backend.integration.github.domain.exception.GithubUnavailableException;
+import buralek.site.backend.integration.github.domain.model.GithubRepository;
+import buralek.site.backend.integration.github.domain.model.GithubRepositoryBuilder;
 import buralek.site.backend.integration.github.domain.model.WorkflowRun;
 import buralek.site.backend.integration.github.domain.model.WorkflowRunBuilder;
-import buralek.site.backend.integration.github.infrastructure.client.GithubClient;
+import buralek.site.backend.integration.github.domain.port.GithubGateway;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -31,20 +33,22 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-// GitHub is a mock; the mapper is the real one, so the readings are the ones
+// The GitHub port is a mock; the mapper is the real one, so the readings are the ones
 // production would build. The clock is a test clock the tests move by hand.
 @ExtendWith(MockitoExtension.class)
 class GithubStationActivityProviderTest {
 
-    private static final GithubProperties PROPERTIES = new GithubProperties("https://github.test", "2099-01-01",
-            Duration.ofSeconds(3), Duration.ofSeconds(5), "buralek", "personal-site", "main", "build.yml",
-            "test-counts", ZoneId.of("Europe/Amsterdam"), Duration.ofMinutes(5), "test-github-token");
+    private static final ControlPanelsProperties PROPERTIES =
+            new ControlPanelsProperties(ZoneId.of("Europe/Amsterdam"), Duration.ofMinutes(5));
+
+    private static final GithubRepository REPOSITORY =
+            new GithubRepositoryBuilder().owner("buralek").name("personal-site").branch("main").build();
 
     /** Monday 21 December 2026, 10:00 in Amsterdam. */
     private static final Instant MONDAY_MORNING = Instant.parse("2026-12-21T09:00:00Z");
 
     @Mock
-    private GithubClient githubClient;
+    private GithubGateway githubGateway;
 
     private final TestClock clock = new TestClock(MONDAY_MORNING);
 
@@ -52,7 +56,7 @@ class GithubStationActivityProviderTest {
 
     @BeforeEach
     void setUp() {
-        provider = new GithubStationActivityProvider(githubClient, new StationActivityMapper(), PROPERTIES, clock);
+        provider = new GithubStationActivityProvider(githubGateway, new StationActivityMapper(), PROPERTIES, clock);
     }
 
     @Test
@@ -63,7 +67,7 @@ class GithubStationActivityProviderTest {
 
         provider.fetch();
 
-        verify(githubClient).commitsSince(Instant.parse("2026-12-13T23:00:00Z"));
+        verify(githubGateway).commitsSince(Instant.parse("2026-12-13T23:00:00Z"));
     }
 
     @Test
@@ -74,7 +78,7 @@ class GithubStationActivityProviderTest {
 
         provider.fetch();
 
-        verify(githubClient).commitsSince(Instant.parse("2026-12-20T23:00:00Z"));
+        verify(githubGateway).commitsSince(Instant.parse("2026-12-20T23:00:00Z"));
     }
 
     @Test
@@ -84,7 +88,7 @@ class GithubStationActivityProviderTest {
 
         StationActivity result = provider.fetch();
 
-        verify(githubClient).contributionCalendar(Instant.parse("2026-09-21T22:00:00Z"), MONDAY_MORNING);
+        verify(githubGateway).contributionCalendar(Instant.parse("2026-09-21T22:00:00Z"), MONDAY_MORNING);
         assertThat(result.commitActivity().heatmap()).hasSize(91);
     }
 
@@ -92,7 +96,7 @@ class GithubStationActivityProviderTest {
     @DisplayName("WHEN the newest run is still running, THEN the test report comes from the newest completed run")
     void fetch4() {
         stubGithub(List.of(run("in_progress", null, "new111"), run("completed", "success", "old222")));
-        when(githubClient.testReportSummary("old222"))
+        when(githubGateway.testReportSummary("old222"))
                 .thenReturn(Optional.of("{\"tests_passing\": 382, \"tests_total\": 384}"));
 
         StationActivity result = provider.fetch();
@@ -109,7 +113,7 @@ class GithubStationActivityProviderTest {
 
         StationActivity result = provider.fetch();
 
-        verify(githubClient, never()).testReportSummary(any());
+        verify(githubGateway, never()).testReportSummary(any());
         assertThat(result.stationState().testsPassing()).isNull();
         assertThat(result.stationState().testsTotal()).isNull();
     }
@@ -118,7 +122,7 @@ class GithubStationActivityProviderTest {
     @DisplayName("WHEN the completed run's commit has no test report, THEN both counts are null")
     void fetch6() {
         stubGithub(List.of(run("completed", "success", "old222")));
-        when(githubClient.testReportSummary("old222")).thenReturn(Optional.empty());
+        when(githubGateway.testReportSummary("old222")).thenReturn(Optional.empty());
 
         StationActivity result = provider.fetch();
 
@@ -136,7 +140,7 @@ class GithubStationActivityProviderTest {
         StationActivity second = provider.fetch();
 
         assertThat(second).isSameAs(first);
-        verify(githubClient, times(1)).recentWorkflowRuns();
+        verify(githubGateway, times(1)).recentWorkflowRuns();
     }
 
     @Test
@@ -148,29 +152,31 @@ class GithubStationActivityProviderTest {
         clock.now = MONDAY_MORNING.plus(Duration.ofMinutes(5));
         provider.fetch();
 
-        verify(githubClient, times(2)).recentWorkflowRuns();
+        verify(githubGateway, times(2)).recentWorkflowRuns();
     }
 
     @Test
     @DisplayName("WHEN a read fails, THEN nothing is cached and the next read calls GitHub again")
     void fetch9() {
-        when(githubClient.recentWorkflowRuns())
+        when(githubGateway.repository()).thenReturn(REPOSITORY);
+        when(githubGateway.recentWorkflowRuns())
                 .thenThrow(new GithubUnavailableException("GitHub is down"))
                 .thenReturn(List.of());
-        when(githubClient.commitsSince(any())).thenReturn(Set.of());
-        when(githubClient.contributionCalendar(any(), any())).thenReturn(List.of());
+        when(githubGateway.commitsSince(any())).thenReturn(Set.of());
+        when(githubGateway.contributionCalendar(any(), any())).thenReturn(List.of());
 
         assertThrows(GithubUnavailableException.class, () -> provider.fetch());
         StationActivity result = provider.fetch();
 
         assertThat(result).isNotNull();
-        verify(githubClient, times(2)).recentWorkflowRuns();
+        verify(githubGateway, times(2)).recentWorkflowRuns();
     }
 
     private void stubGithub(List<WorkflowRun> runs) {
-        when(githubClient.recentWorkflowRuns()).thenReturn(runs);
-        when(githubClient.commitsSince(any())).thenReturn(Set.of());
-        when(githubClient.contributionCalendar(any(), any())).thenReturn(List.of());
+        when(githubGateway.repository()).thenReturn(REPOSITORY);
+        when(githubGateway.recentWorkflowRuns()).thenReturn(runs);
+        when(githubGateway.commitsSince(any())).thenReturn(Set.of());
+        when(githubGateway.contributionCalendar(any(), any())).thenReturn(List.of());
     }
 
     private static WorkflowRun run(String status, String conclusion, String headSha) {

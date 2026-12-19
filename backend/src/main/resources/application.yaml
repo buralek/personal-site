@@ -62,13 +62,15 @@ site:
     # check run that workflow writes the counts into.
     workflow: build.yml
     test-report-check: test-counts
-    # Where "this week" starts: Monday 00:00 in this zone.
-    time-zone: Europe/Amsterdam
-    # How long the panel reuses one GitHub answer.
-    cache-ttl: 5m
     # No default, in any profile: a missing token fails startup. The IDE run
     # configuration supplies it.
     token: ${SITE_GITHUB_TOKEN}
+  control-panels:
+    # Where "this week" starts for commits_this_week: Monday 00:00 in this
+    # zone. The heatmap's days end at midnight in it too.
+    time-zone: Europe/Amsterdam
+    # How long the panel reuses one GitHub answer.
+    cache-ttl: 5m
 
 management:
   server:

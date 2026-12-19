@@ -1,14 +1,18 @@
 package buralek.site.backend.controlpanels.application.config;
 
+import buralek.site.backend.controlpanels.application.properties.ControlPanelsProperties;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 import java.time.Clock;
 
 /**
- * Beans the control panel needs beyond its own components.
+ * Beans the control panel needs beyond its own components, and its
+ * {@link ControlPanelsProperties}.
  */
 @Configuration
+@EnableConfigurationProperties(ControlPanelsProperties.class)
 public class ControlPanelsConfig {
 
     /**

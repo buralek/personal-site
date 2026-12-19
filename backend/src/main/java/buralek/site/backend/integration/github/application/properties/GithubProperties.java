@@ -6,7 +6,6 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.validation.annotation.Validated;
 
 import java.time.Duration;
-import java.time.ZoneId;
 
 /**
  * Which GitHub repository the station reads, and how.
@@ -30,8 +29,6 @@ import java.time.ZoneId;
  * @param workflow        the CI workflow file whose runs give the status and
  *                        the test counts
  * @param testReportCheck the check run that workflow writes the test counts into
- * @param timeZone        where "this week" starts: Monday 00:00 in this zone
- * @param cacheTtl        how long one GitHub answer is reused
  * @param token           the token every call carries; a secret, supplied by
  *                        the environment
  */
@@ -47,8 +44,6 @@ public record GithubProperties(
         @NotBlank String branch,
         @NotBlank String workflow,
         @NotBlank String testReportCheck,
-        @NotNull ZoneId timeZone,
-        @NotNull Duration cacheTtl,
         @NotBlank String token) {
 
     /** Keeps the token out of logs and failure messages. */
@@ -63,8 +58,6 @@ public record GithubProperties(
                 + ", branch=" + branch
                 + ", workflow=" + workflow
                 + ", testReportCheck=" + testReportCheck
-                + ", timeZone=" + timeZone
-                + ", cacheTtl=" + cacheTtl
                 + ", token=***]";
     }
 }

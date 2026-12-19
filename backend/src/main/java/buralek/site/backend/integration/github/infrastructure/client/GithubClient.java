@@ -4,8 +4,11 @@ import buralek.site.backend.integration.github.application.properties.GithubProp
 import buralek.site.backend.integration.github.domain.exception.GithubUnavailableException;
 import buralek.site.backend.integration.github.domain.model.ContributionDay;
 import buralek.site.backend.integration.github.domain.model.ContributionDayBuilder;
+import buralek.site.backend.integration.github.domain.model.GithubRepository;
+import buralek.site.backend.integration.github.domain.model.GithubRepositoryBuilder;
 import buralek.site.backend.integration.github.domain.model.WorkflowRun;
 import buralek.site.backend.integration.github.domain.model.WorkflowRunBuilder;
+import buralek.site.backend.integration.github.domain.port.GithubGateway;
 import buralek.site.backend.integration.github.infrastructure.client.dto.BranchRef;
 import buralek.site.backend.integration.github.infrastructure.client.dto.CheckRunsResponse;
 import buralek.site.backend.integration.github.infrastructure.client.dto.ContributionWeek;
@@ -33,8 +36,8 @@ import java.util.Set;
 import java.util.function.Supplier;
 
 /**
- * Reads what the station needs from GitHub, for the configured GitHub
- * repository and owner.
+ * Implements the {@link GithubGateway} port with GitHub's REST and GraphQL
+ * APIs, for the configured GitHub repository and owner.
  *
  * <p>REST answers bind to the records in {@code dto/}, in GitHub's
  * snake_case. GraphQL answers bind through Spring for GraphQL, in GitHub's
@@ -46,7 +49,7 @@ import java.util.function.Supplier;
 @Slf4j
 @Component
 @RequiredArgsConstructor
-public class GithubClient {
+public class GithubClient implements GithubGateway {
 
     /** Enough recent runs that one of them has completed. */
     static final int RECENT_RUNS = 20;
@@ -87,10 +90,17 @@ public class GithubClient {
     private final HttpSyncGraphQlClient githubGraphQlClient;
     private final GithubProperties githubProperties;
 
-    /**
-     * The configured workflow's most recent runs on the configured branch,
-     * newest first.
-     */
+    @Override
+    public GithubRepository repository() {
+        return new GithubRepositoryBuilder()
+                .owner(githubProperties.owner())
+                .name(githubProperties.repository())
+                .branch(githubProperties.branch())
+                .build();
+    }
+
+    /** Reads the configured workflow's runs on the configured branch. */
+    @Override
     public List<WorkflowRun> recentWorkflowRuns() {
         WorkflowRunsResponse response = call("the workflow runs", () -> githubRestClient.get()
                 .uri("/repos/{owner}/{repository}/actions/workflows/{workflow}/runs?branch={branch}&per_page={size}",
@@ -108,10 +118,10 @@ public class GithubClient {
     }
 
     /**
-     * The output summary of the configured test report check run on a commit,
-     * as written. Empty when the commit has no such check run, or it has no
-     * summary.
+     * Reads the output summary of the configured test report check run.
+     * Empty when the commit has no such check run, or it has no summary.
      */
+    @Override
     public Optional<String> testReportSummary(String commitSha) {
         CheckRunsResponse response = call("the test report check run", () -> githubRestClient.get()
                 .uri("/repos/{owner}/{repository}/commits/{sha}/check-runs?check_name={name}&filter=latest",
@@ -125,10 +135,7 @@ public class GithubClient {
                 .map(CheckRunsResponse.Output::summary);
     }
 
-    /**
-     * The owner's contribution calendar from {@code from} to {@code to}, one
-     * entry per day, oldest first.
-     */
+    @Override
     public List<ContributionDay> contributionCalendar(Instant from, Instant to) {
         List<ContributionWeek> weeks = graphql("the contribution calendar", CONTRIBUTION_CALENDAR_QUERY,
                 Map.of("login", githubProperties.owner(), "from", from.toString(), "to", to.toString()),
@@ -145,11 +152,8 @@ public class GithubClient {
         return days;
     }
 
-    /**
-     * Every commit made since {@code since} on any branch of the configured
-     * GitHub repository, each counted once: a commit on two branches is one
-     * id.
-     */
+    /** A commit on two branches is one id. */
+    @Override
     public Set<String> commitsSince(Instant since) {
         List<BranchRef> branches = graphql("the commits on every branch", BRANCH_COMMITS_QUERY,
                 Map.of("owner", githubProperties.owner(), "name", githubProperties.repository(),

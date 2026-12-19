@@ -8,7 +8,6 @@ import org.springframework.boot.test.context.runner.ApplicationContextRunner;
 import org.springframework.boot.validation.autoconfigure.ValidationAutoConfiguration;
 
 import java.time.Duration;
-import java.time.ZoneId;
 import java.util.Arrays;
 
 import static org.assertj.core.api.Assertions.assertThat;
@@ -27,8 +26,6 @@ class GithubPropertiesTest {
             "site.github.branch=main",
             "site.github.workflow=build.yml",
             "site.github.test-report-check=test-counts",
-            "site.github.time-zone=Europe/Amsterdam",
-            "site.github.cache-ttl=5m",
             "site.github.token=test-github-token"
     };
 
@@ -37,15 +34,14 @@ class GithubPropertiesTest {
             .withUserConfiguration(PropertiesConfig.class);
 
     @Test
-    @DisplayName("WHEN every value is set, THEN the context starts with the zone and the cache lifetime bound to their types")
+    @DisplayName("WHEN every value is set, THEN the context starts with the timeouts bound as durations")
     void githubProperties1() {
         contextRunner
                 .withPropertyValues(VALID)
                 .run(context -> {
                     assertThat(context).hasNotFailed();
                     GithubProperties properties = context.getBean(GithubProperties.class);
-                    assertThat(properties.timeZone()).isEqualTo(ZoneId.of("Europe/Amsterdam"));
-                    assertThat(properties.cacheTtl()).isEqualTo(Duration.ofMinutes(5));
+                    assertThat(properties.connectTimeout()).isEqualTo(Duration.ofSeconds(3));
                     assertThat(properties.testReportCheck()).isEqualTo("test-counts");
                     assertThat(properties.apiVersion()).isEqualTo("2022-11-28");
                     assertThat(properties.readTimeout()).isEqualTo(Duration.ofSeconds(5));
@@ -65,15 +61,15 @@ class GithubPropertiesTest {
     }
 
     @Test
-    @DisplayName("WHEN the time zone is missing, THEN the context fails naming timeZone")
+    @DisplayName("WHEN the owner is missing, THEN the context fails naming owner")
     void githubProperties3() {
         contextRunner
                 .withPropertyValues(Arrays.stream(VALID)
-                        .filter(value -> !value.startsWith("site.github.time-zone="))
+                        .filter(value -> !value.startsWith("site.github.owner="))
                         .toArray(String[]::new))
                 .run(context -> {
                     assertThat(context).hasFailed();
-                    assertThat(context.getStartupFailure()).rootCause().hasMessageContaining("timeZone");
+                    assertThat(context.getStartupFailure()).rootCause().hasMessageContaining("owner");
                 });
     }
 
@@ -82,8 +78,7 @@ class GithubPropertiesTest {
     void toString1() {
         GithubProperties properties = new GithubProperties("https://api.github.com", "2022-11-28",
                 Duration.ofSeconds(3), Duration.ofSeconds(5), "buralek",
-                "personal-site", "main", "build.yml", "test-counts", ZoneId.of("Europe/Amsterdam"),
-                Duration.ofMinutes(5), "secret-github-token");
+                "personal-site", "main", "build.yml", "test-counts", "secret-github-token");
 
         assertThat(properties.toString())
                 .doesNotContain("secret-github-token")

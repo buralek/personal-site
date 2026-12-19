@@ -5,6 +5,8 @@ import buralek.site.backend.integration.github.application.properties.GithubProp
 import buralek.site.backend.integration.github.domain.exception.GithubUnavailableException;
 import buralek.site.backend.integration.github.domain.model.ContributionDay;
 import buralek.site.backend.integration.github.domain.model.ContributionDayBuilder;
+import buralek.site.backend.integration.github.domain.model.GithubRepository;
+import buralek.site.backend.integration.github.domain.model.GithubRepositoryBuilder;
 import buralek.site.backend.integration.github.domain.model.WorkflowRun;
 import buralek.site.backend.integration.github.domain.model.WorkflowRunBuilder;
 import org.junit.jupiter.api.BeforeEach;
@@ -20,7 +22,6 @@ import java.net.SocketTimeoutException;
 import java.time.Duration;
 import java.time.Instant;
 import java.time.LocalDate;
-import java.time.ZoneId;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
@@ -45,7 +46,7 @@ class GithubClientTest {
     // client takes both from configuration.
     private static final GithubProperties PROPERTIES = new GithubProperties("https://github.test",
             "2099-01-01", Duration.ofSeconds(3), Duration.ofSeconds(5), "buralek", "personal-site", "main",
-            "build.yml", "test-counts", ZoneId.of("Europe/Amsterdam"), Duration.ofMinutes(5), "test-github-token");
+            "build.yml", "test-counts", "test-github-token");
 
     private static final String RUNS_URL =
             "https://github.test/repos/buralek/personal-site/actions/workflows/build.yml/runs?branch=main&per_page=20";
@@ -62,6 +63,16 @@ class GithubClientTest {
         server = MockRestServiceServer.bindTo(builder).build();
         RestClient restClient = GithubConfig.configure(builder, PROPERTIES).build();
         githubClient = new GithubClient(restClient, GithubConfig.graphQlClient(restClient, PROPERTIES), PROPERTIES);
+    }
+
+    @Test
+    @DisplayName("WHEN calling repository, THEN the configured owner, name and branch return without a GitHub call")
+    void repository1() {
+        GithubRepository result = githubClient.repository();
+
+        assertThat(result).isEqualTo(new GithubRepositoryBuilder()
+                .owner("buralek").name("personal-site").branch("main").build());
+        server.verify();
     }
 
     @Test
