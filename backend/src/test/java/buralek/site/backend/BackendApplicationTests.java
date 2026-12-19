@@ -4,7 +4,10 @@ import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.context.annotation.Import;
 
-@SpringBootTest(properties = "site.admin.token=test-admin-token-0123456789abcdef")
+@SpringBootTest(properties = {
+        "site.admin.token=test-admin-token-0123456789abcdef",
+        "site.github.token=test-github-token"
+})
 @Import(TestcontainersConfiguration.class)
 class BackendApplicationTests {
 

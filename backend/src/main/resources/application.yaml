@@ -43,6 +43,32 @@ site:
   # leaving writes open. The IDE run configuration supplies it.
   admin:
     token: ${SITE_ADMIN_TOKEN}
+  github:
+    # The GitHub API's root, and the REST API version every call asks for.
+    # Pinning the version means a new GitHub default cannot change the answers.
+    base-url: https://api.github.com
+    api-version: 2022-11-28
+    # Short limits: a reader waits on GitHub, so a slow GitHub fails the panel
+    # quickly instead of holding the request open.
+    connect-timeout: 3s
+    read-timeout: 5s
+    # The GitHub repository station_state reads, and its branch. The owner
+    # must be a user: the heatmap reads that user's contribution calendar.
+    # A deployment can change each one through its environment variable;
+    owner: ${SITE_GITHUB_OWNER}
+    repository: ${SITE_GITHUB_REPOSITORY}
+    branch: ${SITE_GITHUB_BRANCH:main}
+    # The CI workflow whose runs give the status and the test counts, and the
+    # check run that workflow writes the counts into.
+    workflow: build.yml
+    test-report-check: test-counts
+    # Where "this week" starts: Monday 00:00 in this zone.
+    time-zone: Europe/Amsterdam
+    # How long the panel reuses one GitHub answer.
+    cache-ttl: 5m
+    # No default, in any profile: a missing token fails startup. The IDE run
+    # configuration supplies it.
+    token: ${SITE_GITHUB_TOKEN}
 
 management:
   server:
