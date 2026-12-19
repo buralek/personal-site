@@ -1,6 +1,7 @@
 import boardGamesSky from './assets/board-games-sky.svg';
 import cyclingSky from './assets/cycling-sky.svg';
 import dungeonsAndDragonsSky from './assets/dungeons-and-dragons-sky.svg';
+import emptySky from './assets/empty-sky.svg';
 import footballSky from './assets/football-sky.svg';
 import pingPongSky from './assets/ping-pong-sky.svg';
 import plantsSky from './assets/plants-sky.svg';
@@ -20,21 +21,25 @@ export type HobbySkyId =
   | 'plants';
 
 /**
- * One hobby's patch of night sky: the gradient, the background stars and the
- * constellation, drawn as a single square.
+ * A patch of night sky: the gradient and the background stars, plus a
+ * constellation when the sky belongs to a hobby.
  *
  * Nothing printed over the sky belongs here — a chart's number and its corner
  * brackets are the chart's own markup — so the artwork can be redrawn without
  * touching the data that labels it.
  */
-export interface HobbySkyArt {
-  id: HobbySkyId;
-  /** The figure's name and its hobby, read aloud as the image's `alt`. */
+export interface SkyArt {
+  /** What the sky shows, read aloud as the image's `alt`. */
   name: string;
   sprite: string;
   /** The drawing's natural size, taken from its asset's `viewBox`. */
   width: number;
   height: number;
+}
+
+/** A hobby's own sky, with its constellation. */
+export interface HobbySkyArt extends SkyArt {
+  id: HobbySkyId;
 }
 
 /**
@@ -109,3 +114,31 @@ export const HOBBY_SKIES: Readonly<Record<HobbySkyId, HobbySkyArt>> = {
     height: 280,
   },
 };
+
+/**
+ * The sky drawn for a hobby the catalog has no artwork for: the night gradient
+ * and the background stars, with no constellation.
+ *
+ * Kept outside {@link HOBBY_SKIES}, because it belongs to no hobby. The owner
+ * may add a hobby before its artwork exists; the hobby still shows, over this
+ * sky. Same 400×280 size as every hobby's sky, so the chart keeps its shape.
+ *
+ * The `alt` names no hobby: the chart's caption already does.
+ */
+export const EMPTY_SKY: SkyArt = {
+  name: 'An uncharted patch of sky',
+  sprite: emptySky,
+  width: 400,
+  height: 280,
+};
+
+/**
+ * The sky to draw for a hobby id: its own, or {@link EMPTY_SKY} when the
+ * catalog has none.
+ *
+ * Takes a plain `string`, because ids come from the backend, which does not
+ * know this catalog.
+ */
+export function skyFor(id: string): SkyArt {
+  return Object.hasOwn(HOBBY_SKIES, id) ? HOBBY_SKIES[id as HobbySkyId] : EMPTY_SKY;
+}

@@ -9,13 +9,16 @@
  * actually arrives over HTTP.
  *
  * Nothing outside {@link HobbiesApiService} should use this type. The service
- * validates a response into {@link Hobby}, which is what the rest of the app is
- * written against.
+ * turns a response into {@link Hobby}s, which the rest of the app is written
+ * against.
  *
  * Property names are `snake_case` because the JSON is.
  */
 export interface HobbyDto {
-  /** Stable key, and which sky the chart is drawn with, by catalog id. */
+  /**
+   * Stable key, and which sky the chart is drawn with, by catalog id. An id the
+   * catalog does not know is drawn over an empty sky.
+   */
   id: string;
   /**
    * Position in the list readers see. Two hobbies may share one, and the

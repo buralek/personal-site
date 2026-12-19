@@ -113,15 +113,20 @@ describe('HobbiesApiService', () => {
     expect(numbers[99]).toBe('100');
   });
 
-  it('drops a hobby naming a sky the catalog cannot draw, keeping the rest', async () => {
-    // Dropping the row, not the response: one unknown sky costs that one
-    // chart, never the whole atlas. The kept rows number from 01, with no gap.
+  it('keeps a hobby whose sky the catalog cannot draw', async () => {
+    // The page draws that hobby over an empty sky, so it keeps its place and
+    // its number.
+    const unknown = dto({ id: 'no-such-sky' });
     httpMock.expectOne(testApiUrl(HOBBIES_PATH)).flush({
-      hobbies: [dto({ id: 'no-such-sky' }), ...PAYLOAD.hobbies],
+      hobbies: [unknown, ...PAYLOAD.hobbies],
     } satisfies HobbiesResponseDto);
     await appRef.whenStable();
 
-    expect(service.hobbies()).toEqual(PARSED);
+    expect(service.hobbies()).toEqual([
+      { ...unknown, number: '01' },
+      { ...PAYLOAD.hobbies[0], number: '02' },
+      { ...PAYLOAD.hobbies[1], number: '03' },
+    ]);
     expect(service.resource.error()).toBeUndefined();
   });
 
