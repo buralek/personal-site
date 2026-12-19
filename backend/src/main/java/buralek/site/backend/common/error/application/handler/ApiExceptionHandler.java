@@ -3,6 +3,7 @@ package buralek.site.backend.common.error.application.handler;
 import buralek.site.backend.common.error.application.dto.InvalidField;
 import buralek.site.backend.common.error.application.dto.InvalidFieldBuilder;
 import buralek.site.backend.common.error.domain.exception.ResourceNotFoundException;
+import buralek.site.backend.common.error.domain.exception.UpstreamUnavailableException;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.MessageSourceResolvable;
 import org.springframework.http.HttpHeaders;
@@ -45,6 +46,7 @@ public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
 
     static final String UNEXPECTED_ERROR_DETAIL = "An unexpected error occurred.";
     static final String NOT_FOUND_DETAIL = "The requested resource does not exist.";
+    static final String UPSTREAM_UNAVAILABLE_DETAIL = "A service this API depends on is unavailable. Try again later.";
     static final String INVALID_REQUEST_DETAIL = "The request has invalid fields. See errors.";
     static final String ERRORS_PROPERTY = "errors";
 
@@ -57,6 +59,16 @@ public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
     public ProblemDetail handleNotFound(ResourceNotFoundException exception) {
         log.debug("Not found: {}", exception.getMessage());
         return ProblemDetail.forStatusAndDetail(HttpStatus.NOT_FOUND, NOT_FOUND_DETAIL);
+    }
+
+    /**
+     * An external system failed. The cause goes to the log; the client gets a
+     * fixed text that names no external system.
+     */
+    @ExceptionHandler(UpstreamUnavailableException.class)
+    public ProblemDetail handleUpstreamUnavailable(UpstreamUnavailableException exception) {
+        log.warn("Upstream unavailable: {}", exception.getMessage(), exception);
+        return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_GATEWAY, UPSTREAM_UNAVAILABLE_DETAIL);
     }
 
     /** A {@code @Valid} body failed, and no other parameter carries a constraint. */
