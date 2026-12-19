@@ -9,6 +9,7 @@ import { dossierNameId, FacilityDossier } from './facility-dossier';
 function project(overrides: Partial<Project> = {}): Project {
   return {
     url: 'mobile-ss7-protocol',
+    sort_order: 1,
     number: '01',
     building_id: 'signal-relay-tower',
     facility_type: 'SIGNAL RELAY TOWER · TYPE-T',

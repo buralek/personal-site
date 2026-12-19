@@ -2,8 +2,13 @@ import { httpResource } from '@angular/common/http';
 import { computed, Service } from '@angular/core';
 
 import { injectApiUrl } from '@app/core/config/app-config';
-import { ProjectsResponseDto } from './model/project.dto';
-import { isDrawableProject, Project, ProjectsResponse } from './model/project.model';
+import { ProjectDto, ProjectsResponseDto } from './model/project.dto';
+import {
+  DrawableProjectDto,
+  isDrawableProject,
+  Project,
+  ProjectsResponse,
+} from './model/project.model';
 
 /** Single place the path is spelled, so the mock responder can't drift from it. */
 export const PROJECTS_PATH = '/projects';
@@ -39,14 +44,25 @@ export class ProjectsApiService {
    * that one facility, where rejecting the payload would cost all seven and
    * leave a reader an empty surface over a page that still says `THARSIS`.
    *
+   * Each dropped facility logs one `console.warn` naming its `url` and its
+   * `building_id`. The backend accepts any building id, so the warning is how
+   * the owner learns why a stored facility is missing from the map.
+   *
+   * `parse` then numbers the kept facilities by position, so the dossiers run
+   * "01", "02", … without a gap where a facility was dropped. The backend
+   * already sorts the list.
+   *
    * Public because the error state belongs to the consumer: the page decides
    * what a failed fetch looks like, and reads `error()` here to know.
    */
   readonly resource = httpResource<ProjectsResponse>(() => this.url, {
     parse: (raw) => {
       const served = (raw as ProjectsResponseDto | null)?.projects ?? [];
+      const projects = served
+        .filter(keepDrawable)
+        .map((project, index) => ({ ...project, number: facilityNumber(index) }));
 
-      return { projects: served.filter(isDrawableProject) };
+      return { projects };
     },
     defaultValue: { projects: [] },
   });
@@ -61,4 +77,21 @@ export class ProjectsApiService {
     // list empty instead.
     this.resource.hasValue() ? this.resource.value().projects : [],
   );
+}
+
+/** Keeps a facility the catalog can draw, and warns about one it cannot. */
+function keepDrawable(dto: ProjectDto): dto is DrawableProjectDto {
+  if (isDrawableProject(dto)) {
+    return true;
+  }
+  console.warn(
+    `Dropped project "${dto.url}": the building catalog has no building "${dto.building_id}".`,
+  );
+
+  return false;
+}
+
+/** The dossier number for a position: "01" for the first, "100" for the hundredth. */
+function facilityNumber(index: number): string {
+  return String(index + 1).padStart(2, '0');
 }

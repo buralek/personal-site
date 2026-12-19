@@ -19,6 +19,7 @@ const PLACEMENT: StructurePlacement = {
 function project(overrides: Partial<Project> = {}): Project {
   return {
     url: 'grocery-warehouse-automation',
+    sort_order: 4,
     number: '04',
     building_id: 'warehouse',
     facility_type: 'ROBOTIC PICK HOUSE · TYPE-W',

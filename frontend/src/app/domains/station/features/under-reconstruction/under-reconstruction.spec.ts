@@ -16,7 +16,7 @@ import { UnderReconstruction } from './under-reconstruction';
 function dto(overrides: Partial<ProjectDto> = {}): ProjectDto {
   return {
     url: 'personal-site',
-    number: '07',
+    sort_order: 1,
     building_id: 'main-glass-dome',
     facility_type: 'GEODESIC GLASS DOME · TYPE-H',
     short_label: 'PERSONAL SITE STATION',
@@ -79,10 +79,15 @@ describe('UnderReconstruction', () => {
   });
 
   it('names the facility the reader tried to enter', async () => {
+    // Served second, so its number is "02": the number comes from the
+    // position, not the wire.
     await visit('personal-site');
-    await respondWith([dto()]);
+    await respondWith([
+      dto({ url: 'order-entry', building_id: 'order-entry-needle', sort_order: 1 }),
+      dto({ sort_order: 2 }),
+    ]);
 
-    expect(text('.kicker')).toContain('FACILITY 07 · GEODESIC GLASS DOME · TYPE-H');
+    expect(text('.kicker')).toContain('FACILITY 02 · GEODESIC GLASS DOME · TYPE-H');
     expect(text('.lede')).toContain('Haarlem Station · Personal Site is being rebuilt');
     expect(text('.notice')).toContain('PERSONAL SITE STATION');
   });
@@ -125,7 +130,7 @@ describe('UnderReconstruction', () => {
 
     await respondWith([dto()]);
 
-    expect(text('.kicker')).toContain('FACILITY 07');
+    expect(text('.kicker')).toContain('FACILITY 01');
   });
 
   it('wears the same heading whichever rendering it is', async () => {

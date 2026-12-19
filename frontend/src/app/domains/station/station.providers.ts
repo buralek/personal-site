@@ -1,7 +1,6 @@
 import { HttpInterceptorFn } from '@angular/common/http';
 
 import { mockControlPanelsInterceptor } from './core/data-access/control-panels/mock/mock-control-panels.interceptor';
-import { mockProjectsInterceptor } from './core/data-access/projects/mock/mock-projects.interceptor';
 import { mockTransmissionsInterceptor } from './core/data-access/transmissions/mock/mock-transmissions.interceptor';
 
 /**
@@ -26,6 +25,5 @@ import { mockTransmissionsInterceptor } from './core/data-access/transmissions/m
  */
 export const stationInterceptors: HttpInterceptorFn[] = [
   mockControlPanelsInterceptor,
-  mockProjectsInterceptor,
   mockTransmissionsInterceptor,
 ];
