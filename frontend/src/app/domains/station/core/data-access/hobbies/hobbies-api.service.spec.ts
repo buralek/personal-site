@@ -104,7 +104,9 @@ describe('HobbiesApiService', () => {
 
   it('pads the number to two digits and lets a hundredth hobby print three', async () => {
     const hundred = Array.from({ length: 100 }, (_, index) => dto({ sort_order: index }));
-    httpMock.expectOne(testApiUrl(HOBBIES_PATH)).flush({ hobbies: hundred } satisfies HobbiesResponseDto);
+    httpMock
+      .expectOne(testApiUrl(HOBBIES_PATH))
+      .flush({ hobbies: hundred } satisfies HobbiesResponseDto);
     await appRef.whenStable();
 
     const numbers = service.hobbies().map((hobby) => hobby.number);

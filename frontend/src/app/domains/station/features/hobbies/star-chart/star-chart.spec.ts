@@ -68,7 +68,9 @@ describe('StarChart', () => {
     fixture.componentRef.setInput('hobby', { ...HOBBY, id: 'no-such-sky' });
     await fixture.whenStable();
 
-    expect(el.querySelector('.sky app-hobbies-sky img')?.getAttribute('src')).toBe(EMPTY_SKY.sprite);
+    expect(el.querySelector('.sky app-hobbies-sky img')?.getAttribute('src')).toBe(
+      EMPTY_SKY.sprite,
+    );
     expect(text('.sky .sky-number')).toBe('№ 42');
     expect(text('figcaption .cname')).toBe('KITE FLYING.');
     expect(text('figcaption .cfull')).toBe('THE STRING');
