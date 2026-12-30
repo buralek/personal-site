@@ -102,6 +102,8 @@ tokens → Fine-grained tokens*. Click *Generate new token*. Fill in:
   - **Actions: Read-only**, for the build runs behind the panel's status.
   - **Contents: Read-only**, for the branches and commits behind
     `commits_this_week`.
+  - **Commit statuses: Read-only**, for the `test-counts` status that holds
+    the test counts.
   - **Metadata: Read-only**, which GitHub adds on its own.
 
 The heatmap shows your contribution calendar and needs no permission.
@@ -114,12 +116,12 @@ Check the token before you save it. Each call must answer `200`:
 export GITHUB_TOKEN=…   # paste the token
 H=(-H "Authorization: Bearer $GITHUB_TOKEN" -H "X-GitHub-Api-Version: 2022-11-28")
 curl -s -o /dev/null -w "runs %{http_code}\n" "${H[@]}" "https://api.github.com/repos/buralek/personal-site/actions/workflows/build.yml/runs?branch=main&per_page=1"
-curl -s -o /dev/null -w "checks %{http_code}\n" "${H[@]}" "https://api.github.com/repos/buralek/personal-site/commits/main/check-runs"
+curl -s -o /dev/null -w "statuses %{http_code}\n" "${H[@]}" "https://api.github.com/repos/buralek/personal-site/commits/main/status"
 curl -s -o /dev/null -w "graphql %{http_code}\n" "${H[@]}" -X POST https://api.github.com/graphql -d '{"query":"{ viewer { login } }"}'
 unset GITHUB_TOKEN
 ```
 
-The `checks` call reads the test counts. If any call fails, the control
+The `statuses` call reads the test counts. If any call fails, the control
 panel's station state and commit activity show `SIGNAL LOST`.
 
 Add a calendar reminder for a week before the expiry date. Copy the token now.

@@ -14,6 +14,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpMethod;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.client.MockRestServiceServer;
 import org.springframework.web.client.RestClient;
@@ -34,6 +35,7 @@ import static org.springframework.test.web.client.match.MockRestRequestMatchers.
 import static org.springframework.test.web.client.match.MockRestRequestMatchers.requestTo;
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withException;
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withServerError;
+import static org.springframework.test.web.client.response.MockRestResponseCreators.withStatus;
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withSuccess;
 import static org.springframework.test.web.client.response.MockRestResponseCreators.withUnauthorizedRequest;
 
@@ -50,8 +52,8 @@ class GithubClientTest {
 
     private static final String RUNS_URL =
             "https://github.test/repos/buralek/personal-site/actions/workflows/build.yml/runs?branch=main&per_page=20";
-    private static final String CHECK_RUNS_URL =
-            "https://github.test/repos/buralek/personal-site/commits/abc123/check-runs?check_name=test-counts&filter=latest";
+    private static final String STATUS_URL =
+            "https://github.test/repos/buralek/personal-site/commits/abc123/status?per_page=100";
     private static final String GRAPHQL_URL = "https://github.test/graphql";
 
     private MockRestServiceServer server;
@@ -143,15 +145,16 @@ class GithubClientTest {
     }
 
     @Test
-    @DisplayName("WHEN the commit has the test report check run, THEN its summary is returned as written")
+    @DisplayName("WHEN the commit has the test report status among others, THEN its description is returned as written")
     void testReportSummary1() {
-        server.expect(requestTo(CHECK_RUNS_URL))
+        server.expect(requestTo(STATUS_URL))
                 .andExpect(method(HttpMethod.GET))
                 .andExpect(header(HttpHeaders.AUTHORIZATION, "Bearer test-github-token"))
                 .andRespond(withSuccess("""
-                        {"total_count": 1, "check_runs": [
-                          {"name": "test-counts",
-                           "output": {"summary": "{\\"tests_passing\\": 382, \\"tests_total\\": 384}"}}
+                        {"state": "success", "total_count": 2, "statuses": [
+                          {"context": "ci/lint", "description": "lint passed"},
+                          {"context": "test-counts",
+                           "description": "{\\"tests_passing\\": 382, \\"tests_total\\": 384}"}
                         ]}""", MediaType.APPLICATION_JSON));
 
         Optional<String> result = githubClient.testReportSummary("abc123");
@@ -161,10 +164,13 @@ class GithubClientTest {
     }
 
     @Test
-    @DisplayName("WHEN the commit has no test report check run, THEN the summary is empty")
+    @DisplayName("WHEN the commit has no test report status, THEN the summary is empty")
     void testReportSummary2() {
-        server.expect(requestTo(CHECK_RUNS_URL))
-                .andRespond(withSuccess("{\"total_count\": 0, \"check_runs\": []}", MediaType.APPLICATION_JSON));
+        server.expect(requestTo(STATUS_URL))
+                .andRespond(withSuccess("""
+                        {"state": "success", "total_count": 1, "statuses": [
+                          {"context": "ci/lint", "description": "lint passed"}
+                        ]}""", MediaType.APPLICATION_JSON));
 
         Optional<String> result = githubClient.testReportSummary("abc123");
 
@@ -172,16 +178,25 @@ class GithubClientTest {
     }
 
     @Test
-    @DisplayName("WHEN the check run has no summary, THEN the summary is empty")
+    @DisplayName("WHEN the test report status has no description, THEN the summary is empty")
     void testReportSummary3() {
-        server.expect(requestTo(CHECK_RUNS_URL))
+        server.expect(requestTo(STATUS_URL))
                 .andRespond(withSuccess("""
-                        {"total_count": 1, "check_runs": [{"name": "test-counts", "output": {"summary": null}}]}""",
-                        MediaType.APPLICATION_JSON));
+                        {"state": "success", "total_count": 1, "statuses": [
+                          {"context": "test-counts", "description": null}
+                        ]}""", MediaType.APPLICATION_JSON));
 
         Optional<String> result = githubClient.testReportSummary("abc123");
 
         assertThat(result).isEmpty();
+    }
+
+    @Test
+    @DisplayName("WHEN GitHub refuses the token with 403, THEN GithubUnavailableException is raised")
+    void testReportSummary4() {
+        server.expect(requestTo(STATUS_URL)).andRespond(withStatus(HttpStatus.FORBIDDEN));
+
+        assertThrows(GithubUnavailableException.class, () -> githubClient.testReportSummary("abc123"));
     }
 
     @Test

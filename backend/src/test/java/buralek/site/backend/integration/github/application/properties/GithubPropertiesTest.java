@@ -27,7 +27,7 @@ class GithubPropertiesTest {
             "site.github.repository=personal-site",
             "site.github.branch=main",
             "site.github.workflow=build.yml",
-            "site.github.test-report-check=test-counts",
+            "site.github.test-report-context=test-counts",
             // Shaped like a real fine-grained token: letters, digits and "_".
             "site.github.token=github_pat_11TEST0TOKEN_abc123"
     };
@@ -45,7 +45,7 @@ class GithubPropertiesTest {
                     assertThat(context).hasNotFailed();
                     GithubProperties properties = context.getBean(GithubProperties.class);
                     assertThat(properties.connectTimeout()).isEqualTo(Duration.ofSeconds(3));
-                    assertThat(properties.testReportCheck()).isEqualTo("test-counts");
+                    assertThat(properties.testReportContext()).isEqualTo("test-counts");
                     assertThat(properties.apiVersion()).isEqualTo("2022-11-28");
                     assertThat(properties.readTimeout()).isEqualTo(Duration.ofSeconds(5));
                     assertThat(properties.owner()).isEqualTo("buralek");

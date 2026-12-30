@@ -10,7 +10,7 @@ import buralek.site.backend.integration.github.domain.model.WorkflowRun;
 import buralek.site.backend.integration.github.domain.model.WorkflowRunBuilder;
 import buralek.site.backend.integration.github.domain.port.GithubGateway;
 import buralek.site.backend.integration.github.infrastructure.client.dto.BranchRef;
-import buralek.site.backend.integration.github.infrastructure.client.dto.CheckRunsResponse;
+import buralek.site.backend.integration.github.infrastructure.client.dto.CombinedStatusResponse;
 import buralek.site.backend.integration.github.infrastructure.client.dto.ContributionWeek;
 import buralek.site.backend.integration.github.infrastructure.client.dto.WorkflowRunsResponse;
 import lombok.RequiredArgsConstructor;
@@ -118,21 +118,21 @@ public class GithubClient implements GithubGateway {
     }
 
     /**
-     * Reads the output summary of the configured test report check run.
-     * Empty when the commit has no such check run, or it has no summary.
+     * Reads the description of the configured test report commit status. The
+     * combined status holds the latest status per context. Empty when the
+     * commit has no such status, or it has no description.
      */
     @Override
     public Optional<String> testReportSummary(String commitSha) {
-        CheckRunsResponse response = call("the test report check run", () -> githubRestClient.get()
-                .uri("/repos/{owner}/{repository}/commits/{sha}/check-runs?check_name={name}&filter=latest",
-                        githubProperties.owner(), githubProperties.repository(), commitSha,
-                        githubProperties.testReportCheck())
+        CombinedStatusResponse response = call("the test report commit status", () -> githubRestClient.get()
+                .uri("/repos/{owner}/{repository}/commits/{sha}/status?per_page=100",
+                        githubProperties.owner(), githubProperties.repository(), commitSha)
                 .retrieve()
-                .body(CheckRunsResponse.class));
-        return required(response.checkRuns(), "check_runs").stream()
+                .body(CombinedStatusResponse.class));
+        return required(response.statuses(), "statuses").stream()
+                .filter(status -> githubProperties.testReportContext().equals(status.context()))
                 .findFirst()
-                .map(CheckRunsResponse.CheckRun::output)
-                .map(CheckRunsResponse.Output::summary);
+                .map(CombinedStatusResponse.CommitStatus::description);
     }
 
     @Override

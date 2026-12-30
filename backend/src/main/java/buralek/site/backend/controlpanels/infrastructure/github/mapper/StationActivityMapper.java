@@ -48,7 +48,7 @@ public class StationActivityMapper {
      * @param branch          the configured branch
      * @param commitsThisWeek every commit id since Monday, each once
      * @param runs            the workflow's recent runs, newest first
-     * @param testReport      the test report check run's summary, or
+     * @param testReport      the test report commit status's description, or
      *                        {@code null} when the latest completed build has
      *                        none
      */

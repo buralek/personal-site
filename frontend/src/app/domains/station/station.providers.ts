@@ -22,6 +22,4 @@ import { mockTransmissionsInterceptor } from './core/data-access/transmissions/m
  * Nothing else is faked. A route with no mock here must keep failing, so its
  * error state stays honest.
  */
-export const stationInterceptors: HttpInterceptorFn[] = [
-  mockTransmissionsInterceptor,
-];
+export const stationInterceptors: HttpInterceptorFn[] = [mockTransmissionsInterceptor];

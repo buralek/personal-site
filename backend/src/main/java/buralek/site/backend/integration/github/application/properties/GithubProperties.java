@@ -35,7 +35,8 @@ import java.time.Duration;
  * @param branch          the branch whose builds give the status
  * @param workflow        the CI workflow file whose runs give the status and
  *                        the test counts
- * @param testReportCheck the check run that workflow writes the test counts into
+ * @param testReportContext the commit status context that workflow writes the
+ *                        test counts into
  * @param token           the token every call carries; a secret, supplied by
  *                        the environment
  */
@@ -50,7 +51,7 @@ public record GithubProperties(
         @NotBlank @Pattern(regexp = "^[A-Za-z0-9._-]+$") String repository,
         @NotBlank String branch,
         @NotBlank String workflow,
-        @NotBlank String testReportCheck,
+        @NotBlank String testReportContext,
         @NotBlank @Pattern(regexp = "^[A-Za-z0-9_]+$") String token) {
 
     /** Keeps the token out of logs and failure messages. */
@@ -64,7 +65,7 @@ public record GithubProperties(
                 + ", repository=" + repository
                 + ", branch=" + branch
                 + ", workflow=" + workflow
-                + ", testReportCheck=" + testReportCheck
+                + ", testReportContext=" + testReportContext
                 + ", token=***]";
     }
 }
