@@ -41,7 +41,8 @@ export class CommitActivityHeatmap {
   private readonly controlPanelsService = inject(ControlPanelsApiService);
 
   /**
-   * `undefined` until the panel's request lands. Like the CRT beside it this is
+   * `undefined` until the panel's request lands, and `null` when the backend
+   * could not read GitHub. Like the CRT beside it this is
    * a screen, so it prints its own silence rather than being taken down — an
    * unlit screen and a broken one look the same.
    */

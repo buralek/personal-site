@@ -81,10 +81,14 @@ export interface StackPanel {
  * and would charge every read an `items[0]` typed `undefined` where the
  * contract says it cannot be. The top level is still an object, so a fifth
  * instrument can be added without breaking any client.
+ *
+ * `station_state` and `commit_activity` come live from GitHub. Both are `null`
+ * together when the backend cannot read GitHub; the key is always present.
+ * The two stored instruments still arrive, so only the GitHub ones go dark.
  */
 export interface ControlPanelsResponse {
   availability: AvailabilityPanel;
-  station_state: StationStatePanel;
-  commit_activity: CommitActivityPanel;
+  station_state: StationStatePanel | null;
+  commit_activity: CommitActivityPanel | null;
   stack: StackPanel;
 }

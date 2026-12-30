@@ -13120,7 +13120,7 @@
       "label": "ControlPanelsResponse",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/control-panels/model/control-panel.model.ts",
-      "source_location": "L85",
+      "source_location": "L89",
       "id": "model_control_panel_model_controlpanelsresponse",
       "community": 40,
       "norm_label": "controlpanelsresponse"
@@ -28687,9 +28687,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/mapper/ControlPanelMapper.java",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_controlpanelmapper",
-      "target": "backend_src_main_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmapper_java_nullable",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmapper_java_nullable"
     },
     {
       "relation": "imports",
@@ -29163,9 +29163,9 @@
       "source_location": "L83",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_controlpanelmapper_controlpanelmapper_tostationstateresponse",
-      "target": "backend_src_main_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmapper_java_nullable",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmapper_java_nullable"
     },
     {
       "relation": "references",
@@ -29207,9 +29207,9 @@
       "source_location": "L98",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_controlpanelmapper_controlpanelmapper_tocommitactivityresponse",
-      "target": "backend_src_main_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmapper_java_nullable",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmapper_java_nullable"
     },
     {
       "relation": "references",
@@ -29655,9 +29655,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/domain/port/StationActivityProvider.java",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "port_stationactivityprovider",
-      "target": "backend_src_main_java_buralek_site_backend_controlpanels_domain_port_stationactivityprovider_java_optional",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_controlpanels_domain_port_stationactivityprovider_java_optional"
     },
     {
       "relation": "imports",
@@ -29740,9 +29740,9 @@
       "source_location": "L17",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "port_stationactivityprovider_stationactivityprovider_fetch",
-      "target": "backend_src_main_java_buralek_site_backend_controlpanels_domain_port_stationactivityprovider_java_optional",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_controlpanels_domain_port_stationactivityprovider_java_optional"
     },
     {
       "relation": "references",
@@ -30118,9 +30118,9 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityProvider.java",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "adapter_githubstationactivityprovider",
-      "target": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityprovider_java_optional",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityprovider_java_optional"
     },
     {
       "relation": "imports",
@@ -30246,9 +30246,9 @@
       "source_location": "L53",
       "weight": 1.0,
       "context": "return_type",
+      "confidence_score": 1.0,
       "source": "adapter_githubstationactivityprovider_githubstationactivityprovider_fetch",
-      "target": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityprovider_java_optional",
-      "confidence_score": 1.0
+      "target": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityprovider_java_optional"
     },
     {
       "relation": "references",
@@ -44074,9 +44074,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/controller/ControlPanelsControllerTest.java",
       "source_location": "L120",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "controller_controlpanelscontrollertest_controlpanelscontrollertest_getpanel4",
-      "target": "controller_controlpanelscontrollertest_controlpanelscontrollertest_buildpanel",
-      "confidence_score": 1.0
+      "target": "controller_controlpanelscontrollertest_controlpanelscontrollertest_buildpanel"
     },
     {
       "relation": "calls",
@@ -44550,9 +44550,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/mapper/ControlPanelMapperTest.java",
       "source_location": "L58",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_controlpanelmappertest_controlpanelmappertest",
-      "target": "mapper_controlpanelmappertest_controlpanelmappertest_tocontrolpanelsresponse3",
-      "confidence_score": 1.0
+      "target": "mapper_controlpanelmappertest_controlpanelmappertest_tocontrolpanelsresponse3"
     },
     {
       "relation": "method",
@@ -44647,9 +44647,9 @@
       "source_location": "L58",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_controlpanelmappertest_controlpanelmappertest_tocontrolpanelsresponse3",
-      "target": "backend_src_test_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmappertest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmappertest_java_test"
     },
     {
       "relation": "references",
@@ -44713,9 +44713,9 @@
       "source_location": "L58",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "mapper_controlpanelmappertest_controlpanelmappertest_tocontrolpanelsresponse3",
-      "target": "backend_src_test_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmappertest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_controlpanels_application_mapper_controlpanelmappertest_java_displayname"
     },
     {
       "relation": "references",
@@ -44757,9 +44757,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/mapper/ControlPanelMapperTest.java",
       "source_location": "L65",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mapper_controlpanelmappertest_controlpanelmappertest_tocontrolpanelsresponse3",
-      "target": "mapper_controlpanelmappertest_controlpanelmappertest_buildstack",
-      "confidence_score": 1.0
+      "target": "mapper_controlpanelmappertest_controlpanelmappertest_buildstack"
     },
     {
       "relation": "calls",
@@ -45601,9 +45601,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/domain/service/ControlPanelServiceTest.java",
       "source_location": "L107",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_controlpanelservicetest_controlpanelservicetest",
-      "target": "service_controlpanelservicetest_controlpanelservicetest_getpanel5",
-      "confidence_score": 1.0
+      "target": "service_controlpanelservicetest_controlpanelservicetest_getpanel5"
     },
     {
       "relation": "method",
@@ -45763,9 +45763,9 @@
       "source_location": "L107",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_controlpanelservicetest_controlpanelservicetest_getpanel5",
-      "target": "backend_src_test_java_buralek_site_backend_controlpanels_domain_service_controlpanelservicetest_java_test",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_controlpanels_domain_service_controlpanelservicetest_java_test"
     },
     {
       "relation": "references",
@@ -45851,9 +45851,9 @@
       "source_location": "L107",
       "weight": 1.0,
       "context": "attribute",
+      "confidence_score": 1.0,
       "source": "service_controlpanelservicetest_controlpanelservicetest_getpanel5",
-      "target": "backend_src_test_java_buralek_site_backend_controlpanels_domain_service_controlpanelservicetest_java_displayname",
-      "confidence_score": 1.0
+      "target": "backend_src_test_java_buralek_site_backend_controlpanels_domain_service_controlpanelservicetest_java_displayname"
     },
     {
       "relation": "references",
@@ -45950,9 +45950,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/domain/service/ControlPanelServiceTest.java",
       "source_location": "L110",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_controlpanelservicetest_controlpanelservicetest_getpanel5",
-      "target": "service_controlpanelservicetest_controlpanelservicetest_buildavailability",
-      "confidence_score": 1.0
+      "target": "service_controlpanelservicetest_controlpanelservicetest_buildavailability"
     },
     {
       "relation": "calls",
@@ -45961,9 +45961,9 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/domain/service/ControlPanelServiceTest.java",
       "source_location": "L111",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "service_controlpanelservicetest_controlpanelservicetest_getpanel5",
-      "target": "service_controlpanelservicetest_controlpanelservicetest_buildstack",
-      "confidence_score": 1.0
+      "target": "service_controlpanelservicetest_controlpanelservicetest_buildstack"
     },
     {
       "relation": "calls",
@@ -71288,5 +71288,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "f623ea9f3649fab11502f165ab271957f23b6f1c"
+  "built_at_commit": "7ae675dc0f90f7c27deb0b774c1c119cdaa692c0"
 }
