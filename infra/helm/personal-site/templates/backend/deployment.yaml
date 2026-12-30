@@ -20,6 +20,8 @@ spec:
         # The backend reads the token once, at startup. A rotated token
         # changes this hash, which rolls the pod.
         checksum/admin-token: {{ dig "backend" "adminToken" "" .Values.secrets | sha256sum }}
+        # The same for the GitHub token: a renewed token rolls the pod.
+        checksum/github-token: {{ dig "backend" "githubToken" "" .Values.secrets | sha256sum }}
         prometheus.io/scrape: "true"
         prometheus.io/port: {{ .Values.backend.ports.management | quote }}
         prometheus.io/path: /actuator/prometheus
@@ -75,6 +77,13 @@ spec:
               valueFrom:
                 secretKeyRef:
                   name: backend-admin-token
+                  key: token
+            # Reads GitHub for the control panel's station state and
+            # commit activity.
+            - name: SITE_GITHUB_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: backend-github-token
                   key: token
           # Covers JVM start, so liveness never kills a backend still booting.
           startupProbe:

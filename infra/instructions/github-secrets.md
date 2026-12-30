@@ -3,16 +3,16 @@
 This file lists the secrets the deploy workflow reads from the repository.
 For each secret, it says where the value comes from and how you replace it.
 You do the first-time setup once, after [vps-bootstrap.md](vps-bootstrap.md).
-That runbook produces three of the eleven values. Later, you rotate one secret at
+That runbook produces three of the twelve values. Later, you rotate one secret at
 a time.
 
 You run each command on the Mac, from the repository root. If a heading names
 the VPS, you run its commands there. Replace `YOUR_VPS_IP` with the VPS's IP
 address.
 
-## The eleven secrets
+## The twelve secrets
 
-All eleven are repository secrets. Environment secrets would limit the secrets to
+All twelve are repository secrets. Environment secrets would limit the secrets to
 the deploy job. GitHub Free doesn't offer environment secrets for a private
 repository.
 
@@ -24,7 +24,7 @@ The deploy workflow uses these five to reach the VPS and the cluster.
 | --- | --- | --- |
 | `VPS_HOST` | The VPS's IPv4 address. | The Hostinger panel. The IP keeps the deploy workflow's SSH connection independent of DNS. |
 | `VPS_SSH_KEY` | The deploy key's private file, whole. | `~/.ssh/personal-site-deploy`, from [vps-bootstrap.md C](vps-bootstrap.md#c-deploy-user-with-a-tunnel-only-key). |
-| `VPS_KNOWN_HOSTS` | The VPS's host key line. | `ssh-keyscan`, which you check against the VPS ([3](#3-get-and-verify-the-host-key)). |
+| `VPS_KNOWN_HOSTS` | The VPS's host key line. | `ssh-keyscan`, which you check against the VPS ([4](#4-get-and-verify-the-host-key)). |
 | `KUBECONFIG_DEPLOYER` | The deployer kubeconfig, whole file. | `~/deployer.kubeconfig`, from [vps-bootstrap.md D](vps-bootstrap.md#d-the-deployer-and-its-kubeconfig). |
 | `GHCR_PULL_TOKEN` | The GHCR pull token: a classic personal access token with `read:packages` only. | You create it in GitHub's developer settings ([1](#1-create-the-ghcr-pull-token)). |
 
@@ -36,23 +36,24 @@ run time, it would trust any answer.
 **Copy each file-based secret byte for byte.** Text selected in an editor can
 drop a private key's trailing newline. That mistake breaks the deploy workflow.
 The resulting error doesn't name the secret. Both ways in
-[4](#4-set-the-secrets) copy the file exactly.
+[5](#5-set-the-secrets) copy the file exactly.
 
 ### Application secrets
 
-These six hold the site's passwords, the Grafana login and the API's admin
-token. Each holds one value.
+These seven hold the site's passwords, the Grafana login, the API's admin
+token and the backend's GitHub token. Each holds one value.
 
 | Secret | Content | Source |
 | --- | --- | --- |
-| `PROD_POSTGRES_SUPERUSER_PASSWORD` | The `postgres` superuser's password. | `openssl rand -base64 32` ([2](#2-generate-the-application-values)). |
+| `PROD_POSTGRES_SUPERUSER_PASSWORD` | The `postgres` superuser's password. | `openssl rand -base64 32` ([3](#3-generate-the-application-values)). |
 | `PROD_POSTGRES_APP_PASSWORD` | The password of role `personal_site`. The backend and Flyway log in with it. | `openssl rand -base64 32`. |
 | `PROD_POSTGRES_READER_PASSWORD` | The password of role `grafana_reader`. Grafana's read-only datasource logs in with it. | `openssl rand -base64 32`. |
 | `PROD_GRAFANA_ADMIN_USER` | The Grafana login name. | You choose it. Don't use `admin`. |
 | `PROD_GRAFANA_ADMIN_PASSWORD` | The Grafana login password. | `openssl rand -base64 32`. |
 | `PROD_SITE_ADMIN_TOKEN` | The owner's bearer token. Every write to the API, such as `PUT /contacts/{contact-id}`, needs it. At least 32 characters. | `openssl rand -hex 32`. |
+| `PROD_SITE_GITHUB_TOKEN` | The backend's GitHub token. The control panel reads build status, test counts and commits from GitHub with it. | You create it in GitHub's developer settings ([2](#2-create-the-github-api-token)). |
 
-The deploy workflow builds a secrets file from these six values on every
+The deploy workflow builds a secrets file from these seven values on every
 deploy. It passes the file to Helm and deletes it afterwards. You never write
 that file yourself.
 [values-prod.secrets.yaml.example](../helm/personal-site/values-prod.secrets.yaml.example)
@@ -84,7 +85,28 @@ The job's `GITHUB_TOKEN` can't replace the GHCR pull token. GitHub expires
 `GITHUB_TOKEN` when the job ends. A pod that Kubernetes restarts at 3 a.m.
 still has to pull its image.
 
-### 2. Generate the application values
+### 2. Create the GitHub API token
+
+The backend reads GitHub with this token for the control panel. Every call
+reads public data, so the token needs no extra permission. Without a token,
+GitHub allows 60 calls an hour, and its GraphQL API refuses every call.
+
+In GitHub, open your avatar → *Settings → Developer settings → Personal access
+tokens → Fine-grained tokens*. Click *Generate new token*. Fill in:
+
+- *Token name*: `personal-site control panel`
+- *Expiration*: one year, the longest GitHub allows.
+- *Repository access*: **Public repositories**.
+- *Permissions*: none.
+
+Add a calendar reminder for a week before the expiry date. Copy the token now.
+GitHub shows the token only once. Save it in the password manager, under
+`PROD_SITE_GITHUB_TOKEN`.
+
+Use a second token for local runs, with the same settings. GitHub never shows a
+secret's value back, so you can't read the production token for local use.
+
+### 3. Generate the application values
 
 Generate the four passwords:
 
@@ -114,7 +136,7 @@ Use generated passwords only. `openssl rand -base64 32` produces letters,
 digits, `+`, `/` and `=`. Every tool on the way handles those characters
 safely.
 
-### 3. Get and verify the host key
+### 4. Get and verify the host key
 
 On the Mac:
 
@@ -137,9 +159,9 @@ VPS answered `ssh-keyscan`.
 Your own `ssh vps` session already trusts the host key from your first login.
 That trust lets the check on the VPS confirm what `ssh-keyscan` returned.
 
-### 4. Set the secrets
+### 5. Set the secrets
 
-Choose one of two ways. Both produce the same eleven secrets.
+Choose one of two ways. Both produce the same twelve secrets.
 
 #### Option A: with `gh`
 
@@ -155,6 +177,7 @@ gh secret set PROD_POSTGRES_READER_PASSWORD
 gh secret set PROD_GRAFANA_ADMIN_USER
 gh secret set PROD_GRAFANA_ADMIN_PASSWORD
 gh secret set PROD_SITE_ADMIN_TOKEN
+gh secret set PROD_SITE_GITHUB_TOKEN
 ```
 
 `gh` picks the repository from the checkout's `origin` remote. Without a file
@@ -164,7 +187,7 @@ your shell history.
 Then check:
 
 ```bash
-gh secret list    # exactly the eleven names, each with today's date
+gh secret list    # exactly the twelve names, each with today's date
 ```
 
 #### Option B: on the GitHub website
@@ -175,7 +198,7 @@ gh secret list    # exactly the eleven names, each with today's date
 4. Type the secret's name in *Name*, for example `VPS_SSH_KEY`.
 5. Paste the value in *Secret*. The table below says how to get each value.
 6. Click *Add secret*.
-7. Repeat steps 3–6 for each of the eleven secrets.
+7. Repeat steps 3–6 for each of the twelve secrets.
 
 Copy each file with `pbcopy`, not by selecting text in an editor. `pbcopy`
 copies the file byte for byte, including the last newline. Run each `pbcopy`
@@ -194,6 +217,7 @@ right before its paste. The next `pbcopy` replaces the clipboard.
 | `PROD_GRAFANA_ADMIN_USER` | nothing | The value from the password manager. |
 | `PROD_GRAFANA_ADMIN_PASSWORD` | nothing | The value from the password manager. |
 | `PROD_SITE_ADMIN_TOKEN` | nothing | The value from the password manager. |
+| `PROD_SITE_GITHUB_TOKEN` | nothing | The token from [2](#2-create-the-github-api-token). |
 
 Watch for three things:
 
@@ -209,9 +233,9 @@ GitHub never shows a value again after you save it. To fix a wrong value,
 click the secret's pencil icon and enter the value again.
 
 Then check: the *Repository secrets* list on the same page shows exactly the
-eleven names.
+twelve names.
 
-### 5. Remove the local copies
+### 6. Remove the local copies
 
 First, save each file in the password manager. Then delete the local copies:
 
@@ -224,7 +248,7 @@ rm ~/deployer.kubeconfig \
 All these files belong to the deploy workflow. You reach the cluster with your
 own SSH key and kubeconfig ([ssh-connection.md](ssh-connection.md)).
 
-### 6. Actions settings
+### 7. Actions settings
 
 In the repository, open *Settings → Actions → General*:
 
@@ -234,7 +258,7 @@ In the repository, open *Settings → Actions → General*:
   workflow file then states what each job may do. A new job starts read-only.
 - *Allow GitHub Actions to create and approve pull requests* → **off**.
 
-### 7. Billing
+### 8. Billing
 
 On your personal account, open *Settings → Billing and licensing → Payment
 information*. Leave **no payment method** on file. Without one, GitHub stops
@@ -247,7 +271,7 @@ month. GitHub shows the minutes used under *Billing and licensing → Usage*.
 Every rotation follows four steps:
 
 1. Make the new value. The table below says how for each secret.
-2. Set the secret with either way in [4](#4-set-the-secrets). On the website,
+2. Set the secret with either way in [5](#5-set-the-secrets). On the website,
    click the secret's pencil icon to replace its value.
 3. Update the password manager.
 4. Run the deploy workflow to check the new value: *Actions → deploy → Run
@@ -257,12 +281,13 @@ Every rotation follows four steps:
 | --- | --- | --- |
 | `VPS_HOST` | The VPS moves to a new IP. | Use the new IP. Also update the DNS records ([vps-bootstrap.md B](vps-bootstrap.md#b-dns-hostinger-dns-zone-editor-for-buralekcom)). |
 | `VPS_SSH_KEY` | The deploy key is exposed, or a year has passed. | Make a new deploy key and its `authorized_keys` line: [vps-bootstrap.md C](vps-bootstrap.md#c-deploy-user-with-a-tunnel-only-key), steps 1, 3 and 4. C step 3 overwrites `authorized_keys`. The old deploy key stops working at once. |
-| `VPS_KNOWN_HOSTS` | You reinstall the VPS or regenerate its host keys. | Repeat [3](#3-get-and-verify-the-host-key). Until you replace the secret, every deploy fails at the tunnel with `Host key verification failed`. That failure is the protection working. |
+| `VPS_KNOWN_HOSTS` | You reinstall the VPS or regenerate its host keys. | Repeat [4](#4-get-and-verify-the-host-key). Until you replace the secret, every deploy fails at the tunnel with `Host key verification failed`. That failure is the protection working. |
 | `KUBECONFIG_DEPLOYER` | The deployer kubeconfig is exposed, or you rebuild the VPS. | Follow [vps-bootstrap.md — Rotating the deployer token](vps-bootstrap.md#rotating-the-deployer-token). |
 | `GHCR_PULL_TOKEN` | The GHCR pull token expires within a week, or is exposed. | Create a new GHCR pull token as in [1](#1-create-the-ghcr-pull-token). The next deploy rewrites the `ghcr-pull` Kubernetes Secret. Then delete the old token in *Developer settings*. |
 | `PROD_POSTGRES_*_PASSWORD` | The password is exposed. | See below. Don't change the passwords casually. |
 | `PROD_GRAFANA_ADMIN_*` | The login is exposed. | See below. |
 | `PROD_SITE_ADMIN_TOKEN` | The token is exposed, or you want a new one. | `openssl rand -hex 32`. Nothing else keeps the old token: the deploy restarts the backend with the new one, and the old token stops working. |
+| `PROD_SITE_GITHUB_TOKEN` | The token expires within a week, or is exposed. | Create a new token as in [2](#2-create-the-github-api-token). The deploy restarts the backend with the new token. Then delete the old token in *Developer settings*. |
 
 **The application secrets need the most care.** Postgres created its roles
 from these passwords on its first start. The roles keep those passwords. If you
@@ -281,3 +306,8 @@ running. The node still holds the images it already pulled. The next pull
 fails with `ImagePullBackOff`. A pull happens at the next deploy, or when a pod
 needs an image the node lacks. To fix it, replace the secret and run the
 deploy workflow again.
+
+**If the GitHub API token expires before you replace it**, the rest of the
+site keeps running. `GET /control-panels` answers `502`, and the Home panel
+shows `SIGNAL LOST`. To fix it, replace the secret and run the deploy workflow
+again.

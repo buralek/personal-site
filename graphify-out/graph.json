@@ -20075,7 +20075,7 @@
       "label": "Backend tests and Docker",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L151",
+      "source_location": "L150",
       "id": "infra_readme_backend_tests_and_docker",
       "community": 84,
       "norm_label": "backend tests and docker"
@@ -20084,7 +20084,7 @@
       "label": "IntelliJ's Docker connection",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L169",
+      "source_location": "L168",
       "id": "infra_readme_intellij_s_docker_connection",
       "community": 84,
       "norm_label": "intellij's docker connection"
@@ -20093,7 +20093,7 @@
       "label": "Teardown",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L176",
+      "source_location": "L175",
       "id": "infra_readme_teardown",
       "community": 84,
       "norm_label": "teardown"
@@ -20102,7 +20102,7 @@
       "label": "Troubleshooting",
       "file_type": "document",
       "source_file": "infra/README.md",
-      "source_location": "L190",
+      "source_location": "L189",
       "id": "infra_readme_troubleshooting",
       "community": 84,
       "norm_label": "troubleshooting"
@@ -54736,9 +54736,9 @@
       "source_file": "frontend/angular.json",
       "source_location": "L75",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_angular_architect_test",
-      "target": "frontend_angular_test_configurations",
-      "confidence_score": 1.0
+      "target": "frontend_angular_test_configurations"
     },
     {
       "relation": "contains",
@@ -54766,9 +54766,9 @@
       "source_file": "frontend/angular.json",
       "source_location": "L76",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_angular_test_configurations",
-      "target": "frontend_angular_configurations_ci",
-      "confidence_score": 1.0
+      "target": "frontend_angular_configurations_ci"
     },
     {
       "relation": "contains",
@@ -54776,9 +54776,9 @@
       "source_file": "frontend/angular.json",
       "source_location": "L77",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "frontend_angular_configurations_ci",
-      "target": "frontend_angular_ci_reporters",
-      "confidence_score": 1.0
+      "target": "frontend_angular_ci_reporters"
     },
     {
       "relation": "contains",
@@ -70921,5 +70921,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "257763cf6fe84781c4c202de6d2c562882c3907d"
+  "built_at_commit": "2575394fff769c514fde8ae423b7b348969b41da"
 }
