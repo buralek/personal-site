@@ -42,8 +42,12 @@ export interface StationStatePanel {
   project: string;
   branch: string;
   commits_this_week: number;
-  tests_passing: number;
-  tests_total: number;
+  /**
+   * Both test counts are `null` when the latest build has no test report.
+   * The key is always present; `null` means "no data", never zero.
+   */
+  tests_passing: number | null;
+  tests_total: number | null;
   /** Free text shown beside the blinking cursor (`deploying`). */
   status: string;
 }

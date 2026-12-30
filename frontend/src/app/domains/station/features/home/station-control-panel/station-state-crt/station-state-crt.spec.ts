@@ -81,6 +81,21 @@ describe('StationStateCrt', () => {
     expect(textsOf('.v')).toContain('passing 41/128');
   });
 
+  it('prints no data on the tests line when the build has no test report', async () => {
+    await show({ ...READING, tests_passing: null, tests_total: null });
+
+    expect(textsOf('.k')).toContain('tests');
+    expect(textsOf('.v')).toContain('no data');
+    expect(textsOf('.v').some((text) => text.startsWith('passing'))).toBe(false);
+  });
+
+  it('prints no data when only one count is missing, never half a fraction', async () => {
+    await show({ ...READING, tests_passing: 7, tests_total: null });
+
+    expect(textsOf('.v')).toContain('no data');
+    expect(textsOf('.v').some((text) => text.startsWith('passing'))).toBe(false);
+  });
+
   it('follows the reading rather than holding anything of its own', async () => {
     await show(READING);
     await show({ ...READING, branch: 'main', status: 'idle' });

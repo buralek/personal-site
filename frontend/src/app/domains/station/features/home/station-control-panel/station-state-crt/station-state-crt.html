@@ -13,8 +13,14 @@
     <p class="line">
       <span class="k">tests</span>
       <!-- Composed here, never served pre-joined: two numbers are two facts,
-           and a backend that sends "384/384" has decided how to render them. -->
-      <span class="v">passing {{ reading.tests_passing }}/{{ reading.tests_total }}</span>
+           and a backend that sends "384/384" has decided how to render them.
+           The same holds for their absence: the backend sends nulls, and the
+           words for them are written here. -->
+      @if (reading.tests_passing === null || reading.tests_total === null) {
+        <span class="v">no data</span>
+      } @else {
+        <span class="v">passing {{ reading.tests_passing }}/{{ reading.tests_total }}</span>
+      }
     </p>
     <p class="line">
       <span class="k">status</span>
