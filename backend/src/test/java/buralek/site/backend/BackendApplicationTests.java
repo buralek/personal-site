@@ -6,7 +6,8 @@ import org.springframework.context.annotation.Import;
 
 @SpringBootTest(properties = {
         "site.admin.token=test-admin-token-0123456789abcdef",
-        "site.github.token=test-github-token"
+        "site.github.token=test-github-token",
+        "site.cors.allowed-origins=http://localhost:4200"
 })
 @Import(TestcontainersConfiguration.class)
 class BackendApplicationTests {

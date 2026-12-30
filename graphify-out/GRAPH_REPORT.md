@@ -1,7 +1,7 @@
 # Graph Report - personal-site  (2026-12-19)
 
 ## Corpus Check
-- 333 files · ~149,477 words
+- 333 files · ~149,556 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `57a31d93`
+- Built from commit: `634ba529`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -427,8 +427,8 @@ Cohesion: 0.10
 Nodes (19): A. Node checks (on the VPS), B. DNS (Hostinger DNS zone editor for `buralek.com`), C. Deploy user with a tunnel-only key, Certificates, D. The deployer and its kubeconfig, E. AppArmor profile for containers (on the VPS), Firewall, How the fix works (+11 more)
 
 ### Community 76 - "Community 76"
-Cohesion: 0.21
-Nodes (11): ChannelPatch, respondWith(), ContactsApiService, Contact, ContactsResponse, ContactState, NearbyStations, respondWith() (+3 more)
+Cohesion: 0.15
+Nodes (16): ChannelPatch, respondWith(), ContactsApiService, Contact, ContactsResponse, ContactState, NearbyStations, respondWith() (+8 more)
 
 ### Community 77 - "Community 77"
 Cohesion: 0.18
@@ -531,12 +531,12 @@ Cohesion: 0.15
 Nodes (12): AvailabilityLevel, AvailabilityResponse, ControlPanelsResponse, DisplayName, Integer, List, StackResponse, String (+4 more)
 
 ### Community 109 - "Community 109"
-Cohesion: 0.13
-Nodes (14): Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, PageHead, HostWithEmphasis, HostWithoutEmphasis (+6 more)
+Cohesion: 0.16
+Nodes (9): Building, SCENE, BuildingId, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, Projects (+1 more)
 
 ### Community 110 - "Community 110"
-Cohesion: 0.16
-Nodes (9): TransmissionRequest, ComposerState, LIST, field(), refuses(), sendButton(), type(), TransmissionComposer (+1 more)
+Cohesion: 0.23
+Nodes (5): TransmissionRequest, ComposerState, LIST, TransmissionComposer, TransmissionsApiService
 
 ### Community 111 - "Community 111"
 Cohesion: 0.25
@@ -567,8 +567,8 @@ Cohesion: 0.17
 Nodes (10): 1. Consult the Angular developer skill, 2. For UI components, use the Angular Material skill, 3. Build, Angular — How to approach a task, Applying Guards, Creating a Guard, Return Values, Route Guards (+2 more)
 
 ### Community 120 - "Community 120"
-Cohesion: 0.07
-Nodes (38): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BuildingId (+30 more)
+Cohesion: 0.08
+Nodes (34): Backdrop, BackdropId, BACKDROPS, BuildingArt, BuildingElevation, BUILDINGS, BuildingView, dossierNameId() (+26 more)
 
 ### Community 121 - "Community 121"
 Cohesion: 0.23
@@ -592,7 +592,7 @@ Nodes (11): Best Practices, Configuration Options, Decorator-based Inputs (@Inpu
 
 ### Community 126 - "Community 126"
 Cohesion: 0.15
-Nodes (11): ProjectDto, ProjectsResponseDto, DrawableProjectDto, isDrawableProject(), ProjectsResponse, keepDrawable(), ProjectsApiService, activePads() (+3 more)
+Nodes (11): ProjectDto, ProjectsResponseDto, DrawableProjectDto, isDrawableProject(), Project, ProjectsResponse, keepDrawable(), ProjectsApiService (+3 more)
 
 ### Community 127 - "Community 127"
 Cohesion: 0.10
@@ -635,8 +635,8 @@ Cohesion: 0.25
 Nodes (8): 1. Via `ActivatedRoute` (Traditional), 2. Via Component Inputs (Modern), Accessing Resolved Data, Best Practices, Configuring the Route, Creating a Resolver, Data Resolvers, Error Handling
 
 ### Community 138 - "Community 138"
-Cohesion: 0.38
-Nodes (5): SignalRouting, stages(), textOf(), Stage, STAGES
+Cohesion: 0.15
+Nodes (13): Contacts, PageHead, HostWithEmphasis, HostWithoutEmphasis, HostWithStats, SignalRouting, stages(), textOf() (+5 more)
 
 ### Community 143 - "Community 143"
 Cohesion: 0.25

@@ -116,7 +116,8 @@ The owner chooses each item's id, so `PUT` creates as well as replaces, per
 [148](https://opensource.zalando.com/restful-api-guidelines/#148). It answers
 `201` with `Location` for a new id, and `200` for a replacement. `DELETE`
 answers `204`, also for an unknown id: the outcome the caller asked for
-already holds.
+already holds. A part of a singleton always exists, so its `PUT` answers
+`200`.
 
 `/projects` and `/projects/{project-id}` are the station's: the index lists
 every project, so no single project's backend could serve it. Everything

@@ -1,11 +1,12 @@
 spring:
   application:
     name: backend
-  # Defaults target a local or port-forwarded Postgres for the IDE run. The
-  # password has none: it's a secret, so the run configuration supplies it.
+  # No defaults, in any environment: a missing variable fails startup instead
+  # of falling back to a database nobody meant. The IDE run configuration
+  # supplies the local values; the Helm chart supplies the cluster's.
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/personal_site}
-    username: ${DB_USERNAME:personal_site}
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
     password: ${DB_PASSWORD}
   jpa:
     hibernate:
@@ -36,9 +37,18 @@ springdoc:
     path: /swagger-ui
     persist-authorization: false
 
+# The ingress terminates TLS and sends X-Forwarded-Proto. Trusting it makes
+# absolute URLs https: the Location header on 201, and the server URL the
+# Swagger UI calls. Without a proxy no forwarded header arrives, so a local run
+# is unaffected. Boot would also detect Kubernetes and do this; stated here so
+# it never depends on that detection.
+server:
+  forward-headers-strategy: native
+
 site:
   cors:
-    allowed-origins: http://localhost:4200
+    # No default: the IDE run configuration supplies the local FE origin.
+    allowed-origins: ${SITE_CORS_ALLOWED_ORIGINS}
   # No default, in any profile: a missing token fails startup instead of
   # leaving writes open. The IDE run configuration supplies it.
   admin:

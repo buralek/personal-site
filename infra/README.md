@@ -135,14 +135,18 @@ kubectl -n personal-site port-forward svc/postgres 5432
 
 ### The backend from the IDE, against the cluster's Postgres
 
-Port-forward `svc/postgres 5432` as above. Then set two variables in the
-`BackendApplication` run configuration, from the secrets file:
+Port-forward `svc/postgres 5432` as above. Then set these variables in the
+`BackendApplication` run configuration. The backend has no defaults for them,
+so it refuses to start without any one:
 
-- `DB_PASSWORD` to `secrets.postgres.appPassword`.
-- `SITE_ADMIN_TOKEN` to `secrets.backend.adminToken`. The backend refuses to
-  start without it.
-
-The datasource URL and username default to the forwarded database.
+- `DB_URL` to `jdbc:postgresql://localhost:5432/personal_site`.
+- `DB_USERNAME` to `personal_site`.
+- `DB_PASSWORD` to `secrets.postgres.appPassword`, from the secrets file.
+- `SITE_CORS_ALLOWED_ORIGINS` to `http://localhost:4200`, the `ng serve`
+  origin.
+- `SITE_ADMIN_TOKEN` to `secrets.backend.adminToken`, from the secrets file.
+- `SITE_GITHUB_TOKEN` to a fine-grained GitHub token for local runs, with
+  read-only access to public repositories.
 
 ## Backend tests and Docker
 

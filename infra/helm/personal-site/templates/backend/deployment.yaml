@@ -51,8 +51,11 @@ spec:
             - name: management
               containerPort: {{ .Values.backend.ports.management }}
           env:
-            - name: SPRING_PROFILES_ACTIVE
-              value: k8s
+            # The cluster's log collector reads ECS JSON. Spring Boot binds
+            # this to logging.structured.format.console; the IDE run logs
+            # plain text.
+            - name: LOGGING_STRUCTURED_FORMAT_CONSOLE
+              value: ecs
             - name: DB_URL
               value: {{ printf "jdbc:postgresql://postgres:5432/%s" .Values.postgres.database | quote }}
             - name: DB_USERNAME
