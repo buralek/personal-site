@@ -2,6 +2,8 @@ package buralek.site.backend.integration.github.application.properties;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 import org.springframework.boot.autoconfigure.AutoConfigurations;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.boot.test.context.runner.ApplicationContextRunner;
@@ -26,7 +28,8 @@ class GithubPropertiesTest {
             "site.github.branch=main",
             "site.github.workflow=build.yml",
             "site.github.test-report-check=test-counts",
-            "site.github.token=test-github-token"
+            // Shaped like a real fine-grained token: letters, digits and "_".
+            "site.github.token=github_pat_11TEST0TOKEN_abc123"
     };
 
     private final ApplicationContextRunner contextRunner = new ApplicationContextRunner()
@@ -45,6 +48,8 @@ class GithubPropertiesTest {
                     assertThat(properties.testReportCheck()).isEqualTo("test-counts");
                     assertThat(properties.apiVersion()).isEqualTo("2022-11-28");
                     assertThat(properties.readTimeout()).isEqualTo(Duration.ofSeconds(5));
+                    assertThat(properties.owner()).isEqualTo("buralek");
+                    assertThat(properties.repository()).isEqualTo("personal-site");
                 });
     }
 
@@ -71,6 +76,37 @@ class GithubPropertiesTest {
                     assertThat(context).hasFailed();
                     assertThat(context.getStartupFailure()).rootCause().hasMessageContaining("owner");
                 });
+    }
+
+    // Spring keeps an unresolved placeholder as literal text. The pattern is
+    // what turns an unset environment variable into a failed startup. The
+    // variable names exist nowhere, so a developer's own environment cannot
+    // resolve them.
+    @ParameterizedTest
+    @CsvSource({
+            "owner, UNSET_TEST_GITHUB_OWNER",
+            "repository, UNSET_TEST_GITHUB_REPOSITORY",
+            "token, UNSET_TEST_GITHUB_TOKEN"
+    })
+    @DisplayName("WHEN a value's environment variable is unset, THEN the context fails naming that value")
+    void githubProperties4(String property, String variable) {
+        contextRunner
+                .withPropertyValues(VALID)
+                .withPropertyValues("site.github." + property + "=${" + variable + "}")
+                .run(context -> {
+                    assertThat(context).hasFailed();
+                    assertThat(context.getStartupFailure()).rootCause().hasMessageContaining(property);
+                });
+    }
+
+    @Test
+    @DisplayName("WHEN a repository name holds a dot and a classic token is set, THEN the context starts")
+    void githubProperties5() {
+        contextRunner
+                .withPropertyValues(VALID)
+                .withPropertyValues("site.github.repository=buralek.github.io",
+                        "site.github.token=ghp_0123456789abcdefABCDEF")
+                .run(context -> assertThat(context).hasNotFailed());
     }
 
     @Test

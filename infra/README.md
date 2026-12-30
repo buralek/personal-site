@@ -145,6 +145,8 @@ so it refuses to start without any one:
 - `SITE_CORS_ALLOWED_ORIGINS` to `http://localhost:4200`, the `ng serve`
   origin.
 - `SITE_ADMIN_TOKEN` to `secrets.backend.adminToken`, from the secrets file.
+- `SITE_GITHUB_OWNER` to `buralek`, and `SITE_GITHUB_REPOSITORY` to
+  `personal-site`, as in `values-local.yaml`.
 - `SITE_GITHUB_TOKEN` to `secrets.backend.githubToken`, from the secrets file.
 
 ## Backend tests and Docker

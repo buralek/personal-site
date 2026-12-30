@@ -87,17 +87,40 @@ still has to pull its image.
 
 ### 2. Create the GitHub API token
 
-The backend reads GitHub with this token for the control panel. Every call
-reads public data, so the token needs no extra permission. Without a token,
-GitHub allows 60 calls an hour, and its GraphQL API refuses every call.
+The backend reads GitHub with this token for the control panel. It reads
+the `personal-site` repository's builds, branches and commits. The repository
+is private, so the token needs read access to it. Without a token, GitHub
+allows 60 calls an hour, and its GraphQL API refuses every call.
 
 In GitHub, open your avatar → *Settings → Developer settings → Personal access
 tokens → Fine-grained tokens*. Click *Generate new token*. Fill in:
 
 - *Token name*: `personal-site control panel`
 - *Expiration*: one year, the longest GitHub allows.
-- *Repository access*: **Public repositories**.
-- *Permissions*: none.
+- *Repository access*: **Only select repositories** → `personal-site`.
+- *Repository permissions*:
+  - **Actions: Read-only**, for the build runs behind the panel's status.
+  - **Contents: Read-only**, for the branches and commits behind
+    `commits_this_week`.
+  - **Metadata: Read-only**, which GitHub adds on its own.
+
+The heatmap shows your contribution calendar and needs no permission.
+Contributions to the private repository count only if your profile shows
+private contributions.
+
+Check the token before you save it. Each call must answer `200`:
+
+```bash
+export GITHUB_TOKEN=…   # paste the token
+H=(-H "Authorization: Bearer $GITHUB_TOKEN" -H "X-GitHub-Api-Version: 2022-11-28")
+curl -s -o /dev/null -w "runs %{http_code}\n" "${H[@]}" "https://api.github.com/repos/buralek/personal-site/actions/workflows/build.yml/runs?branch=main&per_page=1"
+curl -s -o /dev/null -w "checks %{http_code}\n" "${H[@]}" "https://api.github.com/repos/buralek/personal-site/commits/main/check-runs"
+curl -s -o /dev/null -w "graphql %{http_code}\n" "${H[@]}" -X POST https://api.github.com/graphql -d '{"query":"{ viewer { login } }"}'
+unset GITHUB_TOKEN
+```
+
+The `checks` call reads the test counts. If it fails, the whole control panel
+answers `502`.
 
 Add a calendar reminder for a week before the expiry date. Copy the token now.
 GitHub shows the token only once. Save it in the password manager, under

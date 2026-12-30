@@ -50,6 +50,22 @@ backend:
     # The local image ID, passed with --set on every upgrade. A rebuilt image
     # keeps its tag, so this annotation is what makes Helm roll the pod.
     id: ""
+  # Every environment variable application.yaml names gets its value from the
+  # env file, through the backend-env ConfigMap. Secrets come from the env
+  # secrets file instead.
+  datasource:
+    # DB_URL, written out in full. Set by the env file.
+    url: null
+    # DB_USERNAME. Set by the env file.
+    username: null
+  github:
+    # SITE_GITHUB_OWNER: a GitHub user, whose calendar the heatmap shows.
+    # Set by the env file.
+    owner: null
+    # SITE_GITHUB_REPOSITORY, which station_state reads. Set by the env file.
+    repository: null
+    # SITE_GITHUB_BRANCH, whose builds give the status. Set by the env file.
+    branch: null
   ports:
     http: 8080
     management: 8081

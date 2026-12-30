@@ -1,0 +1,17 @@
+{{- /*
+The backend's non-secret environment, one key per variable application.yaml
+names. Each value comes from the env file. `required` fails the render naming
+a missing key, instead of starting a backend that reads an empty string.
+*/ -}}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-env
+  labels:
+    {{- include "personal-site.componentLabels" (dict "root" $ "component" "backend") | nindent 4 }}
+data:
+  DB_URL: {{ required "backend.datasource.url is required" .Values.backend.datasource.url | quote }}
+  DB_USERNAME: {{ required "backend.datasource.username is required" .Values.backend.datasource.username | quote }}
+  SITE_GITHUB_OWNER: {{ required "backend.github.owner is required" .Values.backend.github.owner | quote }}
+  SITE_GITHUB_REPOSITORY: {{ required "backend.github.repository is required" .Values.backend.github.repository | quote }}
+  SITE_GITHUB_BRANCH: {{ required "backend.github.branch is required" .Values.backend.github.branch | quote }}

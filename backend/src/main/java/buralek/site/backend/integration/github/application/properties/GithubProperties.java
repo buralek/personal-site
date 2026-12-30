@@ -2,6 +2,7 @@ package buralek.site.backend.integration.github.application.properties;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Pattern;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.validation.annotation.Validated;
 
@@ -13,6 +14,12 @@ import java.time.Duration;
  * <p>Every value is required, so a missing one fails startup. An environment
  * variable overrides each one through relaxed binding, such as
  * {@code SITE_GITHUB_BRANCH}.
+ *
+ * <p>The owner, the repository and the token also carry a pattern of the
+ * characters GitHub allows in each. Spring keeps an unresolved placeholder,
+ * such as {@code ${SITE_GITHUB_OWNER}}, as literal text, which is not blank.
+ * The pattern rejects its dollar sign and braces, so an unset environment
+ * variable fails startup instead of every GitHub call.
  *
  * @param baseUrl         the GitHub API's root, such as
  *                        {@code https://api.github.com}
@@ -39,12 +46,12 @@ public record GithubProperties(
         @NotBlank String apiVersion,
         @NotNull Duration connectTimeout,
         @NotNull Duration readTimeout,
-        @NotBlank String owner,
-        @NotBlank String repository,
+        @NotBlank @Pattern(regexp = "^[A-Za-z0-9-]+$") String owner,
+        @NotBlank @Pattern(regexp = "^[A-Za-z0-9._-]+$") String repository,
         @NotBlank String branch,
         @NotBlank String workflow,
         @NotBlank String testReportCheck,
-        @NotBlank String token) {
+        @NotBlank @Pattern(regexp = "^[A-Za-z0-9_]+$") String token) {
 
     /** Keeps the token out of logs and failure messages. */
     @Override

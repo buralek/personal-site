@@ -17,6 +17,9 @@ spec:
         # A rebuilt image keeps its tag; a changed ID is what rolls the pod.
         personal-site/image-id: {{ .Values.backend.image.id | quote }}
         checksum/site-origins: {{ include (print $.Template.BasePath "/site-origins.yaml") . | sha256sum }}
+        # A pod reads its ConfigMap variables once, at start. A changed
+        # backend-env changes this hash, which rolls the pod.
+        checksum/backend-env: {{ include (print $.Template.BasePath "/backend/configmap.yaml") . | sha256sum }}
         # The backend reads the token once, at startup. A rotated token
         # changes this hash, which rolls the pod.
         checksum/admin-token: {{ dig "backend" "adminToken" "" .Values.secrets | sha256sum }}
@@ -59,9 +62,15 @@ spec:
             - name: LOGGING_STRUCTURED_FORMAT_CONSOLE
               value: ecs
             - name: DB_URL
-              value: {{ printf "jdbc:postgresql://postgres:5432/%s" .Values.postgres.database | quote }}
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: DB_URL
             - name: DB_USERNAME
-              value: {{ .Values.postgres.appUser | quote }}
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: DB_USERNAME
             - name: DB_PASSWORD
               valueFrom:
                 secretKeyRef:
@@ -78,6 +87,22 @@ spec:
                 secretKeyRef:
                   name: backend-admin-token
                   key: token
+            # The GitHub repository and branch the control panel reads.
+            - name: SITE_GITHUB_OWNER
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: SITE_GITHUB_OWNER
+            - name: SITE_GITHUB_REPOSITORY
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: SITE_GITHUB_REPOSITORY
+            - name: SITE_GITHUB_BRANCH
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: SITE_GITHUB_BRANCH
             # Reads GitHub for the control panel's station state and
             # commit activity.
             - name: SITE_GITHUB_TOKEN
