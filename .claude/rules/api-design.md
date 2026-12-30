@@ -94,6 +94,7 @@ GET    /{resources}                  { "{field}": { … }, … }    singleton
 GET    /{resources}/{part}           one part of a singleton
 PUT    /{resources}/{part}           replace one part             owner token
 {any}  /admin/{things}               operate the running backend  owner token
+POST   /{resources}                  202, no body                 public
 GET    /openapi                      the OpenAPI spec             public
 GET    /swagger-ui                   the Swagger UI over that spec public
 ```
@@ -104,14 +105,16 @@ its `GET`s alone.
 This file lists no resource by name. The spec at `/swagger-ui` on the API host
 lists every route the API serves.
 
-Reads are public. Every write needs the owner's bearer token, so the FE never
-writes: a token in browser code would be public, and CORS refuses the
-`Authorization` header anyway. The spec and the Swagger UI are published, per
+Reads are public. Every write needs the owner's bearer token, except the public
+`POST`. That `POST` is the only write the FE calls: a token in browser code
+would be public, and CORS refuses the `Authorization` header anyway. The spec
+and the Swagger UI are published, per
 [192](https://opensource.zalando.com/restful-api-guidelines/#192), at
 versionless paths, per
-[115](https://opensource.zalando.com/restful-api-guidelines/#115). They
-describe only what anyone can already call. The owner writes through the UI's
-*Authorize* button; the UI is same-origin, so CORS never applies to it.
+[115](https://opensource.zalando.com/restful-api-guidelines/#115). They add no
+access: a write that needs the token needs it there too. The owner writes
+through the UI's *Authorize* button; the UI is same-origin, so CORS never
+applies to it.
 
 The owner chooses each item's id, so `PUT` creates as well as replaces, per
 [148](https://opensource.zalando.com/restful-api-guidelines/#148). It answers
@@ -119,6 +122,14 @@ The owner chooses each item's id, so `PUT` creates as well as replaces, per
 answers `204`, also for an unknown id: the outcome the caller asked for
 already holds. A part of a singleton always exists, so its `PUT` answers
 `200`.
+
+The public `POST` takes something a visitor sends to the owner. It answers
+`202` with no body and no `Location`, because no client can read the item back.
+Anyone can call it, so the backend limits how often. A reached limit answers
+`429` with `Retry-After`, per
+[153](https://opensource.zalando.com/restful-api-guidelines/#153). A refused
+request answers `403` and never says why. `SecurityConfig` lists each public
+`POST` by its path.
 
 `/projects` and `/projects/{project-id}` are the station's: the index lists
 every project, so no single project's backend could serve it. Everything
