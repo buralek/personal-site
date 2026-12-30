@@ -19,6 +19,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 class TransmissionsPropertiesTest {
 
     private static final String[] VALID_VALUES = {
+            "site.transmissions.from=station@example.test",
+            "site.transmissions.recipient=owner@example.test",
             "site.transmissions.window=1h",
             "site.transmissions.sender-window-limit=5",
             "site.transmissions.sender-total-limit=20",
@@ -29,19 +31,22 @@ class TransmissionsPropertiesTest {
             .withUserConfiguration(PropertiesConfig.class);
 
     @Test
-    @DisplayName("WHEN every value is set, THEN the window and the three limits bind to their types")
+    @DisplayName("WHEN every value is set, THEN the addresses, the window and the limits bind to their types")
     void transmissionsProperties1() {
         contextRunner
                 .withPropertyValues(VALID_VALUES)
                 .run(context -> {
                     assertThat(context).hasNotFailed();
                     assertThat(context.getBean(TransmissionsProperties.class))
-                            .isEqualTo(new TransmissionsProperties(Duration.ofHours(1), 5, 20, 30));
+                            .isEqualTo(new TransmissionsProperties(
+                                    "station@example.test", "owner@example.test", Duration.ofHours(1), 5, 20, 30));
                 });
     }
 
     @ParameterizedTest
     @CsvSource({
+            "from, from",
+            "recipient, recipient",
             "window, window",
             "sender-window-limit, senderWindowLimit",
             "sender-total-limit, senderTotalLimit",
@@ -69,6 +74,22 @@ class TransmissionsPropertiesTest {
                 .run(context -> {
                     assertThat(context).hasFailed();
                     assertThat(context.getStartupFailure()).rootCause().hasMessageContaining("siteWindowLimit");
+                });
+    }
+
+    // Spring leaves the placeholder of an unset environment variable as text.
+    @ParameterizedTest
+    @CsvSource({
+            "from, ${SITE_MAIL_USERNAME_UNSET}",
+            "recipient, ${SITE_MAIL_RECIPIENT_UNSET}"})
+    @DisplayName("WHEN an address's environment variable is unset, THEN the context fails naming the address")
+    void transmissionsProperties4(String property, String placeholder) {
+        contextRunner
+                .withPropertyValues(VALID_VALUES)
+                .withPropertyValues("site.transmissions." + property + "=" + placeholder)
+                .run(context -> {
+                    assertThat(context).hasFailed();
+                    assertThat(context.getStartupFailure()).rootCause().hasMessageContaining(property);
                 });
     }
 

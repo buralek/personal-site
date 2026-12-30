@@ -9,6 +9,8 @@ import org.springframework.context.annotation.Import;
         "site.github.token=test_github_token",
         "site.github.owner=buralek",
         "site.github.repository=personal-site",
+        "site.transmissions.from=station@example.test",
+        "site.transmissions.recipient=owner@example.test",
         "site.cors.allowed-origins=http://localhost:4200"
 })
 @Import(TestcontainersConfiguration.class)

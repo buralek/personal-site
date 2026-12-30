@@ -20,6 +20,30 @@ spring:
   # Leave default-property-inclusion unset: clients rely on explicit nulls.
   jackson:
     property-naming-strategy: SNAKE_CASE
+  # Transmissions leave through a Gmail account made only for the site. Its app
+  # password opens that whole mailbox, so never use the owner's own account.
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    # No defaults, in any environment. The IDE run configuration supplies them.
+    username: ${SITE_MAIL_USERNAME}
+    password: ${SITE_MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          # Port 587 starts unencrypted. "required" refuses to send the
+          # password when the server does not switch to TLS.
+          starttls:
+            enable: true
+            required: true
+          ssl:
+            checkserveridentity: true
+          # Milliseconds. Without them a silent server blocks a request
+          # forever, and a visitor waits on this call.
+          connectiontimeout: 5000
+          timeout: 10000
+          writetimeout: 10000
   # SecurityConfig authenticates the owner by bearer token, so no user store
   # exists. Without this exclusion Boot creates one and logs a generated
   # password that nothing accepts.
@@ -82,6 +106,11 @@ site:
     # How long the panel reuses one GitHub answer.
     cache-ttl: 5m
   transmissions:
+    # The sending account's own address: Gmail sends as nobody else.
+    from: ${SITE_MAIL_USERNAME}
+    # The owner's inbox. An environment variable, because the repository must
+    # hold no personal address.
+    recipient: ${SITE_MAIL_RECIPIENT}
     # Anyone can send a transmission, so these limits protect the owner's
     # inbox. A sender is one e-mail address, which nobody verifies: a script
     # can type a new one each time. The site limit covers that case.
@@ -94,6 +123,10 @@ site:
     site-window-limit: 20
 
 management:
+  # Off, because the mail check logs in to Gmail on every health request.
+  health:
+    mail:
+      enabled: false
   server:
     port: 8081
   endpoints:
