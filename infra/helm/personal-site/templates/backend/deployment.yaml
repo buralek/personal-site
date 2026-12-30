@@ -25,6 +25,8 @@ spec:
         checksum/admin-token: {{ dig "backend" "adminToken" "" .Values.secrets | sha256sum }}
         # The same for the GitHub token: a renewed token rolls the pod.
         checksum/github-token: {{ dig "backend" "githubToken" "" .Values.secrets | sha256sum }}
+        # The same for the mail account: any changed key rolls the pod.
+        checksum/mail: {{ dig "backend" "mail" (dict) .Values.secrets | toJson | sha256sum }}
         prometheus.io/scrape: "true"
         prometheus.io/port: {{ .Values.backend.ports.management | quote }}
         prometheus.io/path: /actuator/prometheus
@@ -110,6 +112,23 @@ spec:
                 secretKeyRef:
                   name: backend-github-token
                   key: token
+            # The site's own mail account, and the owner's address that
+            # receives the visitors' messages.
+            - name: SITE_MAIL_USERNAME
+              valueFrom:
+                secretKeyRef:
+                  name: backend-mail
+                  key: username
+            - name: SITE_MAIL_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: backend-mail
+                  key: password
+            - name: SITE_MAIL_RECIPIENT
+              valueFrom:
+                secretKeyRef:
+                  name: backend-mail
+                  key: recipient
           # Covers JVM start, so liveness never kills a backend still booting.
           startupProbe:
             httpGet:

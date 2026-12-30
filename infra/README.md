@@ -148,6 +148,9 @@ so it refuses to start without any one:
 - `SITE_GITHUB_OWNER` to `buralek`, and `SITE_GITHUB_REPOSITORY` to
   `personal-site`, as in `values-local.yaml`.
 - `SITE_GITHUB_TOKEN` to `secrets.backend.githubToken`, from the secrets file.
+- `SITE_MAIL_USERNAME`, `SITE_MAIL_PASSWORD` and `SITE_MAIL_RECIPIENT` to
+  `username`, `password` and `recipient` under `secrets.backend.mail`, from the
+  secrets file. Local runs send real e-mail.
 
 ## Backend tests and Docker
 

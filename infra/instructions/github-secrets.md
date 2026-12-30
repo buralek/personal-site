@@ -3,16 +3,16 @@
 This file lists the secrets the deploy workflow reads from the repository.
 For each secret, it says where the value comes from and how you replace it.
 You do the first-time setup once, after [vps-bootstrap.md](vps-bootstrap.md).
-That runbook produces three of the twelve values. Later, you rotate one secret at
+That runbook produces three of the fifteen values. Later, you rotate one secret at
 a time.
 
 You run each command on the Mac, from the repository root. If a heading names
 the VPS, you run its commands there. Replace `YOUR_VPS_IP` with the VPS's IP
 address.
 
-## The twelve secrets
+## The fifteen secrets
 
-All twelve are repository secrets. Environment secrets would limit the secrets to
+All fifteen are repository secrets. Environment secrets would limit the secrets to
 the deploy job. GitHub Free doesn't offer environment secrets for a private
 repository.
 
@@ -24,7 +24,7 @@ The deploy workflow uses these five to reach the VPS and the cluster.
 | --- | --- | --- |
 | `VPS_HOST` | The VPS's IPv4 address. | The Hostinger panel. The IP keeps the deploy workflow's SSH connection independent of DNS. |
 | `VPS_SSH_KEY` | The deploy key's private file, whole. | `~/.ssh/personal-site-deploy`, from [vps-bootstrap.md C](vps-bootstrap.md#c-deploy-user-with-a-tunnel-only-key). |
-| `VPS_KNOWN_HOSTS` | The VPS's host key line. | `ssh-keyscan`, which you check against the VPS ([4](#4-get-and-verify-the-host-key)). |
+| `VPS_KNOWN_HOSTS` | The VPS's host key line. | `ssh-keyscan`, which you check against the VPS ([5](#5-get-and-verify-the-host-key)). |
 | `KUBECONFIG_DEPLOYER` | The deployer kubeconfig, whole file. | `~/deployer.kubeconfig`, from [vps-bootstrap.md D](vps-bootstrap.md#d-the-deployer-and-its-kubeconfig). |
 | `GHCR_PULL_TOKEN` | The GHCR pull token: a classic personal access token with `read:packages` only. | You create it in GitHub's developer settings ([1](#1-create-the-ghcr-pull-token)). |
 
@@ -36,24 +36,27 @@ run time, it would trust any answer.
 **Copy each file-based secret byte for byte.** Text selected in an editor can
 drop a private key's trailing newline. That mistake breaks the deploy workflow.
 The resulting error doesn't name the secret. Both ways in
-[5](#5-set-the-secrets) copy the file exactly.
+[6](#6-set-the-secrets) copy the file exactly.
 
 ### Application secrets
 
-These seven hold the site's passwords, the Grafana login, the API's admin
-token and the backend's GitHub token. Each holds one value.
+These ten hold the site's passwords, the Grafana login, the API's admin
+token, the backend's GitHub token and the mail account. Each holds one value.
 
 | Secret | Content | Source |
 | --- | --- | --- |
-| `PROD_POSTGRES_SUPERUSER_PASSWORD` | The `postgres` superuser's password. | `openssl rand -base64 32` ([3](#3-generate-the-application-values)). |
+| `PROD_POSTGRES_SUPERUSER_PASSWORD` | The `postgres` superuser's password. | `openssl rand -base64 32` ([4](#4-generate-the-application-values)). |
 | `PROD_POSTGRES_APP_PASSWORD` | The password of role `personal_site`. The backend and Flyway log in with it. | `openssl rand -base64 32`. |
 | `PROD_POSTGRES_READER_PASSWORD` | The password of role `grafana_reader`. Grafana's read-only datasource logs in with it. | `openssl rand -base64 32`. |
 | `PROD_GRAFANA_ADMIN_USER` | The Grafana login name. | You choose it. Don't use `admin`. |
 | `PROD_GRAFANA_ADMIN_PASSWORD` | The Grafana login password. | `openssl rand -base64 32`. |
 | `PROD_SITE_ADMIN_TOKEN` | The owner's bearer token. Every write to the API, such as `PUT /contacts/{contact-id}`, needs it. At least 32 characters. | `openssl rand -hex 32`. |
 | `PROD_SITE_GITHUB_TOKEN` | The backend's GitHub token. The control panel reads build status, test counts and commits from GitHub with it. | You create it in GitHub's developer settings ([2](#2-create-the-github-api-token)). |
+| `PROD_SITE_MAIL_USERNAME` | The address of the site's own Gmail account. The backend sends the visitors' messages from it. | You create the account ([3](#3-create-the-sites-mail-account)). |
+| `PROD_SITE_MAIL_PASSWORD` | An app password of that account, without spaces. | You create it in the Google account ([3](#3-create-the-sites-mail-account)). |
+| `PROD_SITE_MAIL_RECIPIENT` | Your own address. Every visitor's message goes there. | You choose it. It is a secret only to keep the address out of the repository. |
 
-The deploy workflow builds a secrets file from these seven values on every
+The deploy workflow builds a secrets file from these ten values on every
 deploy. It passes the file to Helm and deletes it afterwards. You never write
 that file yourself.
 [values-prod.secrets.yaml.example](../helm/personal-site/values-prod.secrets.yaml.example)
@@ -131,7 +134,38 @@ GitHub shows the token only once. Save it in the password manager, under
 Use a second token for local runs, with the same settings. GitHub never shows a
 secret's value back, so you can't read the production token for local use.
 
-### 3. Generate the application values
+### 3. Create the site's mail account
+
+The backend e-mails the visitors' messages to you. It logs in to Gmail with an
+account made only for the site.
+
+**Never use your own Gmail account here.** An app password opens the whole
+mailbox, and it skips 2-Step Verification.
+
+1. Create a new Gmail account.
+2. In that account, open *Google Account → Security*. Turn on *2-Step
+   Verification*. Google offers app passwords only after that.
+3. Set your own Gmail address as the recovery e-mail.
+4. Open <https://myaccount.google.com/apppasswords>. Create two app passwords:
+   `personal-site production` and `personal-site local`.
+5. Copy each app password at once. Google shows it only once, in four groups.
+   Remove the spaces between the groups.
+
+Save the production one in the password manager, under
+`PROD_SITE_MAIL_PASSWORD`. The local one goes into
+`values-local.secrets.yaml`. With two app passwords, you can revoke one and
+keep the other working.
+
+Check on the VPS (`ssh vps`) that it can reach Gmail's mail server:
+
+```bash
+nc -vz -w 5 smtp.gmail.com 587
+```
+
+The command must report success. If it times out, a firewall blocks port 587,
+and production can't send e-mail.
+
+### 4. Generate the application values
 
 Generate the four passwords:
 
@@ -161,7 +195,7 @@ Use generated passwords only. `openssl rand -base64 32` produces letters,
 digits, `+`, `/` and `=`. Every tool on the way handles those characters
 safely.
 
-### 4. Get and verify the host key
+### 5. Get and verify the host key
 
 On the Mac:
 
@@ -184,9 +218,9 @@ VPS answered `ssh-keyscan`.
 Your own `ssh vps` session already trusts the host key from your first login.
 That trust lets the check on the VPS confirm what `ssh-keyscan` returned.
 
-### 5. Set the secrets
+### 6. Set the secrets
 
-Choose one of two ways. Both produce the same twelve secrets.
+Choose one of two ways. Both produce the same fifteen secrets.
 
 #### Option A: with `gh`
 
@@ -203,6 +237,9 @@ gh secret set PROD_GRAFANA_ADMIN_USER
 gh secret set PROD_GRAFANA_ADMIN_PASSWORD
 gh secret set PROD_SITE_ADMIN_TOKEN
 gh secret set PROD_SITE_GITHUB_TOKEN
+gh secret set PROD_SITE_MAIL_USERNAME
+gh secret set PROD_SITE_MAIL_PASSWORD
+gh secret set PROD_SITE_MAIL_RECIPIENT
 ```
 
 `gh` picks the repository from the checkout's `origin` remote. Without a file
@@ -212,7 +249,7 @@ your shell history.
 Then check:
 
 ```bash
-gh secret list    # exactly the twelve names, each with today's date
+gh secret list    # exactly the fifteen names, each with today's date
 ```
 
 #### Option B: on the GitHub website
@@ -223,7 +260,7 @@ gh secret list    # exactly the twelve names, each with today's date
 4. Type the secret's name in *Name*, for example `VPS_SSH_KEY`.
 5. Paste the value in *Secret*. The table below says how to get each value.
 6. Click *Add secret*.
-7. Repeat steps 3–6 for each of the twelve secrets.
+7. Repeat steps 3–6 for each of the fifteen secrets.
 
 Copy each file with `pbcopy`, not by selecting text in an editor. `pbcopy`
 copies the file byte for byte, including the last newline. Run each `pbcopy`
@@ -243,6 +280,9 @@ right before its paste. The next `pbcopy` replaces the clipboard.
 | `PROD_GRAFANA_ADMIN_PASSWORD` | nothing | The value from the password manager. |
 | `PROD_SITE_ADMIN_TOKEN` | nothing | The value from the password manager. |
 | `PROD_SITE_GITHUB_TOKEN` | nothing | The token from [2](#2-create-the-github-api-token). |
+| `PROD_SITE_MAIL_USERNAME` | nothing | The site account's address, typed by hand. |
+| `PROD_SITE_MAIL_PASSWORD` | nothing | The app password from [3](#3-create-the-sites-mail-account). |
+| `PROD_SITE_MAIL_RECIPIENT` | nothing | Your own address, typed by hand. |
 
 Watch for three things:
 
@@ -258,9 +298,9 @@ GitHub never shows a value again after you save it. To fix a wrong value,
 click the secret's pencil icon and enter the value again.
 
 Then check: the *Repository secrets* list on the same page shows exactly the
-twelve names.
+fifteen names.
 
-### 6. Remove the local copies
+### 7. Remove the local copies
 
 First, save each file in the password manager. Then delete the local copies:
 
@@ -273,7 +313,7 @@ rm ~/deployer.kubeconfig \
 All these files belong to the deploy workflow. You reach the cluster with your
 own SSH key and kubeconfig ([ssh-connection.md](ssh-connection.md)).
 
-### 7. Actions settings
+### 8. Actions settings
 
 In the repository, open *Settings → Actions → General*:
 
@@ -283,7 +323,7 @@ In the repository, open *Settings → Actions → General*:
   workflow file then states what each job may do. A new job starts read-only.
 - *Allow GitHub Actions to create and approve pull requests* → **off**.
 
-### 8. Billing
+### 9. Billing
 
 On your personal account, open *Settings → Billing and licensing → Payment
 information*. Leave **no payment method** on file. Without one, GitHub stops
@@ -296,7 +336,7 @@ month. GitHub shows the minutes used under *Billing and licensing → Usage*.
 Every rotation follows four steps:
 
 1. Make the new value. The table below says how for each secret.
-2. Set the secret with either way in [5](#5-set-the-secrets). On the website,
+2. Set the secret with either way in [6](#6-set-the-secrets). On the website,
    click the secret's pencil icon to replace its value.
 3. Update the password manager.
 4. Run the deploy workflow to check the new value: *Actions → deploy → Run
@@ -306,15 +346,18 @@ Every rotation follows four steps:
 | --- | --- | --- |
 | `VPS_HOST` | The VPS moves to a new IP. | Use the new IP. Also update the DNS records ([vps-bootstrap.md B](vps-bootstrap.md#b-dns-hostinger-dns-zone-editor-for-buralekcom)). |
 | `VPS_SSH_KEY` | The deploy key is exposed, or a year has passed. | Make a new deploy key and its `authorized_keys` line: [vps-bootstrap.md C](vps-bootstrap.md#c-deploy-user-with-a-tunnel-only-key), steps 1, 3 and 4. C step 3 overwrites `authorized_keys`. The old deploy key stops working at once. |
-| `VPS_KNOWN_HOSTS` | You reinstall the VPS or regenerate its host keys. | Repeat [4](#4-get-and-verify-the-host-key). Until you replace the secret, every deploy fails at the tunnel with `Host key verification failed`. That failure is the protection working. |
+| `VPS_KNOWN_HOSTS` | You reinstall the VPS or regenerate its host keys. | Repeat [5](#5-get-and-verify-the-host-key). Until you replace the secret, every deploy fails at the tunnel with `Host key verification failed`. That failure is the protection working. |
 | `KUBECONFIG_DEPLOYER` | The deployer kubeconfig is exposed, or you rebuild the VPS. | Follow [vps-bootstrap.md — Rotating the deployer token](vps-bootstrap.md#rotating-the-deployer-token). |
 | `GHCR_PULL_TOKEN` | The GHCR pull token expires within a week, or is exposed. | Create a new GHCR pull token as in [1](#1-create-the-ghcr-pull-token). The next deploy rewrites the `ghcr-pull` Kubernetes Secret. Then delete the old token in *Developer settings*. |
 | `PROD_POSTGRES_*_PASSWORD` | The password is exposed. | See below. Don't change the passwords casually. |
 | `PROD_GRAFANA_ADMIN_*` | The login is exposed. | See below. |
 | `PROD_SITE_ADMIN_TOKEN` | The token is exposed, or you want a new one. | `openssl rand -hex 32`. Nothing else keeps the old token: the deploy restarts the backend with the new one, and the old token stops working. |
 | `PROD_SITE_GITHUB_TOKEN` | The token expires within a week, or is exposed. | Create a new token as in [2](#2-create-the-github-api-token). The deploy restarts the backend with the new token. Then delete the old token in *Developer settings*. |
+| `PROD_SITE_MAIL_USERNAME` | You move to another mail account. | Repeat [3](#3-create-the-sites-mail-account). Replace `PROD_SITE_MAIL_PASSWORD` in the same go. |
+| `PROD_SITE_MAIL_PASSWORD` | The app password is exposed, or you changed the account's Google password. That change revokes every app password. | Create a new app password as in [3](#3-create-the-sites-mail-account). The deploy restarts the backend with it. Then delete the old one in the Google account. |
+| `PROD_SITE_MAIL_RECIPIENT` | You want the messages at another address. | Use the new address. |
 
-**The application secrets need the most care.** Postgres created its roles
+**The Postgres passwords need the most care.** Postgres created its roles
 from these passwords on its first start. The roles keep those passwords. If you
 change only the secret, the backend can't log in.
 
@@ -337,3 +380,7 @@ site keeps running. `GET /control-panels` answers with no station state and
 no commit activity, and those two Home instruments show `SIGNAL LOST`. To
 fix it, replace the secret and run the deploy workflow
 again.
+
+**If Gmail refuses the app password**, the backend keeps running and the rest
+of the site works. `POST /transmissions` answers `502`, and no message reaches
+you. To fix it, replace the secret and run the deploy workflow again.
