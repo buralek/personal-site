@@ -83,7 +83,8 @@ spec:
                 configMapKeyRef:
                   name: site-origins
                   key: SITE_ORIGIN
-            # The owner's bearer token. Every write to the API needs it.
+            # The owner's bearer token. Every write to the API needs it,
+            # except POST /transmissions.
             - name: SITE_ADMIN_TOKEN
               valueFrom:
                 secretKeyRef:

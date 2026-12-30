@@ -2,6 +2,8 @@ package buralek.site.backend.common.error.application.handler;
 
 import buralek.site.backend.common.error.application.dto.InvalidField;
 import buralek.site.backend.common.error.application.dto.InvalidFieldBuilder;
+import buralek.site.backend.common.error.domain.exception.RateLimitExceededException;
+import buralek.site.backend.common.error.domain.exception.RequestRefusedException;
 import buralek.site.backend.common.error.domain.exception.ResourceNotFoundException;
 import buralek.site.backend.common.error.domain.exception.UpstreamUnavailableException;
 import lombok.extern.slf4j.Slf4j;
@@ -22,6 +24,7 @@ import org.springframework.web.context.request.WebRequest;
 import org.springframework.web.method.annotation.HandlerMethodValidationException;
 import org.springframework.web.servlet.mvc.method.annotation.ResponseEntityExceptionHandler;
 
+import java.time.Duration;
 import java.util.Comparator;
 import java.util.List;
 import java.util.stream.Stream;
@@ -47,6 +50,8 @@ public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
     static final String UNEXPECTED_ERROR_DETAIL = "An unexpected error occurred.";
     static final String NOT_FOUND_DETAIL = "The requested resource does not exist.";
     static final String UPSTREAM_UNAVAILABLE_DETAIL = "A service this API depends on is unavailable. Try again later.";
+    static final String RATE_LIMIT_EXCEEDED_DETAIL = "Too many messages. Try again later.";
+    static final String REQUEST_REFUSED_DETAIL = "This message was not accepted.";
     static final String INVALID_REQUEST_DETAIL = "The request has invalid fields. See errors.";
     static final String ERRORS_PROPERTY = "errors";
 
@@ -69,6 +74,22 @@ public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
     public ProblemDetail handleUpstreamUnavailable(UpstreamUnavailableException exception) {
         log.warn("Upstream unavailable: {}", exception.getMessage(), exception);
         return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_GATEWAY, UPSTREAM_UNAVAILABLE_DETAIL);
+    }
+
+    /** {@code Retry-After} tells the client how many seconds to wait. */
+    @ExceptionHandler(RateLimitExceededException.class)
+    public ResponseEntity<ProblemDetail> handleRateLimitExceeded(RateLimitExceededException exception) {
+        log.debug("Rate limit exceeded: {}", exception.getMessage());
+        return ResponseEntity.status(HttpStatus.TOO_MANY_REQUESTS)
+                .header(HttpHeaders.RETRY_AFTER, String.valueOf(toWholeSeconds(exception.getRetryAfter())))
+                .body(ProblemDetail.forStatusAndDetail(HttpStatus.TOO_MANY_REQUESTS, RATE_LIMIT_EXCEEDED_DETAIL));
+    }
+
+    /** The fixed text hides the reason, which would tell a spammer which rule to avoid. */
+    @ExceptionHandler(RequestRefusedException.class)
+    public ProblemDetail handleRequestRefused(RequestRefusedException exception) {
+        log.debug("Request refused: {}", exception.getMessage());
+        return ProblemDetail.forStatusAndDetail(HttpStatus.FORBIDDEN, REQUEST_REFUSED_DETAIL);
     }
 
     /** A {@code @Valid} body failed, and no other parameter carries a constraint. */
@@ -107,6 +128,11 @@ public class ApiExceptionHandler extends ResponseEntityExceptionHandler {
     public ProblemDetail handleUnexpected(Exception exception) {
         log.error("Unhandled exception", exception);
         return ProblemDetail.forStatusAndDetail(HttpStatus.INTERNAL_SERVER_ERROR, UNEXPECTED_ERROR_DETAIL);
+    }
+
+    // Rounds up: a client that waits a second too little is refused again.
+    private long toWholeSeconds(Duration duration) {
+        return Math.max(1, duration.plusSeconds(1).minusNanos(1).toSeconds());
     }
 
     private ProblemDetail invalidRequest(HttpStatusCode status, List<InvalidField> errors) {

@@ -50,7 +50,7 @@ token, the backend's GitHub token and the mail account. Each holds one value.
 | `PROD_POSTGRES_READER_PASSWORD` | The password of role `grafana_reader`. Grafana's read-only datasource logs in with it. | `openssl rand -base64 32`. |
 | `PROD_GRAFANA_ADMIN_USER` | The Grafana login name. | You choose it. Don't use `admin`. |
 | `PROD_GRAFANA_ADMIN_PASSWORD` | The Grafana login password. | `openssl rand -base64 32`. |
-| `PROD_SITE_ADMIN_TOKEN` | The owner's bearer token. Every write to the API, such as `PUT /contacts/{contact-id}`, needs it. At least 32 characters. | `openssl rand -hex 32`. |
+| `PROD_SITE_ADMIN_TOKEN` | The owner's bearer token. Every write to the API, such as `PUT /contacts/{contact-id}`, needs it. Only `POST /transmissions` doesn't. At least 32 characters. | `openssl rand -hex 32`. |
 | `PROD_SITE_GITHUB_TOKEN` | The backend's GitHub token. The control panel reads build status, test counts and commits from GitHub with it. | You create it in GitHub's developer settings ([2](#2-create-the-github-api-token)). |
 | `PROD_SITE_MAIL_USERNAME` | The address of the site's own Gmail account. The backend sends the visitors' messages from it. | You create the account ([3](#3-create-the-sites-mail-account)). |
 | `PROD_SITE_MAIL_PASSWORD` | An app password of that account, without spaces. | You create it in the Google account ([3](#3-create-the-sites-mail-account)). |

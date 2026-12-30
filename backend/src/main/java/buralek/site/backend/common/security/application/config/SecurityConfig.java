@@ -33,6 +33,8 @@ import java.io.IOException;
  * <ul>
  *   <li>Public reads are listed one by one, by method and path. Each feature
  *       adds its own line.</li>
+ *   <li>{@code POST /transmissions} is the one public write: a visitor sends
+ *       a message without a token.</li>
  *   <li>Every other request needs the owner's bearer token, checked by
  *       {@link AdminTokenAuthenticationFilter}. That includes a {@code GET}
  *       nobody listed, so a forgotten rule answers {@code 401} instead of
@@ -41,8 +43,8 @@ import java.io.IOException;
  *   <li>The actuator endpoints stay open. They listen on the management port,
  *       which is never routed publicly.</li>
  *   <li>The OpenAPI spec and the Swagger UI are public reads on the API host.
- *       They describe what anyone can already call; every write they offer
- *       still needs the token.</li>
+ *       They describe what anyone can already call; a write that needs
+ *       the token still needs it there.</li>
  * </ul>
  *
  * <p>The API keeps no session, so there is no CSRF protection, form login or
@@ -55,7 +57,7 @@ import java.io.IOException;
 @Configuration
 @EnableConfigurationProperties(AdminTokenProperties.class)
 @SecurityScheme(name = SecurityConfig.BEARER_SCHEME, type = SecuritySchemeType.HTTP, scheme = "bearer",
-        description = "The owner's admin token. Every write needs it; reads do not.")
+        description = "The owner's admin token. Reads and POST /transmissions do not need it; every other write does.")
 @RequiredArgsConstructor
 public class SecurityConfig {
 
@@ -87,6 +89,7 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/hobbies", "/hobbies/*").permitAll()
                         .requestMatchers(HttpMethod.GET, "/projects", "/projects/*").permitAll()
                         .requestMatchers(HttpMethod.GET, "/control-panels", "/control-panels/*").permitAll()
+                        .requestMatchers(HttpMethod.POST, "/transmissions").permitAll()
                         .requestMatchers(HttpMethod.GET, API_DOCS_PATHS).permitAll()
                         .anyRequest().authenticated())
                 .addFilterBefore(new AdminTokenAuthenticationFilter(adminTokenProperties),

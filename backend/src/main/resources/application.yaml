@@ -52,8 +52,9 @@ spring:
 
 # The OpenAPI spec and the Swagger UI are public, on the API host, at
 # versionless paths (Zalando rules 192 and 115): /openapi and /swagger-ui.
-# Reads in the UI need nothing; writes need the owner's token, entered through
-# Authorize. The token stays in the tab's memory only: never persist it.
+# Reads and POST /transmissions need nothing in the UI. Every other write needs
+# the owner's token, entered through Authorize. The token stays in the tab's
+# memory only: never persist it.
 springdoc:
   api-docs:
     path: /openapi

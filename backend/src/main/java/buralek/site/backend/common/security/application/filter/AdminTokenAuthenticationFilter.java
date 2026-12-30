@@ -24,7 +24,7 @@ import java.security.MessageDigest;
  * <p>The filter never rejects a request itself. A missing or wrong token leaves
  * the request anonymous, and the authorization rules in
  * {@link buralek.site.backend.common.security.application.config.SecurityConfig}
- * decide: a read passes, a write gets {@code 401}.
+ * decide: a public request passes, any other gets {@code 401}.
  *
  * <p>Not a Spring bean: Spring Boot registers every {@code Filter} bean as a
  * servlet filter, so a bean would run twice, once outside the security chain.
