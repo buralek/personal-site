@@ -17,9 +17,14 @@ spec:
         # A rebuilt image keeps its tag; a changed ID is what rolls the pod.
         personal-site/image-id: {{ .Values.backend.image.id | quote }}
         checksum/site-origins: {{ include (print $.Template.BasePath "/site-origins.yaml") . | sha256sum }}
+        # A pod reads its ConfigMap variables once, at start. A changed
+        # backend-env changes this hash, which rolls the pod.
+        checksum/backend-env: {{ include (print $.Template.BasePath "/backend/configmap.yaml") . | sha256sum }}
         # The backend reads the token once, at startup. A rotated token
         # changes this hash, which rolls the pod.
         checksum/admin-token: {{ dig "backend" "adminToken" "" .Values.secrets | sha256sum }}
+        # The same for the GitHub token: a renewed token rolls the pod.
+        checksum/github-token: {{ dig "backend" "githubToken" "" .Values.secrets | sha256sum }}
         prometheus.io/scrape: "true"
         prometheus.io/port: {{ .Values.backend.ports.management | quote }}
         prometheus.io/path: /actuator/prometheus
@@ -51,12 +56,21 @@ spec:
             - name: management
               containerPort: {{ .Values.backend.ports.management }}
           env:
-            - name: SPRING_PROFILES_ACTIVE
-              value: k8s
+            # The cluster's log collector reads ECS JSON. Spring Boot binds
+            # this to logging.structured.format.console; the IDE run logs
+            # plain text.
+            - name: LOGGING_STRUCTURED_FORMAT_CONSOLE
+              value: ecs
             - name: DB_URL
-              value: {{ printf "jdbc:postgresql://postgres:5432/%s" .Values.postgres.database | quote }}
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: DB_URL
             - name: DB_USERNAME
-              value: {{ .Values.postgres.appUser | quote }}
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: DB_USERNAME
             - name: DB_PASSWORD
               valueFrom:
                 secretKeyRef:
@@ -72,6 +86,29 @@ spec:
               valueFrom:
                 secretKeyRef:
                   name: backend-admin-token
+                  key: token
+            # The GitHub repository and branch the control panel reads.
+            - name: SITE_GITHUB_OWNER
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: SITE_GITHUB_OWNER
+            - name: SITE_GITHUB_REPOSITORY
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: SITE_GITHUB_REPOSITORY
+            - name: SITE_GITHUB_BRANCH
+              valueFrom:
+                configMapKeyRef:
+                  name: backend-env
+                  key: SITE_GITHUB_BRANCH
+            # Reads GitHub for the control panel's station state and
+            # commit activity.
+            - name: SITE_GITHUB_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: backend-github-token
                   key: token
           # Covers JVM start, so liveness never kills a backend still booting.
           startupProbe:

@@ -86,6 +86,7 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/contacts", "/contacts/*").permitAll()
                         .requestMatchers(HttpMethod.GET, "/hobbies", "/hobbies/*").permitAll()
                         .requestMatchers(HttpMethod.GET, "/projects", "/projects/*").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/control-panels", "/control-panels/*").permitAll()
                         .requestMatchers(HttpMethod.GET, API_DOCS_PATHS).permitAll()
                         .anyRequest().authenticated())
                 .addFilterBefore(new AdminTokenAuthenticationFilter(adminTokenProperties),

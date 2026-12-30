@@ -18,6 +18,15 @@ backend:
   image:
     repository: localhost/personal-site/backend
     tag: local
+  datasource:
+    # The in-cluster Postgres Service. The database name repeats
+    # postgres.database in values.yaml; change both together.
+    url: jdbc:postgresql://postgres:5432/personal_site
+    username: personal_site
+  github:
+    owner: buralek
+    repository: personal-site
+    branch: main
 
 frontend:
   image:

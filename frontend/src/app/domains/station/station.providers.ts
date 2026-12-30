@@ -1,6 +1,5 @@
 import { HttpInterceptorFn } from '@angular/common/http';
 
-import { mockControlPanelsInterceptor } from './core/data-access/control-panels/mock/mock-control-panels.interceptor';
 import { mockTransmissionsInterceptor } from './core/data-access/transmissions/mock/mock-transmissions.interceptor';
 
 /**
@@ -23,7 +22,4 @@ import { mockTransmissionsInterceptor } from './core/data-access/transmissions/m
  * Nothing else is faked. A route with no mock here must keep failing, so its
  * error state stays honest.
  */
-export const stationInterceptors: HttpInterceptorFn[] = [
-  mockControlPanelsInterceptor,
-  mockTransmissionsInterceptor,
-];
+export const stationInterceptors: HttpInterceptorFn[] = [mockTransmissionsInterceptor];

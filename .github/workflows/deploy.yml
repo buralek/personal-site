@@ -85,6 +85,7 @@ jobs:
           GRAFANA_ADMIN_USER: ${{ secrets.PROD_GRAFANA_ADMIN_USER }}
           GRAFANA_ADMIN_PASSWORD: ${{ secrets.PROD_GRAFANA_ADMIN_PASSWORD }}
           SITE_ADMIN_TOKEN: ${{ secrets.PROD_SITE_ADMIN_TOKEN }}
+          SITE_GITHUB_TOKEN: ${{ secrets.PROD_SITE_GITHUB_TOKEN }}
         run: |
           umask 077
           # Every later step reads the kubeconfig path from GITHUB_ENV.
@@ -95,7 +96,7 @@ jobs:
           for v in VPS_SSH_KEY VPS_KNOWN_HOSTS KUBECONFIG_DEPLOYER \
                    POSTGRES_SUPERUSER_PASSWORD POSTGRES_APP_PASSWORD \
                    POSTGRES_READER_PASSWORD GRAFANA_ADMIN_USER GRAFANA_ADMIN_PASSWORD \
-                   SITE_ADMIN_TOKEN; do
+                   SITE_ADMIN_TOKEN SITE_GITHUB_TOKEN; do
             [ -n "${!v}" ] || { echo "::error::repository secret for $v is empty or missing"; exit 1; }
           done
           mkdir -p -m 700 ~/.ssh
@@ -110,7 +111,8 @@ jobs:
                        readerPassword:    env.POSTGRES_READER_PASSWORD},
             grafana:  {adminUser:         env.GRAFANA_ADMIN_USER,
                        adminPassword:     env.GRAFANA_ADMIN_PASSWORD},
-            backend:  {adminToken:        env.SITE_ADMIN_TOKEN}}}' \
+            backend:  {adminToken:        env.SITE_ADMIN_TOKEN,
+                       githubToken:       env.SITE_GITHUB_TOKEN}}}' \
             > "$RUNNER_TEMP/values-prod.secrets.yaml"
 
       # The Kubernetes API is closed to the internet. SSH carries the traffic

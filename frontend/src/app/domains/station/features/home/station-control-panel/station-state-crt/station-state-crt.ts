@@ -28,7 +28,8 @@ export class StationStateCrt {
   private readonly controlPanelsService = inject(ControlPanelsApiService);
 
   /**
-   * `undefined` until the panel's request lands. A screen is the one instrument
+   * `undefined` until the panel's request lands, and `null` when the backend
+   * could not read GitHub. A screen is the one instrument
    * that can say so itself — it prints `SIGNAL LOST` where its readout goes,
    * rather than being taken down the way a dial with no needle has to be.
    */

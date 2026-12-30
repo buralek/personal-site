@@ -81,6 +81,21 @@ describe('StationStateCrt', () => {
     expect(textsOf('.v')).toContain('passing 41/128');
   });
 
+  it('prints no data on the tests line when the build has no test report', async () => {
+    await show({ ...READING, tests_passing: null, tests_total: null });
+
+    expect(textsOf('.k')).toContain('tests');
+    expect(textsOf('.v')).toContain('no data');
+    expect(textsOf('.v').some((text) => text.startsWith('passing'))).toBe(false);
+  });
+
+  it('prints no data when only one count is missing, never half a fraction', async () => {
+    await show({ ...READING, tests_passing: 7, tests_total: null });
+
+    expect(textsOf('.v')).toContain('no data');
+    expect(textsOf('.v').some((text) => text.startsWith('passing'))).toBe(false);
+  });
+
   it('follows the reading rather than holding anything of its own', async () => {
     await show(READING);
     await show({ ...READING, branch: 'main', status: 'idle' });
@@ -103,6 +118,15 @@ describe('StationStateCrt', () => {
     expect(el.querySelector('.signal-lost')?.textContent).toContain('SIGNAL LOST');
     expect(textsOf('.k')).toEqual([]);
     expect(el.querySelector('.blink')).toBeNull();
+  });
+
+  it('prints a lost signal when the panel arrived without a station state', async () => {
+    // The backend could not read GitHub: the panel came, this reading did not.
+    panel.set({ station_state: null, ...OTHER_INSTRUMENTS });
+    await fixture.whenStable();
+
+    expect(el.querySelector('.signal-lost')?.textContent).toContain('SIGNAL LOST');
+    expect(textsOf('.k')).toEqual([]);
   });
 
   it('keeps its screen and its controls whatever it has to report', async () => {

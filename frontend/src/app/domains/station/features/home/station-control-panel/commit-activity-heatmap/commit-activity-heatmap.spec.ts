@@ -160,6 +160,16 @@ describe('CommitActivityHeatmap', () => {
     expect(el.querySelector('.legend')?.textContent).toContain('MORE');
   });
 
+  it('prints a lost signal when the panel arrived without commit activity', async () => {
+    // The backend could not read GitHub: the panel came, this reading did not.
+    panel.set({ commit_activity: null, ...OTHER_INSTRUMENTS });
+    await fixture.whenStable();
+
+    expect(el.querySelector('.signal-lost')?.textContent).toContain('SIGNAL LOST');
+    expect(cells().length).toBe(0);
+    expect(el.querySelector('.hd')).toBeNull();
+  });
+
   it('prints a lost signal on the screen when it has no reading', () => {
     expect(el.querySelector('.signal-lost')?.textContent).toContain('SIGNAL LOST');
     expect(cells().length).toBe(0);

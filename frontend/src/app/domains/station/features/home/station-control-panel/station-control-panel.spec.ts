@@ -51,8 +51,8 @@ describe('StationControlPanel', () => {
   });
 
   /** Answers the panel's one request, then waits for the render it triggers. */
-  async function respond(): Promise<void> {
-    httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH)).flush(PAYLOAD);
+  async function respond(payload: ControlPanelsResponse = PAYLOAD): Promise<void> {
+    httpMock.expectOne(testApiUrl(CONTROL_PANELS_PATH)).flush(payload);
     await fixture.whenStable();
   }
 
@@ -131,6 +131,19 @@ describe('StationControlPanel', () => {
     Array.from(el.querySelectorAll('.frame .body')).forEach((body) => {
       expect(body.childElementCount).toBeGreaterThan(0);
     });
+  });
+
+  it('darkens only the GitHub instruments when the backend could not read GitHub', async () => {
+    await respond({ ...PAYLOAD, station_state: null, commit_activity: null });
+
+    // The stored instruments keep their readings; only the two that come from
+    // GitHub report a lost signal, each in its own frame.
+    expect(el.querySelector('app-availability-gauge')?.textContent).toContain('OPEN · 12%');
+    expect(el.querySelector('app-stack-levels-eq')?.textContent).toContain('ADA');
+    expect(el.querySelector('app-station-state-crt .signal-lost')).toBeTruthy();
+    expect(el.querySelector('app-commit-activity-heatmap .signal-lost')).toBeTruthy();
+    expect(el.querySelector('app-availability-gauge .signal-lost')).toBeNull();
+    expect(el.querySelector('app-stack-levels-eq .signal-lost')).toBeNull();
   });
 
   it('keeps its whole chassis when the endpoint fails', async () => {
