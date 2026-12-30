@@ -71,6 +71,11 @@
           "builder": "@angular/build:unit-test",
           "options": {
             "setupFiles": ["src/test-setup.ts"]
+          },
+          "configurations": {
+            "ci": {
+              "reporters": ["default", ["junit", { "outputFile": "test-results/junit.xml" }]]
+            }
           }
         },
         "lint": {

@@ -40,7 +40,15 @@ jobs:
       # package.json names, as the Dockerfile does.
       - run: npm install -g "$(node -p "require('./package.json').packageManager")"
       - run: npm ci
-      - run: npx ng test --watch=false
+      # The ci configuration also writes test-results/junit.xml for test-report.
+      - run: npx ng test --watch=false --configuration=ci
+      # Uploads after failed tests too, so test-report counts the failures.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: frontend-test-results
+          path: frontend/test-results/junit.xml
+          retention-days: 7
 
   test-backend:
     runs-on: ubuntu-latest
@@ -58,6 +66,70 @@ jobs:
       # The backend has no Maven wrapper, so this uses the runner's Maven.
       # Testcontainers starts Postgres on the runner's own Docker.
       - run: mvn -B test
+      # Uploads after failed tests too, so test-report counts the failures.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: backend-test-results
+          path: backend/target/surefire-reports/TEST-*.xml
+          retention-days: 7
+
+  # Sums both JUnit reports and writes the counts into a check run on the
+  # commit. The backend's control panel reads that check run's summary.
+  # The check run's name must match site.github.test-report-check in the
+  # backend's application.yaml.
+  test-report:
+    needs: [test-frontend, test-backend]
+    # Runs after failed tests too: the panel then shows the failures.
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      checks: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: '*-test-results'
+          path: test-results
+      # Each report's <testsuite> elements carry tests, failures, errors and
+      # skipped. Skipped tests do not count. Missing reports fail the job and
+      # write no check run, so the panel shows no data, not partial counts.
+      - id: counts
+        run: |
+          summary=$(python3 -I - <<'EOF'
+          import glob, json, sys
+          import xml.etree.ElementTree as ET
+
+          total = failed = 0
+          for side in ("frontend", "backend"):
+              files = glob.glob(f"test-results/{side}-test-results/**/*.xml", recursive=True)
+              if not files:
+                  sys.exit(f"No {side} test report found")
+              for path in files:
+                  root = ET.parse(path).getroot()
+                  suites = [root] if root.tag == "testsuite" else root.findall("testsuite")
+                  for suite in suites:
+                      ran = int(suite.get("tests", 0)) - int(suite.get("skipped", 0))
+                      total += ran
+                      failed += int(suite.get("failures", 0)) + int(suite.get("errors", 0))
+
+          print(json.dumps({"tests_passing": total - failed, "tests_total": total}))
+          EOF
+          )
+          echo "summary=$summary" >> "$GITHUB_OUTPUT"
+      # neutral: the check run reports counts. The test jobs already pass or
+      # fail the build.
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SUMMARY: ${{ steps.counts.outputs.summary }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/check-runs" \
+            -f name=test-counts \
+            -f head_sha="$GITHUB_SHA" \
+            -f status=completed \
+            -f conclusion=neutral \
+            -f 'output[title]=Test counts' \
+            -f "output[summary]=$SUMMARY"
 
   # Checks the production chart on every push, with no secrets and no cluster.
   render-prod:
