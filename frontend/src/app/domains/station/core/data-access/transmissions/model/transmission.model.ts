@@ -15,6 +15,6 @@ export interface TransmissionRequest {
   reply_to: string;
   subject: string;
   body: string;
-  /** Whether the sender gets a copy — the console's "SEND ME A COPY" box. */
+  /** The contract requires it, but the station sends no copy: always `false`. */
   copy_to_sender: boolean;
 }
