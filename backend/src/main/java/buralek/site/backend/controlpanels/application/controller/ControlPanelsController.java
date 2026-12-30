@@ -45,7 +45,8 @@ public class ControlPanelsController {
     @GetMapping(path = "/control-panels", produces = MediaType.APPLICATION_JSON_VALUE)
     @Operation(summary = "Read the control panel",
             description = "Serves all four instruments. Station state and commit activity are read from GitHub,"
-                    + " reused for a few minutes. Answers 502 when GitHub fails.")
+                    + " reused for a few minutes. When GitHub cannot be read, both are null"
+                    + " and the stored instruments still show.")
     public ControlPanelsResponse getPanel() {
         return controlPanelApplicationService.getPanel();
     }

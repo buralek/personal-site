@@ -58,8 +58,8 @@ site:
     # Pinning the version means a new GitHub default cannot change the answers.
     base-url: https://api.github.com
     api-version: 2022-11-28
-    # Short limits: a reader waits on GitHub, so a slow GitHub fails the panel
-    # quickly instead of holding the request open.
+    # Short limits: a reader waits on GitHub, so a slow GitHub empties the
+    # panel's GitHub readings quickly instead of holding the request open.
     connect-timeout: 3s
     read-timeout: 5s
     # The GitHub repository station_state reads, and its branch. The owner

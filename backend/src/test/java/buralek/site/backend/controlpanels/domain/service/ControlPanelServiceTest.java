@@ -24,6 +24,7 @@ import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
 import java.util.List;
+import java.util.Optional;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -54,7 +55,7 @@ class ControlPanelServiceTest {
         StationActivity activity = buildActivity(384, 384);
         when(availabilityRepository.find()).thenReturn(availability);
         when(stackRepository.find()).thenReturn(stack);
-        when(stationActivityProvider.fetch()).thenReturn(activity);
+        when(stationActivityProvider.fetch()).thenReturn(Optional.of(activity));
 
         ControlPanel result = controlPanelService.getPanel();
 
@@ -69,7 +70,7 @@ class ControlPanelServiceTest {
     void getPanel2() {
         when(availabilityRepository.find()).thenReturn(buildAvailability(AvailabilityLevel.OPEN, 20));
         when(stackRepository.find()).thenReturn(buildStack("Java", 100));
-        when(stationActivityProvider.fetch()).thenReturn(buildActivity(null, null));
+        when(stationActivityProvider.fetch()).thenReturn(Optional.of(buildActivity(null, null)));
 
         ControlPanel result = controlPanelService.getPanel();
 
@@ -78,7 +79,7 @@ class ControlPanelServiceTest {
     }
 
     @Test
-    @DisplayName("WHEN the live readings fail, THEN their exception passes through and no stored part is read")
+    @DisplayName("WHEN the live readings throw, THEN their exception passes through and no stored part is read")
     void getPanel3() {
         IllegalStateException failure = new IllegalStateException("GitHub is down");
         when(stationActivityProvider.fetch()).thenThrow(failure);
@@ -94,13 +95,30 @@ class ControlPanelServiceTest {
     @DisplayName("WHEN a stored part fails, THEN its exception passes through")
     void getPanel4() {
         IllegalStateException failure = new IllegalStateException("No control panel row");
-        when(stationActivityProvider.fetch()).thenReturn(buildActivity(384, 384));
+        when(stationActivityProvider.fetch()).thenReturn(Optional.of(buildActivity(384, 384)));
         when(availabilityRepository.find()).thenThrow(failure);
 
         IllegalStateException thrown = assertThrows(IllegalStateException.class,
                 () -> controlPanelService.getPanel());
 
         assertThat(thrown).isSameAs(failure);
+    }
+
+    @Test
+    @DisplayName("WHEN the live readings cannot be read, THEN both are null and the stored parts still show")
+    void getPanel5() {
+        Availability availability = buildAvailability(AvailabilityLevel.BUSY, 80);
+        Stack stack = buildStack("Java", 100);
+        when(availabilityRepository.find()).thenReturn(availability);
+        when(stackRepository.find()).thenReturn(stack);
+        when(stationActivityProvider.fetch()).thenReturn(Optional.empty());
+
+        ControlPanel result = controlPanelService.getPanel();
+
+        assertThat(result.stationState()).isNull();
+        assertThat(result.commitActivity()).isNull();
+        assertThat(result.availability()).isEqualTo(availability);
+        assertThat(result.stack()).isEqualTo(stack);
     }
 
     @Test

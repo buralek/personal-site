@@ -7,8 +7,9 @@ import buralek.site.backend.common.error.domain.exception.UpstreamUnavailableExc
  * error, or an answer without the fields the call needs.
  *
  * <p>The message is for the log. It may name GitHub's own details, so it
- * never reaches an API client. As an {@link UpstreamUnavailableException},
- * it answers {@code 502}.
+ * never reaches an API client. The control panel catches it and shows its
+ * GitHub readings as missing. Uncaught, as an
+ * {@link UpstreamUnavailableException}, it answers {@code 502}.
  */
 public class GithubUnavailableException extends UpstreamUnavailableException {
 

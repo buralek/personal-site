@@ -26,7 +26,6 @@ import java.util.Optional;
 import java.util.Set;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.times;
@@ -86,7 +85,7 @@ class GithubStationActivityProviderTest {
     void fetch3() {
         stubGithub(List.of());
 
-        StationActivity result = provider.fetch();
+        StationActivity result = provider.fetch().orElseThrow();
 
         verify(githubGateway).contributionCalendar(Instant.parse("2026-09-21T22:00:00Z"), MONDAY_MORNING);
         assertThat(result.commitActivity().heatmap()).hasSize(91);
@@ -99,7 +98,7 @@ class GithubStationActivityProviderTest {
         when(githubGateway.testReportSummary("old222"))
                 .thenReturn(Optional.of("{\"tests_passing\": 382, \"tests_total\": 384}"));
 
-        StationActivity result = provider.fetch();
+        StationActivity result = provider.fetch().orElseThrow();
 
         assertThat(result.stationState().status()).isEqualTo("in progress");
         assertThat(result.stationState().testsPassing()).isEqualTo(382);
@@ -111,7 +110,7 @@ class GithubStationActivityProviderTest {
     void fetch5() {
         stubGithub(List.of(run("queued", null, "new111")));
 
-        StationActivity result = provider.fetch();
+        StationActivity result = provider.fetch().orElseThrow();
 
         verify(githubGateway, never()).testReportSummary(any());
         assertThat(result.stationState().testsPassing()).isNull();
@@ -124,7 +123,7 @@ class GithubStationActivityProviderTest {
         stubGithub(List.of(run("completed", "success", "old222")));
         when(githubGateway.testReportSummary("old222")).thenReturn(Optional.empty());
 
-        StationActivity result = provider.fetch();
+        StationActivity result = provider.fetch().orElseThrow();
 
         assertThat(result.stationState().testsPassing()).isNull();
         assertThat(result.stationState().status()).isEqualTo("succeeded");
@@ -135,9 +134,9 @@ class GithubStationActivityProviderTest {
     void fetch7() {
         stubGithub(List.of());
 
-        StationActivity first = provider.fetch();
+        StationActivity first = provider.fetch().orElseThrow();
         clock.now = MONDAY_MORNING.plus(Duration.ofMinutes(4));
-        StationActivity second = provider.fetch();
+        StationActivity second = provider.fetch().orElseThrow();
 
         assertThat(second).isSameAs(first);
         verify(githubGateway, times(1)).recentWorkflowRuns();
@@ -156,7 +155,7 @@ class GithubStationActivityProviderTest {
     }
 
     @Test
-    @DisplayName("WHEN a read fails, THEN nothing is cached and the next read calls GitHub again")
+    @DisplayName("WHEN a read fails, THEN it answers empty, caches nothing, and the next read calls GitHub again")
     void fetch9() {
         when(githubGateway.repository()).thenReturn(REPOSITORY);
         when(githubGateway.recentWorkflowRuns())
@@ -165,10 +164,11 @@ class GithubStationActivityProviderTest {
         when(githubGateway.commitsSince(any())).thenReturn(Set.of());
         when(githubGateway.contributionCalendar(any(), any())).thenReturn(List.of());
 
-        assertThrows(GithubUnavailableException.class, () -> provider.fetch());
-        StationActivity result = provider.fetch();
+        Optional<StationActivity> failed = provider.fetch();
+        Optional<StationActivity> next = provider.fetch();
 
-        assertThat(result).isNotNull();
+        assertThat(failed).isEmpty();
+        assertThat(next).isPresent();
         verify(githubGateway, times(2)).recentWorkflowRuns();
     }
 

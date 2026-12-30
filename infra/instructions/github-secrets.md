@@ -119,8 +119,8 @@ curl -s -o /dev/null -w "graphql %{http_code}\n" "${H[@]}" -X POST https://api.g
 unset GITHUB_TOKEN
 ```
 
-The `checks` call reads the test counts. If it fails, the whole control panel
-answers `502`.
+The `checks` call reads the test counts. If any call fails, the control
+panel's station state and commit activity show `SIGNAL LOST`.
 
 Add a calendar reminder for a week before the expiry date. Copy the token now.
 GitHub shows the token only once. Save it in the password manager, under
@@ -331,6 +331,7 @@ needs an image the node lacks. To fix it, replace the secret and run the
 deploy workflow again.
 
 **If the GitHub API token expires before you replace it**, the rest of the
-site keeps running. `GET /control-panels` answers `502`, and the Home panel
-shows `SIGNAL LOST`. To fix it, replace the secret and run the deploy workflow
+site keeps running. `GET /control-panels` answers with no station state and
+no commit activity, and those two Home instruments show `SIGNAL LOST`. To
+fix it, replace the secret and run the deploy workflow
 again.

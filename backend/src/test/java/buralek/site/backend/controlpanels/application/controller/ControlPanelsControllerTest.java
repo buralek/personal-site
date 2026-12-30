@@ -12,7 +12,6 @@ import buralek.site.backend.controlpanels.application.dto.StackResponseBuilder;
 import buralek.site.backend.controlpanels.application.dto.StationStateResponseBuilder;
 import buralek.site.backend.controlpanels.application.service.ControlPanelApplicationService;
 import buralek.site.backend.controlpanels.domain.model.AvailabilityLevel;
-import buralek.site.backend.integration.github.domain.exception.GithubUnavailableException;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -33,7 +32,6 @@ import java.util.stream.IntStream;
 
 import static org.hamcrest.Matchers.containsString;
 import static org.hamcrest.Matchers.hasSize;
-import static org.hamcrest.Matchers.not;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.when;
@@ -117,16 +115,29 @@ class ControlPanelsControllerTest {
     }
 
     @Test
-    @DisplayName("WHEN GitHub fails, THEN 502 as problem+json naming no GitHub detail")
+    @DisplayName("WHEN GitHub could not be read, THEN 200 with station_state and commit_activity as explicit nulls")
     void getPanel4() throws Exception {
-        when(controlPanelApplicationService.getPanel())
-                .thenThrow(new GithubUnavailableException("GitHub call failed for the workflow runs"));
+        ControlPanelsResponse full = buildPanel(382, 384, List.of(0.1));
+        when(controlPanelApplicationService.getPanel()).thenReturn(new ControlPanelsResponseBuilder()
+                .availability(full.availability())
+                .stationState(null)
+                .commitActivity(null)
+                .stack(full.stack())
+                .build());
 
+        // STRICT: both GitHub keys are written, as null, and the stored parts stay.
         mockMvc.perform(get("/control-panels"))
-                .andExpect(status().isBadGateway())
-                .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_PROBLEM_JSON))
-                .andExpect(jsonPath("$.status").value(502))
-                .andExpect(content().string(not(containsString("GitHub"))));
+                .andExpect(status().isOk())
+                .andExpect(content().json("""
+                        {
+                          "availability": {"level": "BUSY", "percent": 80},
+                          "station_state": null,
+                          "commit_activity": null,
+                          "stack": {"channels": [{"label": "Java", "level": 100}]}
+                        }
+                        """, JsonCompareMode.STRICT))
+                .andExpect(content().string(containsString("\"station_state\":null")))
+                .andExpect(content().string(containsString("\"commit_activity\":null")));
     }
 
     @Test

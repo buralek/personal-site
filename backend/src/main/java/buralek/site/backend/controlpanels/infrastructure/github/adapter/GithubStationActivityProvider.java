@@ -5,6 +5,7 @@ import buralek.site.backend.controlpanels.domain.model.StationActivity;
 import buralek.site.backend.controlpanels.domain.model.StationActivityBuilder;
 import buralek.site.backend.controlpanels.domain.port.StationActivityProvider;
 import buralek.site.backend.controlpanels.infrastructure.github.mapper.StationActivityMapper;
+import buralek.site.backend.integration.github.domain.exception.GithubUnavailableException;
 import buralek.site.backend.integration.github.domain.model.GithubRepository;
 import buralek.site.backend.integration.github.domain.model.WorkflowRun;
 import buralek.site.backend.integration.github.domain.port.GithubGateway;
@@ -28,9 +29,12 @@ import java.util.concurrent.locks.ReentrantLock;
  * GitHub through the GitHub integration's {@link GithubGateway} port.
  *
  * <p>One answer is cached for {@code site.control-panels.cache-ttl}, so a burst of
- * page views costs one round of GitHub calls. A failed read caches nothing,
- * and the lock lets one request refresh a stale answer while the others wait
- * for it.
+ * page views costs one round of GitHub calls. The lock lets one request refresh
+ * a stale answer while the others wait for it.
+ *
+ * <p>A failed read answers empty, so the panel still shows its stored parts.
+ * It caches nothing, so the next read calls GitHub again, and a fixed token
+ * shows at once.
  */
 @Slf4j
 @Component
@@ -47,22 +51,25 @@ public class GithubStationActivityProvider implements StationActivityProvider {
     private volatile @Nullable CachedActivity cached;
 
     @Override
-    public StationActivity fetch() {
+    public Optional<StationActivity> fetch() {
         CachedActivity current = cached;
         if (isFresh(current)) {
-            return current.activity();
+            return Optional.of(current.activity());
         }
         refreshLock.lock();
         try {
             // Another request may have refreshed it while this one waited.
             current = cached;
             if (isFresh(current)) {
-                return current.activity();
+                return Optional.of(current.activity());
             }
             Instant now = clock.instant();
             StationActivity activity = readGithub(now);
             cached = new CachedActivity(activity, now);
-            return activity;
+            return Optional.of(activity);
+        } catch (GithubUnavailableException e) {
+            log.warn("GitHub could not be read: the station state and commit activity show no data", e);
+            return Optional.empty();
         } finally {
             refreshLock.unlock();
         }

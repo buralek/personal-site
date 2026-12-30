@@ -21,6 +21,7 @@ import buralek.site.backend.controlpanels.domain.model.Stack;
 import buralek.site.backend.controlpanels.domain.model.StackBuilder;
 import buralek.site.backend.controlpanels.domain.model.StackChannelBuilder;
 import buralek.site.backend.controlpanels.domain.model.StationState;
+import org.jspecify.annotations.Nullable;
 import org.springframework.stereotype.Service;
 
 /**
@@ -78,7 +79,11 @@ public class ControlPanelMapper {
                 .build();
     }
 
-    private StationStateResponse toStationStateResponse(StationState state) {
+    /** A missing reading stays missing: GitHub could not be read. */
+    private @Nullable StationStateResponse toStationStateResponse(@Nullable StationState state) {
+        if (state == null) {
+            return null;
+        }
         return new StationStateResponseBuilder()
                 .project(state.project())
                 .branch(state.branch())
@@ -89,7 +94,11 @@ public class ControlPanelMapper {
                 .build();
     }
 
-    private CommitActivityResponse toCommitActivityResponse(CommitActivity activity) {
+    /** A missing reading stays missing: GitHub could not be read. */
+    private @Nullable CommitActivityResponse toCommitActivityResponse(@Nullable CommitActivity activity) {
+        if (activity == null) {
+            return null;
+        }
         return new CommitActivityResponseBuilder()
                 .total(activity.total())
                 .heatmap(activity.heatmap())

@@ -56,6 +56,24 @@ class ControlPanelMapperTest {
     }
 
     @Test
+    @DisplayName("WHEN GitHub could not be read, THEN both GitHub parts stay null and the stored parts map")
+    void toControlPanelsResponse3() {
+        ControlPanel panel = new ControlPanelBuilder()
+                .availability(new AvailabilityBuilder().level(AvailabilityLevel.BUSY).percent(80).build())
+                .stationState(null)
+                .commitActivity(null)
+                .stack(buildStack())
+                .build();
+
+        ControlPanelsResponse result = mapper.toControlPanelsResponse(panel);
+
+        assertThat(result.stationState()).isNull();
+        assertThat(result.commitActivity()).isNull();
+        assertThat(result.availability().percent()).isEqualTo(80);
+        assertThat(result.stack().channels()).hasSize(2);
+    }
+
+    @Test
     @DisplayName("WHEN mapping a stack to the wire, THEN the channels keep their order")
     void toStackResponse1() {
         StackResponse result = mapper.toStackResponse(buildStack());

@@ -12,12 +12,16 @@ import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
+import java.util.Optional;
+
 /**
  * Serves the station's control panel and stores its two writable parts.
  *
  * <p>The panel joins three sources: availability and stack are stored, and
- * station state and commit activity come live from GitHub. A failure in any
- * source fails the whole panel; the part reads never touch GitHub.
+ * station state and commit activity come live from GitHub. When GitHub cannot
+ * be read, the two live readings are {@code null} and the stored ones still
+ * show. A failure of a stored part fails the whole panel. The part reads never
+ * touch GitHub.
  */
 @Slf4j
 @Service
@@ -29,11 +33,11 @@ public class ControlPanelService {
     private final StationActivityProvider stationActivityProvider;
 
     public ControlPanel getPanel() {
-        StationActivity activity = stationActivityProvider.fetch();
+        Optional<StationActivity> activity = stationActivityProvider.fetch();
         return new ControlPanelBuilder()
                 .availability(availabilityRepository.find())
-                .stationState(activity.stationState())
-                .commitActivity(activity.commitActivity())
+                .stationState(activity.map(StationActivity::stationState).orElse(null))
+                .commitActivity(activity.map(StationActivity::commitActivity).orElse(null))
                 .stack(stackRepository.find())
                 .build();
     }
