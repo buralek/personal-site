@@ -5,7 +5,7 @@ import { Observable } from 'rxjs';
 import { injectApiUrl } from '@app/core/config/app-config';
 import { TransmissionRequest } from './model/transmission.model';
 
-/** Single place the path is spelled, so the mock responder can't drift from it. */
+/** Single place the path is spelled: the service and its spec both read it. */
 export const TRANSMISSIONS_PATH = '/transmissions';
 
 /**

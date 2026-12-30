@@ -34,8 +34,7 @@ export const APP_CONFIG = new InjectionToken<AppConfig>('APP_CONFIG');
  * The absolute URL of an API path. Call from an injection context — a field
  * initializer or a functional interceptor.
  *
- * The one place host and path are joined, so a client and its mock responder
- * cannot join them differently and silently stop matching.
+ * The one place host and path are joined, so every client joins them the same way.
  */
 export function injectApiUrl(path: string): string {
   return `${inject(APP_CONFIG).apiBaseUrl}${path}`;

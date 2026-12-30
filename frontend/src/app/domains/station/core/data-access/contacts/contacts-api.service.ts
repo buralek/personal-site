@@ -4,7 +4,7 @@ import { computed, Service } from '@angular/core';
 import { injectApiUrl } from '@app/core/config/app-config';
 import { Contact, ContactsResponse } from './model/contact.model';
 
-/** Single place the path is spelled, so the mock responder can't drift from it. */
+/** Single place the path is spelled: the service and its spec both read it. */
 export const CONTACTS_PATH = '/contacts';
 
 /**

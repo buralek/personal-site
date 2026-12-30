@@ -10,7 +10,7 @@ import {
   ProjectsResponse,
 } from './model/project.model';
 
-/** Single place the path is spelled, so the mock responder can't drift from it. */
+/** Single place the path is spelled: the service and its spec both read it. */
 export const PROJECTS_PATH = '/projects';
 
 /**
