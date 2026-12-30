@@ -81,6 +81,17 @@ site:
     time-zone: Europe/Amsterdam
     # How long the panel reuses one GitHub answer.
     cache-ttl: 5m
+  transmissions:
+    # Anyone can send a transmission, so these limits protect the owner's
+    # inbox. A sender is one e-mail address, which nobody verifies: a script
+    # can type a new one each time. The site limit covers that case.
+    window: 1h
+    sender-window-limit: 5
+    # A sender who reaches this is blocked until the owner deletes the
+    # sender's rows.
+    sender-total-limit: 20
+    # Also keeps the site under Gmail's limit of about 500 e-mails a day.
+    site-window-limit: 20
 
 management:
   server:

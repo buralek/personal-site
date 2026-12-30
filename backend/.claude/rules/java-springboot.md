@@ -23,6 +23,7 @@ Your goal is to help me write high-quality Spring Boot applications by following
 
 ## Dependency Injection & Components
 - **Constructor Injection:** Always use `@RequiredArgsConstructor`; declare all dependencies `private final`.
+- **No `private static` methods in beans:** a private helper is a plain `private` method, even when it uses no field of the bean. Constants stay `private static final`.
 - **Stereotypes:** `@RestController` on controllers, `@Service` on application and domain services, `@Component` on infrastructure adapters and mappers.
 
 ## Configuration
