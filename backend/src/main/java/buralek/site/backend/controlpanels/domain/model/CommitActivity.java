@@ -10,7 +10,9 @@ import java.util.List;
  * <p>Build instances with {@code new CommitActivityBuilder()}.
  *
  * @param total   contributions across the window the grid covers
- * @param heatmap one intensity per day, from 0.1 to 1, oldest first
+ * @param heatmap one intensity per day, oldest first, in whole weeks from
+ *                Sunday to Saturday: 0.1 for a day without contributions or
+ *                still to come, from 0.4 to 1 for any other
  */
 @Value.Builder
 public record CommitActivity(int total, List<Double> heatmap) {

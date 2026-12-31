@@ -13,7 +13,9 @@ import tools.jackson.core.JacksonException;
 import tools.jackson.databind.PropertyNamingStrategies;
 import tools.jackson.databind.json.JsonMapper;
 
+import java.time.DayOfWeek;
 import java.time.LocalDate;
+import java.time.temporal.TemporalAdjusters;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -28,11 +30,14 @@ import java.util.Set;
 @Component
 public class StationActivityMapper {
 
-    /** How many days the heat grid shows: 13 weeks, the request's day last. */
+    /** How many days the heat grid shows: 13 whole weeks, the current one last. */
     public static final int HEATMAP_DAYS = 91;
 
     /** The faintest cell, so a day without contributions still shows as a cell. */
     static final double HEATMAP_FLOOR = 0.1;
+
+    /** Where active days start, well above the floor: one contribution must show. */
+    static final double ACTIVE_FLOOR = 0.4;
 
     static final String COMPLETED = "completed";
 
@@ -66,18 +71,21 @@ public class StationActivityMapper {
     }
 
     /**
-     * The heat grid for the {@value #HEATMAP_DAYS} days ending on
-     * {@code lastDay}, oldest first.
+     * The heat grid for the {@value #HEATMAP_DAYS} days from
+     * {@link #firstHeatmapDay}, oldest first. The days after {@code today}
+     * complete the current week, and count as days without contributions.
      *
-     * <p>Each cell is the day's contributions divided by the busiest day's,
-     * never below {@value #HEATMAP_FLOOR}. A day GitHub does not list counts
-     * as none. {@code total} sums the window's days.
+     * <p>A day without contributions is {@value #HEATMAP_FLOOR}. Any other day
+     * runs from {@value #ACTIVE_FLOOR} to 1, by the square root of its share of
+     * the busiest day. The root keeps one very busy day from dimming the rest.
+     * A day GitHub does not list counts as none. {@code total} sums the
+     * window's days.
      */
-    public CommitActivity toCommitActivity(List<ContributionDay> days, LocalDate lastDay) {
-        LocalDate firstDay = lastDay.minusDays(HEATMAP_DAYS - 1);
+    public CommitActivity toCommitActivity(List<ContributionDay> days, LocalDate today) {
+        LocalDate firstDay = firstHeatmapDay(today);
         Map<LocalDate, Integer> countByDay = new HashMap<>();
         for (ContributionDay day : days) {
-            if (!day.date().isBefore(firstDay) && !day.date().isAfter(lastDay)) {
+            if (!day.date().isBefore(firstDay) && !day.date().isAfter(today)) {
                 countByDay.merge(day.date(), day.count(), Integer::sum);
             }
         }
@@ -86,12 +94,27 @@ public class StationActivityMapper {
         List<Double> heatmap = new ArrayList<>(HEATMAP_DAYS);
         for (int offset = 0; offset < HEATMAP_DAYS; offset++) {
             int count = countByDay.getOrDefault(firstDay.plusDays(offset), 0);
-            heatmap.add(busiest == 0 ? HEATMAP_FLOOR : Math.max(HEATMAP_FLOOR, (double) count / busiest));
+            heatmap.add(intensity(count, busiest));
         }
         return new CommitActivityBuilder()
                 .total(total)
                 .heatmap(heatmap)
                 .build();
+    }
+
+    /**
+     * The Sunday the heat grid starts on. The grid ends on the Saturday of the
+     * current week, so every week in it is whole.
+     */
+    public static LocalDate firstHeatmapDay(LocalDate today) {
+        return today.with(TemporalAdjusters.nextOrSame(DayOfWeek.SATURDAY)).minusDays(HEATMAP_DAYS - 1);
+    }
+
+    private static double intensity(int count, int busiest) {
+        if (count == 0) {
+            return HEATMAP_FLOOR;
+        }
+        return ACTIVE_FLOOR + (1 - ACTIVE_FLOOR) * Math.sqrt((double) count / busiest);
     }
 
     /** Whether a run has finished, whatever its conclusion. */

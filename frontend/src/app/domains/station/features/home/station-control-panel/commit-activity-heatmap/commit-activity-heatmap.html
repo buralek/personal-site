@@ -7,18 +7,27 @@
 
     <!-- Decorative: the window and the total above say what the cells say, and
          ninety-odd unlabelled squares say it worse. -->
-    <div class="v-heat" [style.--heat-columns]="columns()" aria-hidden="true">
-      @for (cell of reading.heatmap; track $index) {
-        <i [style.opacity]="cell"></i>
+    <div class="v-heat" aria-hidden="true">
+      <div class="days">
+        @for (label of dayLabels; track $index) {
+          <span>{{ label }}</span>
+        }
+      </div>
+      @for (week of weeks(); track $index) {
+        <div class="week">
+          @for (cell of week; track $index) {
+            <i [style.opacity]="cell"></i>
+          }
+        </div>
       }
     </div>
 
     <div class="ft">
       <span class="legend">
         LESS
-        <i style="opacity: 0.12"></i>
-        <i style="opacity: 0.32"></i>
-        <i style="opacity: 0.6"></i>
+        <i style="opacity: 0.1"></i>
+        <i style="opacity: 0.5"></i>
+        <i style="opacity: 0.75"></i>
         <i style="opacity: 1"></i>
         MORE
       </span>

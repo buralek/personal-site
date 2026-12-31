@@ -6,6 +6,9 @@ import { ControlPanelsApiService } from '@station/core/data-access/control-panel
 /** One row per day of the week — the grid's height, whatever its width. */
 const HEATMAP_ROWS = 7;
 
+/** The rows' labels, Sunday first. Every other row, as GitHub prints them. */
+const DAY_LABELS = ['', 'MON', '', 'WED', '', 'FRI', ''];
+
 /**
  * Month names as the console prints them. A fixed table rather than
  * `toLocaleString`, so the screen reads the same on every machine — this is
@@ -14,11 +17,11 @@ const HEATMAP_ROWS = 7;
 const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 
 /**
- * Commit activity as a heat grid, with the totals printed around it.
+ * GitHub contributions as a heat grid, with the totals printed around it.
  *
  * The mock draws no grid: its heat area is an empty `<div>` filled at runtime
  * by an inline script with pseudo-random cells. Here the cells come from the
- * payload, so the page shows the station's commits rather than a browser's
+ * payload, so the page shows the station's activity rather than a browser's
  * idea of them.
  *
  * It reads its own slice off the panel's service rather than taking it as an
@@ -50,16 +53,18 @@ export class CommitActivityHeatmap {
     () => this.controlPanelsService.panel()?.commit_activity,
   );
 
-  /**
-   * How many columns the grid wraps at, derived from the cells themselves
-   * rather than fixed at thirteen: the payload decides how much history it
-   * sends, and a hardcoded width would silently mis-shape a shorter or longer
-   * one.
-   */
-  protected readonly columns = computed(() => {
-    const cells = this.commitActivity()?.heatmap.length ?? 0;
+  protected readonly dayLabels = DAY_LABELS;
 
-    return Math.max(1, Math.ceil(cells / HEATMAP_ROWS));
+  /**
+   * The cells cut into weeks, one column each. The payload holds whole weeks
+   * from Sunday to Saturday, so every row is one weekday.
+   */
+  protected readonly weeks = computed(() => {
+    const cells = this.commitActivity()?.heatmap ?? [];
+
+    return Array.from({ length: Math.ceil(cells.length / HEATMAP_ROWS) }, (_, week) =>
+      cells.slice(week * HEATMAP_ROWS, (week + 1) * HEATMAP_ROWS),
+    );
   });
 
   /**
@@ -67,24 +72,24 @@ export class CommitActivityHeatmap {
    * does not span two.
    *
    * Counted off the cells, on one assumption stated here because the payload
-   * cannot state it: the last cell is today. The endpoint sends intensities
+   * cannot state it: the last column is the current week. The endpoint sends intensities
    * with no dates attached, and a window carried beside them would be a second
    * claim about the same data — which is how the design ended up labelling an
    * 18-column grid `52W`.
    */
   protected readonly window = computed(() => {
-    const cells = this.commitActivity()?.heatmap.length ?? 0;
+    const weeks = this.weeks().length;
 
-    if (cells === 0) {
+    if (weeks === 0) {
       return '';
     }
 
-    const end = new Date();
-    const start = new Date(end);
-    start.setDate(start.getDate() - (cells - 1));
+    const today = new Date();
+    const start = new Date(today);
+    start.setDate(start.getDate() - start.getDay() - (weeks - 1) * HEATMAP_ROWS);
 
     const from = MONTHS[start.getMonth()];
-    const to = MONTHS[end.getMonth()];
+    const to = MONTHS[today.getMonth()];
 
     return from === to ? to : `${from} - ${to}`;
   });

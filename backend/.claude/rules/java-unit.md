@@ -68,7 +68,7 @@ Use for pure unit tests with no Spring context.
 
 ```java
 @ExtendWith(MockitoExtension.class)
-class SampleApplicationServiceImplTest {
+class SampleApplicationServiceTest {
 
     @Mock
     private SampleDomainService sampleDomainService;
@@ -77,7 +77,7 @@ class SampleApplicationServiceImplTest {
     private SampleMapper sampleMapper;
 
     @InjectMocks
-    private SampleApplicationServiceImpl sampleApplicationService;
+    private SampleApplicationService sampleApplicationService;
 
     @Test
     @DisplayName("WHEN calling getSampleById, THEN domain sample is mapped and returned")

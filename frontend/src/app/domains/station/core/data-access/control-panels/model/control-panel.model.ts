@@ -54,11 +54,13 @@ export interface StationStatePanel {
 
 /** The contribution heat grid and the total printed above it. */
 export interface CommitActivityPanel {
-  /** Commits across the window the heat grid covers. */
+  /** Contributions across the window the heat grid covers. */
   total: number;
   /**
-   * One intensity per cell, in fill order, one cell per day. Its length is the
-   * only statement of how much history this is: the grid is seven rows tall,
+   * One intensity per day, oldest first, in whole weeks from Sunday to
+   * Saturday, the current week last: 0.1 for a day without contributions or
+   * still to come, 0.4 to 1 for any other. Its length is the only
+   * statement of how much history this is: the grid is seven rows tall,
    * so both the column count and the months named above it are counted off the
    * array. A separate window field would be a second claim about the same
    * data, and the design shows what that costs — its header says 52 weeks over

@@ -29,7 +29,7 @@ describe('StationControlPanel', () => {
   };
 
   /** The four instrument frames, in the order the plate lays them out. */
-  const LABELS = ['AVAILABILITY', 'STATION STATE', 'COMMITS', 'STACK LEVELS'];
+  const LABELS = ['AVAILABILITY', 'STATION STATE', 'ACTIVITY', 'STACK LEVELS'];
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({

@@ -71,11 +71,11 @@ describe('CommitActivityHeatmap', () => {
   }
 
   function cells(): HTMLElement[] {
-    return Array.from(el.querySelectorAll<HTMLElement>('.v-heat i'));
+    return Array.from(el.querySelectorAll<HTMLElement>('.week i'));
   }
 
-  function columns(): string {
-    return el.querySelector<HTMLElement>('.v-heat')?.style.getPropertyValue('--heat-columns') ?? '';
+  function weeks(): HTMLElement[] {
+    return Array.from(el.querySelectorAll<HTMLElement>('.week'));
   }
 
   it('draws one cell per entry, at the intensity the endpoint sent', async () => {
@@ -85,26 +85,25 @@ describe('CommitActivityHeatmap', () => {
     expect(cells().map((cell) => Number.parseFloat(cell.style.opacity))).toEqual(READING.heatmap);
   });
 
-  it('wraps the grid to seven rows by counting the cells it was given', async () => {
-    // Fourteen cells over seven days is two weeks wide. Derived, never fixed at
-    // the mock's thirteen — the payload decides how much history it sends.
+  it('draws one column per week, seven cells tall', async () => {
     await show(READING);
 
-    expect(columns()).toBe('2');
+    expect(weeks().map((week) => week.children.length)).toEqual([7, 7]);
   });
 
-  it('reshapes rather than breaking when the history is shortened', async () => {
-    await show({ ...READING, heatmap: READING.heatmap.slice(0, 7) });
+  it('labels Monday, Wednesday and Friday beside their rows', async () => {
+    await show(READING);
 
-    expect(cells().length).toBe(7);
-    expect(columns()).toBe('1');
+    const labels = Array.from(el.querySelectorAll('.days span'), (day) => day.textContent?.trim());
+
+    expect(labels).toEqual(['', 'MON', '', 'WED', '', 'FRI', '']);
   });
 
-  it('never lets the grid collapse to no columns at all', async () => {
+  it('draws no weeks when the history is empty', async () => {
     await show({ ...READING, heatmap: [] });
 
     expect(cells().length).toBe(0);
-    expect(columns()).toBe('1');
+    expect(weeks().length).toBe(0);
   });
 
   it('prints the totals around the grid from the reading', async () => {
@@ -115,8 +114,8 @@ describe('CommitActivityHeatmap', () => {
     expect(el.querySelector('.hd b')?.textContent).toContain('1,284');
   });
 
-  it('names the window in months, counted back from today across the cells', async () => {
-    // Ninety-one cells ending 30 Aug 2026 reach back into June.
+  it('names the window in months, counted back from this week across the columns', async () => {
+    // Thirteen weeks, the last holding 30 Aug 2026, reach back into June.
     await show({ ...READING, heatmap: Array.from({ length: 91 }, () => 0.5) });
 
     expect(el.querySelector('.hd')?.textContent).toContain('CONTRIB JUN - AUG');

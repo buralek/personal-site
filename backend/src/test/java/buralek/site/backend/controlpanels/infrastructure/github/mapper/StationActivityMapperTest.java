@@ -17,11 +17,13 @@ import java.util.List;
 import java.util.Set;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.within;
 
 class StationActivityMapperTest {
 
-    private static final LocalDate LAST_DAY = LocalDate.parse("2026-12-21");
-    private static final LocalDate FIRST_DAY = LocalDate.parse("2026-09-22");
+    /** A Monday, so its week has five days still to come. */
+    private static final LocalDate TODAY = LocalDate.parse("2026-12-21");
+    private static final LocalDate FIRST_DAY = LocalDate.parse("2026-09-27");
     private static final String REPORT = "{\"tests_passing\": 382, \"tests_total\": 384}";
 
     private final StationActivityMapper mapper = new StationActivityMapper();
@@ -104,56 +106,75 @@ class StationActivityMapperTest {
     @Test
     @DisplayName("WHEN mapping the commit activity, THEN the heatmap has 91 cells")
     void toCommitActivity1() {
-        CommitActivity result = mapper.toCommitActivity(List.of(day(LAST_DAY, 3)), LAST_DAY);
+        CommitActivity result = mapper.toCommitActivity(List.of(day(TODAY, 3)), TODAY);
 
         assertThat(result.heatmap()).hasSize(91);
     }
 
     @Test
-    @DisplayName("WHEN days differ, THEN the busiest day is 1, others are their share of it, oldest first")
+    @DisplayName("WHEN days differ, THEN the busiest day is 1, others scale by the root of their share, oldest first")
     void toCommitActivity2() {
         CommitActivity result = mapper.toCommitActivity(List.of(
-                day(FIRST_DAY, 5),
-                day(LAST_DAY.minusDays(1), 2),
-                day(LAST_DAY, 10)), LAST_DAY);
+                day(FIRST_DAY, 4),
+                day(TODAY.minusDays(1), 1),
+                day(TODAY, 16)), TODAY);
 
-        assertThat(result.heatmap().getFirst()).isEqualTo(0.5);
-        assertThat(result.heatmap().get(89)).isEqualTo(0.2);
-        assertThat(result.heatmap().getLast()).isEqualTo(1.0);
+        assertThat(result.heatmap().getFirst()).isCloseTo(0.7, within(1e-9));
+        assertThat(result.heatmap().get(84)).isCloseTo(0.55, within(1e-9));
+        assertThat(result.heatmap().get(85)).isCloseTo(1.0, within(1e-9));
     }
 
     @Test
-    @DisplayName("WHEN a day has few or no contributions, THEN its cell is the 0.1 floor")
+    @DisplayName("WHEN a day has one contribution beside a very busy day, THEN it is still far brighter than an empty day")
     void toCommitActivity3() {
         CommitActivity result = mapper.toCommitActivity(List.of(
-                day(LAST_DAY.minusDays(1), 1),
-                day(LAST_DAY, 100)), LAST_DAY);
+                day(TODAY.minusDays(1), 1),
+                day(TODAY, 100)), TODAY);
 
-        assertThat(result.heatmap().get(89)).isEqualTo(0.1);
+        assertThat(result.heatmap().get(84)).isCloseTo(0.46, within(1e-9));
         assertThat(result.heatmap().get(50)).isEqualTo(0.1);
     }
 
     @Test
     @DisplayName("WHEN the window has no contributions, THEN all 91 cells are 0.1 and total is 0")
     void toCommitActivity4() {
-        CommitActivity result = mapper.toCommitActivity(List.of(day(LAST_DAY, 0)), LAST_DAY);
+        CommitActivity result = mapper.toCommitActivity(List.of(day(TODAY, 0)), TODAY);
 
         assertThat(result.heatmap()).hasSize(91).containsOnly(0.1);
         assertThat(result.total()).isZero();
     }
 
     @Test
-    @DisplayName("WHEN days fall outside the 91-day window, THEN they count toward neither total nor the busiest day")
+    @DisplayName("WHEN days fall before the window or after today, THEN they count toward neither total nor the busiest day")
     void toCommitActivity5() {
         CommitActivity result = mapper.toCommitActivity(List.of(
                 day(FIRST_DAY.minusDays(1), 50),
                 day(FIRST_DAY, 4),
-                day(LAST_DAY, 2),
-                day(LAST_DAY.plusDays(1), 50)), LAST_DAY);
+                day(TODAY, 1),
+                day(TODAY.plusDays(1), 50)), TODAY);
 
-        assertThat(result.total()).isEqualTo(6);
-        assertThat(result.heatmap().getFirst()).isEqualTo(1.0);
-        assertThat(result.heatmap().getLast()).isEqualTo(0.5);
+        assertThat(result.total()).isEqualTo(5);
+        assertThat(result.heatmap().getFirst()).isCloseTo(1.0, within(1e-9));
+        assertThat(result.heatmap().get(85)).isCloseTo(0.7, within(1e-9));
+    }
+
+    @Test
+    @DisplayName("WHEN the current week is not over, THEN its coming days are empty cells that complete it")
+    void toCommitActivity6() {
+        CommitActivity result = mapper.toCommitActivity(List.of(day(TODAY, 3)), TODAY);
+
+        assertThat(result.heatmap().subList(86, 91)).containsOnly(0.1);
+    }
+
+    @ParameterizedTest
+    @CsvSource({
+            "2026-12-26, 2026-09-27",
+            "2026-12-27, 2026-10-04",
+            "2026-12-31, 2026-10-04"
+    })
+    @DisplayName("WHEN today is any weekday, THEN the grid starts on the Sunday 13 whole weeks need")
+    void firstHeatmapDay1(LocalDate today, LocalDate expected) {
+        assertThat(StationActivityMapper.firstHeatmapDay(today)).isEqualTo(expected);
     }
 
     private static WorkflowRun run(String status, String conclusion) {
