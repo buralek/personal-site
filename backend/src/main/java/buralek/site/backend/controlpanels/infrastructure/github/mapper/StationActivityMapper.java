@@ -128,7 +128,7 @@ public class StationActivityMapper {
      * {@code in_progress}, and GitHub's rarer {@code waiting} and
      * {@code pending}.
      */
-    private static String status(List<WorkflowRun> runs) {
+    private String status(List<WorkflowRun> runs) {
         if (runs.isEmpty()) {
             return "unknown";
         }
@@ -144,7 +144,7 @@ public class StationActivityMapper {
      * not hold two sane counts. A bad report is the CI job's fault, not a
      * GitHub outage, so it never fails the panel.
      */
-    private static @Nullable TestCounts parseTestReport(@Nullable String testReport) {
+    private @Nullable TestCounts parseTestReport(@Nullable String testReport) {
         if (testReport == null) {
             return null;
         }

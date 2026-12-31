@@ -14,4 +14,6 @@ metadata:
 data:
   lifecheck.json: |-
     {{- .Files.Get "files/dashboards/lifecheck.json" | nindent 4 }}
+  transmissions.json: |-
+    {{- .Files.Get "files/dashboards/transmissions.json" | nindent 4 }}
 {{- end }}

@@ -178,7 +178,7 @@ public class GithubClient implements GithubGateway {
     }
 
     /** A branch whose tip is not a commit carries no history: it has none. */
-    private static List<BranchRef.Commit> commitsOn(BranchRef branch) {
+    private List<BranchRef.Commit> commitsOn(BranchRef branch) {
         if (branch.target() == null || branch.target().history() == null
                 || branch.target().history().nodes() == null) {
             return List.of();
@@ -226,7 +226,7 @@ public class GithubClient implements GithubGateway {
         return body;
     }
 
-    private static <T> T required(@Nullable T value, String field) {
+    private <T> T required(@Nullable T value, String field) {
         if (value == null) {
             throw new GithubUnavailableException("GitHub's answer has no [" + field + "]");
         }

@@ -6,7 +6,8 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.validation.annotation.Validated;
 
 /**
- * The owner's bearer token, which every write request must carry.
+ * The owner's bearer token, which every write except
+ * {@code POST /transmissions} must carry.
  *
  * <p>Supplied by the deployment, never baked into the build. The property has
  * no default, so a missing token fails startup instead of leaving writes open.

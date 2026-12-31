@@ -2,6 +2,7 @@ package buralek.site.backend.controlpanels.infrastructure.github.adapter;
 
 import buralek.site.backend.admin.application.service.AdminApplicationService;
 import buralek.site.backend.common.cache.application.config.CacheConfig;
+import buralek.site.backend.common.time.application.config.ClockConfig;
 import buralek.site.backend.controlpanels.application.config.ControlPanelsConfig;
 import buralek.site.backend.controlpanels.domain.model.StationActivity;
 import buralek.site.backend.controlpanels.infrastructure.github.mapper.StationActivityMapper;
@@ -35,6 +36,7 @@ import static org.mockito.Mockito.when;
 // GitHub port is a mock, so each call to it is one round of GitHub calls.
 @SpringJUnitConfig({
         CacheConfig.class,
+        ClockConfig.class,
         ControlPanelsConfig.class,
         StationActivityMapper.class,
         GithubStationActivityReader.class,

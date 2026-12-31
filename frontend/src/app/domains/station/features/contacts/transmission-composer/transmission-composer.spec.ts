@@ -55,6 +55,17 @@ describe('TransmissionComposer', () => {
     return fixture.debugElement.query(By.directive(MatTooltip))?.injector.get(MatTooltip) ?? null;
   }
 
+  /** Fills the form, sends it, and answers with a Problem JSON error. */
+  async function sendAndFail(status: number, problem: object): Promise<void> {
+    await fillIn();
+    sendButton().click();
+    await fixture.whenStable();
+    httpMock
+      .expectOne(testApiUrl(TRANSMISSIONS_PATH))
+      .flush(problem, { status, statusText: 'Refused' });
+    await fixture.whenStable();
+  }
+
   /** Types into a field the way a reader would, then lets the view settle. */
   async function type(selector: string, value: string): Promise<void> {
     const input = field<HTMLInputElement | HTMLTextAreaElement>(selector);
@@ -78,7 +89,6 @@ describe('TransmissionComposer', () => {
     for (const id of ['reply-to', 'subject', 'body']) {
       expect(el.querySelector(`label[for="${id}"]`)).toBeTruthy();
     }
-    expect(el.querySelector('.tc-check')?.textContent).toContain('SEND ME A COPY');
   });
 
   it('will not send until every field is filled', async () => {
@@ -121,6 +131,45 @@ describe('TransmissionComposer', () => {
     expect(tip()?.message).toBe('Needs a message before it can transmit.');
   });
 
+  it.each([
+    { id: 'subject', limit: 200, name: 'the subject' },
+    { id: 'body', limit: 5000, name: 'the message' },
+  ])('sends $id at its limit, and refuses one character more', async ({ id, limit, name }) => {
+    await fillIn();
+    // Surrounding spaces are not sent, so they do not count.
+    await type(`#${id}`, ` ${'x'.repeat(limit)} `);
+    expect(refuses()).toBe(false);
+    expect(el.querySelector(`#${id}-error`)).toBeNull();
+
+    await type(`#${id}`, 'x'.repeat(limit + 1));
+    expect(field(`#${id}-error`).textContent).toContain(
+      `Too long: ${limit + 1} of ${limit} characters.`,
+    );
+    expect(refuses()).toBe(true);
+    expect(tip()?.message).toBe(`Shorten ${name} before it can transmit.`);
+
+    sendButton().click();
+    await fixture.whenStable();
+    httpMock.expectNone(testApiUrl(TRANSMISSIONS_PATH));
+  });
+
+  it('counts the return address too', async () => {
+    await type('#reply-to', 'x'.repeat(254));
+    expect(el.querySelector('#reply-to-error')).toBeNull();
+
+    await type('#reply-to', 'x'.repeat(255));
+    expect(field('#reply-to-error').textContent).toContain('Too long: 255 of 254 characters.');
+  });
+
+  it('ties an error to its field for a screen reader', async () => {
+    expect(field('#subject').getAttribute('aria-invalid')).toBeNull();
+
+    await type('#subject', 'x'.repeat(201));
+
+    expect(field('#subject').getAttribute('aria-invalid')).toBe('true');
+    expect(field('#subject').getAttribute('aria-describedby')).toBe('subject-error');
+  });
+
   it('drops the tooltip once it will send', async () => {
     await fillIn();
 
@@ -149,11 +198,14 @@ describe('TransmissionComposer', () => {
     expect(field('.tc-crt').textContent).not.toContain('@');
   });
 
-  it('sends what was typed, trimmed, with the copy box as the reader left it', async () => {
+  it('offers no copy, because the station sends none', () => {
+    expect(el.querySelector('input[type="checkbox"]')).toBeNull();
+    expect(el.textContent).not.toContain('COPY');
+  });
+
+  it('sends what was typed, trimmed, and asks for no copy', async () => {
     await fillIn();
     await type('#body', '  Could we set up a call next week?  ');
-    field<HTMLInputElement>('.tc-check input').click();
-    await fixture.whenStable();
 
     sendButton().click();
     await fixture.whenStable();
@@ -162,7 +214,6 @@ describe('TransmissionComposer', () => {
     const body = request.body as Record<string, unknown>;
     expect(body['reply_to']).toBe('someone@example.test');
     expect(body['body']).toBe('Could we set up a call next week?');
-    // Ticked by default, so one click turns it off.
     expect(body['copy_to_sender']).toBe(false);
   });
 
@@ -215,6 +266,50 @@ describe('TransmissionComposer', () => {
     // Nothing typed is lost — the reader can send it again.
     expect(field<HTMLTextAreaElement>('#body').value).toContain('call next week');
     expect(refuses()).toBe(false);
+  });
+
+  it('shows each backend error under its field, and clears it on an edit', async () => {
+    await sendAndFail(400, {
+      detail: 'The request has invalid fields. See errors.',
+      errors: [
+        { field: 'reply_to', message: 'must be a well-formed email address' },
+        { field: 'subject', message: 'must be one line without control characters' },
+      ],
+    });
+
+    expect(field('#reply-to-error').textContent).toContain('well-formed email address');
+    expect(field('#subject-error').textContent).toContain('must be one line');
+    expect(el.querySelector('#body-error')).toBeNull();
+    // Not the backend's "See errors": the errors are right there.
+    expect(field('.tc-failed').textContent).toContain('Some fields need a change.');
+
+    await type('#reply-to', 'someone.else@example.test');
+    expect(el.querySelector('#reply-to-error')).toBeNull();
+    expect(el.querySelector('#subject-error')).toBeTruthy();
+
+    await type('#subject', 'Another question');
+    expect(el.querySelector('#subject-error')).toBeNull();
+    // Nothing is left to change, so the general line goes too.
+    expect(field('.tc-failed').textContent).not.toContain('NOT SENT');
+  });
+
+  it('reports an error on a field the form does not show in the general line', async () => {
+    await sendAndFail(400, {
+      detail: 'The request has invalid fields. See errors.',
+      errors: [{ field: 'copy_to_sender', message: 'must not be null' }],
+    });
+
+    expect(el.querySelector('.tc-error')).toBeNull();
+    expect(field('.tc-failed').textContent).toContain('The request has invalid fields.');
+  });
+
+  it.each([
+    { status: 429, detail: 'Too many messages. Try again later.' },
+    { status: 403, detail: 'This message was not accepted.' },
+  ])("shows the backend's own words for a $status", async ({ status, detail }) => {
+    await sendAndFail(status, { detail });
+
+    expect(field('.tc-failed').textContent).toContain(detail);
   });
 
   it('falls back to the status when the failure carries no words', async () => {

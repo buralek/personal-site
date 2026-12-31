@@ -85,7 +85,7 @@ without it.
 | --- | --- |
 | Site | <http://buralek.localhost> — `www.` redirects here |
 | Swagger UI | <http://api.buralek.localhost/swagger-ui> — the spec is at `/openapi`. Reads need nothing; for a write, click *Authorize* and paste `secrets.backend.adminToken` |
-| Grafana | <http://grafana.localhost> — *Dashboards → Personal site → Lifecheck* |
+| Grafana | <http://grafana.localhost> — *Dashboards → Personal site*: *Lifecheck* for the pods, *Email transmissions* for the visitors' messages |
 
 Grafana's login is `secrets.grafana.adminUser` / `adminPassword` from the
 secrets file.
@@ -148,6 +148,9 @@ so it refuses to start without any one:
 - `SITE_GITHUB_OWNER` to `buralek`, and `SITE_GITHUB_REPOSITORY` to
   `personal-site`, as in `values-local.yaml`.
 - `SITE_GITHUB_TOKEN` to `secrets.backend.githubToken`, from the secrets file.
+- `SITE_MAIL_USERNAME`, `SITE_MAIL_PASSWORD` and `SITE_MAIL_RECIPIENT` to
+  `username`, `password` and `recipient` under `secrets.backend.mail`, from the
+  secrets file. Local runs send real e-mail.
 
 ## Backend tests and Docker
 

@@ -8,8 +8,6 @@ import org.springframework.cache.caffeine.CaffeineCacheManager;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
-import java.time.Clock;
-
 /**
  * Beans the control panel needs beyond its own components, and its
  * {@link ControlPanelsProperties}.
@@ -20,16 +18,6 @@ public class ControlPanelsConfig {
 
     /** The cache that holds the one answer read from GitHub. */
     public static final String STATION_ACTIVITY_CACHE = "station-activity";
-
-    /**
-     * The clock that decides "now": where this week starts, and which 91 days
-     * the heatmap covers. Tests pass a fixed clock instead. UTC, because each
-     * caller applies the configured time zone itself.
-     */
-    @Bean
-    public Clock clock() {
-        return Clock.systemUTC();
-    }
 
     /**
      * Registers {@value #STATION_ACTIVITY_CACHE}, with its configured lifetime.

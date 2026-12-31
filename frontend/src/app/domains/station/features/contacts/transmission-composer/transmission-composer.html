@@ -23,8 +23,13 @@
         autocomplete="email"
         placeholder="your.callsign@somewhere.net"
         [value]="replyTo()"
-        (input)="replyTo.set($any($event.target).value)"
+        [attr.aria-invalid]="errors().reply_to ? 'true' : null"
+        [attr.aria-describedby]="errors().reply_to ? 'reply-to-error' : null"
+        (input)="edit('reply_to', $any($event.target).value)"
       />
+      @if (errors().reply_to; as message) {
+        <p class="tc-error" id="reply-to-error">{{ message }}</p>
+      }
 
       <label class="tc-label" for="subject">SUBJECT</label>
       <input
@@ -34,8 +39,13 @@
         name="subject"
         placeholder="a line about why you're transmitting"
         [value]="subject()"
-        (input)="subject.set($any($event.target).value)"
+        [attr.aria-invalid]="errors().subject ? 'true' : null"
+        [attr.aria-describedby]="errors().subject ? 'subject-error' : null"
+        (input)="edit('subject', $any($event.target).value)"
       />
+      @if (errors().subject; as message) {
+        <p class="tc-error" id="subject-error">{{ message }}</p>
+      }
     </div>
 
     <!-- The screen is where the message is typed, not a preview of it: the
@@ -53,21 +63,16 @@
         rows="7"
         placeholder="Type here."
         [value]="body()"
-        (input)="body.set($any($event.target).value)"
+        [attr.aria-invalid]="errors().body ? 'true' : null"
+        [attr.aria-describedby]="errors().body ? 'body-error' : null"
+        (input)="edit('body', $any($event.target).value)"
       ></textarea>
     </div>
+    @if (errors().body; as message) {
+      <p class="tc-error" id="body-error">{{ message }}</p>
+    }
 
     <div class="tc-controls">
-      <label class="tc-check">
-        <input
-          type="checkbox"
-          name="copy-to-sender"
-          [checked]="copyToSender()"
-          (change)="copyToSender.set($any($event.target).checked)"
-        />
-        SEND ME A COPY
-      </label>
-
       <!-- `aria-disabled`, not `disabled`: a disabled button fires no mouse
            events, so it could carry no tooltip, and it drops out of the tab
            order. The tooltip shows the reason on hover and on focus, and

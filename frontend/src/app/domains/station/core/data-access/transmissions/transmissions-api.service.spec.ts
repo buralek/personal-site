@@ -14,7 +14,7 @@ describe('TransmissionsApiService', () => {
     reply_to: 'someone@example.test',
     subject: 'A contracting question',
     body: 'Could we set up a call next week?',
-    copy_to_sender: true,
+    copy_to_sender: false,
   };
 
   beforeEach(() => {
