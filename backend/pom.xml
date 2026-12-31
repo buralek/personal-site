@@ -44,6 +44,16 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-actuator</artifactId>
         </dependency>
+        <!-- Spring's cache annotations, backed by Caffeine: Spring's own
+             in-memory cache has no expiry. -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-cache</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.github.ben-manes.caffeine</groupId>
+            <artifactId>caffeine</artifactId>
+        </dependency>
         <!-- The GraphQL client only, for GitHub's GraphQL API. Not the Boot
              GraphQL starter, which would serve a GraphQL endpoint. -->
         <dependency>

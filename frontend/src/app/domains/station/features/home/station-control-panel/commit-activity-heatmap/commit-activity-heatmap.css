@@ -1,5 +1,5 @@
 /* ============================================================
-   COMMITS — contribution heat grid
+   ACTIVITY — contribution heat grid
    ------------------------------------------------------------
    The screen itself comes from screen.css. What is here is the
    heat area and the header and footer printed around it, ported
@@ -32,18 +32,40 @@
   letter-spacing: 0.22em;
   color: var(--sage);
 }
-/* Flex rather than grid, per the project's layout rule. `flex-wrap` has no
-   notion of a column count, so the count is restated as an explicit basis:
-   each cell takes an equal share of the row once the gaps between them are
-   taken out. The count arrives from the component, since the payload decides
-   how much history it sends. */
+/* Flex rather than grid, per the project's layout rule: a row of week columns,
+   each seven slots tall. The weeks share the width equally, so however much
+   history the payload sends, it fits. */
 .v-heat {
   display: flex;
-  flex-wrap: wrap;
   gap: 3px;
 }
-.v-heat i {
-  flex: 0 0 calc((100% - (var(--heat-columns) - 1) * 3px) / var(--heat-columns));
+/* Stretched to the weeks' height and cut into the same seven slots, so each
+   label sits beside its own row. */
+.days {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-right: 0.25rem;
+  font-size: 0.44rem;
+  letter-spacing: 0.1em;
+  opacity: 0.72;
+}
+/* No height of its own, so an empty label takes the same slot as a full one. */
+.days span {
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  min-height: 0;
+  line-height: 1;
+}
+.week {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.week i {
   aspect-ratio: 1;
   border-radius: 2px;
   background: var(--sage);

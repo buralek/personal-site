@@ -93,6 +93,7 @@ DELETE /{resources}/{resource-id}    delete one item              owner token
 GET    /{resources}                  { "{field}": { … }, … }    singleton
 GET    /{resources}/{part}           one part of a singleton
 PUT    /{resources}/{part}           replace one part             owner token
+{any}  /admin/{things}               operate the running backend  owner token
 GET    /openapi                      the OpenAPI spec             public
 GET    /swagger-ui                   the Swagger UI over that spec public
 ```
@@ -138,7 +139,7 @@ follow". If a guideline turns out to be wrong for this project, the deviation
 gets written **here**, with its reason, in the same change that takes it —
 never left implicit in code.
 
-Five deviations stand.
+Six deviations stand.
 
 **No one-element collections.**
 [134](https://opensource.zalando.com/restful-api-guidelines/#134)'s second
@@ -179,6 +180,16 @@ being an object rather than about what the array inside it is called.
 Applies to every collection this API serves, not only `/contacts`. One
 endpoint spelling it one way and the next another would cost the consistency
 that is the only thing a generic name was buying.
+
+**An `/admin` prefix.** The guidelines build a path from resources
+([143](https://opensource.zalando.com/restful-api-guidelines/#143)), and
+`/admin` is not one. It marks the operations on the running backend, which
+belong to no resource, such as `DELETE /admin/caches`. The rest of the path
+conforms: a plural noun, and the method carries the action.
+
+- A write to a resource stays at that resource's own path, never under `/admin`.
+- Every `/admin` route needs the owner's token, reads included.
+- `AdminController` serves all of them.
 
 **One host for every service.**
 [224](https://opensource.zalando.com/restful-api-guidelines/#224) names each

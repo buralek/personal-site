@@ -31,6 +31,7 @@ Your goal is to help me write high-quality Spring Boot applications by following
 - **Secrets:** Never hardcode; inject via `@Value("${...}")` from environment variables or config files. Document which keys must be overridden in production.
 
 ## Application Layer
+- **Services are plain classes:** an application or domain service has no interface. Interfaces are for ports.
 - **REST Design:** Design clear and consistent RESTful endpoints following the Zalando RESTful API Guidelines — binding for this repo, on both sides of the wire, per [api-design.md](../../../.claude/rules/api-design.md). Note the examples in this file and in [java-unit.md](java-unit.md) predate that rule and are not evidence of a conformant shape.
 - **Swagger:** Annotate controllers with `@Tag`, operations with `@Operation`, schemas with `@Schema`. Use `springdoc-openapi-starter-webmvc-ui`.
 - **DTOs:**
