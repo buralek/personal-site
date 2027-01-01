@@ -35,6 +35,11 @@
       >
       <span class="line">Introduced and set up AI-assisted development.</span>
     </p>
+    @if (cvExists()) {
+      <!-- No `download` attribute: browsers ignore it on a link to another
+           origin. The backend's attachment header starts the download. -->
+      <a class="cv-link" [href]="cvUrl">DOWNLOAD CV</a>
+    }
   </div>
 
   <app-nearby-stations />

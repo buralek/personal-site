@@ -89,6 +89,10 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/hobbies", "/hobbies/*").permitAll()
                         .requestMatchers(HttpMethod.GET, "/projects", "/projects/*").permitAll()
                         .requestMatchers(HttpMethod.GET, "/control-panels", "/control-panels/*").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/cvs").permitAll()
+                        // A GET rule does not cover HEAD. The FE asks with HEAD
+                        // whether a CV exists before it offers the download.
+                        .requestMatchers(HttpMethod.HEAD, "/cvs").permitAll()
                         .requestMatchers(HttpMethod.POST, "/transmissions").permitAll()
                         .requestMatchers(HttpMethod.GET, API_DOCS_PATHS).permitAll()
                         .anyRequest().authenticated())

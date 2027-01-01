@@ -14,6 +14,7 @@ import org.springframework.test.web.servlet.MockMvc;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.head;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.options;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.header;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
@@ -78,6 +79,17 @@ class CorsConfigTest {
         mockMvc.perform(get("/unmapped")
                         .header("Origin", ALLOWED_ORIGIN))
                 .andExpect(status().isUnauthorized())
+                .andExpect(header().string("Access-Control-Allow-Origin", ALLOWED_ORIGIN));
+    }
+
+    // The filter checks the method of the request itself, not only a preflight's.
+    // A method missing from the list answers 403 here.
+    @Test
+    @DisplayName("WHEN a HEAD request comes from the allowed origin, THEN the filter lets it through")
+    void corsFilter5() throws Exception {
+        mockMvc.perform(head("/cvs")
+                        .header("Origin", ALLOWED_ORIGIN))
+                .andExpect(status().isNotFound())
                 .andExpect(header().string("Access-Control-Allow-Origin", ALLOWED_ORIGIN));
     }
 

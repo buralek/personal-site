@@ -14,7 +14,7 @@ Your goal is to help me write high-quality Spring Boot applications by following
 - **Lombok for beans and entities only:** `@RequiredArgsConstructor` and `@Slf4j` on Spring beans — services, controllers, adapters, mappers, configs. `@NoArgsConstructor(access = AccessLevel.PROTECTED)`, `@Getter`, `@Builder` and `@AllArgsConstructor(access = AccessLevel.PRIVATE)` on JPA entities. Nothing else uses Lombok.
 - **Package Structure:** Hexagonal (Ports & Adapters) with three top-level packages per feature:
     - `domain/` — pure business logic: `model/`, `service/`, `port/` (interfaces), `exception/`
-    - `application/` — use-cases: `controller/`, `service/`, `dto/`, `mapper/`, `config/`, `properties/`, `filter/`, `handler/`
+    - `application/` — use-cases: `controller/`, `service/`, `dto/`, `mapper/`, `config/`, `properties/`, `filter/`, `handler/`, `validation/` (custom Bean Validation constraints)
     - `infrastructure/` — JPA adapters: `persistent/entity/`, `persistent/repository/`, `persistent/adapter/`, `persistent/mapper/`
 - **Shared code:** cross-cutting concerns live under `common/`, one module per concern, shaped like a feature: the concern first, the layers inside (`common/security/application/config/`, `common/error/domain/exception/`). Never put layers first in `common/`: one concern would then spread across every layer folder.
     - A feature may import a `common` module. A `common` module never imports a feature.
