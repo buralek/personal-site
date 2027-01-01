@@ -162,7 +162,7 @@ than inlined.
 ## Scope
 
 Applies to artwork. Not covered: CSS shapes (`clip-path`, `border-radius`),
-which stay in CSS, and `public/favicon.ico`.
+which stay in CSS, and `public/favicon.svg`.
 
 **Icons are a different problem** — a standalone icon is its own `<svg>` and
 wants CSS theming, so it is inlined rather than referenced. The codebase has
