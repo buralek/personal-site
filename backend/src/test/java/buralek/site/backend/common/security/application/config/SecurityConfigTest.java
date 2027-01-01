@@ -9,6 +9,7 @@ import org.springframework.test.context.TestPropertySource;
 import org.springframework.test.web.servlet.MockMvc;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.head;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
@@ -49,5 +50,12 @@ class SecurityConfigTest {
     void securityFilterChain4() throws Exception {
         mockMvc.perform(get("/v3/api-docs"))
                 .andExpect(status().isUnauthorized());
+    }
+
+    @Test
+    @DisplayName("WHEN asking with HEAD for the CV without a token, THEN security lets it through")
+    void securityFilterChain5() throws Exception {
+        mockMvc.perform(head("/cvs"))
+                .andExpect(status().isNotFound());
     }
 }

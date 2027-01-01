@@ -93,6 +93,9 @@ DELETE /{resources}/{resource-id}    delete one item              owner token
 GET    /{resources}                  { "{field}": { … }, … }    singleton
 GET    /{resources}/{part}           one part of a singleton
 PUT    /{resources}/{part}           replace one part             owner token
+GET    /{resources}                  the file itself              file singleton
+PUT    /{resources}                  create or replace the file   owner token
+DELETE /{resources}                  delete the file              owner token
 {any}  /admin/{things}               operate the running backend  owner token
 POST   /{resources}                  202, no body                 public
 GET    /openapi                      the OpenAPI spec             public
@@ -122,6 +125,12 @@ The owner chooses each item's id, so `PUT` creates as well as replaces, per
 answers `204`, also for an unknown id: the outcome the caller asked for
 already holds. A part of a singleton always exists, so its `PUT` answers
 `200`.
+
+A file singleton is one file the owner may or may not have uploaded. Its body
+is the file in its own media type, not JSON. `GET` answers `404` while no file
+exists, and serves the file as an attachment. `HEAD` is public too, so the FE
+can ask whether the file exists. `PUT` and `DELETE` answer as they do for an
+item, and `PUT` sends no body back.
 
 The public `POST` takes something a visitor sends to the owner. It answers
 `202` with no body and no `Location`, because no client can read the item back.
