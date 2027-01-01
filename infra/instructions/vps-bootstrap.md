@@ -92,7 +92,7 @@ this section creates a second, much weaker way in: the deploy key.
 | Shell | yes | **no** — the `deploy` user's shell is `nologin` |
 | Run commands (`ssh … 'rm -rf …'`) | yes | **no** — `command="/bin/false"` replaces any command with one that exits at once |
 | Forward ports | any | **only to `127.0.0.1:6443`**, the Kubernetes API (`permitopen`) |
-| Lives in | your Mac | the `VPS_SSH_KEY` repository secret |
+| Lives in | your Mac | the `VPS_SSH_KEY` environment secret |
 
 The deploy key opens one door and nothing else. Through it, the deploy
 workflow reaches the Kubernetes API, not the VPS. `restrict` turns off
@@ -103,7 +103,7 @@ SSH only brings the deploy workflow *to* the door. Inside, Kubernetes asks who
 is calling. [D](#d-the-deployer-and-its-kubeconfig) answers that question. It
 creates a Kubernetes identity, the deployer, and a kubeconfig holding its
 token. The deployer decides what the deploy workflow may do *in* the cluster.
-So the deploy workflow holds two separate credentials, both repository
+So the deploy workflow holds two separate credentials, both environment
 secrets:
 
 - the deploy key, in `VPS_SSH_KEY`;
@@ -124,7 +124,7 @@ ssh-keygen -t ed25519 -f ~/.ssh/personal-site-deploy -N '' -C personal-site-depl
 `ssh-keygen` makes two files:
 
 - `~/.ssh/personal-site-deploy` holds the **private** key. It's secret. It
-  becomes the `VPS_SSH_KEY` repository secret and goes nowhere else.
+  becomes the `VPS_SSH_KEY` environment secret and goes nowhere else.
 - `~/.ssh/personal-site-deploy.pub` holds the **public** key. You can share
   it safely. It goes on the VPS. `cat` shows one line:
   `ssh-ed25519 AAAAC3Nza… personal-site-deploy`. The three parts are the
@@ -282,7 +282,7 @@ kubectl --kubeconfig ~/deployer.kubeconfig --server https://127.0.0.1:16443 get 
 ```
 
 Next, you store `~/deployer.kubeconfig` and `~/.ssh/personal-site-deploy` as
-repository secrets. They become `KUBECONFIG_DEPLOYER` and `VPS_SSH_KEY`. See
+secrets of the `production` environment. They become `KUBECONFIG_DEPLOYER` and `VPS_SSH_KEY`. See
 [github-secrets.md](github-secrets.md). Never commit either file. Close the
 tunnel with Ctrl+C.
 
@@ -454,7 +454,7 @@ them by hand:
 2. [../cluster/addons/](../cluster/addons/): the Let's Encrypt issuers and
    Traefik's HTTP → HTTPS redirect.
 3. The `personal-site` namespace and the `ghcr-pull` Kubernetes Secret. The
-   deploy workflow builds that Secret from the `GHCR_PULL_TOKEN` repository
+   deploy workflow builds that Secret from the `GHCR_PULL_TOKEN` environment
    secret.
 4. The site's Helm release.
 
@@ -515,7 +515,7 @@ back to `letsencrypt-prod`.
    old token stops working the moment you delete its Secret.
 2. Copy and apply `deployer.yaml` again, as in D.
 3. Rebuild the deployer kubeconfig, as in D.
-4. Replace the `KUBECONFIG_DEPLOYER` repository secret.
+4. Replace the `KUBECONFIG_DEPLOYER` environment secret.
 
 ## Rebuilding the VPS
 
@@ -523,8 +523,9 @@ If someone compromises the VPS, or you lose it:
 
 1. Reinstall the OS in hPanel, and install k3s.
 2. Set up access and the firewall: [ssh-connection.md](ssh-connection.md).
+   That includes turning off SSH password login.
 3. Run A–E above. The reinstall changes the SSH host key. So you must replace
-   the `VPS_KNOWN_HOSTS` repository secret. Replace `KUBECONFIG_DEPLOYER` with
+   the `VPS_KNOWN_HOSTS` environment secret. Replace `KUBECONFIG_DEPLOYER` with
    the new deployer kubeconfig. If the deploy key was exposed, replace
    `VPS_SSH_KEY` with a new deploy key.
 4. Run the deploy workflow: *Actions → deploy → Run workflow*. It installs

@@ -37,6 +37,9 @@ jobs:
     # Run workflow offers every branch's copy of this file. Only main's copy
     # may deploy.
     if: github.ref == 'refs/heads/main'
+    # Holds every secret this job reads. GitHub gives them only to a run on
+    # main, whatever the workflow file says.
+    environment: production
     runs-on: ubuntu-latest
     timeout-minutes: 20
     # The Credentials to files step sets KUBECONFIG. A job's env can't
@@ -102,7 +105,7 @@ jobs:
                    PROD_POSTGRES_READER_PASSWORD PROD_GRAFANA_ADMIN_USER PROD_GRAFANA_ADMIN_PASSWORD \
                    PROD_SITE_ADMIN_TOKEN PROD_SITE_GITHUB_TOKEN \
                    PROD_SITE_MAIL_USERNAME PROD_SITE_MAIL_PASSWORD PROD_SITE_MAIL_RECIPIENT; do
-            [ -n "${!v}" ] || { echo "::error::repository secret $v is empty or missing"; exit 1; }
+            [ -n "${!v}" ] || { echo "::error::environment secret $v is empty or missing"; exit 1; }
           done
           mkdir -p -m 700 ~/.ssh
           printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
@@ -129,7 +132,7 @@ jobs:
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
         run: |
-          [ -n "$VPS_HOST" ] || { echo "::error::repository secret VPS_HOST is empty or missing"; exit 1; }
+          [ -n "$VPS_HOST" ] || { echo "::error::environment secret VPS_HOST is empty or missing"; exit 1; }
           ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes \
               -o StrictHostKeyChecking=yes -o ExitOnForwardFailure=yes \
               -o ServerAliveInterval=30 -f -N -L 6443:127.0.0.1:6443 deploy@"$VPS_HOST"
@@ -151,7 +154,7 @@ jobs:
         env:
           GHCR_PULL_TOKEN: ${{ secrets.GHCR_PULL_TOKEN }}
         run: |
-          [ -n "$GHCR_PULL_TOKEN" ] || { echo "::error::repository secret GHCR_PULL_TOKEN is empty or missing"; exit 1; }
+          [ -n "$GHCR_PULL_TOKEN" ] || { echo "::error::environment secret GHCR_PULL_TOKEN is empty or missing"; exit 1; }
           # cert-manager waits until its webhook serves. The issuers below
           # need that webhook.
           helm upgrade --install cert-manager jetstack/cert-manager \
