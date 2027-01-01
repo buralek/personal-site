@@ -1,8 +1,9 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 
 import backgroundSprite from '@station/core/components/building/assets/scene-background.svg';
 import { Building } from '@station/core/components/building/building';
 import { STATION_READINGS, StatusStrip } from '@station/core/components/status-strip/status-strip';
+import { CvsApiService } from '@station/core/data-access/cvs/cvs-api.service';
 import { HOME_BUILDINGS, HOME_PHONE_BUILDING, HOME_SCENE } from './home-buildings';
 import { NearbyStations } from './nearby-stations/nearby-stations';
 import { StationControlPanel } from './station-control-panel/station-control-panel';
@@ -23,6 +24,8 @@ function phoneFocusPercent(): string {
   styleUrl: './home.css',
 })
 export class Home {
+  private readonly cvsService = inject(CvsApiService);
+
   protected readonly background = backgroundSprite;
   protected readonly buildings = HOME_BUILDINGS;
   protected readonly scene = HOME_SCENE;
@@ -35,4 +38,7 @@ export class Home {
   protected readonly phoneFocus = phoneFocusPercent();
 
   protected readonly readings = STATION_READINGS;
+
+  protected readonly cvUrl = this.cvsService.downloadUrl;
+  protected readonly cvExists = this.cvsService.exists;
 }

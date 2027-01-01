@@ -1,10 +1,12 @@
 import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
+import { signal } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { provideTestAppConfig } from '@app/core/config/testing/provide-test-app-config';
 import backgroundSprite from '@station/core/components/building/assets/scene-background.svg';
 import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
+import { CvsApiService } from '@station/core/data-access/cvs/cvs-api.service';
 import { Home } from './home';
 import { HOME_BUILDINGS, HOME_PHONE_BUILDING, HOME_SCENE } from './home-buildings';
 
@@ -13,12 +15,23 @@ describe('Home', () => {
   let fixture: ComponentFixture<Home>;
   let el: HTMLElement;
 
+  const CV_URL = 'http://api.test/some-cv';
+  const cvExists = signal(false);
+
   beforeEach(async () => {
+    cvExists.set(false);
     await TestBed.configureTestingModule({
       imports: [Home],
       // The nearby-stations card fetches its contacts; this spec never answers
       // that request, since what the card renders is its own spec's business.
-      providers: [provideTestAppConfig(), provideHttpClient(), provideHttpClientTesting()],
+      // The CV service is a stub, so a test decides whether a CV exists. How
+      // the service finds out is its own spec's business.
+      providers: [
+        provideTestAppConfig(),
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        { provide: CvsApiService, useValue: { downloadUrl: CV_URL, exists: cvExists } },
+      ],
     }).compileComponents();
 
     fixture = TestBed.createComponent(Home);
@@ -41,6 +54,19 @@ describe('Home', () => {
   it('renders the overlay title and lede', () => {
     expect(el.querySelector('h1')?.textContent).toContain('BURASHNIKOV');
     expect(el.querySelector('.lede')?.textContent).toContain('resilient systems');
+  });
+
+  it('offers the CV download below the lede when a CV exists', () => {
+    cvExists.set(true);
+    TestBed.tick();
+
+    const link = el.querySelector<HTMLAnchorElement>('.lede + .cv-link');
+    expect(link?.textContent).toContain('DOWNLOAD CV');
+    expect(link?.getAttribute('href')).toBe(CV_URL);
+  });
+
+  it('offers no CV download when no CV exists', () => {
+    expect(el.querySelector('.cv-link')).toBeNull();
   });
 
   it('renders the scene with the backdrop and every building', () => {

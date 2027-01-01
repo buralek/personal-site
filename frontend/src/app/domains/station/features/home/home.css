@@ -99,6 +99,35 @@
   display: block;
 }
 
+/* ── CV LINK ───────────────────────────────────────────────── */
+/* Part of the overlay text, so it draws on top of a building it reaches. */
+.cv-link {
+  display: inline-flex;
+  align-items: center;
+  height: 2.5rem;
+  margin-top: 1.25rem;
+  padding: 0 1.25rem;
+  background: var(--coral);
+  color: var(--sky-1);
+  border: 1px solid var(--coral-dark);
+  border-radius: 0.25rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.12s;
+}
+.cv-link:hover {
+  background: var(--coral-light);
+}
+.cv-link:focus-visible {
+  outline: 2px solid var(--cream);
+  outline-offset: 2px;
+}
+
 /* ── PHONE ─────────────────────────────────────────────────── */
 /* Below 48rem the text, the card and the scene stack. The hero grows as tall
    as its text needs. The scene keeps its design height and sits on the bottom
@@ -143,5 +172,9 @@
   }
   .overlay-text .lede .line + .line {
     margin-top: 0.5rem;
+  }
+  /* Tall enough for a thumb. */
+  .cv-link {
+    height: 2.75rem;
   }
 }
