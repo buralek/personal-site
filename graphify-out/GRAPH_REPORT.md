@@ -1,16 +1,16 @@
-# Graph Report - personal-site  (2026-12-31)
+# Graph Report - personal-site  (2027-01-01)
 
 ## Corpus Check
-- 373 files · ~159,419 words
+- 381 files · ~160,665 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2847 nodes · 5220 edges · 205 communities (185 shown, 20 thin omitted)
-- Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 394 edges (avg confidence: 0.8)
+- 2894 nodes · 5302 edges · 201 communities (181 shown, 20 thin omitted)
+- Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 401 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ee31a40a`
+- Built from commit: `497e6407`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -140,11 +140,8 @@
 - [[_COMMUNITY_Community 133|Community 133]]
 - [[_COMMUNITY_Community 134|Community 134]]
 - [[_COMMUNITY_Community 135|Community 135]]
-- [[_COMMUNITY_Community 136|Community 136]]
 - [[_COMMUNITY_Community 137|Community 137]]
-- [[_COMMUNITY_Community 138|Community 138]]
 - [[_COMMUNITY_Community 143|Community 143]]
-- [[_COMMUNITY_Community 144|Community 144]]
 - [[_COMMUNITY_Community 145|Community 145]]
 - [[_COMMUNITY_Community 154|Community 154]]
 - [[_COMMUNITY_Community 155|Community 155]]
@@ -170,10 +167,7 @@
 - [[_COMMUNITY_Community 181|Community 181]]
 - [[_COMMUNITY_Community 182|Community 182]]
 - [[_COMMUNITY_Community 183|Community 183]]
-- [[_COMMUNITY_Community 184|Community 184]]
 - [[_COMMUNITY_Community 185|Community 185]]
-- [[_COMMUNITY_Community 186|Community 186]]
-- [[_COMMUNITY_Community 187|Community 187]]
 - [[_COMMUNITY_Community 190|Community 190]]
 - [[_COMMUNITY_Community 191|Community 191]]
 - [[_COMMUNITY_Community 192|Community 192]]
@@ -206,10 +200,10 @@
   .claude/skills/graphify/SKILL.md → .claude/settings.json
 - `graphify native CLAUDE.md integration` --conceptually_related_to--> `Personal Site CLAUDE.md - graphify usage rules`  [INFERRED]
   .claude/skills/graphify/references/hooks.md → CLAUDE.md
-- `BuildingPlacement` --references--> `BuildingId`  [EXTRACTED]
-  frontend/src/app/domains/station/features/home/home-buildings.ts → frontend/src/app/domains/station/core/components/building/buildings-catalog.ts
-- `@Component Decorator` --conceptually_related_to--> `View Encapsulation`  [INFERRED]
-  frontend/.claude/skills/angular-skills/angular-developer/references/components.md → frontend/.claude/skills/angular-skills/angular-developer/references/component-styling.md
+- `isLabelsUnique()` --calls--> `Stream`  [INFERRED]
+  backend/src/main/java/buralek/site/backend/controlpanels/application/dto/StackRequest.java → backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java
+- `respondWith()` --calls--> `testApiUrl()`  [EXTRACTED]
+  frontend/src/app/domains/station/features/projects/projects.spec.ts → frontend/src/app/core/config/testing/provide-test-app-config.ts
 
 ## Import Cycles
 - None detected.
@@ -228,11 +222,11 @@
 - **Angular Forms Pattern Cluster** — references_signal_forms, references_reactive_forms, references_template_driven_forms [INFERRED 0.85]
 - **Angular Signals and Async Reactivity Cluster** — references_signals_overview, references_writable_signal, references_computed_signal, references_resource_api, references_signal_forms_api [INFERRED 0.85]
 
-## Communities (205 total, 20 thin omitted)
+## Communities (201 total, 20 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.09
-Nodes (24): HobbiesResponse, Hobby, HobbyRequest, HobbyResponse, List, String, HobbiesResponse, HobbyRequest (+16 more)
+Cohesion: 0.07
+Nodes (36): DeleteMapping, GetMapping, HobbiesResponse, HobbyRequest, HobbyResponse, Operation, PutMapping, ResponseEntity (+28 more)
 
 ### Community 1 - "Angular Build Configuration"
 Cohesion: 0.22
@@ -251,8 +245,8 @@ Cohesion: 0.20
 Nodes (12): ContributionDay, CsvSource, DisplayName, LocalDate, ParameterizedTest, String, Test, WorkflowRun (+4 more)
 
 ### Community 5 - "Angular Components & Services"
-Cohesion: 0.17
-Nodes (12): HobbyPersistentRepository, Hobby, List, Optional, String, Hobby, List, Optional (+4 more)
+Cohesion: 0.08
+Nodes (23): CvPersistentRepository, Cv, Optional, Cv, Cv, Optional, Override, GetMapping (+15 more)
 
 ### Community 6 - "Graphify Pipeline Concepts"
 Cohesion: 0.07
@@ -291,8 +285,8 @@ Cohesion: 0.08
 Nodes (23): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Honesty Rules, Interpreter guard for subcommands, Part A - Structural extraction for code files (+15 more)
 
 ### Community 15 - "Component Styling & Host"
-Cohesion: 0.14
-Nodes (6): AssertTrue, AssertTrue, Schema, isYearToNotBeforeYearFrom(), isYearToSetWhenArchived(), Schema
+Cohesion: 0.05
+Nodes (18): AssertTrue, AvailabilityLevel, String, String, AssertTrue, Schema, Builder, ContactState (+10 more)
 
 ### Community 16 - "Angular Testing Fundamentals"
 Cohesion: 0.08
@@ -419,8 +413,8 @@ Cohesion: 0.36
 Nodes (6): Computed Signal (computed()), FormField Directive ([formField]), Reactive Context and Untracked Reads, resource() API, validateAsync() Async Validation, Writable Signal (signal())
 
 ### Community 66 - "Community 66"
-Cohesion: 0.09
-Nodes (26): Contact, ContactRequest, ContactResponse, ContactsResponse, List, String, ContactRequest, ContactResponse (+18 more)
+Cohesion: 0.06
+Nodes (44): ContactRequest, ContactResponse, ContactsResponse, DeleteMapping, GetMapping, Operation, PutMapping, ResponseEntity (+36 more)
 
 ### Community 67 - "Community 67"
 Cohesion: 0.50
@@ -459,16 +453,16 @@ Cohesion: 0.10
 Nodes (19): A. Node checks (on the VPS), B. DNS (Hostinger DNS zone editor for `buralek.com`), C. Deploy user with a tunnel-only key, Certificates, D. The deployer and its kubeconfig, E. AppArmor profile for containers (on the VPS), Firewall, How the fix works (+11 more)
 
 ### Community 76 - "Community 76"
-Cohesion: 0.15
-Nodes (16): ChannelPatch, respondWith(), ContactsApiService, respondWith(), Contact, ContactsResponse, ContactState, NearbyStations (+8 more)
+Cohesion: 0.16
+Nodes (15): ChannelPatch, respondWith(), injectApiUrl(), ContactsApiService, respondWith(), Contact, ContactsResponse, ContactState (+7 more)
 
 ### Community 77 - "Community 77"
-Cohesion: 0.17
-Nodes (12): ProjectPersistentRepository, List, Optional, Project, String, List, Optional, Override (+4 more)
+Cohesion: 0.08
+Nodes (26): ProjectPersistentRepository, List, Optional, Project, String, List, Project, String (+18 more)
 
 ### Community 79 - "Community 79"
-Cohesion: 0.06
-Nodes (40): AvailabilityPersistentRepositoryTest, StackPersistentRepository, StackPersistentRepositoryTest, Stack, Override, Stack, Transactional, Availability (+32 more)
+Cohesion: 0.08
+Nodes (25): AvailabilityPersistentRepository, AvailabilityPersistentRepositoryTest, Availability, Availability, Override, Transactional, Availability, ControlPanelEntity (+17 more)
 
 ### Community 80 - "Community 80"
 Cohesion: 0.25
@@ -479,8 +473,8 @@ Cohesion: 0.26
 Nodes (7): Override, String, DisplayName, Test, toString(), AdminTokenPropertiesTest, PropertiesConfig
 
 ### Community 83 - "Community 83"
-Cohesion: 0.05
-Nodes (37): MailTransmissionSender, MailTransmissionSenderTest, Duration, String, Bean, Transmission, Instant, List (+29 more)
+Cohesion: 0.07
+Nodes (25): MailTransmissionSender, MailTransmissionSenderTest, Duration, String, Bean, Transmission, Override, Transmission (+17 more)
 
 ### Community 84 - "Community 84"
 Cohesion: 0.14
@@ -491,16 +485,16 @@ Cohesion: 0.33
 Nodes (5): Step 1: Install the updates, Step 2: Check whether a reboot is needed, Step 2: Check whether the VPS needs a reboot, Things to know, Updating Ubuntu on the VPS
 
 ### Community 86 - "Community 86"
-Cohesion: 0.07
-Nodes (40): GithubStationActivityProviderTest, Bean, ContributionDay, GithubRepository, Instant, List, Object, Optional (+32 more)
+Cohesion: 0.06
+Nodes (43): GithubStationActivityProviderTest, AssertTrue, Schema, Bean, ContributionDay, GithubRepository, Instant, List (+35 more)
 
 ### Community 88 - "Community 88"
 Cohesion: 0.25
 Nodes (12): DeleteMapping, GetMapping, Operation, ProjectRequest, ProjectResponse, ProjectsResponse, PutMapping, ResponseEntity (+4 more)
 
 ### Community 89 - "Community 89"
-Cohesion: 0.08
-Nodes (26): ContactPersistentRepository, ContactPersistentRepositoryTest, Contact, List, Optional, Override, String, Transactional (+18 more)
+Cohesion: 0.06
+Nodes (36): ContactPersistentRepository, ContactPersistentRepositoryTest, Contact, List, Optional, String, Contact, List (+28 more)
 
 ### Community 91 - "Community 91"
 Cohesion: 0.29
@@ -515,16 +509,16 @@ Cohesion: 0.40
 Nodes (4): inject() Function (Services), @Service Decorator, inject() Function (DI), Service Class Pattern
 
 ### Community 94 - "Community 94"
-Cohesion: 0.10
-Nodes (22): TransmissionPersistentRepository, TransmissionPersistentRepositoryTest, Instant, List, String, TransmissionRecord, Instant, List (+14 more)
+Cohesion: 0.06
+Nodes (34): TransmissionPersistentRepository, TransmissionPersistentRepositoryTest, Instant, List, String, TransmissionRecord, Instant, List (+26 more)
 
 ### Community 95 - "Community 95"
-Cohesion: 0.23
-Nodes (11): Duration, RequestRefusedException, ResourceNotFoundException, ResponseEntity, UpstreamUnavailableException, Exception, ExceptionHandler, ApiExceptionHandler (+3 more)
+Cohesion: 0.15
+Nodes (21): Duration, List, Object, Override, RequestRefusedException, ResourceNotFoundException, ResponseEntity, UpstreamUnavailableException (+13 more)
 
 ### Community 96 - "Community 96"
-Cohesion: 0.10
-Nodes (17): StationActivityCacheTest, ContributionDay, GithubRepository, Instant, List, Optional, Set, String (+9 more)
+Cohesion: 0.08
+Nodes (21): StationActivityCacheTest, DeleteMapping, Operation, ResponseStatus, ContributionDay, GithubRepository, Instant, List (+13 more)
 
 ### Community 97 - "Community 97"
 Cohesion: 0.09
@@ -540,22 +534,22 @@ Nodes (4): ControlPanelEntity, Optional, ControlPanelJpaRepository, Short
 
 ### Community 101 - "Community 101"
 Cohesion: 0.07
-Nodes (23): App, routes, appConfig, routes (Angular Router), App Component Tests, BackendApplication, BackendApplicationTests, String (+15 more)
+Nodes (22): App, appConfig, routes (Angular Router), App Component Tests, BackendApplication, BackendApplicationTests, String, Test (+14 more)
 
 ### Community 102 - "Community 102"
 Cohesion: 0.07
 Nodes (33): Availability, AvailabilityRequest, AvailabilityResponse, CommitActivity, ControlPanel, ControlPanelsResponse, Nullable, Stack (+25 more)
 
 ### Community 103 - "Community 103"
-Cohesion: 0.06
-Nodes (29): String, Contact, List, Optional, String, Contact, List, String (+21 more)
+Cohesion: 0.09
+Nodes (22): HobbyPersistentRepository, Hobby, List, Optional, String, Hobby, List, String (+14 more)
 
 ### Community 104 - "Community 104"
 Cohesion: 0.32
 Nodes (6): HobbyPersistentRepositoryTest, DisplayName, Hobby, HobbyEntity, String, Test
 
 ### Community 105 - "Community 105"
-Cohesion: 0.21
+Cohesion: 0.18
 Nodes (8): DisplayName, Integer, ProjectRequest, ProjectResponse, ProjectState, String, Test, ProjectsControllerTest
 
 ### Community 107 - "Community 107"
@@ -563,8 +557,8 @@ Cohesion: 0.16
 Nodes (12): AvailabilityLevel, AvailabilityResponse, ControlPanelsResponse, DisplayName, Integer, List, StackResponse, String (+4 more)
 
 ### Community 109 - "Community 109"
-Cohesion: 0.16
-Nodes (14): Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, SignalRouting, stages(), textOf() (+6 more)
+Cohesion: 0.19
+Nodes (10): Contacts, BuildingPlacement, HOME_BUILDINGS, HOME_SCENE, Home, Projects, stationRoutes, STATION_READINGS (+2 more)
 
 ### Community 110 - "Community 110"
 Cohesion: 0.09
@@ -595,16 +589,16 @@ Cohesion: 0.18
 Nodes (9): ng add Command, ng build Command, ng deploy Command, ng serve Development Server, ng test Command, Custom & Enterprise Testing Tools, Cypress E2E Framework, End-to-End (E2E) Testing (+1 more)
 
 ### Community 119 - "Community 119"
-Cohesion: 0.23
-Nodes (9): DisplayName, Integer, Project, ProjectState, String, Test, Integer, SavedProject (+1 more)
+Cohesion: 0.10
+Nodes (21): StackPersistentRepository, StackPersistentRepositoryTest, Stack, Override, Stack, Transactional, List, Query (+13 more)
 
 ### Community 120 - "Community 120"
-Cohesion: 0.18
-Nodes (10): Box, CardPlacement, clamp(), placeCard(), BAND, CARD, FacilityInspector, project() (+2 more)
+Cohesion: 0.41
+Nodes (3): DisplayName, Test, ApiExceptionHandlerTest
 
 ### Community 121 - "Community 121"
-Cohesion: 0.15
-Nodes (7): Builder, ControlPanelEntity, HobbyEntity, ProjectEntity, StackChannelEntity, TransmissionEntity, ProjectState
+Cohesion: 0.38
+Nodes (5): SignalRouting, stages(), textOf(), Stage, STAGES
 
 ### Community 122 - "Community 122"
 Cohesion: 0.57
@@ -623,60 +617,52 @@ Cohesion: 0.17
 Nodes (11): Best Practices, Configuration Options, Decorator-based Inputs (@Input), @Input Decorator (Legacy), Inputs, model() Two-Way Binding Input, Model Inputs (Two-Way Binding), Signal-based Inputs (+3 more)
 
 ### Community 126 - "Community 126"
-Cohesion: 0.08
-Nodes (24): FacilityDossier, STATE_CLASS, FacilityPad, PLACEMENT, project(), render(), SCENE, STATE_CLASS (+16 more)
+Cohesion: 0.10
+Nodes (16): ProjectDto, ProjectsResponseDto, DrawableProjectDto, isDrawableProject(), ProjectsResponse, PageHead, HostWithEmphasis, HostWithoutEmphasis (+8 more)
 
 ### Community 127 - "Community 127"
 Cohesion: 0.07
-Nodes (24): String, String, Throwable, String, Throwable, String, Throwable, DisplayName (+16 more)
+Nodes (22): String, String, String, Throwable, String, Throwable, String, Throwable (+14 more)
 
 ### Community 129 - "Community 129"
 Cohesion: 0.22
 Nodes (9): Component Definition, Components, Conditional Rendering (`@if`), Core Concepts, Loops (`@for`), Metadata Options, Switching Content (`@switch`), Template Control Flow (+1 more)
 
 ### Community 130 - "Community 130"
-Cohesion: 0.39
-Nodes (4): List, Project, String, ProjectService
+Cohesion: 0.50
+Nodes (3): Changing the Helm Chart, Procedure, Reading a failure
 
 ### Community 131 - "Community 131"
 Cohesion: 0.18
 Nodes (11): `Expected 3 arguments, but got 2` for applyWhen, `Module has no exported member 'FormState'`, `NG8022: Setting the 'readonly/min/max/value' attribute is not allowed`, `No pipe found with name 'number'` / `'json'` / `'date'`, `$parent.$index` in nested @for loops, `Property 'set' does not exist on type 'FieldTree'`, `Property 'value' does not exist on type 'FieldTree'`, Recovering from Build Errors (+3 more)
+
+### Community 132 - "Community 132"
+Cohesion: 0.50
+Nodes (3): Every chart change ends with a lint, Helm Templates, Keep the line break after `---`
 
 ### Community 133 - "Community 133"
 Cohesion: 0.28
 Nodes (10): AvailabilityRequest, AvailabilityResponse, ControlPanelsResponse, GetMapping, Operation, PutMapping, SecurityRequirement, StackRequest (+2 more)
 
 ### Community 134 - "Community 134"
-Cohesion: 0.19
-Nodes (12): AvailabilityLevel, Availability, AvailabilityLevel, DisplayName, Integer, Stack, StationActivity, String (+4 more)
+Cohesion: 0.23
+Nodes (11): Availability, AvailabilityLevel, DisplayName, Integer, Stack, StationActivity, String, Test (+3 more)
 
 ### Community 135 - "Community 135"
 Cohesion: 0.22
 Nodes (9): Async Validation, Conditional Validation, Context, Disabling Form Button, Handling Errors, IMPORTANT: Paths are NOT Signals, Multiple Items, Nested @for Loops (+1 more)
 
-### Community 136 - "Community 136"
-Cohesion: 0.29
-Nodes (3): String, ContactState, ContactEntity
-
 ### Community 137 - "Community 137"
 Cohesion: 0.25
 Nodes (8): 1. Via `ActivatedRoute` (Traditional), 2. Via Component Inputs (Modern), Accessing Resolved Data, Best Practices, Configuring the Route, Creating a Resolver, Data Resolvers, Error Handling
-
-### Community 138 - "Community 138"
-Cohesion: 0.15
-Nodes (22): DeleteMapping, Operation, ResponseStatus, ContactRequest, ContactResponse, ContactsResponse, DeleteMapping, GetMapping (+14 more)
 
 ### Community 143 - "Community 143"
 Cohesion: 0.25
 Nodes (8): Basic Configuration, Define Routes, Matching Strategy, Nested (Child) Routes, Page Titles, Redirects, Route Data and Providers, URL Paths
 
-### Community 144 - "Community 144"
-Cohesion: 0.40
-Nodes (4): PageHead, HostWithEmphasis, HostWithoutEmphasis, HostWithStats
-
 ### Community 145 - "Community 145"
 Cohesion: 0.29
-Nodes (5): appConfig, APP_CONFIG, AppConfig, injectApiUrl(), loadAppConfig()
+Nodes (5): appConfig, routes, APP_CONFIG, AppConfig, loadAppConfig()
 
 ### Community 154 - "Community 154"
 Cohesion: 0.40
@@ -687,12 +673,12 @@ Cohesion: 0.30
 Nodes (7): DisplayName, Integer, List, ProjectEntity, String, Test, ProjectEntityMapperTest
 
 ### Community 156 - "Community 156"
-Cohesion: 0.20
+Cohesion: 0.23
 Nodes (7): ContactRequest, ContactResponse, ContactState, DisplayName, String, Test, ContactsControllerTest
 
 ### Community 158 - "Community 158"
-Cohesion: 0.15
-Nodes (15): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BuildingId (+7 more)
+Cohesion: 0.07
+Nodes (38): Backdrop, BackdropId, BACKDROPS, Building, SCENE, BuildingArt, BuildingElevation, BuildingId (+30 more)
 
 ### Community 159 - "Community 159"
 Cohesion: 0.17
@@ -774,21 +760,9 @@ Nodes (12): CommitActivity, ContributionDay, List, LocalDate, Nullable, Set, Sta
 Cohesion: 0.32
 Nodes (5): DisplayName, String, Test, TransmissionsControllerTest, ResultActions
 
-### Community 184 - "Community 184"
-Cohesion: 0.25
-Nodes (12): DeleteMapping, GetMapping, HobbiesResponse, HobbyRequest, HobbyResponse, Operation, PutMapping, ResponseEntity (+4 more)
-
 ### Community 185 - "Community 185"
 Cohesion: 0.31
 Nodes (5): String, FieldError, InvalidField, MessageSourceResolvable, ParameterValidationResult
-
-### Community 186 - "Community 186"
-Cohesion: 0.27
-Nodes (9): List, Object, Override, HandlerMethodValidationException, HttpHeaders, HttpStatusCode, MethodArgumentNotValidException, Object (+1 more)
-
-### Community 187 - "Community 187"
-Cohesion: 0.29
-Nodes (6): AvailabilityPersistentRepository, Availability, Availability, Override, Transactional, AvailabilityRepository
 
 ### Community 190 - "Community 190"
 Cohesion: 0.33
@@ -830,29 +804,25 @@ Nodes (3): Project, ProjectEntity, ProjectEntityMapper
 Cohesion: 0.60
 Nodes (3): TransmissionEntity, TransmissionRecord, TransmissionEntityMapper
 
-### Community 203 - "Community 203"
-Cohesion: 0.31
-Nodes (6): AssertTrue, Schema, Transmission, isLabelsUnique(), SpamFilter, Stream
-
 ## Knowledge Gaps
-- **709 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+704 more)
+- **714 isolated node(s):** `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official`, `frontend-design@claude-plugins-official`, `typescript-lsp@claude-plugins-official` (+709 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Stream` connect `Community 203` to `Community 0`, `Community 97`, `Community 66`, `Community 185`, `Community 164`, `Angular Components & Services`, `Community 165`, `Community 102`, `Community 77`, `Community 79`, `Community 177`, `Community 86`, `Community 182`, `Community 89`, `Community 186`, `Community 190`, `Community 95`?**
-  _High betweenness centrality (0.161) - this node is a cross-community bridge._
+- **Why does `Stream` connect `Community 95` to `Community 0`, `Community 97`, `Community 66`, `Community 185`, `Community 164`, `Community 165`, `Community 102`, `Community 103`, `Community 203`, `Community 77`, `Community 79`, `Community 177`, `Community 86`, `Community 182`, `Community 89`, `Community 190`?**
+  _High betweenness centrality (0.166) - this node is a cross-community bridge._
 - **Are the 18 inferred relationships involving `Stream` (e.g. with `.findAll()` and `.testReport()`) actually correct?**
   _`Stream` has 18 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PreToolUse`, `skill-creator@claude-plugins-official`, `security-guidance@claude-plugins-official` to the rest of the system?**
-  _714 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _719 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.09308510638297872 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0673076923076923 - nodes in this community are weakly interconnected._
 - **Should `Frontend Package Dependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.05128205128205128 - nodes in this community are weakly interconnected._
+- **Should `Angular Components & Services` be split into smaller, more focused modules?**
+  _Cohesion score 0.07547169811320754 - nodes in this community are weakly interconnected._
 - **Should `Graphify Pipeline Concepts` be split into smaller, more focused modules?**
   _Cohesion score 0.07096774193548387 - nodes in this community are weakly interconnected._
-- **Should `Angular Project Config` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
