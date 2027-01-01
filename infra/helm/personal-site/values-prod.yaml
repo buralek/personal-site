@@ -1,6 +1,6 @@
 # The k3s cluster on the Hostinger VPS, deployed by .github/workflows/deploy.yml.
 # This file layers over values.yaml. The deploy workflow builds the passwords
-# file from ten PROD_* repository secrets. The deploy workflow passes that file
+# file from ten PROD_* environment secrets. The deploy workflow passes that file
 # to Helm as a second -f. It sets the image tags to the commit SHA with --set.
 
 origins:
@@ -18,7 +18,7 @@ ingress:
     enabled: true
   wwwRedirect: true
 
-# GHCR packages are private, like the repo. The deploy workflow creates this
+# GHCR packages are private. The deploy workflow creates this
 # Secret from a read-only token before each upgrade.
 imagePullSecrets:
   - name: ghcr-pull

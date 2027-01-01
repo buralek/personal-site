@@ -83,6 +83,40 @@ Host vps-k8s
   port 6443 on the VPS.
 - If your key file has a different name, change `IdentityFile`.
 
+### Turn off SSH password login
+
+Port 22 is open to the internet, and bots guess passwords there. You and the
+deploy workflow both log in with keys. So the VPS accepts keys only.
+
+1. Run `ssh vps`. It must log you in with your key, without a password prompt.
+   Keep this window open until 4 works.
+2. On the VPS, as root, write the setting and check it:
+
+   ```bash
+   printf 'PasswordAuthentication no\nKbdInteractiveAuthentication no\nPermitRootLogin prohibit-password\n' > /etc/ssh/sshd_config.d/00-keys-only.conf
+   sshd -t && sshd -T | grep -E '^(passwordauthentication|permitrootlogin)'
+   ```
+
+   It must show `passwordauthentication no`. `permitrootlogin` must show
+   `prohibit-password` or `without-password`. The name starts with `00` because
+   SSH uses the first value it reads.
+3. Apply it:
+
+   ```bash
+   systemctl reload ssh
+   ```
+
+4. In a new terminal on the Mac, run `ssh vps`. It must still log you in. If it
+   doesn't, go back to the open window. Delete the file there, and reload again.
+5. On the Mac, check that the VPS offers no password login:
+
+   ```bash
+   ssh -o PreferredAuthentications=none vps
+   ```
+
+   It must answer `Permission denied (publickey)`. The word `password` must not
+   appear.
+
 ## Step 4: Copy the admin kubeconfig from the VPS (on the Mac)
 
 The admin kubeconfig is k3s's own kubeconfig. It logs in as the cluster admin.

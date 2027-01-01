@@ -1,6 +1,6 @@
 # GitHub secrets and Actions settings
 
-This file lists the secrets the deploy workflow reads from the repository.
+This file lists the secrets the deploy workflow reads from GitHub.
 For each secret, it says where the value comes from and how you replace it.
 You do the first-time setup once, after [vps-bootstrap.md](vps-bootstrap.md).
 That runbook produces three of the fifteen values. Later, you rotate one secret at
@@ -12,9 +12,9 @@ address.
 
 ## The fifteen secrets
 
-All fifteen are repository secrets. Environment secrets would limit the secrets to
-the deploy job. GitHub Free doesn't offer environment secrets for a private
-repository.
+All fifteen are secrets of the `production` environment. GitHub gives them only
+to a job that names this environment and runs on `main`. Create no repository
+secret: a workflow on any branch can read those.
 
 ### Connection secrets
 
@@ -92,7 +92,7 @@ still has to pull its image.
 
 The backend reads GitHub with this token for the control panel. It reads
 the `personal-site` repository's builds, branches and commits. The repository
-is private, so the token needs read access to it. Without a token, GitHub
+is public, but the backend still needs the token. Without a token, GitHub
 allows 60 calls an hour, and its GraphQL API refuses every call.
 
 In GitHub, open your avatar → *Settings → Developer settings → Personal access
@@ -110,8 +110,6 @@ tokens → Fine-grained tokens*. Click *Generate new token*. Fill in:
   - **Metadata: Read-only**, which GitHub adds on its own.
 
 The heatmap shows your contribution calendar and needs no permission.
-Contributions to the private repository count only if your profile shows
-private contributions.
 
 Check the token before you save it. Each call must answer `200`:
 
@@ -220,26 +218,37 @@ That trust lets the check on the VPS confirm what `ssh-keyscan` returned.
 
 ### 6. Set the secrets
 
-Choose one of two ways. Both produce the same fifteen secrets.
+First, create the `production` environment:
+
+1. Open *Settings → Environments* and click *New environment*.
+2. Type `production` and click *Configure environment*.
+3. Under *Deployment branches*, choose *Selected branches and tags*.
+4. Click *Add deployment branch or tag rule*. Keep *Ref type* at *Branch*, type
+   `main` and click *Add rule*.
+
+Create it before the first deploy. GitHub creates a missing environment on its
+own, but without the branch rule.
+
+Then choose one of two ways. Both produce the same fifteen secrets.
 
 #### Option A: with `gh`
 
 ```bash
-gh secret set VPS_HOST --body YOUR_VPS_IP
-gh secret set VPS_SSH_KEY < ~/.ssh/personal-site-deploy
-gh secret set VPS_KNOWN_HOSTS < /tmp/vps_known_hosts
-gh secret set KUBECONFIG_DEPLOYER < ~/deployer.kubeconfig
-gh secret set GHCR_PULL_TOKEN                    # paste each value at the prompt
-gh secret set PROD_POSTGRES_SUPERUSER_PASSWORD
-gh secret set PROD_POSTGRES_APP_PASSWORD
-gh secret set PROD_POSTGRES_READER_PASSWORD
-gh secret set PROD_GRAFANA_ADMIN_USER
-gh secret set PROD_GRAFANA_ADMIN_PASSWORD
-gh secret set PROD_SITE_ADMIN_TOKEN
-gh secret set PROD_SITE_GITHUB_TOKEN
-gh secret set PROD_SITE_MAIL_USERNAME
-gh secret set PROD_SITE_MAIL_PASSWORD
-gh secret set PROD_SITE_MAIL_RECIPIENT
+gh secret set VPS_HOST --env production --body YOUR_VPS_IP
+gh secret set VPS_SSH_KEY --env production < ~/.ssh/personal-site-deploy
+gh secret set VPS_KNOWN_HOSTS --env production < /tmp/vps_known_hosts
+gh secret set KUBECONFIG_DEPLOYER --env production < ~/deployer.kubeconfig
+gh secret set GHCR_PULL_TOKEN --env production                    # paste each value at the prompt
+gh secret set PROD_POSTGRES_SUPERUSER_PASSWORD --env production
+gh secret set PROD_POSTGRES_APP_PASSWORD --env production
+gh secret set PROD_POSTGRES_READER_PASSWORD --env production
+gh secret set PROD_GRAFANA_ADMIN_USER --env production
+gh secret set PROD_GRAFANA_ADMIN_PASSWORD --env production
+gh secret set PROD_SITE_ADMIN_TOKEN --env production
+gh secret set PROD_SITE_GITHUB_TOKEN --env production
+gh secret set PROD_SITE_MAIL_USERNAME --env production
+gh secret set PROD_SITE_MAIL_PASSWORD --env production
+gh secret set PROD_SITE_MAIL_RECIPIENT --env production
 ```
 
 `gh` picks the repository from the checkout's `origin` remote. Without a file
@@ -249,14 +258,15 @@ your shell history.
 Then check:
 
 ```bash
-gh secret list    # exactly the fifteen names, each with today's date
+gh secret list --env production    # exactly the fifteen names, each with today's date
+gh secret list                     # no secrets
 ```
 
 #### Option B: on the GitHub website
 
 1. Open the repository on github.com.
-2. Open *Settings → Secrets and variables → Actions*.
-3. Click *New repository secret*.
+2. Open *Settings → Environments → production*.
+3. Click *Add environment secret*.
 4. Type the secret's name in *Name*, for example `VPS_SSH_KEY`.
 5. Paste the value in *Secret*. The table below says how to get each value.
 6. Click *Add secret*.
@@ -297,7 +307,7 @@ Watch for three things:
 GitHub never shows a value again after you save it. To fix a wrong value,
 click the secret's pencil icon and enter the value again.
 
-Then check: the *Repository secrets* list on the same page shows exactly the
+Then check: the *Environment secrets* list on the same page shows exactly the
 fifteen names.
 
 ### 7. Remove the local copies
@@ -322,14 +332,39 @@ In the repository, open *Settings → Actions → General*:
   own `permissions:` block. Pushing images to GHCR is one example. The
   workflow file then states what each job may do. A new job starts read-only.
 - *Allow GitHub Actions to create and approve pull requests* → **off**.
+- *Approval for running fork pull request workflows from contributors* →
+  **Require approval for all external contributors**.
 
-### 9. Billing
+### 9. Public repository settings
+
+Anyone can read the repository. These settings keep everyone else from writing
+to it. In *Settings → General → Features*:
+
+- *Pull requests* → **Collaborators only**.
+- *Issues* → *Creation allowed by* → **Collaborators only**.
+- *Wikis* → on, with **Restrict editing to collaborators only** checked.
+- *Discussions* → **off**.
+- *Projects* → on. Set each project board to **Private** in the board's own
+  settings.
+
+Under the security section of *Settings*, turn on *Secret scanning* and *Push
+protection*. GitHub then refuses a push that holds a known secret format.
+
+In *Settings → Rules → Rulesets*, keep one active branch ruleset for the default
+branch. It has *Restrict deletions* and *Block force pushes* on, and an empty
+bypass list.
+
+Anyone can read the Actions logs too. GitHub masks secret values there. Never
+print anything else that must stay private.
+
+### 10. Billing
 
 On your personal account, open *Settings → Billing and licensing → Payment
-information*. Leave **no payment method** on file. Without one, GitHub stops
-Actions at the included monthly allowance instead of billing you. One deploy
-run uses about 15–20 billed minutes. The allowance covers roughly 100 deploys a
-month. GitHub shows the minutes used under *Billing and licensing → Usage*.
+information*. Leave **no payment method** on file. Actions on GitHub's standard
+runners is free for a public repository. The private GHCR images still count
+against the included storage. Without a payment method, GitHub stops at the
+included amount instead of billing you. GitHub shows the usage under *Billing
+and licensing → Usage*.
 
 ## Rotating a secret
 
@@ -337,7 +372,8 @@ Every rotation follows four steps:
 
 1. Make the new value. The table below says how for each secret.
 2. Set the secret with either way in [6](#6-set-the-secrets). On the website,
-   click the secret's pencil icon to replace its value.
+   open *Settings → Environments → production*. Click the secret's pencil icon
+   to replace its value.
 3. Update the password manager.
 4. Run the deploy workflow to check the new value: *Actions → deploy → Run
    workflow*.

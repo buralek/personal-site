@@ -198,7 +198,7 @@ schema. Check that before you roll back past a migration.
 | --- | --- |
 | The deploy job shows as *skipped* | *Run workflow* used a branch other than `main`. Run it again with *Use workflow from* set to `main`. |
 | `no successful build.yml run on main for …` | That commit's build failed, the commit changed only docs, or it's older than the last 200 successful builds. Deploy another commit. |
-| `repository secret … is empty or missing` | The secret's name is misspelled, or the secret doesn't exist. See [github-secrets.md](github-secrets.md). |
+| `environment secret … is empty or missing` | The secret's name is misspelled, or the `production` environment doesn't hold it. See [github-secrets.md](github-secrets.md). |
 | *Site is running* fails | *site-management* stopped the site. Run it with `start`, then deploy. |
 | The *Tunnel* step fails with `Host key verification failed` | The VPS's host key changed, usually after a reinstall. Replace `VPS_KNOWN_HOSTS`, as [github-secrets.md](github-secrets.md) describes. |
 | The *Tunnel* step fails with `Permission denied (publickey)` | `VPS_SSH_KEY` doesn't match the key in `/home/deploy/.ssh/authorized_keys`. Redo [vps-bootstrap.md C](vps-bootstrap.md#c-deploy-user-with-a-tunnel-only-key), steps 1, 3 and 4. |

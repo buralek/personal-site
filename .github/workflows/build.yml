@@ -180,8 +180,8 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
       - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
       # Used for the OCI labels only. The org.opencontainers.image.source label
-      # links the package to this repository. The package then stays private,
-      # like the repository.
+      # links the package to this repository. The package stays private: its
+      # visibility doesn't follow the repository's.
       - id: meta
         uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
         with:

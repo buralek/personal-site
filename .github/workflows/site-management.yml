@@ -37,6 +37,9 @@ jobs:
     # Run workflow offers every branch's copy of this file. Only main's copy
     # may change production.
     if: github.ref == 'refs/heads/main'
+    # Holds every secret this job reads. GitHub gives them only to a run on
+    # main, whatever the workflow file says.
+    environment: production
     runs-on: ubuntu-latest
     timeout-minutes: 15
     # The Credentials to files step sets KUBECONFIG. A job's env can't
@@ -61,7 +64,7 @@ jobs:
           export KUBECONFIG="$RUNNER_TEMP/kubeconfig"
           echo "KUBECONFIG=$KUBECONFIG" >> "$GITHUB_ENV"
           for v in VPS_SSH_KEY VPS_KNOWN_HOSTS KUBECONFIG_DEPLOYER; do
-            [ -n "${!v}" ] || { echo "::error::repository secret for $v is empty or missing"; exit 1; }
+            [ -n "${!v}" ] || { echo "::error::environment secret for $v is empty or missing"; exit 1; }
           done
           mkdir -p -m 700 ~/.ssh
           printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
@@ -73,7 +76,7 @@ jobs:
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
         run: |
-          [ -n "$VPS_HOST" ] || { echo "::error::repository secret VPS_HOST is empty or missing"; exit 1; }
+          [ -n "$VPS_HOST" ] || { echo "::error::environment secret VPS_HOST is empty or missing"; exit 1; }
           ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes \
               -o StrictHostKeyChecking=yes -o ExitOnForwardFailure=yes \
               -o ServerAliveInterval=30 -f -N -L 6443:127.0.0.1:6443 deploy@"$VPS_HOST"
