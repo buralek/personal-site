@@ -33,6 +33,7 @@ class ProjectMapperTest {
                 .shortLabel("ORDER-ENTRY")
                 .name("order-entry-name")
                 .state(ProjectState.LIVE)
+                .siteUrl("https://order-entry-site.example.test/")
                 .summary("order-entry-summary")
                 .yearFrom(2015)
                 .yearTo(2020)
@@ -67,6 +68,19 @@ class ProjectMapperTest {
     }
 
     @Test
+    @DisplayName("WHEN calling toProjectResponse for a project on this website, THEN siteUrl stays null")
+    void toProjectResponse4() {
+        Project project = new ProjectBuilder()
+                .from(buildProject("order-entry", 2, 2020))
+                .siteUrl(null)
+                .build();
+
+        ProjectResponse result = projectMapper.toProjectResponse(project);
+
+        assertThat(result.siteUrl()).isNull();
+    }
+
+    @Test
     @DisplayName("WHEN calling toProjectsResponse with several projects, THEN the list order is kept")
     void toProjectsResponse1() {
         List<Project> projects = List.of(
@@ -98,6 +112,7 @@ class ProjectMapperTest {
                 .shortLabel("TEST LAB")
                 .name("Test Lab")
                 .state(ProjectState.ON_RECONSTRUCTION)
+                .siteUrl("https://test-lab.example.test/")
                 .summary("A test project.")
                 .yearFrom(2026)
                 .yearTo(null)
@@ -116,6 +131,7 @@ class ProjectMapperTest {
                 .shortLabel("TEST LAB")
                 .name("Test Lab")
                 .state(ProjectState.ON_RECONSTRUCTION)
+                .siteUrl("https://test-lab.example.test/")
                 .summary("A test project.")
                 .yearFrom(2026)
                 .yearTo(null)
@@ -135,6 +151,7 @@ class ProjectMapperTest {
                 .shortLabel(url.toUpperCase())
                 .name(url + "-name")
                 .state(ProjectState.LIVE)
+                .siteUrl("https://" + url + "-site.example.test/")
                 .summary(url + "-summary")
                 .yearFrom(2015)
                 .yearTo(yearTo)

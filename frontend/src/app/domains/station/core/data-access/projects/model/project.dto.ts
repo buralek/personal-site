@@ -59,6 +59,11 @@ export interface ProjectDto {
   /** The facility's full name ("Haarlem Station · Personal Site"). */
   name: string;
   state: ProjectState;
+  /**
+   * Where the facility lives when it lives outside this website, or `null`.
+   * `null` means the way in leads to its page here, `/projects/<url>`.
+   */
+  site_url: string | null;
   summary: string;
   /** First year of work. An integer: `2017 → 2022` is a rendering, not data. */
   year_from: number;

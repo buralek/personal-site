@@ -55,6 +55,12 @@ public record ProjectRequest(
         @NotNull
         ProjectState state,
 
+        @Schema(description = "Where the project lives when it lives outside this website, starting with https://"
+                + " or http://. Null opens the project's own page on this website.",
+                example = "https://github.com/buralek/personal-site", nullable = true)
+        @Size(max = 500) @Pattern(regexp = "^https?://\\S+$")
+        @Nullable String siteUrl,
+
         @Schema(description = "One or two sentences on what the project does.",
                 example = "Robotics and conveyor control for an automated grocery warehouse.")
         @NotBlank @Size(max = 500)

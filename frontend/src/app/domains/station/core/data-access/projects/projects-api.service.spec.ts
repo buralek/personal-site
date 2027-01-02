@@ -23,6 +23,7 @@ function dto(overrides: Partial<ProjectDto> = {}): ProjectDto {
     short_label: 'TIDE GAUGE',
     name: 'Tide Gauge Array',
     state: 'LIVE',
+    site_url: null,
     summary: 'Reading the water.',
     year_from: 2014,
     year_to: 2016,

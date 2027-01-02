@@ -1,3 +1,4 @@
+import { NgTemplateOutlet } from '@angular/common';
 import { Component, computed, ElementRef, input, viewChild } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
@@ -37,7 +38,7 @@ export function dossierNameId(project: Project): string {
  */
 @Component({
   selector: 'app-facility-dossier',
-  imports: [RouterLink],
+  imports: [NgTemplateOutlet, RouterLink],
   templateUrl: './facility-dossier.html',
   styleUrl: './facility-dossier.css',
 })

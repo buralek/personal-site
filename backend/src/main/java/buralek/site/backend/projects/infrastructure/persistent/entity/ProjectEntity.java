@@ -53,6 +53,9 @@ public class ProjectEntity {
     @Enumerated(EnumType.STRING)
     private ProjectState state;
 
+    /** {@code null} while the project lives on this website. */
+    private String siteUrl;
+
     private String summary;
 
     private int yearFrom;

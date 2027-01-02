@@ -16,6 +16,7 @@ function project(overrides: Partial<Project> = {}): Project {
     short_label: 'SS7 RELAY TOWER',
     name: 'Mobile SS7 Protocol',
     state: 'ON_RECONSTRUCTION',
+    site_url: null,
     summary: 'Signaling backbone for mobile operators.',
     year_from: 2017,
     year_to: 2022,
@@ -203,10 +204,21 @@ describe('FacilityDossier', () => {
 
   it('links every card, with nothing sealed or disabled', async () => {
     // `url` is required on the model, so there is no card without a way in.
-    await render({ url: 'personal-site', building_id: 'main-glass-dome' });
+    await render({ url: 'order-entry', building_id: 'order-entry-needle' });
 
-    expect(host.querySelector('.enter')?.getAttribute('href')).toBe('/projects/personal-site');
+    expect(host.querySelector('.enter')?.getAttribute('href')).toBe('/projects/order-entry');
     expect(host.querySelector('.enter')?.hasAttribute('disabled')).toBe(false);
+  });
+
+  it('leads a facility outside this site to its own address, in a new tab', async () => {
+    await render({ site_url: 'https://github.com/buralek/personal-site' });
+    const links = host.querySelectorAll<HTMLAnchorElement>('.enter');
+
+    expect(links.length).toBe(1);
+    expect(links[0].getAttribute('href')).toBe('https://github.com/buralek/personal-site');
+    expect(links[0].getAttribute('target')).toBe('_blank');
+    expect(links[0].getAttribute('rel')).toBe('noopener');
+    expect(links[0].textContent).toContain('CHECK THE BUILDING');
   });
 
   it('names itself by an id unique to its facility', async () => {

@@ -15,6 +15,7 @@ function project(overrides: Partial<Project> = {}): Project {
     short_label: 'SS7 RELAY TOWER',
     name: 'Mobile SS7 Protocol',
     state: 'ON_RECONSTRUCTION',
+    site_url: null,
     summary: 'Signaling backbone for mobile operators.',
     year_from: 2017,
     year_to: 2022,

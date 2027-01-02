@@ -12,8 +12,8 @@ import java.util.List;
  * position in the list.
  *
  * <p>Build instances with {@code new ProjectBuilder()}. The builder rejects a
- * missing attribute, except {@code yearTo} and {@code companyUrl}; the record
- * constructor does not.
+ * missing attribute, except {@code siteUrl}, {@code yearTo} and
+ * {@code companyUrl}; the record constructor does not.
  *
  * @param url          stable key and path segment, such as {@code order-entry}
  * @param sortOrder    position in the list readers see; two projects may share one
@@ -23,6 +23,8 @@ import java.util.List;
  * @param shortLabel   the map tag's short name
  * @param name         the project's full name
  * @param state        how much of the project exists on this website
+ * @param siteUrl      where the project lives when it lives outside this
+ *                     website, or {@code null}
  * @param summary      one or two sentences on what the project does
  * @param yearFrom     first year of work
  * @param yearTo       last year of work, or {@code null} while the project
@@ -41,6 +43,7 @@ public record Project(
         String shortLabel,
         String name,
         ProjectState state,
+        @Nullable String siteUrl,
         String summary,
         int yearFrom,
         @Nullable Integer yearTo,

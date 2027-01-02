@@ -28,6 +28,7 @@ class ProjectEntityMapperTest {
                 .shortLabel("ORDER ENTRY SPIRE")
                 .name("Order Entry · Mobile Operators")
                 .state(ProjectState.ON_RECONSTRUCTION)
+                .siteUrl(null)
                 .summary("Order intake and provisioning.")
                 .yearFrom(2015)
                 .yearTo(2020)
@@ -47,6 +48,7 @@ class ProjectEntityMapperTest {
                 .shortLabel("ORDER ENTRY SPIRE")
                 .name("Order Entry · Mobile Operators")
                 .state(ProjectState.ON_RECONSTRUCTION)
+                .siteUrl(null)
                 .summary("Order intake and provisioning.")
                 .yearFrom(2015)
                 .yearTo(2020)
@@ -89,6 +91,14 @@ class ProjectEntityMapperTest {
         assertThat(result.stack()).isEmpty();
     }
 
+    @Test
+    @DisplayName("WHEN calling toDomain with a site_url, THEN it reaches the domain model")
+    void toDomain5() {
+        Project result = projectEntityMapper.toDomain(buildEntity(2020, new ArrayList<>(List.of("Java"))));
+
+        assertThat(result.siteUrl()).isEqualTo("https://seabed-survey.example.test/");
+    }
+
     // The entity has no equals, so the comparison walks its fields.
     @Test
     @DisplayName("WHEN calling toEntity, THEN every domain field, sort_order, a null year_to and a null company_url included, reaches the row")
@@ -101,6 +111,7 @@ class ProjectEntityMapperTest {
                 .shortLabel("PERSONAL SITE STATION")
                 .name("Haarlem Station · Personal Site")
                 .state(ProjectState.SHIPPING)
+                .siteUrl("https://github.com/buralek/personal-site")
                 .summary("My personal site.")
                 .yearFrom(2026)
                 .yearTo(null)
@@ -120,6 +131,7 @@ class ProjectEntityMapperTest {
                 .shortLabel("PERSONAL SITE STATION")
                 .name("Haarlem Station · Personal Site")
                 .state(ProjectState.SHIPPING)
+                .siteUrl("https://github.com/buralek/personal-site")
                 .summary("My personal site.")
                 .yearFrom(2026)
                 .yearTo(null)
@@ -165,6 +177,7 @@ class ProjectEntityMapperTest {
                 .shortLabel("SURVEY VESSEL")
                 .name("Geotechnical Seabed Survey")
                 .state(ProjectState.LIVE)
+                .siteUrl("https://seabed-survey.example.test/")
                 .summary("Sample management on board.")
                 .yearFrom(2019)
                 .yearTo(yearTo)

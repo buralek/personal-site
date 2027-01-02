@@ -58,6 +58,7 @@ class ProjectsControllerTest {
               "short_label": "TEST LAB",
               "name": "Test Lab",
               "state": "ON_RECONSTRUCTION",
+              "site_url": null,
               "summary": "A test project.",
               "year_from": 2026,
               "year_to": null,
@@ -69,8 +70,8 @@ class ProjectsControllerTest {
             }
             """;
 
-    // STRICT comparison: "year_to" and "company_url" must be present as null,
-    // "stack" must be an array, and no "number" key may appear.
+    // STRICT comparison: "year_to", "site_url" and "company_url" must be
+    // present as null, "stack" must be an array, and no "number" key may appear.
     private static final String TEST_LAB_RESPONSE = """
             {
               "url": "test-lab",
@@ -80,6 +81,7 @@ class ProjectsControllerTest {
               "short_label": "TEST LAB",
               "name": "Test Lab",
               "state": "ON_RECONSTRUCTION",
+              "site_url": null,
               "summary": "A test project.",
               "year_from": 2026,
               "year_to": null,
@@ -102,8 +104,9 @@ class ProjectsControllerTest {
         ProjectsResponse response = new ProjectsResponseBuilder()
                 .projects(List.of(
                         buildProjectResponse("bank-cards-delivery", 1, ProjectState.ON_RECONSTRUCTION, 2021,
-                                "https://andersenlab.com/"),
-                        buildProjectResponse("personal-site", 2, ProjectState.SHIPPING, null, null)))
+                                null, "https://andersenlab.com/"),
+                        buildProjectResponse("personal-site", 2, ProjectState.SHIPPING, null,
+                                "https://github.com/buralek/personal-site", null)))
                 .build();
         when(projectApplicationService.getProjects()).thenReturn(response);
 
@@ -123,6 +126,7 @@ class ProjectsControllerTest {
                               "short_label": "BANK-CARDS-DELIVERY",
                               "name": "bank-cards-delivery-name",
                               "state": "ON_RECONSTRUCTION",
+                              "site_url": null,
                               "summary": "bank-cards-delivery-summary",
                               "year_from": 2020,
                               "year_to": 2021,
@@ -139,6 +143,7 @@ class ProjectsControllerTest {
                               "short_label": "PERSONAL-SITE",
                               "name": "personal-site-name",
                               "state": "SHIPPING",
+                              "site_url": "https://github.com/buralek/personal-site",
                               "summary": "personal-site-summary",
                               "year_from": 2020,
                               "year_to": null,
@@ -351,10 +356,11 @@ class ProjectsControllerTest {
     }
 
     @Test
-    @DisplayName("WHEN calling PUT with a company_url, THEN the request is accepted and the url reaches the service")
+    @DisplayName("WHEN calling PUT with a site_url and a company_url, THEN both reach the service")
     void putProject11() throws Exception {
         ProjectRequest request = new ProjectRequestBuilder()
                 .from(buildTestLabRequest())
+                .siteUrl("https://github.com/buralek/personal-site")
                 .companyUrl("https://jobs.picnic.app/en/about-picnic")
                 .build();
         when(projectApplicationService.putProject("test-lab", request))
@@ -363,8 +369,11 @@ class ProjectsControllerTest {
         mockMvc.perform(put("/projects/test-lab")
                         .header(HttpHeaders.AUTHORIZATION, BEARER)
                         .contentType(MediaType.APPLICATION_JSON)
-                        .content(VALID_REQUEST.replace("\"company_url\": null",
-                                "\"company_url\": \"https://jobs.picnic.app/en/about-picnic\"")))
+                        .content(VALID_REQUEST
+                                .replace("\"site_url\": null",
+                                        "\"site_url\": \"https://github.com/buralek/personal-site\"")
+                                .replace("\"company_url\": null",
+                                        "\"company_url\": \"https://jobs.picnic.app/en/about-picnic\"")))
                 .andExpect(status().isCreated());
         verify(projectApplicationService).putProject("test-lab", request);
     }
@@ -383,6 +392,23 @@ class ProjectsControllerTest {
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.errors", hasSize(1)))
                 .andExpect(jsonPath("$.errors[0].field").value("company_url"));
+        verifyNoInteractions(projectApplicationService);
+    }
+
+    // The FE puts this value in a link, so a script URL must never be stored.
+    @ParameterizedTest
+    @ValueSource(strings = {"javascript:alert(1)", "github.com/buralek", ""})
+    @DisplayName("WHEN site_url is not an http(s) URL, THEN 400 naming site_url and the service is not called")
+    void putProject13(String siteUrl) throws Exception {
+        String request = VALID_REQUEST.replace("\"site_url\": null", "\"site_url\": \"" + siteUrl + "\"");
+
+        mockMvc.perform(put("/projects/test-lab")
+                        .header(HttpHeaders.AUTHORIZATION, BEARER)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(request))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.errors", hasSize(1)))
+                .andExpect(jsonPath("$.errors[0].field").value("site_url"));
         verifyNoInteractions(projectApplicationService);
     }
 
@@ -444,7 +470,7 @@ class ProjectsControllerTest {
     }
 
     private static ProjectResponse buildProjectResponse(String url, int sortOrder, ProjectState state, Integer yearTo,
-                                                        String companyUrl) {
+                                                        String siteUrl, String companyUrl) {
         return new ProjectResponseBuilder()
                 .url(url)
                 .sortOrder(sortOrder)
@@ -453,6 +479,7 @@ class ProjectsControllerTest {
                 .shortLabel(url.toUpperCase())
                 .name(url + "-name")
                 .state(state)
+                .siteUrl(siteUrl)
                 .summary(url + "-summary")
                 .yearFrom(2020)
                 .yearTo(yearTo)

@@ -26,6 +26,7 @@ function project(overrides: Partial<Project> = {}): Project {
     short_label: 'AUTOMATION WAREHOUSE',
     name: 'Automated Grocery Warehouse',
     state: 'LIVE',
+    site_url: null,
     summary: 'Picking and palletizing.',
     year_from: 2022,
     year_to: null,
