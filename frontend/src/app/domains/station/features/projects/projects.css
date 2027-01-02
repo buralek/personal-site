@@ -179,7 +179,7 @@
   height: 0.5rem;
   border-radius: 50%;
 }
-/* The four state colours, from the shared tokens the structures' LEDs read
+/* The three state colours, from the shared tokens the structures' LEDs read
    too — the legend is what explains those dots, so neither may define its own.
    The halo is a spread in `px` on purpose: it is a hairline ring, not a
    scaling dimension. */
@@ -191,12 +191,8 @@
   background: var(--state-shipping);
   box-shadow: 0 0 0 2px rgba(217, 168, 71, 0.25);
 }
-.map-legend .exp::before {
-  background: var(--state-experiment);
-  box-shadow: 0 0 0 2px rgba(47, 111, 125, 0.25);
-}
-.map-legend .arc::before {
-  background: var(--state-archived);
+.map-legend .rec::before {
+  background: var(--state-reconstruction);
   box-shadow: 0 0 0 2px rgba(224, 114, 96, 0.25);
 }
 

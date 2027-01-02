@@ -1,19 +1,17 @@
 /**
- * How far along a facility is.
+ * How much of a facility exists on this website.
  *
- * Four values, and four is the whole vocabulary: the map prints a legend of
- * every one of them, so a state the legend cannot explain must not exist. The
- * design's stylesheet carries a fifth, a construction state, which its own
- * markup never draws and which it colours identically to `EXPERIMENT` — two
- * keys a reader could not tell apart, so it is not on the wire.
+ * - `LIVE`: it exists here and is complete.
+ * - `SHIPPING`: it exists here, but some features are not ready.
+ * - `ON_RECONSTRUCTION`: it does not exist here.
  *
- * `EXPERIMENT` has no facility on it yet. It stays because the legend is the
- * station's vocabulary, printed ahead of the projects that will use it.
+ * Three values, and three is the whole vocabulary: the map prints a legend of
+ * every one of them, so a state the legend cannot explain must not exist.
  *
  * `UPPER_SNAKE_CASE` because enum values on the wire are, per the Zalando
  * guidelines this repo follows.
  */
-export type ProjectState = 'LIVE' | 'SHIPPING' | 'EXPERIMENT' | 'ARCHIVED';
+export type ProjectState = 'LIVE' | 'SHIPPING' | 'ON_RECONSTRUCTION';
 
 /**
  * One facility's dossier **exactly as the wire carries it**, and nothing more.

@@ -117,12 +117,17 @@ describe('FacilityPad', () => {
     );
   });
 
+  it("says a state in the legend's words, not the wire's", async () => {
+    await render({ state: 'ON_RECONSTRUCTION' });
+
+    expect(button().getAttribute('aria-label')).toContain(', ON RECONSTRUCTION');
+  });
+
   it('marks the LED with its legend key, one class per state', async () => {
     const keys: [Project['state'], string][] = [
       ['LIVE', 'live'],
       ['SHIPPING', 'ship'],
-      ['EXPERIMENT', 'exp'],
-      ['ARCHIVED', 'arc'],
+      ['ON_RECONSTRUCTION', 'rec'],
     ];
 
     for (const [state, expected] of keys) {

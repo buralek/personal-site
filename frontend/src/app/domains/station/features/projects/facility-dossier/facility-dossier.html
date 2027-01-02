@@ -34,7 +34,7 @@
     />
   </figure>
 
-  <div [class]="'status ' + stateClass()">{{ project().state }}</div>
+  <div [class]="'status ' + stateKey().cssClass">{{ stateKey().label }}</div>
 
   <p class="summary">{{ project().summary }}</p>
 

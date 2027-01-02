@@ -21,6 +21,7 @@ import { FacilityDossier } from './facility-dossier/facility-dossier';
 import { Box } from './facility-inspector/card-placement';
 import { FacilityInspector } from './facility-inspector/facility-inspector';
 import { FacilityPad } from './facility-pad/facility-pad';
+import { STATE_KEYS } from './project-state';
 import { PROJECT_STRUCTURES, PROJECTS_SCENE, StructurePlacement } from './projects-buildings';
 
 /**
@@ -67,6 +68,8 @@ export class Projects {
   protected readonly surface = surfaceSprite;
   protected readonly projects = this.api.projects;
   protected readonly scene = PROJECTS_SCENE;
+  /** The legend's keys: every state there is, not only the ones served. */
+  protected readonly legend = Object.values(STATE_KEYS);
 
   /**
    * Whether the screen is phone-sized, which decides map or list.

@@ -53,7 +53,7 @@ describe('ProjectsApiService', () => {
    * A payload with values nothing else in the app knows about: whatever comes
    * back out of the service can then only have come from the wire.
    *
-   * One facility is archived with a closed year range and one is still running
+   * One facility is finished, with a closed year range, and one is still running
    * with `year_to: null`, so the envelope test doubles as the guard that the
    * service passes both through untouched rather than normalising either.
    */
@@ -63,7 +63,7 @@ describe('ProjectsApiService', () => {
       dto({
         url: 'kiln',
         building_id: 'warehouse',
-        state: 'EXPERIMENT',
+        state: 'ON_RECONSTRUCTION',
         year_from: 2027,
         year_to: null,
       }),

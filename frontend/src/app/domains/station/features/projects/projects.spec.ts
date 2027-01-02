@@ -337,13 +337,12 @@ describe('Projects', () => {
     expect(terrain?.getAttribute('alt')).toBe('');
   });
 
-  it('prints the legend as the four states and nothing else', () => {
+  it('prints the legend as the three states and nothing else', () => {
     httpMock.expectOne(testApiUrl(PROJECTS_PATH));
     const keys = [...el.querySelectorAll('.map-legend span')].map((n) => n.textContent?.trim());
 
-    // EXPERIMENT is here with no facility on it; the design's fifth key, a
-    // construction state its own markup never draws, is not.
-    expect(keys).toEqual(['LIVE', 'SHIPPING', 'EXPERIMENT', 'ARCHIVED']);
+    // Every state is printed, although no facility has been served here.
+    expect(keys).toEqual(['LIVE', 'SHIPPING', 'ON RECONSTRUCTION']);
   });
 
   it('pins the instrument chrome to all four corners', () => {

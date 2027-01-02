@@ -14,7 +14,7 @@ function project(overrides: Partial<Project> = {}): Project {
     facility_type: 'SIGNAL RELAY TOWER · TYPE-T',
     short_label: 'SS7 RELAY TOWER',
     name: 'Mobile SS7 Protocol',
-    state: 'ARCHIVED',
+    state: 'ON_RECONSTRUCTION',
     summary: 'Signaling backbone for mobile operators.',
     year_from: 2017,
     year_to: 2022,

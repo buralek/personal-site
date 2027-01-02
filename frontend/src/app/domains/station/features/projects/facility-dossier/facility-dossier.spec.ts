@@ -15,7 +15,7 @@ function project(overrides: Partial<Project> = {}): Project {
     facility_type: 'SIGNAL RELAY TOWER · TYPE-T',
     short_label: 'SS7 RELAY TOWER',
     name: 'Mobile SS7 Protocol',
-    state: 'ARCHIVED',
+    state: 'ON_RECONSTRUCTION',
     summary: 'Signaling backbone for mobile operators.',
     year_from: 2017,
     year_to: 2022,
@@ -60,7 +60,7 @@ describe('FacilityDossier', () => {
   it('states the facility type without its state', () => {
     // The design's type string carried the state as a third segment, which is
     // how a card ends up able to contradict itself. It appears once, below.
-    expect(text('.ftype')).not.toContain('ARCHIVED');
+    expect(text('.ftype')).not.toContain('RECONSTRUCTION');
   });
 
   it("draws the side view on a plate of the backdrop's own proportions", async () => {
@@ -126,16 +126,15 @@ describe('FacilityDossier', () => {
   });
 
   it('prints the state once, with its legend key as a class', () => {
-    expect(text('.status')).toBe('ARCHIVED');
-    expect(host.querySelector('.status')?.classList.contains('arc')).toBe(true);
+    expect(text('.status')).toBe('ON RECONSTRUCTION');
+    expect(host.querySelector('.status')?.classList.contains('rec')).toBe(true);
   });
 
   it('keys the status off state alone, one class per state', async () => {
     const keys: [Project['state'], string][] = [
       ['LIVE', 'live'],
       ['SHIPPING', 'ship'],
-      ['EXPERIMENT', 'exp'],
-      ['ARCHIVED', 'arc'],
+      ['ON_RECONSTRUCTION', 'rec'],
     ];
 
     for (const [state, expected] of keys) {
@@ -148,8 +147,8 @@ describe('FacilityDossier', () => {
     }
   });
 
-  it("closes an archived facility's years", () => {
-    // The one thing on the card that could mislead: an archived facility that
+  it("closes a finished facility's years", () => {
+    // The one thing on the card that could mislead: a finished facility that
     // claims to be running now.
     expect(text('.meta-row')).toContain('2017 → 2022');
   });
