@@ -13,6 +13,8 @@ import buralek.site.backend.projects.application.service.ProjectApplicationServi
 import buralek.site.backend.projects.domain.model.ProjectState;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 import org.springframework.context.annotation.Import;
@@ -55,7 +57,7 @@ class ProjectsControllerTest {
               "facility_type": "TEST LAB · TYPE-X",
               "short_label": "TEST LAB",
               "name": "Test Lab",
-              "state": "EXPERIMENT",
+              "state": "ON_RECONSTRUCTION",
               "summary": "A test project.",
               "year_from": 2026,
               "year_to": null,
@@ -76,7 +78,7 @@ class ProjectsControllerTest {
               "facility_type": "TEST LAB · TYPE-X",
               "short_label": "TEST LAB",
               "name": "Test Lab",
-              "state": "EXPERIMENT",
+              "state": "ON_RECONSTRUCTION",
               "summary": "A test project.",
               "year_from": 2026,
               "year_to": null,
@@ -97,7 +99,7 @@ class ProjectsControllerTest {
     void getProjects1() throws Exception {
         ProjectsResponse response = new ProjectsResponseBuilder()
                 .projects(List.of(
-                        buildProjectResponse("bank-cards-delivery", 1, ProjectState.ARCHIVED, 2021),
+                        buildProjectResponse("bank-cards-delivery", 1, ProjectState.ON_RECONSTRUCTION, 2021),
                         buildProjectResponse("personal-site", 2, ProjectState.SHIPPING, null)))
                 .build();
         when(projectApplicationService.getProjects()).thenReturn(response);
@@ -117,7 +119,7 @@ class ProjectsControllerTest {
                               "facility_type": "BANK-CARDS-DELIVERY · TYPE-X",
                               "short_label": "BANK-CARDS-DELIVERY",
                               "name": "bank-cards-delivery-name",
-                              "state": "ARCHIVED",
+                              "state": "ON_RECONSTRUCTION",
                               "summary": "bank-cards-delivery-summary",
                               "year_from": 2020,
                               "year_to": 2021,
@@ -252,7 +254,7 @@ class ProjectsControllerTest {
     @Test
     @DisplayName("WHEN the body lacks state, THEN 400 naming state and the service is not called")
     void putProject5() throws Exception {
-        String request = VALID_REQUEST.replace("\"state\": \"EXPERIMENT\",", "");
+        String request = VALID_REQUEST.replace("\"state\": \"ON_RECONSTRUCTION\",", "");
 
         mockMvc.perform(put("/projects/test-lab")
                         .header(HttpHeaders.AUTHORIZATION, BEARER)
@@ -268,9 +270,9 @@ class ProjectsControllerTest {
     // Jackson rejects the value while it reads the body, before validation
     // runs, so the problem carries no errors list.
     @Test
-    @DisplayName("WHEN state is not one of the four values, THEN 400 as problem+json and the service is not called")
+    @DisplayName("WHEN state is not one of the three values, THEN 400 as problem+json and the service is not called")
     void putProject6() throws Exception {
-        String request = VALID_REQUEST.replace("\"EXPERIMENT\"", "\"BUILDING\"");
+        String request = VALID_REQUEST.replace("\"ON_RECONSTRUCTION\"", "\"BUILDING\"");
 
         mockMvc.perform(put("/projects/test-lab")
                         .header(HttpHeaders.AUTHORIZATION, BEARER)
@@ -281,18 +283,20 @@ class ProjectsControllerTest {
         verifyNoInteractions(projectApplicationService);
     }
 
-    @Test
-    @DisplayName("WHEN an ARCHIVED project has no year_to, THEN 400 naming the rule and the service is not called")
-    void putProject7() throws Exception {
-        String request = VALID_REQUEST.replace("\"EXPERIMENT\"", "\"ARCHIVED\"");
+    // The two values the API once accepted. A client that still sends one must
+    // get an error, not a stored project.
+    @ParameterizedTest
+    @ValueSource(strings = {"EXPERIMENT", "ARCHIVED"})
+    @DisplayName("WHEN state is a removed value, THEN 400 as problem+json and the service is not called")
+    void putProject7(String removedState) throws Exception {
+        String request = VALID_REQUEST.replace("ON_RECONSTRUCTION", removedState);
 
         mockMvc.perform(put("/projects/test-lab")
                         .header(HttpHeaders.AUTHORIZATION, BEARER)
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(request))
                 .andExpect(status().isBadRequest())
-                .andExpect(jsonPath("$.errors", hasSize(1)))
-                .andExpect(jsonPath("$.errors[0].field").value("year_to_set_when_archived"));
+                .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_PROBLEM_JSON));
         verifyNoInteractions(projectApplicationService);
     }
 
@@ -367,7 +371,7 @@ class ProjectsControllerTest {
                 .facilityType("TEST LAB · TYPE-X")
                 .shortLabel("TEST LAB")
                 .name("Test Lab")
-                .state(ProjectState.EXPERIMENT)
+                .state(ProjectState.ON_RECONSTRUCTION)
                 .summary("A test project.")
                 .yearFrom(2026)
                 .yearTo(null)
@@ -386,7 +390,7 @@ class ProjectsControllerTest {
                 .facilityType("TEST LAB · TYPE-X")
                 .shortLabel("TEST LAB")
                 .name("Test Lab")
-                .state(ProjectState.EXPERIMENT)
+                .state(ProjectState.ON_RECONSTRUCTION)
                 .summary("A test project.")
                 .yearFrom(2026)
                 .yearTo(null)

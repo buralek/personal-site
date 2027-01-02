@@ -44,7 +44,7 @@ public record ProjectResponse(
         @Schema(description = "The project's full name.", example = "Automated Grocery Warehouse")
         String name,
 
-        @Schema(description = "How far along the project is.", example = "LIVE")
+        @Schema(description = "How much of the project exists on this website.", example = "LIVE")
         ProjectState state,
 
         @Schema(description = "One or two sentences on what the project does.",

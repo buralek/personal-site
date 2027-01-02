@@ -36,7 +36,7 @@ class ProjectServiceTest {
     void getProjects1() {
         List<Project> projects = List.of(
                 buildProject("order-entry", 2, ProjectState.LIVE, 2020),
-                buildProject("cards-vault", 1, ProjectState.ARCHIVED, 2019));
+                buildProject("cards-vault", 1, ProjectState.ON_RECONSTRUCTION, 2019));
         when(projectRepository.findAll()).thenReturn(projects);
 
         List<Project> result = projectService.getProjects();
@@ -91,7 +91,7 @@ class ProjectServiceTest {
     @Test
     @DisplayName("WHEN calling putProject with a new url, THEN the project is saved and reported as created")
     void putProject1() {
-        Project project = buildProject("test-lab", 0, ProjectState.EXPERIMENT, null);
+        Project project = buildProject("test-lab", 0, ProjectState.ON_RECONSTRUCTION, null);
         when(projectRepository.existsById("test-lab")).thenReturn(false);
         when(projectRepository.save(project)).thenReturn(project);
 
@@ -119,7 +119,7 @@ class ProjectServiceTest {
     @DisplayName("WHEN the port returns a stored project that differs from the input, THEN the stored one is returned")
     void putProject3() {
         Project project = buildProject("order-entry", 1, ProjectState.LIVE, 2020);
-        Project stored = buildProject("order-entry", 4, ProjectState.ARCHIVED, 2021);
+        Project stored = buildProject("order-entry", 4, ProjectState.ON_RECONSTRUCTION, 2021);
         when(projectRepository.existsById("order-entry")).thenReturn(true);
         when(projectRepository.save(project)).thenReturn(stored);
 

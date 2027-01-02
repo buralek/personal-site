@@ -21,7 +21,7 @@ import java.util.List;
  * @param facilityType what kind of structure it is
  * @param shortLabel   the map tag's short name
  * @param name         the project's full name
- * @param state        how far along the project is
+ * @param state        how much of the project exists on this website
  * @param summary      one or two sentences on what the project does
  * @param yearFrom     first year of work
  * @param yearTo       last year of work, or {@code null} while the project

@@ -1,14 +1,16 @@
 package buralek.site.backend.projects.domain.model;
 
 /**
- * How far along a project is.
+ * How much of a project exists on this website.
  *
- * <p>Four values, and clients print a legend of every one. A value the legend
+ * <p>Three values, and clients print a legend of every one. A value the legend
  * cannot explain must not exist.
  */
 public enum ProjectState {
+    /** The project exists on the website and is complete. */
     LIVE,
+    /** The project exists on the website, but some features are not ready. */
     SHIPPING,
-    EXPERIMENT,
-    ARCHIVED
+    /** The project does not exist on the website. */
+    ON_RECONSTRUCTION
 }

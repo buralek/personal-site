@@ -396,7 +396,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/admin/application/service/AdminApplicationService.java",
       "source_location": "L1",
       "id": "service_adminapplicationservice",
-      "community": 121,
+      "community": 88,
       "norm_label": "adminapplicationservice.java"
     },
     {
@@ -405,7 +405,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/admin/application/service/AdminApplicationService.java",
       "source_location": "L12",
       "id": "service_adminapplicationservice_adminapplicationservice",
-      "community": 121,
+      "community": 88,
       "norm_label": "adminapplicationservice"
     },
     {
@@ -414,7 +414,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/admin/application/service/AdminApplicationService.java",
       "source_location": "L20",
       "id": "service_adminapplicationservice_adminapplicationservice_clearcaches",
-      "community": 121,
+      "community": 88,
       "norm_label": ".clearcaches()"
     },
     {
@@ -648,7 +648,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L80",
       "id": "backend_src_main_java_buralek_site_backend_common_error_application_handler_apiexceptionhandler_java_responseentity",
-      "community": 187,
+      "community": 95,
       "norm_label": "responseentity"
     },
     {
@@ -675,7 +675,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L96",
       "id": "handler_apiexceptionhandler_apiexceptionhandler_handlemethodargumentnotvalid",
-      "community": 187,
+      "community": 95,
       "norm_label": ".handlemethodargumentnotvalid()"
     },
     {
@@ -684,7 +684,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L96",
       "id": "methodargumentnotvalidexception",
-      "community": 187,
+      "community": 95,
       "norm_label": "methodargumentnotvalidexception"
     },
     {
@@ -693,7 +693,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L96",
       "id": "httpheaders",
-      "community": 187,
+      "community": 105,
       "norm_label": "httpheaders"
     },
     {
@@ -702,7 +702,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L96",
       "id": "httpstatuscode",
-      "community": 187,
+      "community": 95,
       "norm_label": "httpstatuscode"
     },
     {
@@ -711,7 +711,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L96",
       "id": "webrequest",
-      "community": 187,
+      "community": 95,
       "norm_label": "webrequest"
     },
     {
@@ -720,7 +720,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L96",
       "id": "backend_src_main_java_buralek_site_backend_common_error_application_handler_apiexceptionhandler_java_object",
-      "community": 187,
+      "community": 95,
       "norm_label": "object"
     },
     {
@@ -729,7 +729,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L96",
       "id": "backend_src_main_java_buralek_site_backend_common_error_application_handler_apiexceptionhandler_java_override",
-      "community": 187,
+      "community": 95,
       "norm_label": "override"
     },
     {
@@ -738,7 +738,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L112",
       "id": "handler_apiexceptionhandler_apiexceptionhandler_handlehandlermethodvalidationexception",
-      "community": 187,
+      "community": 95,
       "norm_label": ".handlehandlermethodvalidationexception()"
     },
     {
@@ -747,7 +747,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L112",
       "id": "handlermethodvalidationexception",
-      "community": 187,
+      "community": 95,
       "norm_label": "handlermethodvalidationexception"
     },
     {
@@ -792,7 +792,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L138",
       "id": "handler_apiexceptionhandler_apiexceptionhandler_invalidrequest",
-      "community": 187,
+      "community": 95,
       "norm_label": ".invalidrequest()"
     },
     {
@@ -801,7 +801,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L138",
       "id": "backend_src_main_java_buralek_site_backend_common_error_application_handler_apiexceptionhandler_java_list",
-      "community": 187,
+      "community": 95,
       "norm_label": "list"
     },
     {
@@ -810,7 +810,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L138",
       "id": "invalidfield",
-      "community": 199,
+      "community": 95,
       "norm_label": "invalidfield"
     },
     {
@@ -819,7 +819,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L144",
       "id": "handler_apiexceptionhandler_apiexceptionhandler_toinvalidfields",
-      "community": 199,
+      "community": 95,
       "norm_label": ".toinvalidfields()"
     },
     {
@@ -828,7 +828,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L144",
       "id": "parametervalidationresult",
-      "community": 199,
+      "community": 95,
       "norm_label": "parametervalidationresult"
     },
     {
@@ -837,7 +837,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L144",
       "id": "stream",
-      "community": 187,
+      "community": 102,
       "norm_label": "stream"
     },
     {
@@ -846,7 +846,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L155",
       "id": "handler_apiexceptionhandler_apiexceptionhandler_parametername",
-      "community": 199,
+      "community": 95,
       "norm_label": ".parametername()"
     },
     {
@@ -855,7 +855,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L155",
       "id": "backend_src_main_java_buralek_site_backend_common_error_application_handler_apiexceptionhandler_java_string",
-      "community": 199,
+      "community": 95,
       "norm_label": "string"
     },
     {
@@ -864,7 +864,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L163",
       "id": "handler_apiexceptionhandler_apiexceptionhandler_toinvalidfield",
-      "community": 199,
+      "community": 95,
       "norm_label": ".toinvalidfield()"
     },
     {
@@ -873,7 +873,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L163",
       "id": "fielderror",
-      "community": 199,
+      "community": 95,
       "norm_label": "fielderror"
     },
     {
@@ -882,7 +882,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L167",
       "id": "handler_apiexceptionhandler_apiexceptionhandler_invalidfield",
-      "community": 199,
+      "community": 95,
       "norm_label": ".invalidfield()"
     },
     {
@@ -891,7 +891,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L167",
       "id": "messagesourceresolvable",
-      "community": 199,
+      "community": 95,
       "norm_label": "messagesourceresolvable"
     },
     {
@@ -900,7 +900,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L176",
       "id": "handler_apiexceptionhandler_apiexceptionhandler_tosnakecase",
-      "community": 199,
+      "community": 95,
       "norm_label": ".tosnakecase()"
     },
     {
@@ -927,7 +927,7 @@
       "source_file": "",
       "source_location": "",
       "id": "runtimeexception",
-      "community": 119,
+      "community": 127,
       "norm_label": "runtimeexception"
     },
     {
@@ -972,7 +972,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/domain/exception/RequestRefusedException.java",
       "source_location": "L1",
       "id": "exception_requestrefusedexception",
-      "community": 119,
+      "community": 127,
       "norm_label": "requestrefusedexception.java"
     },
     {
@@ -981,7 +981,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/domain/exception/RequestRefusedException.java",
       "source_location": "L10",
       "id": "exception_requestrefusedexception_requestrefusedexception",
-      "community": 119,
+      "community": 127,
       "norm_label": "requestrefusedexception"
     },
     {
@@ -990,7 +990,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/domain/exception/RequestRefusedException.java",
       "source_location": "L12",
       "id": "exception_requestrefusedexception_requestrefusedexception_requestrefusedexception",
-      "community": 119,
+      "community": 127,
       "norm_label": ".requestrefusedexception()"
     },
     {
@@ -999,7 +999,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/domain/exception/RequestRefusedException.java",
       "source_location": "L12",
       "id": "backend_src_main_java_buralek_site_backend_common_error_domain_exception_requestrefusedexception_java_string",
-      "community": 119,
+      "community": 127,
       "norm_label": "string"
     },
     {
@@ -1062,7 +1062,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/domain/exception/UpstreamUnavailableException.java",
       "source_location": "L1",
       "id": "exception_upstreamunavailableexception",
-      "community": 119,
+      "community": 127,
       "norm_label": "upstreamunavailableexception.java"
     },
     {
@@ -1071,7 +1071,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/domain/exception/UpstreamUnavailableException.java",
       "source_location": "L13",
       "id": "exception_upstreamunavailableexception_upstreamunavailableexception",
-      "community": 119,
+      "community": 127,
       "norm_label": "upstreamunavailableexception"
     },
     {
@@ -1080,7 +1080,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/domain/exception/UpstreamUnavailableException.java",
       "source_location": "L15",
       "id": "exception_upstreamunavailableexception_upstreamunavailableexception_upstreamunavailableexception",
-      "community": 119,
+      "community": 127,
       "norm_label": ".upstreamunavailableexception()"
     },
     {
@@ -1089,7 +1089,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/domain/exception/UpstreamUnavailableException.java",
       "source_location": "L15",
       "id": "backend_src_main_java_buralek_site_backend_common_error_domain_exception_upstreamunavailableexception_java_string",
-      "community": 119,
+      "community": 127,
       "norm_label": "string"
     },
     {
@@ -1098,7 +1098,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/domain/exception/UpstreamUnavailableException.java",
       "source_location": "L19",
       "id": "backend_src_main_java_buralek_site_backend_common_error_domain_exception_upstreamunavailableexception_java_throwable",
-      "community": 119,
+      "community": 127,
       "norm_label": "throwable"
     },
     {
@@ -1107,7 +1107,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L1",
       "id": "config_securityconfig",
-      "community": 192,
+      "community": 123,
       "norm_label": "securityconfig.java"
     },
     {
@@ -1116,7 +1116,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L57",
       "id": "config_securityconfig_securityconfig",
-      "community": 192,
+      "community": 123,
       "norm_label": "securityconfig"
     },
     {
@@ -1125,7 +1125,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L74",
       "id": "config_securityconfig_securityconfig_securityfilterchain",
-      "community": 192,
+      "community": 123,
       "norm_label": ".securityfilterchain()"
     },
     {
@@ -1134,7 +1134,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L74",
       "id": "httpsecurity",
-      "community": 192,
+      "community": 123,
       "norm_label": "httpsecurity"
     },
     {
@@ -1143,7 +1143,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L74",
       "id": "securityfilterchain",
-      "community": 192,
+      "community": 123,
       "norm_label": "securityfilterchain"
     },
     {
@@ -1152,7 +1152,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L74",
       "id": "backend_src_main_java_buralek_site_backend_common_security_application_config_securityconfig_java_bean",
-      "community": 192,
+      "community": 123,
       "norm_label": "bean"
     },
     {
@@ -1161,7 +1161,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L110",
       "id": "config_securityconfig_securityconfig_writeunauthorized",
-      "community": 192,
+      "community": 123,
       "norm_label": ".writeunauthorized()"
     },
     {
@@ -1170,7 +1170,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L110",
       "id": "backend_src_main_java_buralek_site_backend_common_security_application_config_securityconfig_java_httpservletrequest",
-      "community": 192,
+      "community": 123,
       "norm_label": "httpservletrequest"
     },
     {
@@ -1179,7 +1179,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L110",
       "id": "backend_src_main_java_buralek_site_backend_common_security_application_config_securityconfig_java_httpservletresponse",
-      "community": 192,
+      "community": 123,
       "norm_label": "httpservletresponse"
     },
     {
@@ -1188,7 +1188,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L110",
       "id": "authenticationexception",
-      "community": 192,
+      "community": 123,
       "norm_label": "authenticationexception"
     },
     {
@@ -1341,7 +1341,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/time/application/config/ClockConfig.java",
       "source_location": "L1",
       "id": "config_clockconfig",
-      "community": 165,
+      "community": 214,
       "norm_label": "clockconfig.java"
     },
     {
@@ -1350,7 +1350,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/time/application/config/ClockConfig.java",
       "source_location": "L12",
       "id": "config_clockconfig_clockconfig",
-      "community": 165,
+      "community": 214,
       "norm_label": "clockconfig"
     },
     {
@@ -1359,7 +1359,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/time/application/config/ClockConfig.java",
       "source_location": "L15",
       "id": "config_clockconfig_clockconfig_clock",
-      "community": 165,
+      "community": 214,
       "norm_label": ".clock()"
     },
     {
@@ -1368,7 +1368,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/time/application/config/ClockConfig.java",
       "source_location": "L15",
       "id": "backend_src_main_java_buralek_site_backend_common_time_application_config_clockconfig_java_clock",
-      "community": 165,
+      "community": 214,
       "norm_label": "clock"
     },
     {
@@ -1377,7 +1377,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/common/time/application/config/ClockConfig.java",
       "source_location": "L15",
       "id": "backend_src_main_java_buralek_site_backend_common_time_application_config_clockconfig_java_bean",
-      "community": 165,
+      "community": 214,
       "norm_label": "bean"
     },
     {
@@ -1800,7 +1800,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L1",
       "id": "port_contactrepository",
-      "community": 119,
+      "community": 66,
       "norm_label": "contactrepository.java"
     },
     {
@@ -1809,7 +1809,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L11",
       "id": "port_contactrepository_contactrepository",
-      "community": 119,
+      "community": 66,
       "norm_label": "contactrepository"
     },
     {
@@ -1818,7 +1818,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L18",
       "id": "port_contactrepository_contactrepository_findall",
-      "community": 119,
+      "community": 66,
       "norm_label": ".findall()"
     },
     {
@@ -1827,7 +1827,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L18",
       "id": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_list",
-      "community": 119,
+      "community": 66,
       "norm_label": "list"
     },
     {
@@ -1836,7 +1836,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L18",
       "id": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_contact",
-      "community": 119,
+      "community": 66,
       "norm_label": "contact"
     },
     {
@@ -1845,7 +1845,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L20",
       "id": "port_contactrepository_contactrepository_findbyid",
-      "community": 119,
+      "community": 66,
       "norm_label": ".findbyid()"
     },
     {
@@ -1854,7 +1854,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L20",
       "id": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_string",
-      "community": 119,
+      "community": 66,
       "norm_label": "string"
     },
     {
@@ -1863,7 +1863,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L20",
       "id": "backend_src_main_java_buralek_site_backend_contacts_domain_port_contactrepository_java_optional",
-      "community": 119,
+      "community": 66,
       "norm_label": "optional"
     },
     {
@@ -1872,7 +1872,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L22",
       "id": "port_contactrepository_contactrepository_existsbyid",
-      "community": 119,
+      "community": 66,
       "norm_label": ".existsbyid()"
     },
     {
@@ -1881,7 +1881,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L30",
       "id": "port_contactrepository_contactrepository_save",
-      "community": 119,
+      "community": 66,
       "norm_label": ".save()"
     },
     {
@@ -1890,7 +1890,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/port/ContactRepository.java",
       "source_location": "L33",
       "id": "port_contactrepository_contactrepository_deletebyid",
-      "community": 119,
+      "community": 66,
       "norm_label": ".deletebyid()"
     },
     {
@@ -1899,7 +1899,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L1",
       "id": "service_contactservice",
-      "community": 119,
+      "community": 66,
       "norm_label": "contactservice.java"
     },
     {
@@ -1908,7 +1908,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L25",
       "id": "service_contactservice_contactservice",
-      "community": 119,
+      "community": 66,
       "norm_label": "contactservice"
     },
     {
@@ -1917,7 +1917,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L32",
       "id": "service_contactservice_contactservice_getcontacts",
-      "community": 119,
+      "community": 66,
       "norm_label": ".getcontacts()"
     },
     {
@@ -1926,7 +1926,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L32",
       "id": "backend_src_main_java_buralek_site_backend_contacts_domain_service_contactservice_java_list",
-      "community": 119,
+      "community": 66,
       "norm_label": "list"
     },
     {
@@ -1935,7 +1935,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L32",
       "id": "backend_src_main_java_buralek_site_backend_contacts_domain_service_contactservice_java_contact",
-      "community": 119,
+      "community": 66,
       "norm_label": "contact"
     },
     {
@@ -1944,7 +1944,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L38",
       "id": "service_contactservice_contactservice_getcontact",
-      "community": 119,
+      "community": 66,
       "norm_label": ".getcontact()"
     },
     {
@@ -1953,7 +1953,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L38",
       "id": "backend_src_main_java_buralek_site_backend_contacts_domain_service_contactservice_java_string",
-      "community": 119,
+      "community": 66,
       "norm_label": "string"
     },
     {
@@ -1962,7 +1962,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L50",
       "id": "service_contactservice_contactservice_putcontact",
-      "community": 119,
+      "community": 66,
       "norm_label": ".putcontact()"
     },
     {
@@ -1971,7 +1971,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L50",
       "id": "savedcontact",
-      "community": 119,
+      "community": 66,
       "norm_label": "savedcontact"
     },
     {
@@ -1980,7 +1980,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/contacts/domain/service/ContactService.java",
       "source_location": "L64",
       "id": "service_contactservice_contactservice_deletecontact",
-      "community": 119,
+      "community": 66,
       "norm_label": ".deletecontact()"
     },
     {
@@ -2277,7 +2277,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/config/ControlPanelsConfig.java",
       "source_location": "L1",
       "id": "config_controlpanelsconfig",
-      "community": 165,
+      "community": 192,
       "norm_label": "controlpanelsconfig.java"
     },
     {
@@ -2286,7 +2286,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/config/ControlPanelsConfig.java",
       "source_location": "L15",
       "id": "config_controlpanelsconfig_controlpanelsconfig",
-      "community": 165,
+      "community": 192,
       "norm_label": "controlpanelsconfig"
     },
     {
@@ -2295,7 +2295,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/config/ControlPanelsConfig.java",
       "source_location": "L26",
       "id": "config_controlpanelsconfig_controlpanelsconfig_stationactivitycache",
-      "community": 165,
+      "community": 192,
       "norm_label": ".stationactivitycache()"
     },
     {
@@ -2304,7 +2304,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/config/ControlPanelsConfig.java",
       "source_location": "L26",
       "id": "controlpanelsproperties",
-      "community": 165,
+      "community": 192,
       "norm_label": "controlpanelsproperties"
     },
     {
@@ -2313,7 +2313,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/config/ControlPanelsConfig.java",
       "source_location": "L26",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_application_config_controlpanelsconfig_java_cachemanagercustomizer",
-      "community": 165,
+      "community": 192,
       "norm_label": "cachemanagercustomizer"
     },
     {
@@ -2322,7 +2322,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/config/ControlPanelsConfig.java",
       "source_location": "L26",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_application_config_controlpanelsconfig_java_caffeinecachemanager",
-      "community": 165,
+      "community": 192,
       "norm_label": "caffeinecachemanager"
     },
     {
@@ -2331,7 +2331,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/config/ControlPanelsConfig.java",
       "source_location": "L26",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_application_config_controlpanelsconfig_java_bean",
-      "community": 165,
+      "community": 192,
       "norm_label": "bean"
     },
     {
@@ -2538,7 +2538,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/dto/StackRequest.java",
       "source_location": "L1",
       "id": "dto_stackrequest",
-      "community": 203,
+      "community": 86,
       "norm_label": "stackrequest.java"
     },
     {
@@ -2547,7 +2547,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/dto/StackRequest.java",
       "source_location": "L39",
       "id": "dto_stackrequest_islabelsunique",
-      "community": 203,
+      "community": 86,
       "norm_label": "islabelsunique()"
     },
     {
@@ -2556,7 +2556,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/dto/StackRequest.java",
       "source_location": "L39",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_application_dto_stackrequest_java_asserttrue",
-      "community": 203,
+      "community": 86,
       "norm_label": "asserttrue"
     },
     {
@@ -2565,7 +2565,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/dto/StackRequest.java",
       "source_location": "L39",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_application_dto_stackrequest_java_schema",
-      "community": 203,
+      "community": 86,
       "norm_label": "schema"
     },
     {
@@ -3258,7 +3258,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L1",
       "id": "adapter_githubstationactivityreader",
-      "community": 165,
+      "community": 190,
       "norm_label": "githubstationactivityreader.java"
     },
     {
@@ -3267,7 +3267,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L38",
       "id": "adapter_githubstationactivityreader_githubstationactivityreader",
-      "community": 165,
+      "community": 190,
       "norm_label": "githubstationactivityreader"
     },
     {
@@ -3276,7 +3276,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L53",
       "id": "adapter_githubstationactivityreader_githubstationactivityreader_read",
-      "community": 165,
+      "community": 96,
       "norm_label": ".read()"
     },
     {
@@ -3285,7 +3285,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L53",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreader_java_stationactivity",
-      "community": 165,
+      "community": 190,
       "norm_label": "stationactivity"
     },
     {
@@ -3294,7 +3294,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L53",
       "id": "cacheable",
-      "community": 165,
+      "community": 190,
       "norm_label": "cacheable"
     },
     {
@@ -3303,7 +3303,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L83",
       "id": "adapter_githubstationactivityreader_githubstationactivityreader_testreport",
-      "community": 165,
+      "community": 190,
       "norm_label": ".testreport()"
     },
     {
@@ -3312,7 +3312,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L83",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreader_java_list",
-      "community": 165,
+      "community": 190,
       "norm_label": "list"
     },
     {
@@ -3321,7 +3321,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L83",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreader_java_workflowrun",
-      "community": 165,
+      "community": 190,
       "norm_label": "workflowrun"
     },
     {
@@ -3330,7 +3330,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L83",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreader_java_githubrepository",
-      "community": 165,
+      "community": 190,
       "norm_label": "githubrepository"
     },
     {
@@ -3339,7 +3339,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L83",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreader_java_string",
-      "community": 165,
+      "community": 190,
       "norm_label": "string"
     },
     {
@@ -3348,7 +3348,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReader.java",
       "source_location": "L83",
       "id": "backend_src_main_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreader_java_nullable",
-      "community": 165,
+      "community": 190,
       "norm_label": "nullable"
     },
     {
@@ -5571,7 +5571,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/integration/github/application/properties/GithubProperties.java",
       "source_location": "L1",
       "id": "properties_githubproperties",
-      "community": 165,
+      "community": 215,
       "norm_label": "githubproperties.java"
     },
     {
@@ -5580,7 +5580,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/integration/github/application/properties/GithubProperties.java",
       "source_location": "L58",
       "id": "properties_githubproperties_tostring",
-      "community": 165,
+      "community": 215,
       "norm_label": "tostring()"
     },
     {
@@ -5589,7 +5589,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/integration/github/application/properties/GithubProperties.java",
       "source_location": "L58",
       "id": "backend_src_main_java_buralek_site_backend_integration_github_application_properties_githubproperties_java_string",
-      "community": 165,
+      "community": 215,
       "norm_label": "string"
     },
     {
@@ -5598,7 +5598,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/integration/github/application/properties/GithubProperties.java",
       "source_location": "L58",
       "id": "backend_src_main_java_buralek_site_backend_integration_github_application_properties_githubproperties_java_override",
-      "community": 165,
+      "community": 215,
       "norm_label": "override"
     },
     {
@@ -6003,7 +6003,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/integration/github/infrastructure/client/GithubClient.java",
       "source_location": "L197",
       "id": "map",
-      "community": 86,
+      "community": 182,
       "norm_label": "map"
     },
     {
@@ -6102,7 +6102,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L1",
       "id": "controller_projectscontroller",
-      "community": 96,
+      "community": 97,
       "norm_label": "projectscontroller.java"
     },
     {
@@ -6111,7 +6111,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L43",
       "id": "controller_projectscontroller_projectscontroller",
-      "community": 96,
+      "community": 97,
       "norm_label": "projectscontroller"
     },
     {
@@ -6120,7 +6120,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L55",
       "id": "controller_projectscontroller_projectscontroller_getprojects",
-      "community": 96,
+      "community": 97,
       "norm_label": ".getprojects()"
     },
     {
@@ -6129,7 +6129,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L55",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectsresponse",
-      "community": 96,
+      "community": 97,
       "norm_label": "projectsresponse"
     },
     {
@@ -6138,7 +6138,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L55",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_getmapping",
-      "community": 96,
+      "community": 97,
       "norm_label": "getmapping"
     },
     {
@@ -6147,7 +6147,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L55",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_operation",
-      "community": 96,
+      "community": 97,
       "norm_label": "operation"
     },
     {
@@ -6156,7 +6156,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L61",
       "id": "controller_projectscontroller_projectscontroller_getproject",
-      "community": 96,
+      "community": 97,
       "norm_label": ".getproject()"
     },
     {
@@ -6165,7 +6165,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L61",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_string",
-      "community": 96,
+      "community": 97,
       "norm_label": "string"
     },
     {
@@ -6174,7 +6174,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L61",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectresponse",
-      "community": 96,
+      "community": 97,
       "norm_label": "projectresponse"
     },
     {
@@ -6183,7 +6183,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L71",
       "id": "controller_projectscontroller_projectscontroller_putproject",
-      "community": 96,
+      "community": 97,
       "norm_label": ".putproject()"
     },
     {
@@ -6192,7 +6192,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L71",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_projectrequest",
-      "community": 96,
+      "community": 97,
       "norm_label": "projectrequest"
     },
     {
@@ -6201,7 +6201,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L71",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responseentity",
-      "community": 96,
+      "community": 97,
       "norm_label": "responseentity"
     },
     {
@@ -6210,7 +6210,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L71",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_putmapping",
-      "community": 96,
+      "community": 97,
       "norm_label": "putmapping"
     },
     {
@@ -6219,7 +6219,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L71",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_securityrequirement",
-      "community": 96,
+      "community": 97,
       "norm_label": "securityrequirement"
     },
     {
@@ -6228,7 +6228,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L92",
       "id": "controller_projectscontroller_projectscontroller_deleteproject",
-      "community": 96,
+      "community": 97,
       "norm_label": ".deleteproject()"
     },
     {
@@ -6237,7 +6237,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L92",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_deletemapping",
-      "community": 96,
+      "community": 97,
       "norm_label": "deletemapping"
     },
     {
@@ -6246,7 +6246,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/projects/application/controller/ProjectsController.java",
       "source_location": "L92",
       "id": "backend_src_main_java_buralek_site_backend_projects_application_controller_projectscontroller_java_responsestatus",
-      "community": 96,
+      "community": 97,
       "norm_label": "responsestatus"
     },
     {
@@ -6284,15 +6284,6 @@
       "id": "backend_src_main_java_buralek_site_backend_projects_application_dto_projectrequest_java_asserttrue",
       "community": 211,
       "norm_label": "asserttrue"
-    },
-    {
-      "label": "isYearToSetWhenArchived()",
-      "file_type": "code",
-      "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
-      "source_location": "L102",
-      "id": "dto_projectrequest_isyeartosetwhenarchived",
-      "community": 211,
-      "norm_label": "isyeartosetwhenarchived()"
     },
     {
       "label": "ProjectResponse.java",
@@ -7452,7 +7443,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/SpamFilter.java",
       "source_location": "L1",
       "id": "service_spamfilter",
-      "community": 214,
+      "community": 102,
       "norm_label": "spamfilter.java"
     },
     {
@@ -7461,7 +7452,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/SpamFilter.java",
       "source_location": "L15",
       "id": "service_spamfilter_spamfilter",
-      "community": 214,
+      "community": 102,
       "norm_label": "spamfilter"
     },
     {
@@ -7470,7 +7461,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/SpamFilter.java",
       "source_location": "L21",
       "id": "service_spamfilter_spamfilter_isspam",
-      "community": 214,
+      "community": 102,
       "norm_label": ".isspam()"
     },
     {
@@ -7479,7 +7470,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/SpamFilter.java",
       "source_location": "L21",
       "id": "backend_src_main_java_buralek_site_backend_transmissions_domain_service_spamfilter_java_transmission",
-      "community": 214,
+      "community": 102,
       "norm_label": "transmission"
     },
     {
@@ -7524,7 +7515,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L1",
       "id": "service_transmissionservice",
-      "community": 94,
+      "community": 126,
       "norm_label": "transmissionservice.java"
     },
     {
@@ -7533,7 +7524,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L33",
       "id": "service_transmissionservice_transmissionservice",
-      "community": 94,
+      "community": 126,
       "norm_label": "transmissionservice"
     },
     {
@@ -7542,7 +7533,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L55",
       "id": "service_transmissionservice_transmissionservice_send",
-      "community": 94,
+      "community": 126,
       "norm_label": ".send()"
     },
     {
@@ -7551,7 +7542,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L55",
       "id": "backend_src_main_java_buralek_site_backend_transmissions_domain_service_transmissionservice_java_transmission",
-      "community": 94,
+      "community": 126,
       "norm_label": "transmission"
     },
     {
@@ -7560,7 +7551,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L76",
       "id": "service_transmissionservice_transmissionservice_checklimits",
-      "community": 94,
+      "community": 126,
       "norm_label": ".checklimits()"
     },
     {
@@ -7569,7 +7560,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L76",
       "id": "backend_src_main_java_buralek_site_backend_transmissions_domain_service_transmissionservice_java_string",
-      "community": 94,
+      "community": 126,
       "norm_label": "string"
     },
     {
@@ -7578,7 +7569,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L76",
       "id": "backend_src_main_java_buralek_site_backend_transmissions_domain_service_transmissionservice_java_instant",
-      "community": 94,
+      "community": 126,
       "norm_label": "instant"
     },
     {
@@ -7587,7 +7578,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L90",
       "id": "service_transmissionservice_transmissionservice_checkwindow",
-      "community": 94,
+      "community": 126,
       "norm_label": ".checkwindow()"
     },
     {
@@ -7596,7 +7587,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L90",
       "id": "backend_src_main_java_buralek_site_backend_transmissions_domain_service_transmissionservice_java_list",
-      "community": 94,
+      "community": 126,
       "norm_label": "list"
     },
     {
@@ -7605,7 +7596,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L101",
       "id": "service_transmissionservice_transmissionservice_logandbuildrefusal",
-      "community": 94,
+      "community": 126,
       "norm_label": ".logandbuildrefusal()"
     },
     {
@@ -7614,7 +7605,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L101",
       "id": "backend_src_main_java_buralek_site_backend_transmissions_domain_service_transmissionservice_java_requestrefusedexception",
-      "community": 94,
+      "community": 126,
       "norm_label": "requestrefusedexception"
     },
     {
@@ -7623,7 +7614,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L109",
       "id": "service_transmissionservice_transmissionservice_saveoutcome",
-      "community": 94,
+      "community": 126,
       "norm_label": ".saveoutcome()"
     },
     {
@@ -7632,7 +7623,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L109",
       "id": "backend_src_main_java_buralek_site_backend_transmissions_domain_service_transmissionservice_java_transmissionrecord",
-      "community": 94,
+      "community": 126,
       "norm_label": "transmissionrecord"
     },
     {
@@ -7641,7 +7632,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L117",
       "id": "service_transmissionservice_transmissionservice_torecord",
-      "community": 94,
+      "community": 126,
       "norm_label": ".torecord()"
     },
     {
@@ -7659,7 +7650,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/domain/service/TransmissionService.java",
       "source_location": "L117",
       "id": "backend_src_main_java_buralek_site_backend_transmissions_domain_service_transmissionservice_java_transmissionstatus",
-      "community": 94,
+      "community": 126,
       "norm_label": "transmissionstatus"
     },
     {
@@ -7821,7 +7812,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/infrastructure/persistent/entity/TransmissionEntity.java",
       "source_location": "L1",
       "id": "entity_transmissionentity",
-      "community": 189,
+      "community": 94,
       "norm_label": "transmissionentity.java"
     },
     {
@@ -7830,7 +7821,7 @@
       "source_file": "backend/src/main/java/buralek/site/backend/transmissions/infrastructure/persistent/entity/TransmissionEntity.java",
       "source_location": "L30",
       "id": "entity_transmissionentity_transmissionentity",
-      "community": 189,
+      "community": 94,
       "norm_label": "transmissionentity"
     },
     {
@@ -8082,7 +8073,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/controller/AdminControllerTest.java",
       "source_location": "L1",
       "id": "controller_admincontrollertest",
-      "community": 121,
+      "community": 203,
       "norm_label": "admincontrollertest.java"
     },
     {
@@ -8091,7 +8082,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/controller/AdminControllerTest.java",
       "source_location": "L23",
       "id": "controller_admincontrollertest_admincontrollertest",
-      "community": 121,
+      "community": 203,
       "norm_label": "admincontrollertest"
     },
     {
@@ -8100,7 +8091,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/controller/AdminControllerTest.java",
       "source_location": "L36",
       "id": "controller_admincontrollertest_admincontrollertest_deletecaches1",
-      "community": 121,
+      "community": 203,
       "norm_label": ".deletecaches1()"
     },
     {
@@ -8109,7 +8100,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/controller/AdminControllerTest.java",
       "source_location": "L36",
       "id": "backend_src_test_java_buralek_site_backend_admin_application_controller_admincontrollertest_java_test",
-      "community": 121,
+      "community": 203,
       "norm_label": "test"
     },
     {
@@ -8118,7 +8109,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/controller/AdminControllerTest.java",
       "source_location": "L36",
       "id": "backend_src_test_java_buralek_site_backend_admin_application_controller_admincontrollertest_java_displayname",
-      "community": 121,
+      "community": 203,
       "norm_label": "displayname"
     },
     {
@@ -8127,7 +8118,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/controller/AdminControllerTest.java",
       "source_location": "L46",
       "id": "controller_admincontrollertest_admincontrollertest_deletecaches2",
-      "community": 121,
+      "community": 203,
       "norm_label": ".deletecaches2()"
     },
     {
@@ -8136,7 +8127,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/controller/AdminControllerTest.java",
       "source_location": "L55",
       "id": "controller_admincontrollertest_admincontrollertest_deletecaches3",
-      "community": 121,
+      "community": 203,
       "norm_label": ".deletecaches3()"
     },
     {
@@ -8145,7 +8136,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/service/AdminApplicationServiceTest.java",
       "source_location": "L1",
       "id": "service_adminapplicationservicetest",
-      "community": 121,
+      "community": 88,
       "norm_label": "adminapplicationservicetest.java"
     },
     {
@@ -8154,7 +8145,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/service/AdminApplicationServiceTest.java",
       "source_location": "L10",
       "id": "service_adminapplicationservicetest_adminapplicationservicetest",
-      "community": 121,
+      "community": 88,
       "norm_label": "adminapplicationservicetest"
     },
     {
@@ -8163,7 +8154,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/service/AdminApplicationServiceTest.java",
       "source_location": "L15",
       "id": "service_adminapplicationservicetest_adminapplicationservicetest_clearcaches1",
-      "community": 121,
+      "community": 88,
       "norm_label": ".clearcaches1()"
     },
     {
@@ -8172,7 +8163,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/service/AdminApplicationServiceTest.java",
       "source_location": "L15",
       "id": "backend_src_test_java_buralek_site_backend_admin_application_service_adminapplicationservicetest_java_test",
-      "community": 121,
+      "community": 88,
       "norm_label": "test"
     },
     {
@@ -8181,7 +8172,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/admin/application/service/AdminApplicationServiceTest.java",
       "source_location": "L15",
       "id": "backend_src_test_java_buralek_site_backend_admin_application_service_adminapplicationservicetest_java_displayname",
-      "community": 121,
+      "community": 88,
       "norm_label": "displayname"
     },
     {
@@ -8586,7 +8577,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L1",
       "id": "filter_admintokenauthenticationfiltertest",
-      "community": 191,
+      "community": 123,
       "norm_label": "admintokenauthenticationfiltertest.java"
     },
     {
@@ -8595,7 +8586,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L19",
       "id": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest",
-      "community": 191,
+      "community": 123,
       "norm_label": "admintokenauthenticationfiltertest"
     },
     {
@@ -8604,7 +8595,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L31",
       "id": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_clearsecuritycontext",
-      "community": 191,
+      "community": 123,
       "norm_label": ".clearsecuritycontext()"
     },
     {
@@ -8613,7 +8604,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L31",
       "id": "aftereach",
-      "community": 191,
+      "community": 123,
       "norm_label": "aftereach"
     },
     {
@@ -8622,7 +8613,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L36",
       "id": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal1",
-      "community": 191,
+      "community": 123,
       "norm_label": ".dofilterinternal1()"
     },
     {
@@ -8631,7 +8622,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L36",
       "id": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_test",
-      "community": 191,
+      "community": 123,
       "norm_label": "test"
     },
     {
@@ -8640,7 +8631,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L36",
       "id": "backend_src_test_java_buralek_site_backend_common_security_application_filter_admintokenauthenticationfiltertest_java_displayname",
-      "community": 191,
+      "community": 123,
       "norm_label": "displayname"
     },
     {
@@ -8649,7 +8640,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L53",
       "id": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal2",
-      "community": 191,
+      "community": 123,
       "norm_label": ".dofilterinternal2()"
     },
     {
@@ -8658,7 +8649,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L64",
       "id": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal3",
-      "community": 191,
+      "community": 123,
       "norm_label": ".dofilterinternal3()"
     },
     {
@@ -8667,7 +8658,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L74",
       "id": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal4",
-      "community": 191,
+      "community": 123,
       "norm_label": ".dofilterinternal4()"
     },
     {
@@ -8676,7 +8667,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/common/security/application/filter/AdminTokenAuthenticationFilterTest.java",
       "source_location": "L83",
       "id": "filter_admintokenauthenticationfiltertest_admintokenauthenticationfiltertest_dofilterinternal5",
-      "community": 191,
+      "community": 123,
       "norm_label": ".dofilterinternal5()"
     },
     {
@@ -10089,7 +10080,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/properties/ControlPanelsPropertiesTest.java",
       "source_location": "L1",
       "id": "properties_controlpanelspropertiestest",
-      "community": 165,
+      "community": 199,
       "norm_label": "controlpanelspropertiestest.java"
     },
     {
@@ -10098,7 +10089,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/properties/ControlPanelsPropertiesTest.java",
       "source_location": "L17",
       "id": "properties_controlpanelspropertiestest_controlpanelspropertiestest",
-      "community": 165,
+      "community": 199,
       "norm_label": "controlpanelspropertiestest"
     },
     {
@@ -10107,7 +10098,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/properties/ControlPanelsPropertiesTest.java",
       "source_location": "L23",
       "id": "properties_controlpanelspropertiestest_controlpanelspropertiestest_controlpanelsproperties1",
-      "community": 165,
+      "community": 199,
       "norm_label": ".controlpanelsproperties1()"
     },
     {
@@ -10116,7 +10107,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/properties/ControlPanelsPropertiesTest.java",
       "source_location": "L23",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_application_properties_controlpanelspropertiestest_java_test",
-      "community": 165,
+      "community": 199,
       "norm_label": "test"
     },
     {
@@ -10125,7 +10116,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/properties/ControlPanelsPropertiesTest.java",
       "source_location": "L23",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_application_properties_controlpanelspropertiestest_java_displayname",
-      "community": 165,
+      "community": 199,
       "norm_label": "displayname"
     },
     {
@@ -10134,7 +10125,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/properties/ControlPanelsPropertiesTest.java",
       "source_location": "L37",
       "id": "properties_controlpanelspropertiestest_controlpanelspropertiestest_controlpanelsproperties2",
-      "community": 165,
+      "community": 199,
       "norm_label": ".controlpanelsproperties2()"
     },
     {
@@ -10143,7 +10134,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/properties/ControlPanelsPropertiesTest.java",
       "source_location": "L48",
       "id": "properties_controlpanelspropertiestest_controlpanelspropertiestest_controlpanelsproperties3",
-      "community": 165,
+      "community": 199,
       "norm_label": ".controlpanelsproperties3()"
     },
     {
@@ -10152,7 +10143,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/application/properties/ControlPanelsPropertiesTest.java",
       "source_location": "L59",
       "id": "properties_controlpanelspropertiestest_propertiesconfig",
-      "community": 165,
+      "community": 199,
       "norm_label": "propertiesconfig"
     },
     {
@@ -10575,7 +10566,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L35",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest",
-      "community": 165,
+      "community": 96,
       "norm_label": "githubstationactivityreadertest"
     },
     {
@@ -10584,7 +10575,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L54",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest_setup",
-      "community": 165,
+      "community": 96,
       "norm_label": ".setup()"
     },
     {
@@ -10593,7 +10584,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L54",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreadertest_java_beforeeach",
-      "community": 165,
+      "community": 96,
       "norm_label": "beforeeach"
     },
     {
@@ -10602,7 +10593,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L59",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest_read1",
-      "community": 165,
+      "community": 96,
       "norm_label": ".read1()"
     },
     {
@@ -10611,7 +10602,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L59",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreadertest_java_test",
-      "community": 165,
+      "community": 96,
       "norm_label": "test"
     },
     {
@@ -10620,7 +10611,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L59",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreadertest_java_displayname",
-      "community": 165,
+      "community": 96,
       "norm_label": "displayname"
     },
     {
@@ -10629,7 +10620,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L70",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest_read2",
-      "community": 165,
+      "community": 96,
       "norm_label": ".read2()"
     },
     {
@@ -10638,7 +10629,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L81",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest_read3",
-      "community": 165,
+      "community": 96,
       "norm_label": ".read3()"
     },
     {
@@ -10647,7 +10638,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L92",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest_read4",
-      "community": 165,
+      "community": 96,
       "norm_label": ".read4()"
     },
     {
@@ -10656,7 +10647,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L106",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest_read5",
-      "community": 165,
+      "community": 96,
       "norm_label": ".read5()"
     },
     {
@@ -10665,7 +10656,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L118",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest_read6",
-      "community": 165,
+      "community": 96,
       "norm_label": ".read6()"
     },
     {
@@ -10674,7 +10665,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L130",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest_stubgithub",
-      "community": 165,
+      "community": 96,
       "norm_label": ".stubgithub()"
     },
     {
@@ -10692,7 +10683,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L130",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreadertest_java_workflowrun",
-      "community": 165,
+      "community": 96,
       "norm_label": "workflowrun"
     },
     {
@@ -10701,7 +10692,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L137",
       "id": "adapter_githubstationactivityreadertest_githubstationactivityreadertest_run",
-      "community": 165,
+      "community": 96,
       "norm_label": ".run()"
     },
     {
@@ -10710,7 +10701,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/GithubStationActivityReaderTest.java",
       "source_location": "L137",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_githubstationactivityreadertest_java_string",
-      "community": 165,
+      "community": 96,
       "norm_label": "string"
     },
     {
@@ -10791,7 +10782,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L1",
       "id": "adapter_stationactivitycachetest",
-      "community": 121,
+      "community": 88,
       "norm_label": "stationactivitycachetest.java"
     },
     {
@@ -10800,7 +10791,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L37",
       "id": "adapter_stationactivitycachetest_stationactivitycachetest",
-      "community": 121,
+      "community": 88,
       "norm_label": "stationactivitycachetest"
     },
     {
@@ -10809,7 +10800,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L65",
       "id": "adapter_stationactivitycachetest_stationactivitycachetest_setup",
-      "community": 121,
+      "community": 88,
       "norm_label": ".setup()"
     },
     {
@@ -10818,7 +10809,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L65",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_stationactivitycachetest_java_beforeeach",
-      "community": 121,
+      "community": 88,
       "norm_label": "beforeeach"
     },
     {
@@ -10827,7 +10818,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L76",
       "id": "adapter_stationactivitycachetest_stationactivitycachetest_cache1",
-      "community": 121,
+      "community": 88,
       "norm_label": ".cache1()"
     },
     {
@@ -10836,7 +10827,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L76",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_stationactivitycachetest_java_test",
-      "community": 121,
+      "community": 88,
       "norm_label": "test"
     },
     {
@@ -10845,7 +10836,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L76",
       "id": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_adapter_stationactivitycachetest_java_displayname",
-      "community": 121,
+      "community": 88,
       "norm_label": "displayname"
     },
     {
@@ -10854,7 +10845,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L86",
       "id": "adapter_stationactivitycachetest_stationactivitycachetest_cache2",
-      "community": 121,
+      "community": 88,
       "norm_label": ".cache2()"
     },
     {
@@ -10863,7 +10854,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L100",
       "id": "adapter_stationactivitycachetest_stationactivitycachetest_cache3",
-      "community": 121,
+      "community": 88,
       "norm_label": ".cache3()"
     },
     {
@@ -10872,7 +10863,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L110",
       "id": "adapter_stationactivitycachetest_stationactivitycachetest_cache4",
-      "community": 121,
+      "community": 88,
       "norm_label": ".cache4()"
     },
     {
@@ -10881,7 +10872,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/adapter/StationActivityCacheTest.java",
       "source_location": "L120",
       "id": "adapter_stationactivitycachetest_stationactivitycachetest_cache5",
-      "community": 121,
+      "community": 88,
       "norm_label": ".cache5()"
     },
     {
@@ -10979,7 +10970,7 @@
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/mapper/StationActivityMapperTest.java",
       "source_location": "L62",
-      "id": "valuesource",
+      "id": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_mapper_stationactivitymappertest_java_valuesource",
       "community": 4,
       "norm_label": "valuesource"
     },
@@ -13363,7 +13354,7 @@
       "label": "ProjectsControllerTest",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L42",
+      "source_location": "L44",
       "id": "controller_projectscontrollertest_projectscontrollertest",
       "community": 105,
       "norm_label": "projectscontrollertest"
@@ -13372,7 +13363,7 @@
       "label": ".getProjects1()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L95",
+      "source_location": "L97",
       "id": "controller_projectscontrollertest_projectscontrollertest_getprojects1",
       "community": 105,
       "norm_label": ".getprojects1()"
@@ -13381,7 +13372,7 @@
       "label": "Test",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L95",
+      "source_location": "L97",
       "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test",
       "community": 105,
       "norm_label": "test"
@@ -13390,7 +13381,7 @@
       "label": "DisplayName",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L95",
+      "source_location": "L97",
       "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_displayname",
       "community": 105,
       "norm_label": "displayname"
@@ -13399,7 +13390,7 @@
       "label": ".getProjects2()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L152",
+      "source_location": "L154",
       "id": "controller_projectscontrollertest_projectscontrollertest_getprojects2",
       "community": 105,
       "norm_label": ".getprojects2()"
@@ -13408,7 +13399,7 @@
       "label": ".getProject1()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L165",
+      "source_location": "L167",
       "id": "controller_projectscontrollertest_projectscontrollertest_getproject1",
       "community": 105,
       "norm_label": ".getproject1()"
@@ -13417,7 +13408,7 @@
       "label": ".getProject2()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L175",
+      "source_location": "L177",
       "id": "controller_projectscontrollertest_projectscontrollertest_getproject2",
       "community": 105,
       "norm_label": ".getproject2()"
@@ -13426,7 +13417,7 @@
       "label": ".getProject3()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L187",
+      "source_location": "L189",
       "id": "controller_projectscontrollertest_projectscontrollertest_getproject3",
       "community": 105,
       "norm_label": ".getproject3()"
@@ -13435,7 +13426,7 @@
       "label": ".putProject1()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L198",
+      "source_location": "L200",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject1",
       "community": 105,
       "norm_label": ".putproject1()"
@@ -13444,7 +13435,7 @@
       "label": ".putProject2()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L213",
+      "source_location": "L215",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject2",
       "community": 105,
       "norm_label": ".putproject2()"
@@ -13453,7 +13444,7 @@
       "label": ".putProject3()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L228",
+      "source_location": "L230",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject3",
       "community": 105,
       "norm_label": ".putproject3()"
@@ -13462,7 +13453,7 @@
       "label": ".putProject4()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L241",
+      "source_location": "L243",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject4",
       "community": 105,
       "norm_label": ".putproject4()"
@@ -13471,7 +13462,7 @@
       "label": ".putProject5()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L252",
+      "source_location": "L254",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject5",
       "community": 105,
       "norm_label": ".putproject5()"
@@ -13480,7 +13471,7 @@
       "label": ".putProject6()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L270",
+      "source_location": "L272",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject6",
       "community": 105,
       "norm_label": ".putproject6()"
@@ -13489,16 +13480,43 @@
       "label": ".putProject7()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L284",
+      "source_location": "L288",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject7",
       "community": 105,
       "norm_label": ".putproject7()"
     },
     {
+      "label": "String",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
+      "source_location": "L288",
+      "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_string",
+      "community": 105,
+      "norm_label": "string"
+    },
+    {
+      "label": "ParameterizedTest",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
+      "source_location": "L288",
+      "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_parameterizedtest",
+      "community": 105,
+      "norm_label": "parameterizedtest"
+    },
+    {
+      "label": "ValueSource",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
+      "source_location": "L288",
+      "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_valuesource",
+      "community": 105,
+      "norm_label": "valuesource"
+    },
+    {
       "label": ".putProject8()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L299",
+      "source_location": "L303",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject8",
       "community": 105,
       "norm_label": ".putproject8()"
@@ -13507,7 +13525,7 @@
       "label": ".putProject9()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L314",
+      "source_location": "L318",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject9",
       "community": 105,
       "norm_label": ".putproject9()"
@@ -13516,7 +13534,7 @@
       "label": ".putProject10()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L326",
+      "source_location": "L330",
       "id": "controller_projectscontrollertest_projectscontrollertest_putproject10",
       "community": 105,
       "norm_label": ".putproject10()"
@@ -13525,7 +13543,7 @@
       "label": ".deleteProject1()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L346",
+      "source_location": "L350",
       "id": "controller_projectscontrollertest_projectscontrollertest_deleteproject1",
       "community": 105,
       "norm_label": ".deleteproject1()"
@@ -13534,7 +13552,7 @@
       "label": ".deleteProject2()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L356",
+      "source_location": "L360",
       "id": "controller_projectscontrollertest_projectscontrollertest_deleteproject2",
       "community": 105,
       "norm_label": ".deleteproject2()"
@@ -13543,7 +13561,7 @@
       "label": ".buildTestLabRequest()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L364",
+      "source_location": "L368",
       "id": "controller_projectscontrollertest_projectscontrollertest_buildtestlabrequest",
       "community": 105,
       "norm_label": ".buildtestlabrequest()"
@@ -13552,7 +13570,7 @@
       "label": "ProjectRequest",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L364",
+      "source_location": "L368",
       "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectrequest",
       "community": 105,
       "norm_label": "projectrequest"
@@ -13561,7 +13579,7 @@
       "label": ".buildTestLabResponse()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L381",
+      "source_location": "L385",
       "id": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse",
       "community": 105,
       "norm_label": ".buildtestlabresponse()"
@@ -13570,7 +13588,7 @@
       "label": "ProjectResponse",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L381",
+      "source_location": "L385",
       "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectresponse",
       "community": 105,
       "norm_label": "projectresponse"
@@ -13579,25 +13597,16 @@
       "label": ".buildProjectResponse()",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L399",
+      "source_location": "L403",
       "id": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
       "community": 105,
       "norm_label": ".buildprojectresponse()"
     },
     {
-      "label": "String",
-      "file_type": "code",
-      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L399",
-      "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_string",
-      "community": 105,
-      "norm_label": "string"
-    },
-    {
       "label": "ProjectState",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L399",
+      "source_location": "L403",
       "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectstate",
       "community": 105,
       "norm_label": "projectstate"
@@ -13606,7 +13615,7 @@
       "label": "Integer",
       "file_type": "code",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L399",
+      "source_location": "L403",
       "id": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_integer",
       "community": 105,
       "norm_label": "integer"
@@ -14526,7 +14535,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L1",
       "id": "properties_transmissionspropertiestest",
-      "community": 190,
+      "community": 102,
       "norm_label": "transmissionspropertiestest.java"
     },
     {
@@ -14535,7 +14544,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L19",
       "id": "properties_transmissionspropertiestest_transmissionspropertiestest",
-      "community": 190,
+      "community": 102,
       "norm_label": "transmissionspropertiestest"
     },
     {
@@ -14544,7 +14553,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L33",
       "id": "properties_transmissionspropertiestest_transmissionspropertiestest_transmissionsproperties1",
-      "community": 190,
+      "community": 102,
       "norm_label": ".transmissionsproperties1()"
     },
     {
@@ -14553,7 +14562,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L33",
       "id": "backend_src_test_java_buralek_site_backend_transmissions_application_properties_transmissionspropertiestest_java_test",
-      "community": 190,
+      "community": 102,
       "norm_label": "test"
     },
     {
@@ -14562,7 +14571,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L33",
       "id": "backend_src_test_java_buralek_site_backend_transmissions_application_properties_transmissionspropertiestest_java_displayname",
-      "community": 190,
+      "community": 102,
       "norm_label": "displayname"
     },
     {
@@ -14571,7 +14580,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L46",
       "id": "properties_transmissionspropertiestest_transmissionspropertiestest_transmissionsproperties2",
-      "community": 190,
+      "community": 102,
       "norm_label": ".transmissionsproperties2()"
     },
     {
@@ -14580,7 +14589,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L46",
       "id": "backend_src_test_java_buralek_site_backend_transmissions_application_properties_transmissionspropertiestest_java_string",
-      "community": 190,
+      "community": 102,
       "norm_label": "string"
     },
     {
@@ -14589,7 +14598,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L46",
       "id": "backend_src_test_java_buralek_site_backend_transmissions_application_properties_transmissionspropertiestest_java_parameterizedtest",
-      "community": 190,
+      "community": 102,
       "norm_label": "parameterizedtest"
     },
     {
@@ -14598,7 +14607,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L46",
       "id": "backend_src_test_java_buralek_site_backend_transmissions_application_properties_transmissionspropertiestest_java_csvsource",
-      "community": 190,
+      "community": 102,
       "norm_label": "csvsource"
     },
     {
@@ -14607,7 +14616,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L68",
       "id": "properties_transmissionspropertiestest_transmissionspropertiestest_transmissionsproperties3",
-      "community": 190,
+      "community": 102,
       "norm_label": ".transmissionsproperties3()"
     },
     {
@@ -14616,7 +14625,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L81",
       "id": "properties_transmissionspropertiestest_transmissionspropertiestest_transmissionsproperties4",
-      "community": 190,
+      "community": 102,
       "norm_label": ".transmissionsproperties4()"
     },
     {
@@ -14625,7 +14634,7 @@
       "source_file": "backend/src/test/java/buralek/site/backend/transmissions/application/properties/TransmissionsPropertiesTest.java",
       "source_location": "L96",
       "id": "properties_transmissionspropertiestest_propertiesconfig",
-      "community": 190,
+      "community": 102,
       "norm_label": "propertiesconfig"
     },
     {
@@ -16209,7 +16218,7 @@
       "source_file": "frontend/src/app/app.routes.ts",
       "source_location": "L13",
       "id": "app_app_routes_routes",
-      "community": 101,
+      "community": 145,
       "norm_label": "routes"
     },
     {
@@ -16218,7 +16227,7 @@
       "source_file": "frontend/src/app/app.spec.ts",
       "source_location": "L1",
       "id": "app_app_spec",
-      "community": 101,
+      "community": 145,
       "norm_label": "app.spec.ts"
     },
     {
@@ -16227,7 +16236,7 @@
       "source_file": "frontend/src/app/app.ts",
       "source_location": "L1",
       "id": "app_app",
-      "community": 101,
+      "community": 145,
       "norm_label": "app.ts"
     },
     {
@@ -16236,7 +16245,7 @@
       "source_file": "frontend/src/app/app.ts",
       "source_location": "L11",
       "id": "app_app_app",
-      "community": 101,
+      "community": 145,
       "norm_label": "app"
     },
     {
@@ -16245,7 +16254,7 @@
       "source_file": "frontend/src/app/core/components/footer/footer.spec.ts",
       "source_location": "L1",
       "id": "footer_footer_spec",
-      "community": 101,
+      "community": 145,
       "norm_label": "footer.spec.ts"
     },
     {
@@ -16254,7 +16263,7 @@
       "source_file": "frontend/src/app/core/components/footer/footer.ts",
       "source_location": "L1",
       "id": "footer_footer",
-      "community": 101,
+      "community": 145,
       "norm_label": "footer.ts"
     },
     {
@@ -16263,7 +16272,7 @@
       "source_file": "frontend/src/app/core/components/footer/footer.ts",
       "source_location": "L9",
       "id": "footer_footer_footer",
-      "community": 101,
+      "community": 145,
       "norm_label": "footer"
     },
     {
@@ -16272,7 +16281,7 @@
       "source_file": "frontend/src/app/core/components/header/header.spec.ts",
       "source_location": "L1",
       "id": "header_header_spec",
-      "community": 101,
+      "community": 145,
       "norm_label": "header.spec.ts"
     },
     {
@@ -16281,7 +16290,7 @@
       "source_file": "frontend/src/app/core/components/header/header.ts",
       "source_location": "L1",
       "id": "header_header",
-      "community": 101,
+      "community": 145,
       "norm_label": "header.ts"
     },
     {
@@ -16290,7 +16299,7 @@
       "source_file": "frontend/src/app/core/components/header/header.ts",
       "source_location": "L10",
       "id": "header_header_header",
-      "community": 101,
+      "community": 145,
       "norm_label": "header"
     },
     {
@@ -16299,7 +16308,7 @@
       "source_file": "frontend/src/app/core/components/shell/shell.spec.ts",
       "source_location": "L1",
       "id": "shell_shell_spec",
-      "community": 101,
+      "community": 145,
       "norm_label": "shell.spec.ts"
     },
     {
@@ -16308,7 +16317,7 @@
       "source_file": "frontend/src/app/core/components/shell/shell.ts",
       "source_location": "L1",
       "id": "shell_shell",
-      "community": 101,
+      "community": 145,
       "norm_label": "shell.ts"
     },
     {
@@ -16317,7 +16326,7 @@
       "source_file": "frontend/src/app/core/components/shell/shell.ts",
       "source_location": "L13",
       "id": "shell_shell_shell",
-      "community": 101,
+      "community": 145,
       "norm_label": "shell"
     },
     {
@@ -16587,7 +16596,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.spec.ts",
       "source_location": "L1",
       "id": "hobbies_sky_hobbies_sky_catalog_spec",
-      "community": 162,
+      "community": 187,
       "norm_label": "hobbies-sky-catalog.spec.ts"
     },
     {
@@ -16596,7 +16605,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L1",
       "id": "hobbies_sky_hobbies_sky_catalog",
-      "community": 162,
+      "community": 187,
       "norm_label": "hobbies-sky-catalog.ts"
     },
     {
@@ -16605,7 +16614,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L12",
       "id": "hobbies_sky_hobbies_sky_catalog_hobbyskyid",
-      "community": 162,
+      "community": 187,
       "norm_label": "hobbyskyid"
     },
     {
@@ -16614,7 +16623,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L31",
       "id": "hobbies_sky_hobbies_sky_catalog_skyart",
-      "community": 162,
+      "community": 187,
       "norm_label": "skyart"
     },
     {
@@ -16623,7 +16632,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L41",
       "id": "hobbies_sky_hobbies_sky_catalog_hobbyskyart",
-      "community": 162,
+      "community": 187,
       "norm_label": "hobbyskyart"
     },
     {
@@ -16632,7 +16641,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L52",
       "id": "hobbies_sky_hobbies_sky_catalog_hobby_skies",
-      "community": 162,
+      "community": 187,
       "norm_label": "hobby_skies"
     },
     {
@@ -16641,7 +16650,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L128",
       "id": "hobbies_sky_hobbies_sky_catalog_empty_sky",
-      "community": 162,
+      "community": 187,
       "norm_label": "empty_sky"
     },
     {
@@ -16650,7 +16659,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky-catalog.ts",
       "source_location": "L142",
       "id": "hobbies_sky_hobbies_sky_catalog_skyfor",
-      "community": 162,
+      "community": 187,
       "norm_label": "skyfor()"
     },
     {
@@ -16659,7 +16668,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky.spec.ts",
       "source_location": "L1",
       "id": "hobbies_sky_hobbies_sky_spec",
-      "community": 162,
+      "community": 187,
       "norm_label": "hobbies-sky.spec.ts"
     },
     {
@@ -16668,7 +16677,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky.ts",
       "source_location": "L1",
       "id": "hobbies_sky_hobbies_sky",
-      "community": 162,
+      "community": 187,
       "norm_label": "hobbies-sky.ts"
     },
     {
@@ -16677,7 +16686,7 @@
       "source_file": "frontend/src/app/domains/station/core/components/hobbies-sky/hobbies-sky.ts",
       "source_location": "L24",
       "id": "hobbies_sky_hobbies_sky_hobbiessky",
-      "community": 162,
+      "community": 187,
       "norm_label": "hobbiessky"
     },
     {
@@ -17073,7 +17082,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L1",
       "id": "model_project_dto",
-      "community": 126,
+      "community": 158,
       "norm_label": "project.dto.ts"
     },
     {
@@ -17091,7 +17100,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L36",
       "id": "model_project_dto_projectdto",
-      "community": 126,
+      "community": 158,
       "norm_label": "projectdto"
     },
     {
@@ -17100,7 +17109,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
       "source_location": "L91",
       "id": "model_project_dto_projectsresponsedto",
-      "community": 126,
+      "community": 158,
       "norm_label": "projectsresponsedto"
     },
     {
@@ -17118,7 +17127,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
       "source_location": "L21",
       "id": "model_project_model_drawableprojectdto",
-      "community": 126,
+      "community": 158,
       "norm_label": "drawableprojectdto"
     },
     {
@@ -17136,7 +17145,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
       "source_location": "L38",
       "id": "model_project_model_projectsresponse",
-      "community": 126,
+      "community": 158,
       "norm_label": "projectsresponse"
     },
     {
@@ -17145,7 +17154,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.model.ts",
       "source_location": "L53",
       "id": "model_project_model_isdrawableproject",
-      "community": 126,
+      "community": 158,
       "norm_label": "isdrawableproject()"
     },
     {
@@ -17154,7 +17163,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L1",
       "id": "projects_projects_api_service_spec",
-      "community": 126,
+      "community": 158,
       "norm_label": "projects-api.service.spec.ts"
     },
     {
@@ -17163,7 +17172,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L17",
       "id": "projects_projects_api_service_spec_dto",
-      "community": 126,
+      "community": 158,
       "norm_label": "dto()"
     },
     {
@@ -17172,7 +17181,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
       "source_location": "L40",
       "id": "projects_projects_api_service_spec_numbered",
-      "community": 126,
+      "community": 158,
       "norm_label": "numbered()"
     },
     {
@@ -17181,7 +17190,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L1",
       "id": "projects_projects_api_service",
-      "community": 126,
+      "community": 158,
       "norm_label": "projects-api.service.ts"
     },
     {
@@ -17190,7 +17199,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L32",
       "id": "projects_projects_api_service_projectsapiservice",
-      "community": 126,
+      "community": 158,
       "norm_label": "projectsapiservice"
     },
     {
@@ -17199,7 +17208,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L83",
       "id": "projects_projects_api_service_keepdrawable",
-      "community": 126,
+      "community": 158,
       "norm_label": "keepdrawable()"
     },
     {
@@ -17208,7 +17217,7 @@
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.ts",
       "source_location": "L95",
       "id": "projects_projects_api_service_facilitynumber",
-      "community": 126,
+      "community": 158,
       "norm_label": "facilitynumber()"
     },
     {
@@ -17316,7 +17325,7 @@
       "source_file": "frontend/src/app/domains/station/features/contacts/contacts.spec.ts",
       "source_location": "L1",
       "id": "contacts_contacts_spec",
-      "community": 76,
+      "community": 109,
       "norm_label": "contacts.spec.ts"
     },
     {
@@ -18045,7 +18054,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L1",
       "id": "station_control_panel_station_control_panel_spec",
-      "community": 76,
+      "community": 40,
       "norm_label": "station-control-panel.spec.ts"
     },
     {
@@ -18072,7 +18081,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.spec.ts",
       "source_location": "L66",
       "id": "station_control_panel_station_control_panel_spec_labels",
-      "community": 76,
+      "community": 40,
       "norm_label": "labels()"
     },
     {
@@ -18090,7 +18099,7 @@
       "source_file": "frontend/src/app/domains/station/features/home/station-control-panel/station-control-panel.ts",
       "source_location": "L29",
       "id": "station_control_panel_station_control_panel_stationcontrolpanel",
-      "community": 76,
+      "community": 40,
       "norm_label": "stationcontrolpanel"
     },
     {
@@ -18495,7 +18504,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L1",
       "id": "projects_projects_spec",
-      "community": 126,
+      "community": 158,
       "norm_label": "projects.spec.ts"
     },
     {
@@ -18504,7 +18513,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L23",
       "id": "projects_projects_spec_project",
-      "community": 126,
+      "community": 158,
       "norm_label": "project()"
     },
     {
@@ -18513,7 +18522,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L90",
       "id": "projects_projects_spec_respondwith",
-      "community": 126,
+      "community": 158,
       "norm_label": "respondwith()"
     },
     {
@@ -18522,7 +18531,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L96",
       "id": "projects_projects_spec_text",
-      "community": 126,
+      "community": 158,
       "norm_label": "text()"
     },
     {
@@ -18531,7 +18540,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L100",
       "id": "projects_projects_spec_pads",
-      "community": 126,
+      "community": 158,
       "norm_label": "pads()"
     },
     {
@@ -18540,7 +18549,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L111",
       "id": "projects_projects_spec_activepads",
-      "community": 126,
+      "community": 158,
       "norm_label": "activepads()"
     },
     {
@@ -18549,7 +18558,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L118",
       "id": "projects_projects_spec_stat",
-      "community": 126,
+      "community": 158,
       "norm_label": "stat()"
     },
     {
@@ -18558,7 +18567,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
       "source_location": "L449",
       "id": "projects_projects_spec_numbers",
-      "community": 126,
+      "community": 158,
       "norm_label": "numbers()"
     },
     {
@@ -18585,7 +18594,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L64",
       "id": "projects_projects_projects",
-      "community": 162,
+      "community": 109,
       "norm_label": "projects"
     },
     {
@@ -18594,7 +18603,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L203",
       "id": "projects_projects_projects_constructor",
-      "community": 162,
+      "community": 109,
       "norm_label": ".constructor()"
     },
     {
@@ -18603,7 +18612,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L224",
       "id": "projects_projects_projects_pick",
-      "community": 162,
+      "community": 109,
       "norm_label": ".pick()"
     },
     {
@@ -18612,7 +18621,7 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L235",
       "id": "projects_projects_projects_close",
-      "community": 162,
+      "community": 109,
       "norm_label": ".close()"
     },
     {
@@ -18621,7 +18630,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction_spec",
-      "community": 126,
+      "community": 158,
       "norm_label": "under-reconstruction.spec.ts"
     },
     {
@@ -18630,7 +18639,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L16",
       "id": "under_reconstruction_under_reconstruction_spec_dto",
-      "community": 126,
+      "community": 158,
       "norm_label": "dto()"
     },
     {
@@ -18639,7 +18648,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L45",
       "id": "under_reconstruction_under_reconstruction_spec_visit",
-      "community": 126,
+      "community": 158,
       "norm_label": "visit()"
     },
     {
@@ -18657,7 +18666,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
       "source_location": "L56",
       "id": "under_reconstruction_under_reconstruction_spec_text",
-      "community": 126,
+      "community": 158,
       "norm_label": "text()"
     },
     {
@@ -18666,7 +18675,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L1",
       "id": "under_reconstruction_under_reconstruction",
-      "community": 126,
+      "community": 158,
       "norm_label": "under-reconstruction.ts"
     },
     {
@@ -18675,7 +18684,7 @@
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.ts",
       "source_location": "L31",
       "id": "under_reconstruction_under_reconstruction_underreconstruction",
-      "community": 126,
+      "community": 158,
       "norm_label": "underreconstruction"
     },
     {
@@ -18783,7 +18792,7 @@
       "source_file": "frontend/tsconfig.app.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_app",
-      "community": 101,
+      "community": 191,
       "norm_label": "tsconfig.app.json"
     },
     {
@@ -18801,7 +18810,7 @@
       "source_file": "frontend/tsconfig.spec.json",
       "source_location": "L1",
       "id": "frontend_tsconfig_spec",
-      "community": 101,
+      "community": 191,
       "norm_label": "tsconfig.spec.json"
     },
     {
@@ -24842,6 +24851,24 @@
       "norm_label": "rebuilding the vps"
     },
     {
+      "label": "isYearToSetWhenArchived()",
+      "file_type": "code",
+      "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
+      "source_location": "L102",
+      "community": 211,
+      "norm_label": "isyeartosetwhenarchived()",
+      "id": "dto_projectrequest_isyeartosetwhenarchived"
+    },
+    {
+      "label": "ValueSource",
+      "file_type": "code",
+      "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/mapper/StationActivityMapperTest.java",
+      "source_location": "L62",
+      "community": 4,
+      "norm_label": "valuesource",
+      "id": "valuesource"
+    },
+    {
       "label": "Short",
       "file_type": "code",
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/infrastructure/persistent/repository/ControlPanelJpaRepository.java",
@@ -24855,7 +24882,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/java/buralek/site/backend/controlpanels/application/config/ControlPanelsConfig.java",
       "source_location": "L29",
-      "community": 165,
+      "community": 192,
       "norm_label": ".clock()",
       "id": "config_controlpanelsconfig_controlpanelsconfig_clock"
     },
@@ -25296,7 +25323,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/java/buralek/site/backend/integration/github/infrastructure/client/GithubClient.java",
       "source_location": "L132",
-      "community": 86,
+      "community": 94,
       "norm_label": "instant",
       "id": "instant"
     },
@@ -25323,7 +25350,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/java/buralek/site/backend/common/error/application/handler/ApiExceptionHandler.java",
       "source_location": "L63",
-      "community": 187,
+      "community": 95,
       "norm_label": "object",
       "id": "object"
     },
@@ -25575,7 +25602,7 @@
       "file_type": "code",
       "source_file": "backend/src/main/java/buralek/site/backend/common/security/application/config/SecurityConfig.java",
       "source_location": "L103",
-      "community": 192,
+      "community": 123,
       "norm_label": ".apidocsonapiport()",
       "id": "config_securityconfig_securityconfig_apidocsonapiport"
     },
@@ -25969,7 +25996,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 101,
+      "community": 191,
       "norm_label": "angular cli mcp server",
       "id": "vscode_mcp_angularcliserver"
     },
@@ -25995,7 +26022,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 101,
+      "community": 191,
       "norm_label": "angular workspace config",
       "id": "frontend_angularjson_angularworkspace"
     },
@@ -26008,7 +26035,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 101,
+      "community": 191,
       "norm_label": "frontend package (angular 22)",
       "id": "frontend_packagejson_frontendpackage"
     },
@@ -26021,7 +26048,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 101,
+      "community": 191,
       "norm_label": "appconfig",
       "id": "app_appconfig_appconfig"
     },
@@ -26034,7 +26061,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 101,
+      "community": 191,
       "norm_label": "routes (angular router)",
       "id": "app_approutes_routes"
     },
@@ -26047,7 +26074,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 101,
+      "community": 145,
       "norm_label": "app component tests",
       "id": "app_appspec_appspec"
     },
@@ -26060,7 +26087,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 101,
+      "community": 191,
       "norm_label": "bootstrapapplication (main entry)",
       "id": "src_main_bootstrapapplication"
     },
@@ -26073,7 +26100,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 101,
+      "community": 191,
       "norm_label": "tsconfig.json (root typescript config)",
       "id": "frontend_tsconfigjson_tsconfig"
     },
@@ -26140,7 +26167,7 @@
       "author": null,
       "contributor": null,
       "rationale": "The root App component uses Angular signals (signal()) instead of plain class properties, following Angular 22's reactivity model. It is standalone with RouterOutlet imported directly.",
-      "community": 101,
+      "community": 145,
       "norm_label": "angular standalone component with signals",
       "id": "concept_angular_standalone_signals"
     },
@@ -45203,28 +45230,6 @@
       "target": "backend_src_main_java_buralek_site_backend_projects_application_dto_projectrequest_java_asserttrue"
     },
     {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
-      "source_location": "L102",
-      "weight": 1.0,
-      "context": "attribute",
-      "confidence_score": 1.0,
-      "source": "dto_projectrequest_isyeartosetwhenarchived",
-      "target": "asserttrue"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
-      "source_location": "L102",
-      "weight": 1.0,
-      "context": "attribute",
-      "confidence_score": 1.0,
-      "source": "dto_projectrequest_isyeartosetwhenarchived",
-      "target": "schema"
-    },
-    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -57512,6 +57517,17 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/mapper/StationActivityMapperTest.java",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "mapper_stationactivitymappertest",
+      "target": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_mapper_stationactivitymappertest_java_valuesource",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/mapper/StationActivityMapperTest.java",
       "source_location": "L7",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -58051,6 +58067,17 @@
       "confidence_score": 1.0,
       "source": "mapper_stationactivitymappertest_stationactivitymappertest_tostationstate4",
       "target": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_mapper_stationactivitymappertest_java_string"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/controlpanels/infrastructure/github/mapper/StationActivityMapperTest.java",
+      "source_location": "L62",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "mapper_stationactivitymappertest_stationactivitymappertest_tostationstate4",
+      "target": "backend_src_test_java_buralek_site_backend_controlpanels_infrastructure_github_mapper_stationactivitymappertest_java_valuesource",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -64375,6 +64402,17 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "controller_projectscontrollertest",
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_parameterizedtest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
       "source_location": "L5",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -64413,6 +64451,17 @@
       "confidence_score": 1.0,
       "source": "controller_projectscontrollertest",
       "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_test"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "controller_projectscontrollertest",
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_valuesource",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -65065,6 +65114,50 @@
       "target": "controller_projectscontrollertest_projectscontrollertest_buildtestlabresponse"
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
+      "source_location": "L288",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "controller_projectscontrollertest_projectscontrollertest_putproject7",
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_parameterizedtest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
+      "source_location": "L288",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "source": "controller_projectscontrollertest_projectscontrollertest_putproject7",
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_string",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
+      "source_location": "L288",
+      "weight": 1.0,
+      "context": "attribute",
+      "source": "controller_projectscontrollertest_projectscontrollertest_putproject7",
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_valuesource",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
+      "source_location": "L399",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "confidence_score": 1.0,
+      "source": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
+      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_string"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -65140,17 +65233,6 @@
       "confidence_score": 1.0,
       "source": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
       "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_projectstate"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/src/test/java/buralek/site/backend/projects/application/controller/ProjectsControllerTest.java",
-      "source_location": "L399",
-      "weight": 1.0,
-      "context": "parameter_type",
-      "confidence_score": 1.0,
-      "source": "controller_projectscontrollertest_projectscontrollertest_buildprojectresponse",
-      "target": "backend_src_test_java_buralek_site_backend_projects_application_controller_projectscontrollertest_java_string"
     },
     {
       "relation": "imports",
@@ -85200,9 +85282,9 @@
       "source_file": "infra/instructions/ssh-connection.md",
       "source_location": "L86",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "instructions_ssh_connection_step_3_create_ssh_shortcuts_on_the_mac",
-      "target": "instructions_ssh_connection_turn_off_ssh_password_login",
-      "confidence_score": 1.0
+      "target": "instructions_ssh_connection_turn_off_ssh_password_login"
     },
     {
       "relation": "contains",
@@ -85443,6 +85525,28 @@
       "confidence_score": 1.0,
       "source": "instructions_vps_bootstrap_e_apparmor_profile_for_containers_on_the_vps",
       "target": "instructions_vps_bootstrap_why_this_section_exists"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
+      "source_location": "L102",
+      "weight": 1.0,
+      "context": "attribute",
+      "confidence_score": 1.0,
+      "source": "dto_projectrequest_isyeartosetwhenarchived",
+      "target": "asserttrue"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/src/main/java/buralek/site/backend/projects/application/dto/ProjectRequest.java",
+      "source_location": "L102",
+      "weight": 1.0,
+      "context": "attribute",
+      "confidence_score": 1.0,
+      "source": "dto_projectrequest_isyeartosetwhenarchived",
+      "target": "schema"
     },
     {
       "relation": "references",
@@ -86904,5 +87008,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "553cade1cda3510c767ea08d80e6c9cbf48c95e1"
+  "built_at_commit": "0e2407d6ae26b8dd9c13cc3aa6f88cb8436d3c0f"
 }
