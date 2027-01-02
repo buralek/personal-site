@@ -1,4 +1,4 @@
-# Haarlem Station
+# Station
 
 The personal site of Aleksandr Burashnikov, a senior software engineer:
 **[buralek.com](https://buralek.com)**.
