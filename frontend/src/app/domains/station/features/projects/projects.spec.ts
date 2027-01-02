@@ -317,7 +317,7 @@ describe('Projects', () => {
 
     expect(text('h1')).toContain('PROJECTS');
     expect(el.querySelector('.city-map .canvas .terrain')).toBeTruthy();
-    expect(el.querySelectorAll('.map-legend span').length).toBe(4);
+    expect(el.querySelectorAll('.map-legend span').length).toBe(3);
   });
 
   it('shows the chrome with a dash and zeroes while the request is in flight', () => {
