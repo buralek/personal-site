@@ -13,6 +13,8 @@ import buralek.site.backend.projects.application.service.ProjectApplicationServi
 import buralek.site.backend.projects.domain.model.ProjectState;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest;
 import org.springframework.context.annotation.Import;
@@ -55,19 +57,21 @@ class ProjectsControllerTest {
               "facility_type": "TEST LAB · TYPE-X",
               "short_label": "TEST LAB",
               "name": "Test Lab",
-              "state": "EXPERIMENT",
+              "state": "ON_RECONSTRUCTION",
+              "site_url": null,
               "summary": "A test project.",
               "year_from": 2026,
               "year_to": null,
               "company": "Self",
+              "company_url": null,
               "position": "Owner",
               "stack": ["Java", "Kafka"],
               "sort_order": 0
             }
             """;
 
-    // STRICT comparison: "year_to" must be present as null, "stack" must be an
-    // array, and no "number" key may appear.
+    // STRICT comparison: "year_to", "site_url" and "company_url" must be
+    // present as null, "stack" must be an array, and no "number" key may appear.
     private static final String TEST_LAB_RESPONSE = """
             {
               "url": "test-lab",
@@ -76,11 +80,13 @@ class ProjectsControllerTest {
               "facility_type": "TEST LAB · TYPE-X",
               "short_label": "TEST LAB",
               "name": "Test Lab",
-              "state": "EXPERIMENT",
+              "state": "ON_RECONSTRUCTION",
+              "site_url": null,
               "summary": "A test project.",
               "year_from": 2026,
               "year_to": null,
               "company": "Self",
+              "company_url": null,
               "position": "Owner",
               "stack": ["Java", "Kafka"]
             }
@@ -97,8 +103,10 @@ class ProjectsControllerTest {
     void getProjects1() throws Exception {
         ProjectsResponse response = new ProjectsResponseBuilder()
                 .projects(List.of(
-                        buildProjectResponse("bank-cards-delivery", 1, ProjectState.ARCHIVED, 2021),
-                        buildProjectResponse("personal-site", 2, ProjectState.SHIPPING, null)))
+                        buildProjectResponse("bank-cards-delivery", 1, ProjectState.ON_RECONSTRUCTION, 2021,
+                                null, "https://andersenlab.com/"),
+                        buildProjectResponse("personal-site", 2, ProjectState.SHIPPING, null,
+                                "https://github.com/buralek/personal-site", null)))
                 .build();
         when(projectApplicationService.getProjects()).thenReturn(response);
 
@@ -117,11 +125,13 @@ class ProjectsControllerTest {
                               "facility_type": "BANK-CARDS-DELIVERY · TYPE-X",
                               "short_label": "BANK-CARDS-DELIVERY",
                               "name": "bank-cards-delivery-name",
-                              "state": "ARCHIVED",
+                              "state": "ON_RECONSTRUCTION",
+                              "site_url": null,
                               "summary": "bank-cards-delivery-summary",
                               "year_from": 2020,
                               "year_to": 2021,
                               "company": "bank-cards-delivery-company",
+                              "company_url": "https://andersenlab.com/",
                               "position": "bank-cards-delivery-position",
                               "stack": ["Java", "Spring"]
                             },
@@ -133,10 +143,12 @@ class ProjectsControllerTest {
                               "short_label": "PERSONAL-SITE",
                               "name": "personal-site-name",
                               "state": "SHIPPING",
+                              "site_url": "https://github.com/buralek/personal-site",
                               "summary": "personal-site-summary",
                               "year_from": 2020,
                               "year_to": null,
                               "company": "personal-site-company",
+                              "company_url": null,
                               "position": "personal-site-position",
                               "stack": ["Java", "Spring"]
                             }
@@ -252,7 +264,7 @@ class ProjectsControllerTest {
     @Test
     @DisplayName("WHEN the body lacks state, THEN 400 naming state and the service is not called")
     void putProject5() throws Exception {
-        String request = VALID_REQUEST.replace("\"state\": \"EXPERIMENT\",", "");
+        String request = VALID_REQUEST.replace("\"state\": \"ON_RECONSTRUCTION\",", "");
 
         mockMvc.perform(put("/projects/test-lab")
                         .header(HttpHeaders.AUTHORIZATION, BEARER)
@@ -268,9 +280,9 @@ class ProjectsControllerTest {
     // Jackson rejects the value while it reads the body, before validation
     // runs, so the problem carries no errors list.
     @Test
-    @DisplayName("WHEN state is not one of the four values, THEN 400 as problem+json and the service is not called")
+    @DisplayName("WHEN state is not one of the three values, THEN 400 as problem+json and the service is not called")
     void putProject6() throws Exception {
-        String request = VALID_REQUEST.replace("\"EXPERIMENT\"", "\"BUILDING\"");
+        String request = VALID_REQUEST.replace("\"ON_RECONSTRUCTION\"", "\"BUILDING\"");
 
         mockMvc.perform(put("/projects/test-lab")
                         .header(HttpHeaders.AUTHORIZATION, BEARER)
@@ -281,18 +293,20 @@ class ProjectsControllerTest {
         verifyNoInteractions(projectApplicationService);
     }
 
-    @Test
-    @DisplayName("WHEN an ARCHIVED project has no year_to, THEN 400 naming the rule and the service is not called")
-    void putProject7() throws Exception {
-        String request = VALID_REQUEST.replace("\"EXPERIMENT\"", "\"ARCHIVED\"");
+    // The two values the API once accepted. A client that still sends one must
+    // get an error, not a stored project.
+    @ParameterizedTest
+    @ValueSource(strings = {"EXPERIMENT", "ARCHIVED"})
+    @DisplayName("WHEN state is a removed value, THEN 400 as problem+json and the service is not called")
+    void putProject7(String removedState) throws Exception {
+        String request = VALID_REQUEST.replace("ON_RECONSTRUCTION", removedState);
 
         mockMvc.perform(put("/projects/test-lab")
                         .header(HttpHeaders.AUTHORIZATION, BEARER)
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(request))
                 .andExpect(status().isBadRequest())
-                .andExpect(jsonPath("$.errors", hasSize(1)))
-                .andExpect(jsonPath("$.errors[0].field").value("year_to_set_when_archived"));
+                .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_PROBLEM_JSON));
         verifyNoInteractions(projectApplicationService);
     }
 
@@ -341,6 +355,63 @@ class ProjectsControllerTest {
         verify(projectApplicationService).putProject("test-lab", request);
     }
 
+    @Test
+    @DisplayName("WHEN calling PUT with a site_url and a company_url, THEN both reach the service")
+    void putProject11() throws Exception {
+        ProjectRequest request = new ProjectRequestBuilder()
+                .from(buildTestLabRequest())
+                .siteUrl("https://github.com/buralek/personal-site")
+                .companyUrl("https://jobs.picnic.app/en/about-picnic")
+                .build();
+        when(projectApplicationService.putProject("test-lab", request))
+                .thenReturn(new SavedProjectResultBuilder().project(buildTestLabResponse()).created(true).build());
+
+        mockMvc.perform(put("/projects/test-lab")
+                        .header(HttpHeaders.AUTHORIZATION, BEARER)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(VALID_REQUEST
+                                .replace("\"site_url\": null",
+                                        "\"site_url\": \"https://github.com/buralek/personal-site\"")
+                                .replace("\"company_url\": null",
+                                        "\"company_url\": \"https://jobs.picnic.app/en/about-picnic\"")))
+                .andExpect(status().isCreated());
+        verify(projectApplicationService).putProject("test-lab", request);
+    }
+
+    // The FE puts this value in a link, so a script URL must never be stored.
+    @ParameterizedTest
+    @ValueSource(strings = {"javascript:alert(1)", "www.picnic.app", ""})
+    @DisplayName("WHEN company_url is not an http(s) URL, THEN 400 naming company_url and the service is not called")
+    void putProject12(String companyUrl) throws Exception {
+        String request = VALID_REQUEST.replace("\"company_url\": null", "\"company_url\": \"" + companyUrl + "\"");
+
+        mockMvc.perform(put("/projects/test-lab")
+                        .header(HttpHeaders.AUTHORIZATION, BEARER)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(request))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.errors", hasSize(1)))
+                .andExpect(jsonPath("$.errors[0].field").value("company_url"));
+        verifyNoInteractions(projectApplicationService);
+    }
+
+    // The FE puts this value in a link, so a script URL must never be stored.
+    @ParameterizedTest
+    @ValueSource(strings = {"javascript:alert(1)", "github.com/buralek", ""})
+    @DisplayName("WHEN site_url is not an http(s) URL, THEN 400 naming site_url and the service is not called")
+    void putProject13(String siteUrl) throws Exception {
+        String request = VALID_REQUEST.replace("\"site_url\": null", "\"site_url\": \"" + siteUrl + "\"");
+
+        mockMvc.perform(put("/projects/test-lab")
+                        .header(HttpHeaders.AUTHORIZATION, BEARER)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(request))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.errors", hasSize(1)))
+                .andExpect(jsonPath("$.errors[0].field").value("site_url"));
+        verifyNoInteractions(projectApplicationService);
+    }
+
     // The controller has no "known or unknown" branch: the service decides, and
     // ProjectServiceTest covers both urls.
     @Test
@@ -367,11 +438,12 @@ class ProjectsControllerTest {
                 .facilityType("TEST LAB · TYPE-X")
                 .shortLabel("TEST LAB")
                 .name("Test Lab")
-                .state(ProjectState.EXPERIMENT)
+                .state(ProjectState.ON_RECONSTRUCTION)
                 .summary("A test project.")
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Self")
+                .companyUrl(null)
                 .position("Owner")
                 .stack(List.of("Java", "Kafka"))
                 .sortOrder(0)
@@ -386,17 +458,19 @@ class ProjectsControllerTest {
                 .facilityType("TEST LAB · TYPE-X")
                 .shortLabel("TEST LAB")
                 .name("Test Lab")
-                .state(ProjectState.EXPERIMENT)
+                .state(ProjectState.ON_RECONSTRUCTION)
                 .summary("A test project.")
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Self")
+                .companyUrl(null)
                 .position("Owner")
                 .stack(List.of("Java", "Kafka"))
                 .build();
     }
 
-    private static ProjectResponse buildProjectResponse(String url, int sortOrder, ProjectState state, Integer yearTo) {
+    private static ProjectResponse buildProjectResponse(String url, int sortOrder, ProjectState state, Integer yearTo,
+                                                        String siteUrl, String companyUrl) {
         return new ProjectResponseBuilder()
                 .url(url)
                 .sortOrder(sortOrder)
@@ -405,10 +479,12 @@ class ProjectsControllerTest {
                 .shortLabel(url.toUpperCase())
                 .name(url + "-name")
                 .state(state)
+                .siteUrl(siteUrl)
                 .summary(url + "-summary")
                 .yearFrom(2020)
                 .yearTo(yearTo)
                 .company(url + "-company")
+                .companyUrl(companyUrl)
                 .position(url + "-position")
                 .stack(List.of("Java", "Spring"))
                 .build();

@@ -53,6 +53,9 @@ public class ProjectEntity {
     @Enumerated(EnumType.STRING)
     private ProjectState state;
 
+    /** {@code null} while the project lives on this website. */
+    private String siteUrl;
+
     private String summary;
 
     private int yearFrom;
@@ -61,6 +64,9 @@ public class ProjectEntity {
     private Integer yearTo;
 
     private String company;
+
+    /** {@code null} when the company has no website. */
+    private String companyUrl;
 
     /** The role held. The order column is {@code sort_order} to avoid this name. */
     private String position;

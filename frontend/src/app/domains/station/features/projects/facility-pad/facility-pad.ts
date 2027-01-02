@@ -1,17 +1,10 @@
 import { Component, computed, ElementRef, inject, input, output, viewChild } from '@angular/core';
 
 import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
-import { Project, ProjectState } from '@station/core/data-access/projects/model/project.model';
+import { Project } from '@station/core/data-access/projects/model/project.model';
 import { Box } from '../facility-inspector/card-placement';
+import { STATE_KEYS } from '../project-state';
 import { StructurePlacement } from '../projects-buildings';
-
-/** The legend's own key names, so a dot and its legend entry cannot diverge. */
-const STATE_CLASS: Record<ProjectState, string> = {
-  LIVE: 'live',
-  SHIPPING: 'ship',
-  EXPERIMENT: 'exp',
-  ARCHIVED: 'arc',
-};
 
 /**
  * One facility standing on the surface map: its isometric sprite, the tag
@@ -68,7 +61,7 @@ export class FacilityPad {
    */
   protected readonly art = computed(() => BUILDINGS[this.project().building_id].isometric);
 
-  protected readonly stateClass = computed(() => STATE_CLASS[this.project().state]);
+  protected readonly stateKey = computed(() => STATE_KEYS[this.project().state]);
 
   /** `01 · SS7 RELAY TOWER` — the map's own short copy, not the facility name. */
   protected readonly tagLabel = computed(
@@ -82,7 +75,7 @@ export class FacilityPad {
   protected readonly accessibleName = computed(() => {
     const project = this.project();
 
-    return `${this.tagLabel()}, ${project.name}, ${project.state}`;
+    return `${this.tagLabel()}, ${project.name}, ${this.stateKey().label}`;
   });
 
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);

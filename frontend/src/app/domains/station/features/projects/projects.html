@@ -67,17 +67,14 @@
     </div>
 
     <!--
-      Four keys, and four is the whole vocabulary: a facility's state can only be
-      one of these, so the legend is written out rather than derived from what
-      happens to be staked today. EXPERIMENT has no facility on it yet and is
-      printed anyway — a key that appeared the day a project changed state would
-      make a reader relearn the map.
+      Three keys, and three is the whole vocabulary. Every state is printed,
+      also one no facility has today: a key that appeared the day a project
+      changed state would make a reader relearn the map.
     -->
     <div class="map-legend">
-      <span class="live">LIVE</span>
-      <span class="ship">SHIPPING</span>
-      <span class="exp">EXPERIMENT</span>
-      <span class="arc">ARCHIVED</span>
+      @for (key of legend; track key.cssClass) {
+        <span [class]="key.cssClass">{{ key.label }}</span>
+      }
     </div>
 
     <div class="map-sector">

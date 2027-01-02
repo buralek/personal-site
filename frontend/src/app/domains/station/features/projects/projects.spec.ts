@@ -29,10 +29,12 @@ function project(overrides: Partial<ProjectDto> = {}): ProjectDto {
     short_label: 'TIDE GAUGE',
     name: 'Tide Gauge Array',
     state: 'LIVE',
+    site_url: null,
     summary: 'Reading the water.',
     year_from: 2020,
     year_to: null,
     company: 'Personal',
+    company_url: null,
     position: 'Senior Software Engineer',
     stack: ['RUST'],
     ...overrides,
@@ -337,13 +339,12 @@ describe('Projects', () => {
     expect(terrain?.getAttribute('alt')).toBe('');
   });
 
-  it('prints the legend as the four states and nothing else', () => {
+  it('prints the legend as the three states and nothing else', () => {
     httpMock.expectOne(testApiUrl(PROJECTS_PATH));
     const keys = [...el.querySelectorAll('.map-legend span')].map((n) => n.textContent?.trim());
 
-    // EXPERIMENT is here with no facility on it; the design's fifth key, a
-    // construction state its own markup never draws, is not.
-    expect(keys).toEqual(['LIVE', 'SHIPPING', 'EXPERIMENT', 'ARCHIVED']);
+    // Every state is printed, although no facility has been served here.
+    expect(keys).toEqual(['LIVE', 'SHIPPING', 'ON RECONSTRUCTION']);
   });
 
   it('pins the instrument chrome to all four corners', () => {

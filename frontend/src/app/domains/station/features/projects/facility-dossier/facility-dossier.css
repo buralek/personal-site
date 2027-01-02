@@ -97,8 +97,8 @@
 /* ── The status line ────────────────────────────────────── */
 /* The dot is the legend's colour; the text is a darker reading of it, because
    this is the one place a state is printed on cream rather than on navy. Only
-   the live green needs a value of its own — the other three states already
-   have a dark variant in the palette, or are dark enough as they are. */
+   the live green needs a value of its own — the other two
+   states already have a dark variant in the palette. */
 .status {
   display: inline-flex;
   align-items: center;
@@ -129,18 +129,11 @@
   background: var(--state-shipping);
   box-shadow: 0 0 0 2px rgba(217, 168, 71, 0.25);
 }
-.status.exp {
-  color: var(--state-experiment);
-}
-.status.exp::before {
-  background: var(--state-experiment);
-  box-shadow: 0 0 0 2px rgba(47, 111, 125, 0.25);
-}
-.status.arc {
+.status.rec {
   color: var(--coral-dark);
 }
-.status.arc::before {
-  background: var(--state-archived);
+.status.rec::before {
+  background: var(--state-reconstruction);
   box-shadow: 0 0 0 2px rgba(224, 114, 96, 0.25);
 }
 
@@ -176,12 +169,29 @@
   letter-spacing: 0.2em;
   color: var(--ink-mute);
 }
-.meta b {
+.meta b,
+.meta a {
   font-family: 'Big Shoulders Display', sans-serif;
   font-weight: 700;
   font-size: 0.88rem;
   letter-spacing: 0.08em;
   color: var(--ink);
+}
+/* The company's website. Underlined at rest, because the plain values beside
+   it look the same otherwise and a phone has no hover to tell them apart. */
+.meta a {
+  text-decoration: underline;
+  text-decoration-color: var(--coral);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.19rem;
+  transition: color 0.15s;
+}
+.meta a:hover {
+  color: var(--coral-dark);
+}
+.meta a:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 2px;
 }
 .chips {
   display: flex;

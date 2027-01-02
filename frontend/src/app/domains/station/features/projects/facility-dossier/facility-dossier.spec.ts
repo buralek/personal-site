@@ -15,11 +15,13 @@ function project(overrides: Partial<Project> = {}): Project {
     facility_type: 'SIGNAL RELAY TOWER · TYPE-T',
     short_label: 'SS7 RELAY TOWER',
     name: 'Mobile SS7 Protocol',
-    state: 'ARCHIVED',
+    state: 'ON_RECONSTRUCTION',
+    site_url: null,
     summary: 'Signaling backbone for mobile operators.',
     year_from: 2017,
     year_to: 2022,
     company: 'Mera NN (Orion Innovation)',
+    company_url: 'https://www.orioninnovation.com/',
     position: 'Java Engineer',
     stack: ['C', 'SS7', 'SIGTRAN'],
     ...overrides,
@@ -60,7 +62,7 @@ describe('FacilityDossier', () => {
   it('states the facility type without its state', () => {
     // The design's type string carried the state as a third segment, which is
     // how a card ends up able to contradict itself. It appears once, below.
-    expect(text('.ftype')).not.toContain('ARCHIVED');
+    expect(text('.ftype')).not.toContain('RECONSTRUCTION');
   });
 
   it("draws the side view on a plate of the backdrop's own proportions", async () => {
@@ -126,16 +128,15 @@ describe('FacilityDossier', () => {
   });
 
   it('prints the state once, with its legend key as a class', () => {
-    expect(text('.status')).toBe('ARCHIVED');
-    expect(host.querySelector('.status')?.classList.contains('arc')).toBe(true);
+    expect(text('.status')).toBe('ON RECONSTRUCTION');
+    expect(host.querySelector('.status')?.classList.contains('rec')).toBe(true);
   });
 
   it('keys the status off state alone, one class per state', async () => {
     const keys: [Project['state'], string][] = [
       ['LIVE', 'live'],
       ['SHIPPING', 'ship'],
-      ['EXPERIMENT', 'exp'],
-      ['ARCHIVED', 'arc'],
+      ['ON_RECONSTRUCTION', 'rec'],
     ];
 
     for (const [state, expected] of keys) {
@@ -148,8 +149,8 @@ describe('FacilityDossier', () => {
     }
   });
 
-  it("closes an archived facility's years", () => {
-    // The one thing on the card that could mislead: an archived facility that
+  it("closes a finished facility's years", () => {
+    // The one thing on the card that could mislead: a finished facility that
     // claims to be running now.
     expect(text('.meta-row')).toContain('2017 → 2022');
   });
@@ -171,6 +172,22 @@ describe('FacilityDossier', () => {
     expect(text('.meta-row')).toContain('Java Engineer');
   });
 
+  it('links the company to its own website, in a new tab', () => {
+    const link = host.querySelector<HTMLAnchorElement>('.meta a');
+
+    expect(link?.textContent?.trim()).toBe('Mera NN (Orion Innovation)');
+    expect(link?.getAttribute('href')).toBe('https://www.orioninnovation.com/');
+    expect(link?.getAttribute('target')).toBe('_blank');
+    expect(link?.getAttribute('rel')).toBe('noopener');
+  });
+
+  it('prints a company without a website as plain text', async () => {
+    await render({ company: 'Personal', company_url: null });
+
+    expect(host.querySelector('.meta a')).toBeNull();
+    expect(text('.meta-row')).toContain('Personal');
+  });
+
   it('lists the stack as chips', () => {
     const chips = [...host.querySelectorAll('.chip')].map((chip) => chip.textContent?.trim());
 
@@ -187,10 +204,21 @@ describe('FacilityDossier', () => {
 
   it('links every card, with nothing sealed or disabled', async () => {
     // `url` is required on the model, so there is no card without a way in.
-    await render({ url: 'personal-site', building_id: 'main-glass-dome' });
+    await render({ url: 'order-entry', building_id: 'order-entry-needle' });
 
-    expect(host.querySelector('.enter')?.getAttribute('href')).toBe('/projects/personal-site');
+    expect(host.querySelector('.enter')?.getAttribute('href')).toBe('/projects/order-entry');
     expect(host.querySelector('.enter')?.hasAttribute('disabled')).toBe(false);
+  });
+
+  it('leads a facility outside this site to its own address, in a new tab', async () => {
+    await render({ site_url: 'https://github.com/buralek/personal-site' });
+    const links = host.querySelectorAll<HTMLAnchorElement>('.enter');
+
+    expect(links.length).toBe(1);
+    expect(links[0].getAttribute('href')).toBe('https://github.com/buralek/personal-site');
+    expect(links[0].getAttribute('target')).toBe('_blank');
+    expect(links[0].getAttribute('rel')).toBe('noopener');
+    expect(links[0].textContent).toContain('CHECK THE BUILDING');
   });
 
   it('names itself by an id unique to its facility', async () => {

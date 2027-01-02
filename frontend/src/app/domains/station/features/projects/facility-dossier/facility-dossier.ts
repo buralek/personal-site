@@ -1,17 +1,11 @@
+import { NgTemplateOutlet } from '@angular/common';
 import { Component, computed, ElementRef, input, viewChild } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 import { BACKDROPS } from '@station/core/components/building/backdrops-catalog';
 import { BUILDINGS } from '@station/core/components/building/buildings-catalog';
-import { Project, ProjectState } from '@station/core/data-access/projects/model/project.model';
-
-/** The legend's own key names, so one facility reads alike in three places. */
-const STATE_CLASS: Record<ProjectState, string> = {
-  LIVE: 'live',
-  SHIPPING: 'ship',
-  EXPERIMENT: 'exp',
-  ARCHIVED: 'arc',
-};
+import { Project } from '@station/core/data-access/projects/model/project.model';
+import { STATE_KEYS } from '../project-state';
 
 /**
  * Clearance kept inside the plate, in the backdrop's own units: above a
@@ -44,7 +38,7 @@ export function dossierNameId(project: Project): string {
  */
 @Component({
   selector: 'app-facility-dossier',
-  imports: [RouterLink],
+  imports: [NgTemplateOutlet, RouterLink],
   templateUrl: './facility-dossier.html',
   styleUrl: './facility-dossier.css',
 })
@@ -105,13 +99,13 @@ export class FacilityDossier {
     };
   });
 
-  protected readonly stateClass = computed(() => STATE_CLASS[this.project().state]);
+  protected readonly stateKey = computed(() => STATE_KEYS[this.project().state]);
 
   /**
    * `2017 → 2022` while the facility ran, `2019 → NOW` while it still does.
    *
    * `NOW` is a rendering of a null `year_to`, never a stored string — which is
-   * what stops an archived facility from claiming it is still running.
+   * what stops a finished facility from claiming it is still running.
    */
   protected readonly years = computed(() => {
     const project = this.project();

@@ -27,11 +27,13 @@ class ProjectEntityMapperTest {
                 .facilityType("ORDER-ENTRY SPIRE · TYPE-O")
                 .shortLabel("ORDER ENTRY SPIRE")
                 .name("Order Entry · Mobile Operators")
-                .state(ProjectState.ARCHIVED)
+                .state(ProjectState.ON_RECONSTRUCTION)
+                .siteUrl(null)
                 .summary("Order intake and provisioning.")
                 .yearFrom(2015)
                 .yearTo(2020)
                 .company("Netcracker")
+                .companyUrl("https://www.netcracker.com/")
                 .position("Senior Java Engineer")
                 .stack(new ArrayList<>(List.of("Java", "Spring")))
                 .build();
@@ -45,11 +47,13 @@ class ProjectEntityMapperTest {
                 .facilityType("ORDER-ENTRY SPIRE · TYPE-O")
                 .shortLabel("ORDER ENTRY SPIRE")
                 .name("Order Entry · Mobile Operators")
-                .state(ProjectState.ARCHIVED)
+                .state(ProjectState.ON_RECONSTRUCTION)
+                .siteUrl(null)
                 .summary("Order intake and provisioning.")
                 .yearFrom(2015)
                 .yearTo(2020)
                 .company("Netcracker")
+                .companyUrl("https://www.netcracker.com/")
                 .position("Senior Java Engineer")
                 .stack(List.of("Java", "Spring"))
                 .build());
@@ -87,9 +91,17 @@ class ProjectEntityMapperTest {
         assertThat(result.stack()).isEmpty();
     }
 
+    @Test
+    @DisplayName("WHEN calling toDomain with a site_url, THEN it reaches the domain model")
+    void toDomain5() {
+        Project result = projectEntityMapper.toDomain(buildEntity(2020, new ArrayList<>(List.of("Java"))));
+
+        assertThat(result.siteUrl()).isEqualTo("https://seabed-survey.example.test/");
+    }
+
     // The entity has no equals, so the comparison walks its fields.
     @Test
-    @DisplayName("WHEN calling toEntity, THEN every domain field, sort_order and a null year_to included, reaches the row")
+    @DisplayName("WHEN calling toEntity, THEN every domain field, sort_order, a null year_to and a null company_url included, reaches the row")
     void toEntity1() {
         Project project = new ProjectBuilder()
                 .url("personal-site")
@@ -99,10 +111,12 @@ class ProjectEntityMapperTest {
                 .shortLabel("PERSONAL SITE STATION")
                 .name("Haarlem Station · Personal Site")
                 .state(ProjectState.SHIPPING)
+                .siteUrl("https://github.com/buralek/personal-site")
                 .summary("My personal site.")
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Personal")
+                .companyUrl(null)
                 .position("Senior Software Engineer")
                 .stack(List.of("Java", "Angular"))
                 .build();
@@ -117,10 +131,12 @@ class ProjectEntityMapperTest {
                 .shortLabel("PERSONAL SITE STATION")
                 .name("Haarlem Station · Personal Site")
                 .state(ProjectState.SHIPPING)
+                .siteUrl("https://github.com/buralek/personal-site")
                 .summary("My personal site.")
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Personal")
+                .companyUrl(null)
                 .position("Senior Software Engineer")
                 .stack(List.of("Java", "Angular"))
                 .build());
@@ -141,6 +157,7 @@ class ProjectEntityMapperTest {
                 .yearFrom(2015)
                 .yearTo(2020)
                 .company("Netcracker")
+                .companyUrl("https://www.netcracker.com/")
                 .position("Senior Java Engineer")
                 .stack(List.of("Java", "Spring"))
                 .build();
@@ -160,6 +177,7 @@ class ProjectEntityMapperTest {
                 .shortLabel("SURVEY VESSEL")
                 .name("Geotechnical Seabed Survey")
                 .state(ProjectState.LIVE)
+                .siteUrl("https://seabed-survey.example.test/")
                 .summary("Sample management on board.")
                 .yearFrom(2019)
                 .yearTo(yearTo)

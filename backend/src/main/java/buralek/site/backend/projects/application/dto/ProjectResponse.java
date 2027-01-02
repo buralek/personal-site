@@ -18,7 +18,8 @@ import java.util.List;
  * position in the list.
  *
  * <p>{@code yearTo} is written as {@code "year_to": null} while the project
- * runs: the key is never omitted.
+ * runs. {@code siteUrl} and {@code companyUrl} are written as {@code null} in
+ * the same way when there is no address. None of these keys is ever omitted.
  */
 @Value.Builder
 @Schema(description = "One of the owner's projects, drawn as a facility on the station map.")
@@ -44,8 +45,13 @@ public record ProjectResponse(
         @Schema(description = "The project's full name.", example = "Automated Grocery Warehouse")
         String name,
 
-        @Schema(description = "How far along the project is.", example = "LIVE")
+        @Schema(description = "How much of the project exists on this website.", example = "LIVE")
         ProjectState state,
+
+        @Schema(description = "Where the project lives when it lives outside this website. Null opens the"
+                + " project's own page on this website.", example = "https://github.com/buralek/personal-site",
+                nullable = true, requiredMode = Schema.RequiredMode.REQUIRED)
+        @Nullable String siteUrl,
 
         @Schema(description = "One or two sentences on what the project does.",
                 example = "Robotics and conveyor control for an automated grocery warehouse.")
@@ -60,6 +66,11 @@ public record ProjectResponse(
 
         @Schema(description = "The company it was built at.", example = "Picnic")
         String company,
+
+        @Schema(description = "The company's website, or null when it has none.",
+                example = "https://jobs.picnic.app/en/about-picnic",
+                nullable = true, requiredMode = Schema.RequiredMode.REQUIRED)
+        @Nullable String companyUrl,
 
         @Schema(description = "The role held there.", example = "Senior Full-stack Engineer")
         String position,

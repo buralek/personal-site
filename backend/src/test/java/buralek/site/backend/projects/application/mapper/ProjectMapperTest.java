@@ -33,10 +33,12 @@ class ProjectMapperTest {
                 .shortLabel("ORDER-ENTRY")
                 .name("order-entry-name")
                 .state(ProjectState.LIVE)
+                .siteUrl("https://order-entry-site.example.test/")
                 .summary("order-entry-summary")
                 .yearFrom(2015)
                 .yearTo(2020)
                 .company("order-entry-company")
+                .companyUrl("https://order-entry.example.test/")
                 .position("order-entry-position")
                 .stack(List.of("Java", "Spring"))
                 .build());
@@ -50,6 +52,32 @@ class ProjectMapperTest {
         ProjectResponse result = projectMapper.toProjectResponse(project);
 
         assertThat(result.yearTo()).isNull();
+    }
+
+    @Test
+    @DisplayName("WHEN calling toProjectResponse for a company without a website, THEN companyUrl stays null")
+    void toProjectResponse3() {
+        Project project = new ProjectBuilder()
+                .from(buildProject("personal-site", 7, null))
+                .companyUrl(null)
+                .build();
+
+        ProjectResponse result = projectMapper.toProjectResponse(project);
+
+        assertThat(result.companyUrl()).isNull();
+    }
+
+    @Test
+    @DisplayName("WHEN calling toProjectResponse for a project on this website, THEN siteUrl stays null")
+    void toProjectResponse4() {
+        Project project = new ProjectBuilder()
+                .from(buildProject("order-entry", 2, 2020))
+                .siteUrl(null)
+                .build();
+
+        ProjectResponse result = projectMapper.toProjectResponse(project);
+
+        assertThat(result.siteUrl()).isNull();
     }
 
     @Test
@@ -83,11 +111,13 @@ class ProjectMapperTest {
                 .facilityType("TEST LAB · TYPE-X")
                 .shortLabel("TEST LAB")
                 .name("Test Lab")
-                .state(ProjectState.EXPERIMENT)
+                .state(ProjectState.ON_RECONSTRUCTION)
+                .siteUrl("https://test-lab.example.test/")
                 .summary("A test project.")
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Self")
+                .companyUrl("https://self.example.test/")
                 .position("Owner")
                 .stack(List.of("Java", "Kafka"))
                 .sortOrder(0)
@@ -100,11 +130,13 @@ class ProjectMapperTest {
                 .facilityType("TEST LAB · TYPE-X")
                 .shortLabel("TEST LAB")
                 .name("Test Lab")
-                .state(ProjectState.EXPERIMENT)
+                .state(ProjectState.ON_RECONSTRUCTION)
+                .siteUrl("https://test-lab.example.test/")
                 .summary("A test project.")
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Self")
+                .companyUrl("https://self.example.test/")
                 .position("Owner")
                 .stack(List.of("Java", "Kafka"))
                 .build());
@@ -119,10 +151,12 @@ class ProjectMapperTest {
                 .shortLabel(url.toUpperCase())
                 .name(url + "-name")
                 .state(ProjectState.LIVE)
+                .siteUrl("https://" + url + "-site.example.test/")
                 .summary(url + "-summary")
                 .yearFrom(2015)
                 .yearTo(yearTo)
                 .company(url + "-company")
+                .companyUrl("https://" + url + ".example.test/")
                 .position(url + "-position")
                 .stack(List.of("Java", "Spring"))
                 .build();

@@ -26,10 +26,10 @@ import java.util.List;
  * boxed types, and why the compact constructor lets a missing {@code stack}
  * through to validation.
  *
- * <p>The two {@code @AssertTrue} methods check rules across fields. The
- * {@code projects} table enforces the same rules, but a request that broke
- * one would reach it and answer {@code 500}. Bean Validation reports each
- * method under its property name, such as {@code year_to_set_when_archived}.
+ * <p>The {@code @AssertTrue} method checks a rule across fields. The
+ * {@code projects} table enforces the same rule, but a request that broke it
+ * would reach the table and answer {@code 500}. Bean Validation reports the
+ * method under its property name, {@code year_to_not_before_year_from}.
  */
 @Value.Builder
 @Schema(description = "Every field of one project. A PUT replaces the whole project.")
@@ -51,9 +51,15 @@ public record ProjectRequest(
         @NotBlank @Size(max = 64)
         String name,
 
-        @Schema(description = "How far along the project is.", example = "LIVE")
+        @Schema(description = "How much of the project exists on this website.", example = "LIVE")
         @NotNull
         ProjectState state,
+
+        @Schema(description = "Where the project lives when it lives outside this website, starting with https://"
+                + " or http://. Null opens the project's own page on this website.",
+                example = "https://github.com/buralek/personal-site", nullable = true)
+        @Size(max = 500) @Pattern(regexp = "^https?://\\S+$")
+        @Nullable String siteUrl,
 
         @Schema(description = "One or two sentences on what the project does.",
                 example = "Robotics and conveyor control for an automated grocery warehouse.")
@@ -64,14 +70,19 @@ public record ProjectRequest(
         @NotNull @Min(1990) @Max(2100)
         Integer yearFrom,
 
-        @Schema(description = "Last year of work, or null while the project still runs. An ARCHIVED"
-                + " project needs one.", example = "2024", nullable = true)
+        @Schema(description = "Last year of work, or null while the project still runs.",
+                example = "2024", nullable = true)
         @Min(1990) @Max(2100)
         @Nullable Integer yearTo,
 
         @Schema(description = "The company it was built at.", example = "Picnic")
         @NotBlank @Size(max = 64)
         String company,
+
+        @Schema(description = "The company's website, starting with https:// or http://, or null when it has none.",
+                example = "https://jobs.picnic.app/en/about-picnic", nullable = true)
+        @Size(max = 500) @Pattern(regexp = "^https?://\\S+$")
+        @Nullable String companyUrl,
 
         @Schema(description = "The role held there.", example = "Senior Full-stack Engineer")
         @NotBlank @Size(max = 64)
@@ -96,12 +107,5 @@ public record ProjectRequest(
     @AssertTrue(message = "must not be before year_from")
     public boolean isYearToNotBeforeYearFrom() {
         return yearTo == null || yearFrom == null || yearTo >= yearFrom;
-    }
-
-    /** An archived project has ended, so it has an end year. */
-    @Schema(hidden = true)
-    @AssertTrue(message = "must be set when state is ARCHIVED")
-    public boolean isYearToSetWhenArchived() {
-        return state != ProjectState.ARCHIVED || yearTo != null;
     }
 }

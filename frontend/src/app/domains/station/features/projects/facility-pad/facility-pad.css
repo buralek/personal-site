@@ -80,7 +80,7 @@ button:focus-visible {
   height: 0.5rem;
   border-radius: 50%;
 }
-/* The four legend colours, from the shared tokens the legend itself reads. */
+/* The three legend colours, from the shared tokens the legend itself reads. */
 .tag.live .dot {
   background: var(--state-live);
   box-shadow: 0 0 0 2px rgba(63, 204, 110, 0.3);
@@ -89,12 +89,8 @@ button:focus-visible {
   background: var(--state-shipping);
   box-shadow: 0 0 0 2px rgba(217, 168, 71, 0.25);
 }
-.tag.exp .dot {
-  background: var(--state-experiment);
-  box-shadow: 0 0 0 2px rgba(47, 111, 125, 0.25);
-}
-.tag.arc .dot {
-  background: var(--state-archived);
+.tag.rec .dot {
+  background: var(--state-reconstruction);
   box-shadow: 0 0 0 2px rgba(224, 114, 96, 0.25);
 }
 

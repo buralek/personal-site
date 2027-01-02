@@ -34,7 +34,7 @@
     />
   </figure>
 
-  <div [class]="'status ' + stateClass()">{{ project().state }}</div>
+  <div [class]="'status ' + stateKey().cssClass">{{ stateKey().label }}</div>
 
   <p class="summary">{{ project().summary }}</p>
 
@@ -45,7 +45,11 @@
     </div>
     <div class="meta">
       <div class="label">COMPANY</div>
-      <b>{{ project().company }}</b>
+      @if (project().company_url; as companyUrl) {
+        <a [href]="companyUrl" target="_blank" rel="noopener">{{ project().company }}</a>
+      } @else {
+        <b>{{ project().company }}</b>
+      }
     </div>
     <div class="meta">
       <div class="label">POSITION</div>
@@ -60,12 +64,23 @@
   </div>
 
   <!--
-    A real link on every card, always. The route resolves to the project's own
-    page once it has one and to the under-reconstruction page until then, so
-    there is no sealed card and no absent-url branch to write.
+    A real link on every card, always. A facility with a `site_url` lives
+    outside this site and opens in a new tab. Any other resolves to its own page
+    here once it has one and to the under-reconstruction page until then, so
+    there is no sealed card.
   -->
-  <a class="enter" [routerLink]="['/projects', project().url]">
+  @if (project().site_url; as siteUrl) {
+    <a class="enter" [href]="siteUrl" target="_blank" rel="noopener">
+      <ng-container [ngTemplateOutlet]="enterLabel" />
+    </a>
+  } @else {
+    <a class="enter" [routerLink]="['/projects', project().url]">
+      <ng-container [ngTemplateOutlet]="enterLabel" />
+    </a>
+  }
+
+  <ng-template #enterLabel>
     <span>CHECK THE BUILDING</span>
     <span class="arr" aria-hidden="true">→</span>
-  </a>
+  </ng-template>
 </div>
