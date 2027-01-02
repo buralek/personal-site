@@ -45,7 +45,11 @@
     </div>
     <div class="meta">
       <div class="label">COMPANY</div>
-      <b>{{ project().company }}</b>
+      @if (project().company_url; as companyUrl) {
+        <a [href]="companyUrl" target="_blank" rel="noopener">{{ project().company }}</a>
+      } @else {
+        <b>{{ project().company }}</b>
+      }
     </div>
     <div class="meta">
       <div class="label">POSITION</div>

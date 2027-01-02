@@ -30,6 +30,7 @@ function project(overrides: Partial<Project> = {}): Project {
     year_from: 2022,
     year_to: null,
     company: 'Picnic',
+    company_url: 'https://jobs.picnic.app/en/about-picnic',
     position: 'Senior Full-stack Engineer',
     stack: ['GO'],
     ...overrides,

@@ -26,6 +26,7 @@ function dto(overrides: Partial<ProjectDto> = {}): ProjectDto {
     year_from: 2026,
     year_to: null,
     company: 'Personal',
+    company_url: null,
     position: 'Senior Software Engineer',
     stack: ['CSS'],
     ...overrides,

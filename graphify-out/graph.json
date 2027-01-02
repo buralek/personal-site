@@ -17134,7 +17134,7 @@
       "label": "ProjectsResponseDto",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/model/project.dto.ts",
-      "source_location": "L89",
+      "source_location": "L91",
       "id": "model_project_dto_projectsresponsedto",
       "community": 103,
       "norm_label": "projectsresponsedto"
@@ -17206,7 +17206,7 @@
       "label": "numbered()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/core/data-access/projects/projects-api.service.spec.ts",
-      "source_location": "L40",
+      "source_location": "L41",
       "id": "projects_projects_api_service_spec_numbered",
       "community": 103,
       "norm_label": "numbered()"
@@ -18196,7 +18196,7 @@
       "label": "render()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
-      "source_location": "L33",
+      "source_location": "L34",
       "id": "facility_dossier_facility_dossier_spec_render",
       "community": 183,
       "norm_label": "render()"
@@ -18205,7 +18205,7 @@
       "label": "text()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.spec.ts",
-      "source_location": "L38",
+      "source_location": "L39",
       "id": "facility_dossier_facility_dossier_spec_text",
       "community": 183,
       "norm_label": "text()"
@@ -18340,7 +18340,7 @@
       "label": "render()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-inspector/facility-inspector.spec.ts",
-      "source_location": "L36",
+      "source_location": "L37",
       "id": "facility_inspector_facility_inspector_spec_render",
       "community": 158,
       "norm_label": "render()"
@@ -18412,7 +18412,7 @@
       "label": "render()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
-      "source_location": "L43",
+      "source_location": "L44",
       "id": "facility_pad_facility_pad_spec_render",
       "community": 225,
       "norm_label": "render()"
@@ -18421,7 +18421,7 @@
       "label": "button()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.spec.ts",
-      "source_location": "L52",
+      "source_location": "L53",
       "id": "facility_pad_facility_pad_spec_button",
       "community": 225,
       "norm_label": "button()"
@@ -18565,7 +18565,7 @@
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L90",
+      "source_location": "L91",
       "id": "projects_projects_spec_respondwith",
       "community": 76,
       "norm_label": "respondwith()"
@@ -18574,7 +18574,7 @@
       "label": "text()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L96",
+      "source_location": "L97",
       "id": "projects_projects_spec_text",
       "community": 220,
       "norm_label": "text()"
@@ -18583,7 +18583,7 @@
       "label": "pads()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L100",
+      "source_location": "L101",
       "id": "projects_projects_spec_pads",
       "community": 220,
       "norm_label": "pads()"
@@ -18592,7 +18592,7 @@
       "label": "activePads()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L111",
+      "source_location": "L112",
       "id": "projects_projects_spec_activepads",
       "community": 220,
       "norm_label": "activepads()"
@@ -18601,7 +18601,7 @@
       "label": "stat()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L118",
+      "source_location": "L119",
       "id": "projects_projects_spec_stat",
       "community": 220,
       "norm_label": "stat()"
@@ -18610,7 +18610,7 @@
       "label": "numbers()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/projects/projects.spec.ts",
-      "source_location": "L448",
+      "source_location": "L449",
       "id": "projects_projects_spec_numbers",
       "community": 220,
       "norm_label": "numbers()"
@@ -18691,7 +18691,7 @@
       "label": "visit()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
-      "source_location": "L45",
+      "source_location": "L46",
       "id": "under_reconstruction_under_reconstruction_spec_visit",
       "community": 103,
       "norm_label": "visit()"
@@ -18700,7 +18700,7 @@
       "label": "respondWith()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
-      "source_location": "L51",
+      "source_location": "L52",
       "id": "under_reconstruction_under_reconstruction_spec_respondwith",
       "community": 103,
       "norm_label": "respondwith()"
@@ -18709,7 +18709,7 @@
       "label": "text()",
       "file_type": "code",
       "source_file": "frontend/src/app/domains/station/features/under-reconstruction/under-reconstruction.spec.ts",
-      "source_location": "L56",
+      "source_location": "L57",
       "id": "under_reconstruction_under_reconstruction_spec_text",
       "community": 103,
       "norm_label": "text()"
@@ -74828,9 +74828,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/project-state.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_project_state",
-      "target": "model_project_dto_projectstate",
-      "confidence_score": 1.0
+      "target": "model_project_dto_projectstate"
     },
     {
       "relation": "imports",
@@ -75054,9 +75054,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/project-state.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_project_state",
-      "target": "model_project_model",
-      "confidence_score": 1.0
+      "target": "model_project_model"
     },
     {
       "relation": "imports_from",
@@ -77188,9 +77188,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "facility_dossier_facility_dossier",
-      "target": "projects_project_state",
-      "confidence_score": 1.0
+      "target": "projects_project_state"
     },
     {
       "relation": "imports",
@@ -77199,9 +77199,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-dossier/facility-dossier.ts",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "facility_dossier_facility_dossier",
-      "target": "projects_project_state_state_keys",
-      "confidence_score": 1.0
+      "target": "projects_project_state_state_keys"
     },
     {
       "relation": "imports_from",
@@ -77751,9 +77751,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "facility_pad_facility_pad",
-      "target": "projects_project_state",
-      "confidence_score": 1.0
+      "target": "projects_project_state"
     },
     {
       "relation": "imports",
@@ -77762,9 +77762,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/facility-pad/facility-pad.ts",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "facility_pad_facility_pad",
-      "target": "projects_project_state_state_keys",
-      "confidence_score": 1.0
+      "target": "projects_project_state_state_keys"
     },
     {
       "relation": "imports_from",
@@ -77837,9 +77837,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/project-state.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_project_state_spec",
-      "target": "projects_project_state",
-      "confidence_score": 1.0
+      "target": "projects_project_state"
     },
     {
       "relation": "imports",
@@ -77848,9 +77848,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/project-state.spec.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_project_state_spec",
-      "target": "projects_project_state_state_keys",
-      "confidence_score": 1.0
+      "target": "projects_project_state_state_keys"
     },
     {
       "relation": "imports",
@@ -77859,9 +77859,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/project-state.ts",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_project_state",
-      "target": "model_project_model_projectstate",
-      "confidence_score": 1.0
+      "target": "model_project_model_projectstate"
     },
     {
       "relation": "contains",
@@ -77869,9 +77869,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/project-state.ts",
       "source_location": "L17",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_project_state",
-      "target": "projects_project_state_state_keys",
-      "confidence_score": 1.0
+      "target": "projects_project_state_state_keys"
     },
     {
       "relation": "contains",
@@ -77879,9 +77879,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/project-state.ts",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_project_state",
-      "target": "projects_project_state_statekey",
-      "confidence_score": 1.0
+      "target": "projects_project_state_statekey"
     },
     {
       "relation": "imports_from",
@@ -77890,9 +77890,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects",
-      "target": "projects_project_state",
-      "confidence_score": 1.0
+      "target": "projects_project_state"
     },
     {
       "relation": "imports",
@@ -77901,9 +77901,9 @@
       "source_file": "frontend/src/app/domains/station/features/projects/projects.ts",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "projects_projects",
-      "target": "projects_project_state_state_keys",
-      "confidence_score": 1.0
+      "target": "projects_project_state_state_keys"
     },
     {
       "relation": "imports_from",
@@ -87396,5 +87396,5 @@
       "source_file": "frontend/.claude/skills/angular-skills/angular-developer/references/signals-overview.md"
     }
   ],
-  "built_at_commit": "0c9a7044faf7fb00af7297c5eaa50bef5571e066"
+  "built_at_commit": "a5944a4e93ef6687afb2bb5c8c7133d216034516"
 }

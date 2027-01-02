@@ -19,6 +19,7 @@ function project(overrides: Partial<Project> = {}): Project {
     year_from: 2017,
     year_to: 2022,
     company: 'Mera NN (Orion Innovation)',
+    company_url: 'https://www.orioninnovation.com/',
     position: 'Java Engineer',
     stack: ['C', 'SS7', 'SIGTRAN'],
     ...overrides,

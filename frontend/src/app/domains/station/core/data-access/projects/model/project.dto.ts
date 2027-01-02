@@ -66,6 +66,8 @@ export interface ProjectDto {
   year_to: number | null;
   /** The company it was built at ("Netcracker", "Picnic"). */
   company: string;
+  /** The company's website, or `null` when it has none to link to. */
+  company_url: string | null;
   /** The role held there ("Senior Java Engineer"). */
   position: string;
   stack: string[];

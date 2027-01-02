@@ -20,6 +20,7 @@ function project(overrides: Partial<Project> = {}): Project {
     year_from: 2017,
     year_to: 2022,
     company: 'Mera NN (Orion Innovation)',
+    company_url: 'https://www.orioninnovation.com/',
     position: 'Java Engineer',
     stack: ['C', 'SS7', 'SIGTRAN'],
     ...overrides,
@@ -168,6 +169,22 @@ describe('FacilityDossier', () => {
     expect(text('.meta-row')).toContain('COMPANY');
     expect(text('.meta-row')).toContain('POSITION');
     expect(text('.meta-row')).toContain('Java Engineer');
+  });
+
+  it('links the company to its own website, in a new tab', () => {
+    const link = host.querySelector<HTMLAnchorElement>('.meta a');
+
+    expect(link?.textContent?.trim()).toBe('Mera NN (Orion Innovation)');
+    expect(link?.getAttribute('href')).toBe('https://www.orioninnovation.com/');
+    expect(link?.getAttribute('target')).toBe('_blank');
+    expect(link?.getAttribute('rel')).toBe('noopener');
+  });
+
+  it('prints a company without a website as plain text', async () => {
+    await render({ company: 'Personal', company_url: null });
+
+    expect(host.querySelector('.meta a')).toBeNull();
+    expect(text('.meta-row')).toContain('Personal');
   });
 
   it('lists the stack as chips', () => {
