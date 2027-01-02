@@ -62,6 +62,9 @@ public class ProjectEntity {
 
     private String company;
 
+    /** {@code null} when the company has no website. */
+    private String companyUrl;
+
     /** The role held. The order column is {@code sort_order} to avoid this name. */
     private String position;
 

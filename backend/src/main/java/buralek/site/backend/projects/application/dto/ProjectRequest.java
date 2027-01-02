@@ -73,6 +73,11 @@ public record ProjectRequest(
         @NotBlank @Size(max = 64)
         String company,
 
+        @Schema(description = "The company's website, starting with https:// or http://, or null when it has none.",
+                example = "https://jobs.picnic.app/en/about-picnic", nullable = true)
+        @Size(max = 500) @Pattern(regexp = "^https?://\\S+$")
+        @Nullable String companyUrl,
+
         @Schema(description = "The role held there.", example = "Senior Full-stack Engineer")
         @NotBlank @Size(max = 64)
         String position,

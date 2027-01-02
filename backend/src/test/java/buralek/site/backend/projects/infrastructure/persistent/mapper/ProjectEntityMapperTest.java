@@ -32,6 +32,7 @@ class ProjectEntityMapperTest {
                 .yearFrom(2015)
                 .yearTo(2020)
                 .company("Netcracker")
+                .companyUrl("https://www.netcracker.com/")
                 .position("Senior Java Engineer")
                 .stack(new ArrayList<>(List.of("Java", "Spring")))
                 .build();
@@ -50,6 +51,7 @@ class ProjectEntityMapperTest {
                 .yearFrom(2015)
                 .yearTo(2020)
                 .company("Netcracker")
+                .companyUrl("https://www.netcracker.com/")
                 .position("Senior Java Engineer")
                 .stack(List.of("Java", "Spring"))
                 .build());
@@ -89,7 +91,7 @@ class ProjectEntityMapperTest {
 
     // The entity has no equals, so the comparison walks its fields.
     @Test
-    @DisplayName("WHEN calling toEntity, THEN every domain field, sort_order and a null year_to included, reaches the row")
+    @DisplayName("WHEN calling toEntity, THEN every domain field, sort_order, a null year_to and a null company_url included, reaches the row")
     void toEntity1() {
         Project project = new ProjectBuilder()
                 .url("personal-site")
@@ -103,6 +105,7 @@ class ProjectEntityMapperTest {
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Personal")
+                .companyUrl(null)
                 .position("Senior Software Engineer")
                 .stack(List.of("Java", "Angular"))
                 .build();
@@ -121,6 +124,7 @@ class ProjectEntityMapperTest {
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Personal")
+                .companyUrl(null)
                 .position("Senior Software Engineer")
                 .stack(List.of("Java", "Angular"))
                 .build());
@@ -141,6 +145,7 @@ class ProjectEntityMapperTest {
                 .yearFrom(2015)
                 .yearTo(2020)
                 .company("Netcracker")
+                .companyUrl("https://www.netcracker.com/")
                 .position("Senior Java Engineer")
                 .stack(List.of("Java", "Spring"))
                 .build();

@@ -18,7 +18,8 @@ import java.util.List;
  * position in the list.
  *
  * <p>{@code yearTo} is written as {@code "year_to": null} while the project
- * runs: the key is never omitted.
+ * runs, and {@code companyUrl} as {@code "company_url": null} when the company
+ * has no website. Neither key is ever omitted.
  */
 @Value.Builder
 @Schema(description = "One of the owner's projects, drawn as a facility on the station map.")
@@ -60,6 +61,11 @@ public record ProjectResponse(
 
         @Schema(description = "The company it was built at.", example = "Picnic")
         String company,
+
+        @Schema(description = "The company's website, or null when it has none.",
+                example = "https://jobs.picnic.app/en/about-picnic",
+                nullable = true, requiredMode = Schema.RequiredMode.REQUIRED)
+        @Nullable String companyUrl,
 
         @Schema(description = "The role held there.", example = "Senior Full-stack Engineer")
         String position,

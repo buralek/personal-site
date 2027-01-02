@@ -37,6 +37,7 @@ class ProjectMapperTest {
                 .yearFrom(2015)
                 .yearTo(2020)
                 .company("order-entry-company")
+                .companyUrl("https://order-entry.example.test/")
                 .position("order-entry-position")
                 .stack(List.of("Java", "Spring"))
                 .build());
@@ -50,6 +51,19 @@ class ProjectMapperTest {
         ProjectResponse result = projectMapper.toProjectResponse(project);
 
         assertThat(result.yearTo()).isNull();
+    }
+
+    @Test
+    @DisplayName("WHEN calling toProjectResponse for a company without a website, THEN companyUrl stays null")
+    void toProjectResponse3() {
+        Project project = new ProjectBuilder()
+                .from(buildProject("personal-site", 7, null))
+                .companyUrl(null)
+                .build();
+
+        ProjectResponse result = projectMapper.toProjectResponse(project);
+
+        assertThat(result.companyUrl()).isNull();
     }
 
     @Test
@@ -88,6 +102,7 @@ class ProjectMapperTest {
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Self")
+                .companyUrl("https://self.example.test/")
                 .position("Owner")
                 .stack(List.of("Java", "Kafka"))
                 .sortOrder(0)
@@ -105,6 +120,7 @@ class ProjectMapperTest {
                 .yearFrom(2026)
                 .yearTo(null)
                 .company("Self")
+                .companyUrl("https://self.example.test/")
                 .position("Owner")
                 .stack(List.of("Java", "Kafka"))
                 .build());
@@ -123,6 +139,7 @@ class ProjectMapperTest {
                 .yearFrom(2015)
                 .yearTo(yearTo)
                 .company(url + "-company")
+                .companyUrl("https://" + url + ".example.test/")
                 .position(url + "-position")
                 .stack(List.of("Java", "Spring"))
                 .build();

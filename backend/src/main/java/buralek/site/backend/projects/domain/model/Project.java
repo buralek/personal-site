@@ -12,7 +12,8 @@ import java.util.List;
  * position in the list.
  *
  * <p>Build instances with {@code new ProjectBuilder()}. The builder rejects a
- * missing attribute, except {@code yearTo}; the record constructor does not.
+ * missing attribute, except {@code yearTo} and {@code companyUrl}; the record
+ * constructor does not.
  *
  * @param url          stable key and path segment, such as {@code order-entry}
  * @param sortOrder    position in the list readers see; two projects may share one
@@ -27,6 +28,7 @@ import java.util.List;
  * @param yearTo       last year of work, or {@code null} while the project
  *                     still runs
  * @param company      the company it was built at
+ * @param companyUrl   the company's website, or {@code null} when it has none
  * @param position     the role held there
  * @param stack        the technologies used, in display order
  */
@@ -43,6 +45,7 @@ public record Project(
         int yearFrom,
         @Nullable Integer yearTo,
         String company,
+        @Nullable String companyUrl,
         String position,
         List<String> stack) {
 

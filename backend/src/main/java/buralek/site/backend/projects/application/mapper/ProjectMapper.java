@@ -37,6 +37,7 @@ public class ProjectMapper {
                 .yearFrom(project.yearFrom())
                 .yearTo(project.yearTo())
                 .company(project.company())
+                .companyUrl(project.companyUrl())
                 .position(project.position())
                 .stack(project.stack())
                 .build();
@@ -59,6 +60,7 @@ public class ProjectMapper {
                 .yearFrom(request.yearFrom())
                 .yearTo(request.yearTo())
                 .company(request.company())
+                .companyUrl(request.companyUrl())
                 .position(request.position())
                 .stack(request.stack())
                 .build();

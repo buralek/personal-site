@@ -27,6 +27,7 @@ public class ProjectEntityMapper {
                 .yearFrom(entity.getYearFrom())
                 .yearTo(entity.getYearTo())
                 .company(entity.getCompany())
+                .companyUrl(entity.getCompanyUrl())
                 .position(entity.getPosition())
                 .stack(entity.getStack())
                 .build();
@@ -49,6 +50,7 @@ public class ProjectEntityMapper {
                 .yearFrom(project.yearFrom())
                 .yearTo(project.yearTo())
                 .company(project.company())
+                .companyUrl(project.companyUrl())
                 .position(project.position())
                 .stack(new ArrayList<>(project.stack()))
                 .build();
